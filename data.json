@@ -16314,14 +16314,14 @@
     },
     {
      "date": "2026-11-28",
-     "cp": 200403,
+     "cp": 199203,
      "il": 2963
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 200403,
+   "cp": 199203,
    "il": 2963,
    "gear": [
     {
@@ -17103,11 +17103,9 @@
     },
     {
      "name": "Willpower",
-     "statSecondList": [
-      "Status Effect Resist +2.8%"
-     ],
+     "statSecondList": null,
      "type": "WIS",
-     "value": 28
+     "value": 0
     },
     {
      "name": "Justice [Nezekan]",
@@ -18212,7 +18210,7 @@
       "id": 13740000,
       "name": "Rear Smite",
       "needLevel": 11,
-      "skillLevel": 22
+      "skillLevel": 23
      },
      {
       "acquired": 1,
@@ -18222,7 +18220,7 @@
       "id": 13750000,
       "name": "Assault Stance",
       "needLevel": 13,
-      "skillLevel": 21
+      "skillLevel": 22
      },
      {
       "acquired": 1,
@@ -18555,14 +18553,14 @@
     },
     {
      "date": "2026-11-28",
-     "cp": 133875,
+     "cp": 134075,
      "il": 2632
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 133875,
+   "cp": 134075,
    "il": 2632,
    "gear": [
     {
@@ -19443,7 +19441,7 @@
     }
    ],
    "title": {
-    "ownedCount": 200,
+    "ownedCount": 201,
     "titleList": [
      {
       "equipCategory": "Defense",
@@ -19511,8 +19509,8 @@
       "grade": "Unique",
       "id": 23050017,
       "name": "Golden Glow",
-      "ownedCount": 66,
-      "ownedPercent": 62,
+      "ownedCount": 67,
+      "ownedPercent": 63,
       "statList": [
        {
         "desc": "Critical Attack +3"
@@ -20453,7 +20451,7 @@
       "id": 15320000,
       "name": "Delayed Explosion",
       "needLevel": 22,
-      "skillLevel": 5
+      "skillLevel": 6
      },
      {
       "acquired": 0,
@@ -39563,8 +39561,23 @@
    "race": 2
   }
  },
- "updated": "2026-11-28 20:04 UTC",
+ "updated": "2026-11-28 20:35 UTC",
  "feed": [
+  {
+   "t": "2026-11-28 20:32",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-11-28 20:32",
+   "n": "IBrook",
+   "x": "skills up: Delayed Explosion 6"
+  },
+  {
+   "t": "2026-11-28 20:32",
+   "n": "DeathRunner",
+   "x": "skills up: Rear Smite 23, Assault Stance 22"
+  },
   {
    "t": "2026-11-28 16:32",
    "n": "IBrook",
@@ -41049,21 +41062,6 @@
    "t": "2026-11-19 19:34",
    "n": "uTril",
    "x": "skills up: Prayer of Amplification 7, Summon Resurrection 5"
-  },
-  {
-   "t": "2026-11-19 19:04",
-   "n": "YasuoMain4",
-   "x": "Clash Rune +1 → +2"
-  },
-  {
-   "t": "2026-11-19 19:04",
-   "n": "YasuoMain4",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-19 19:04",
-   "n": "YasuoMain4",
-   "x": "skills up: Recuperation 10, Protection Circle 11"
   }
  ]
 }

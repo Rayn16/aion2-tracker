@@ -16314,14 +16314,14 @@
     },
     {
      "date": "2026-11-28",
-     "cp": 200403,
+     "cp": 198603,
      "il": 2963
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 200403,
+   "cp": 198603,
    "il": 2963,
    "gear": [
     {
@@ -18555,14 +18555,14 @@
     },
     {
      "date": "2026-11-28",
-     "cp": 132673,
+     "cp": 133875,
      "il": 2632
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 132673,
+   "cp": 133875,
    "il": 2632,
    "gear": [
     {
@@ -20423,7 +20423,7 @@
       "id": 15200000,
       "name": "Cold Storm",
       "needLevel": 22,
-      "skillLevel": 11
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -20453,7 +20453,7 @@
       "id": 15320000,
       "name": "Delayed Explosion",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 5
      },
      {
       "acquired": 0,
@@ -20466,7 +20466,7 @@
       "skillLevel": 0
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
       "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
@@ -20476,14 +20476,14 @@
       "skillLevel": 0
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_041.png",
       "id": 15410000,
       "name": "Hibernation",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 1
      }
     ]
    },
@@ -39563,8 +39563,13 @@
    "race": 2
   }
  },
- "updated": "2026-11-28 16:05 UTC",
+ "updated": "2026-11-28 16:35 UTC",
  "feed": [
+  {
+   "t": "2026-11-28 16:32",
+   "n": "IBrook",
+   "x": "skills up: Cold Storm 15, Hibernation 1"
+  },
   {
    "t": "2026-11-28 16:02",
    "n": "IBrook",
@@ -41059,11 +41064,6 @@
    "t": "2026-11-19 19:04",
    "n": "YasuoMain4",
    "x": "skills up: Recuperation 10, Protection Circle 11"
-  },
-  {
-   "t": "2026-11-19 19:04",
-   "n": "uTril",
-   "x": "skills up: Noble Aura 6"
   }
  ]
 }

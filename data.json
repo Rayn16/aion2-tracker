@@ -16314,14 +16314,14 @@
     },
     {
      "date": "2026-11-28",
-     "cp": 201003,
+     "cp": 201156,
      "il": 2963
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 201003,
+   "cp": 201156,
    "il": 2963,
    "gear": [
     {
@@ -17128,11 +17128,11 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -5.4%",
-      "Endurance Penetration +5.4%"
+      "Cooldown -5.6%",
+      "Endurance Penetration +5.6%"
      ],
      "type": "Illusion",
-     "value": 54
+     "value": 56
     },
     {
      "name": "Life [Yustiel]",
@@ -17173,11 +17173,11 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -3.7%",
-      "Double Chance +3.7%"
+      "MP Cost -3.9%",
+      "Double Chance +3.9%"
      ],
      "type": "Wisdom",
-     "value": 37
+     "value": 39
     },
     {
      "name": "Destiny [Marchutan]",
@@ -18553,14 +18553,14 @@
     },
     {
      "date": "2026-11-28",
-     "cp": 134075,
+     "cp": 134366,
      "il": 2632
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 134075,
+   "cp": 134366,
    "il": 2632,
    "gear": [
     {
@@ -19441,33 +19441,8 @@
     }
    ],
    "title": {
-    "ownedCount": 201,
+    "ownedCount": 202,
     "titleList": [
-     {
-      "equipCategory": "Defense",
-      "equipStatList": [
-       {
-        "desc": "Defense Bonus +300"
-       },
-       {
-        "desc": "Damage Tolerance +3%"
-       },
-       {
-        "desc": "Block +100"
-       }
-      ],
-      "grade": "Unique",
-      "id": 22030003,
-      "name": "Saint of Altgard",
-      "ownedCount": 68,
-      "ownedPercent": 69,
-      "statList": [
-       {
-        "desc": "MP +20"
-       }
-      ],
-      "totalCount": 99
-     },
      {
       "equipCategory": "Etc",
       "equipStatList": [
@@ -19492,6 +19467,31 @@
        }
       ],
       "totalCount": 102
+     },
+     {
+      "equipCategory": "Defense",
+      "equipStatList": [
+       {
+        "desc": "Defense Bonus +320"
+       },
+       {
+        "desc": "Back Attack Damage Tolerance +3%"
+       },
+       {
+        "desc": "Boss Damage Tolerance +4%"
+       }
+      ],
+      "grade": "Unique",
+      "id": 23010025,
+      "name": "Rule All Creation",
+      "ownedCount": 69,
+      "ownedPercent": 70,
+      "statList": [
+       {
+        "desc": "Move Speed +1%"
+       }
+      ],
+      "totalCount": 99
      },
      {
       "equipCategory": "Attack",
@@ -20361,7 +20361,7 @@
       "id": 15360000,
       "name": "Divine Burst",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 1
      },
      {
       "acquired": 1,
@@ -20476,12 +20476,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_041.png",
       "id": 15410000,
       "name": "Hibernation",
       "needLevel": 22,
-      "skillLevel": 1
+      "skillLevel": 0
      }
     ]
    },
@@ -39561,8 +39561,18 @@
    "race": 2
   }
  },
- "updated": "2026-11-28 21:05 UTC",
+ "updated": "2026-11-28 21:35 UTC",
  "feed": [
+  {
+   "t": "2026-11-28 21:32",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-11-28 21:32",
+   "n": "IBrook",
+   "x": "skills up: Divine Burst 1"
+  },
   {
    "t": "2026-11-28 20:32",
    "n": "IBrook",
@@ -41052,16 +41062,6 @@
    "t": "2026-11-19 20:02",
    "n": "DeathRunner",
    "x": "3 new titles"
-  },
-  {
-   "t": "2026-11-19 20:02",
-   "n": "DeathRunner",
-   "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-19 19:34",
-   "n": "uTril",
-   "x": "skills up: Prayer of Amplification 7, Summon Resurrection 5"
   }
  ]
 }

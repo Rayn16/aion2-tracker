@@ -7024,15 +7024,15 @@
     },
     {
      "date": "2026-11-29",
-     "cp": 155228,
-     "il": 2824
+     "cp": 155258,
+     "il": 2825
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 155228,
-   "il": 2824,
+   "cp": 155258,
+   "il": 2825,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7894,7 +7894,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2824
+     "value": 2825
     }
    ],
    "title": {
@@ -8024,7 +8024,7 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 39,
+      "openNodeCount": 40,
       "openPercent": 26,
       "totalNodeCount": 152
      },
@@ -8464,7 +8464,7 @@
      "3|13|Common|0|PvE Defense",
      "3|7|Common|1|Boss Attack",
      "3|8|Common|1|PvE Evasion",
-     "3|9|Common|0|PvE Accuracy",
+     "3|9|Common|1|PvE Accuracy",
      "3|2|Legend|1|Boss Damage Boost",
      "3|4|Rare|0|Boss Attack, Boss Defense",
      "5|1|Rare|0|PvE Accuracy, PvE Evasion",
@@ -9532,7 +9532,16 @@
      "name": "Clash Rune",
      "grade": "Special",
      "enchantLevel": 1,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Quest"
+     ]
     },
     {
      "slotPosName": "Rune1",
@@ -9555,7 +9564,15 @@
      "name": "Revelation Amulet",
      "grade": "Legend",
      "enchantLevel": 8,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv4_01.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv4_01.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Substance Morph"
+     ]
     }
    ],
    "pic": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=2323&charKey=653866370898967764",
@@ -18581,15 +18598,15 @@
     },
     {
      "date": "2026-11-29",
-     "cp": 135934,
-     "il": 2634
+     "cp": 136107,
+     "il": 2643
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 135934,
-   "il": 2634,
+   "cp": 136107,
+   "il": 2643,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -18827,7 +18844,7 @@
      "slotPosName": "Gloves",
      "name": "Nuakum Gloves",
      "grade": "Unique",
-     "enchantLevel": 4,
+     "enchantLevel": 10,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
      "max": 15,
      "slots": 4,
@@ -19423,7 +19440,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2634
+     "value": 2643
     }
    ],
    "title": {
@@ -19552,9 +19569,9 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
       "id": 65,
       "name": "Ariel",
-      "open": 0,
-      "openNodeCount": 0,
-      "openPercent": 0,
+      "open": 1,
+      "openNodeCount": 3,
+      "openPercent": 2,
       "totalNodeCount": 152
      },
      {
@@ -19960,6 +19977,161 @@
      "14|3|Common|1|Max MP",
      "14|14|Unique|1|Multi-Hit Chance",
      "14|13|Common|1|Defense"
+    ],
+    "65": [
+     "1|9|Common|0|Max HP",
+     "1|8|Unique|0|PvE Damage Boost",
+     "1|11|Rare|0|PvE Accuracy, PvE Evasion",
+     "1|13|Common|0|PvE Evasion",
+     "1|12|Common|0|Boss Defense",
+     "1|15|Unique|0|PvE Damage Tolerance",
+     "1|14|Common|0|PvE Attack",
+     "1|1|Unique|0|PvE Damage Boost",
+     "1|3|Rare|0|PvE Attack, PvE Defense",
+     "1|2|Common|0|Boss Attack",
+     "1|7|Common|0|PvE Accuracy",
+     "2|9|Rare|0|Boss Attack, Boss Defense",
+     "2|11|Common|0|Boss Attack",
+     "2|13|Legend|0|Critical Hit",
+     "3|1|Common|0|PvE Defense",
+     "2|15|Common|0|Boss Attack",
+     "2|1|Common|0|PvE Accuracy",
+     "2|4|Common|0|PvE Evasion",
+     "2|3|Common|0|Boss Defense",
+     "2|6|Legend|0|Critical Hit Resist",
+     "2|5|Common|0|PvE Defense",
+     "2|7|Common|0|PvE Attack",
+     "3|11|Common|0|PvE Attack",
+     "3|10|Common|0|Boss Defense",
+     "3|13|Common|0|PvE Defense",
+     "3|12|Common|0|PvE Evasion",
+     "3|15|Rare|0|PvE Attack, PvE Defense",
+     "3|14|Common|0|PvE Accuracy",
+     "4|2|Common|0|PvE Attack",
+     "3|2|Legend|0|Boss Damage Boost",
+     "3|4|Rare|0|Boss Attack, Boss Defense",
+     "3|7|Common|0|Boss Attack",
+     "3|9|Common|0|PvE Accuracy",
+     "3|8|Common|0|PvE Evasion",
+     "4|12|Rare|0|Boss Attack, Boss Defense",
+     "4|14|Common|0|PvE Evasion",
+     "5|1|Rare|0|PvE Accuracy, PvE Evasion",
+     "5|3|Common|0|Boss Attack",
+     "5|2|Common|0|Boss Defense",
+     "4|4|Common|0|PvE Accuracy",
+     "4|6|Common|0|Boss Defense",
+     "4|5|Common|0|PvE Attack",
+     "4|7|Rare|0|PvE Accuracy, PvE Evasion",
+     "4|10|Legend|0|Critical Hit Resist",
+     "5|13|Common|0|Boss Defense",
+     "5|12|Common|0|PvE Accuracy",
+     "5|14|Legend|0|Boss Damage Boost",
+     "6|1|Common|0|PvE Defense",
+     "6|4|Common|0|PvE Evasion",
+     "5|4|Legend|0|Boss Damage Tolerance",
+     "5|7|Common|0|PvE Defense",
+     "5|10|Common|0|PvE Defense",
+     "6|14|Common|0|Boss Attack",
+     "7|1|Common|0|Max MP",
+     "7|3|Common|0|PvE Accuracy",
+     "7|2|Rare|0|Boss Attack, Boss Defense",
+     "7|5|Common|0|Boss Defense",
+     "7|4|Rare|0|PvE Attack, PvE Defense",
+     "6|6|Legend|0|Critical Hit",
+     "6|8|Common|0|Max HP",
+     "6|7|Common|0|PvE Evasion",
+     "6|10|Common|0|Boss Attack",
+     "6|9|Rare|0|PvE Attack, PvE Defense",
+     "6|12|Common|0|PvE Attack",
+     "7|15|Common|0|PvE Attack",
+     "7|14|Rare|0|PvE Accuracy, PvE Evasion",
+     "8|1|Unique|0|PvE Damage Tolerance",
+     "8|3|Common|0|Max HP",
+     "8|6|Common|0|PvE Accuracy",
+     "7|6|Common|0|Boss Attack",
+     "7|8|Common|1|PvE Attack",
+     "7|11|Legend|0|Boss Damage Tolerance",
+     "7|10|Common|0|Boss Defense",
+     "7|13|Common|0|PvE Defense",
+     "7|12|Common|0|PvE Evasion",
+     "9|1|Common|0|PvE Attack",
+     "8|15|Unique|0|PvE Damage Tolerance",
+     "9|3|Common|0|PvE Defense",
+     "9|2|Rare|0|PvE Accuracy, PvE Evasion",
+     "9|5|Legend|0|Boss Damage Tolerance",
+     "9|4|Common|0|PvE Evasion",
+     "9|6|Common|0|Boss Defense",
+     "8|8|Start|1|Ariel - Start",
+     "8|7|Common|0|PvE Defense",
+     "8|10|Common|0|PvE Accuracy",
+     "8|9|Common|0|PvE Defense",
+     "8|13|Common|0|Max MP",
+     "10|2|Common|0|Boss Attack",
+     "10|4|Common|0|PvE Attack",
+     "10|6|Common|0|Boss Attack",
+     "10|8|Common|1|Max MP",
+     "10|7|Rare|0|Boss Attack, Boss Defense",
+     "9|8|Common|1|PvE Attack",
+     "9|11|Common|0|Boss Defense",
+     "9|10|Common|0|Boss Attack",
+     "9|13|Common|0|PvE Accuracy",
+     "9|12|Rare|0|Boss Attack, Boss Defense",
+     "9|15|Common|0|Max HP",
+     "9|14|Rare|0|PvE Attack, PvE Defense",
+     "11|3|Common|0|Boss Defense",
+     "11|2|Legend|0|Boss Damage Boost",
+     "11|4|Common|0|PvE Accuracy",
+     "11|6|Common|0|PvE Defense",
+     "11|9|Common|0|PvE Defense",
+     "10|10|Legend|0|Critical Hit",
+     "10|9|Common|0|PvE Evasion",
+     "10|12|Common|0|PvE Evasion",
+     "10|15|Common|0|PvE Defense",
+     "12|4|Rare|0|PvE Attack, PvE Defense",
+     "12|6|Legend|0|Critical Hit Resist",
+     "12|10|Common|0|Boss Defense",
+     "12|9|Rare|0|PvE Accuracy, PvE Evasion",
+     "11|13|Common|0|Boss Attack",
+     "11|12|Legend|0|Boss Damage Tolerance",
+     "11|15|Rare|0|PvE Accuracy, PvE Evasion",
+     "11|14|Common|0|Boss Defense",
+     "12|2|Common|0|PvE Evasion",
+     "13|5|Common|0|PvE Attack",
+     "13|4|Common|0|PvE Evasion",
+     "13|7|Common|0|PvE Accuracy",
+     "13|6|Common|0|Boss Defense",
+     "13|9|Common|0|Boss Attack",
+     "13|8|Common|0|PvE Evasion",
+     "12|12|Common|0|PvE Accuracy",
+     "12|11|Common|0|PvE Attack",
+     "12|14|Common|0|PvE Attack",
+     "13|1|Rare|0|Boss Attack, Boss Defense",
+     "13|3|Common|0|PvE Defense",
+     "13|2|Common|0|PvE Accuracy",
+     "14|5|Common|0|Boss Attack",
+     "14|7|Rare|0|PvE Attack, PvE Defense",
+     "14|10|Legend|0|Critical Hit Resist",
+     "14|9|Common|0|PvE Attack",
+     "14|12|Common|0|PvE Evasion",
+     "14|11|Common|0|PvE Defense",
+     "13|12|Rare|0|PvE Attack, PvE Defense",
+     "13|15|Common|0|PvE Defense",
+     "13|14|Legend|0|Boss Damage Boost",
+     "14|1|Common|0|Boss Attack",
+     "14|3|Legend|0|Critical Hit",
+     "15|7|Common|0|Max MP",
+     "15|9|Common|0|PvE Accuracy",
+     "15|8|Unique|0|PvE Damage Boost",
+     "15|13|Rare|0|Boss Attack, Boss Defense",
+     "14|13|Common|0|Boss Defense",
+     "15|1|Unique|0|PvE Damage Tolerance",
+     "14|15|Common|0|PvE Accuracy",
+     "15|3|Common|0|PvE Evasion",
+     "15|2|Common|0|PvE Attack",
+     "15|5|Rare|0|PvE Accuracy, PvE Evasion",
+     "15|4|Common|0|Boss Defense",
+     "15|15|Unique|0|PvE Damage Boost",
+     "15|14|Common|0|Boss Attack"
     ],
     "66": [
      "1|10|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
@@ -39602,8 +39774,23 @@
    "race": 2
   }
  },
- "updated": "2026-11-29 00:19 UTC",
+ "updated": "2026-11-29 00:34 UTC",
  "feed": [
+  {
+   "t": "2026-11-29 00:34",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-11-29 00:32",
+   "n": "IBrook",
+   "x": "Nuakum Gloves +4 → +10"
+  },
+  {
+   "t": "2026-11-29 00:32",
+   "n": "IBrook",
+   "x": "opened 3 Daevanion nodes"
+  },
   {
    "t": "2026-11-29 00:07",
    "n": "IBrook",
@@ -41088,21 +41275,6 @@
    "t": "2026-11-19 20:04",
    "n": "YasuoMain4",
    "x": "new Liberator Necklace +0"
-  },
-  {
-   "t": "2026-11-19 20:04",
-   "n": "YasuoMain4",
-   "x": "Clash Rune +2 → +6"
-  },
-  {
-   "t": "2026-11-19 20:04",
-   "n": "YasuoMain4",
-   "x": "Clash Rune +2 → +6"
-  },
-  {
-   "t": "2026-11-19 20:04",
-   "n": "YasuoMain4",
-   "x": "12 new titles"
   }
  ]
 }

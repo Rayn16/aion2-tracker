@@ -16354,14 +16354,14 @@
     },
     {
      "date": "2026-11-29",
-     "cp": 201706,
+     "cp": 202667,
      "il": 2965
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 201706,
+   "cp": 202667,
    "il": 2965,
    "gear": [
     {
@@ -18390,7 +18390,7 @@
       "id": 13300000,
       "name": "Triniel's Dagger",
       "needLevel": 22,
-      "skillLevel": 17
+      "skillLevel": 20
      },
      {
       "acquired": 0,
@@ -18420,7 +18420,7 @@
       "id": 13370000,
       "name": "Evasion Contract",
       "needLevel": 22,
-      "skillLevel": 15
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -18448,7 +18448,7 @@
     "pet": {
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Guardit_03.png",
      "id": 1206,
-     "level": 1,
+     "level": 2,
      "name": "Elite Guardite"
     },
     "wing": {
@@ -39774,8 +39774,13 @@
    "race": 2
   }
  },
- "updated": "2026-11-29 08:05 UTC",
+ "updated": "2026-11-29 08:35 UTC",
  "feed": [
+  {
+   "t": "2026-11-29 08:32",
+   "n": "DeathRunner",
+   "x": "skills up: Triniel's Dagger 20"
+  },
   {
    "t": "2026-11-29 01:46",
    "n": "DeathRunner",
@@ -41270,11 +41275,6 @@
    "t": "2026-11-19 21:03",
    "n": "uTril",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-19 21:02",
-   "n": "DeathRunner",
-   "x": "2 new titles"
   }
  ]
 }

@@ -176,6 +176,11 @@
      "date": "2026-11-28",
      "cp": 158945,
      "il": 2800
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 158945,
+     "il": 2800
     }
    ],
    "server": "Tassin",
@@ -2463,6 +2468,11 @@
      "date": "2026-11-28",
      "cp": 92431,
      "il": 2100
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 92431,
+     "il": 2100
     }
    ],
    "server": "Tassin",
@@ -4738,6 +4748,11 @@
      "date": "2026-11-28",
      "cp": 89471,
      "il": 2100
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 89471,
+     "il": 2100
     }
    ],
    "server": "Tassin",
@@ -7006,12 +7021,17 @@
      "date": "2026-11-28",
      "cp": 405617,
      "il": 2824
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 155228,
+     "il": 2824
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 405617,
+   "cp": 155228,
    "il": 2824,
    "gear": [
     {
@@ -9229,6 +9249,11 @@
      "date": "2026-11-28",
      "cp": 48995,
      "il": 1114
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 48995,
+     "il": 1114
     }
    ],
    "server": "Tassin",
@@ -9507,16 +9532,7 @@
      "name": "Clash Rune",
      "grade": "Special",
      "enchantLevel": 1,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
-     "max": 10,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
     },
     {
      "slotPosName": "Rune1",
@@ -9539,15 +9555,7 @@
      "name": "Revelation Amulet",
      "grade": "Legend",
      "enchantLevel": 8,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv4_01.png",
-     "max": 10,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Substance Morph"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv4_01.png"
     }
    ],
    "pic": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=2323&charKey=653866370898967764",
@@ -11002,6 +11010,11 @@
     },
     {
      "date": "2026-11-28",
+     "cp": 62155,
+     "il": 1136
+    },
+    {
+     "date": "2026-11-29",
      "cp": 62155,
      "il": 1136
     }
@@ -14977,6 +14990,11 @@
      "date": "2026-11-28",
      "cp": 39732,
      "il": 647
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 39732,
+     "il": 647
     }
    ],
    "server": "Tassin",
@@ -16316,12 +16334,17 @@
      "date": "2026-11-28",
      "cp": 407198,
      "il": 2963
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 201176,
+     "il": 2963
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 407198,
+   "cp": 201176,
    "il": 2963,
    "gear": [
     {
@@ -17205,7 +17228,7 @@
     }
    ],
    "title": {
-    "ownedCount": 253,
+    "ownedCount": 254,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -17248,8 +17271,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 82,
-      "ownedPercent": 83,
+      "ownedCount": 83,
+      "ownedPercent": 84,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -18555,13 +18578,18 @@
      "date": "2026-11-28",
      "cp": 407198,
      "il": 2632
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 135934,
+     "il": 2634
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 407198,
-   "il": 2632,
+   "cp": 135934,
+   "il": 2634,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -18797,34 +18825,13 @@
     },
     {
      "slotPosName": "Gloves",
-     "name": "Vakron Gloves",
+     "name": "Nuakum Gloves",
      "grade": "Unique",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Gloves.png",
+     "enchantLevel": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+50",
-       "Rare"
-      ],
-      [
-       "Critical Hit Resist",
-       "+7",
-       "Rare"
-      ],
-      [
-       "MP",
-       "+80",
-       "Unique"
-      ],
-      [
-       "Accuracy Bonus",
-       "+15",
-       "Unique"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -18835,34 +18842,13 @@
     },
     {
      "slotPosName": "Boots",
-     "name": "Vakron Boots",
+     "name": "Nuakum Boots",
      "grade": "Unique",
      "enchantLevel": 11,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Boots.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Evasion Bonus",
-       "+10",
-       "Legend"
-      ],
-      [
-       "Critical Hit Resist",
-       "+15",
-       "Unique"
-      ],
-      [
-       "Evasion Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Block",
-       "+15",
-       "Legend"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -19308,12 +19294,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4.1%",
-      "Block increase +4.1%",
-      "Critical Hit Resist increase +4.1%"
+      "Evasion increase +3%",
+      "Block increase +3%",
+      "Critical Hit Resist increase +3%"
      ],
      "type": "DEX",
-     "value": 41
+     "value": 30
     },
     {
      "name": "Intelligence",
@@ -19324,10 +19310,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.1%"
+      "HP increase +2.3%"
      ],
      "type": "CON",
-     "value": 11
+     "value": 23
     },
     {
      "name": "Precision",
@@ -19437,7 +19423,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2632
+     "value": 2634
     }
    ],
    "title": {
@@ -20281,7 +20267,7 @@
       "id": 15730000,
       "name": "Cold Snap",
       "needLevel": 9,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -20451,7 +20437,7 @@
       "id": 15320000,
       "name": "Delayed Explosion",
       "needLevel": 22,
-      "skillLevel": 6
+      "skillLevel": 10
      },
      {
       "acquired": 0,
@@ -20634,6 +20620,11 @@
     },
     {
      "date": "2026-11-28",
+     "cp": 23827,
+     "il": 496
+    },
+    {
+     "date": "2026-11-29",
      "cp": 23827,
      "il": 496
     }
@@ -21947,6 +21938,11 @@
     },
     {
      "date": "2026-11-28",
+     "cp": 91749,
+     "il": 1861
+    },
+    {
+     "date": "2026-11-29",
      "cp": 91749,
      "il": 1861
     }
@@ -23777,6 +23773,11 @@
      "date": "2026-11-28",
      "cp": 25540,
      "il": 450
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 25540,
+     "il": 450
     }
    ],
    "server": "Tassin",
@@ -25037,6 +25038,11 @@
     },
     {
      "date": "2026-11-28",
+     "cp": 43620,
+     "il": 799
+    },
+    {
+     "date": "2026-11-29",
      "cp": 43620,
      "il": 799
     }
@@ -26777,6 +26783,11 @@
      "date": "2026-11-28",
      "cp": 19266,
      "il": 361
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 19266,
+     "il": 361
     }
    ],
    "server": "Tassin",
@@ -27994,6 +28005,11 @@
      "date": "2026-11-28",
      "cp": 105921,
      "il": 2130
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 105921,
+     "il": 2130
     }
    ],
    "server": "Tassin",
@@ -28017,19 +28033,19 @@
        "Rare"
       ],
       [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ],
-      [
-       "MP",
-       "+15",
-       "Common"
+       "Block",
+       "+10",
+       "Rare"
       ],
       [
        "Accuracy Bonus",
        "+5",
        "Common"
+      ],
+      [
+       "Accuracy Bonus",
+       "+7",
+       "Rare"
       ]
      ],
      "godSlots": 1,
@@ -28050,24 +28066,24 @@
      "slots": 4,
      "stones": [
       [
-       "Accuracy Bonus",
-       "+5",
+       "HP",
+       "+60",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+15",
        "Common"
       ],
       [
-       "Accuracy Bonus",
-       "+5",
+       "HP",
+       "+30",
        "Common"
       ],
       [
        "Block",
-       "+7",
-       "Common"
-      ],
-      [
-       "Block",
-       "+7",
-       "Common"
+       "+10",
+       "Rare"
       ]
      ],
      "godSlots": 1,
@@ -28084,19 +28100,19 @@
      "slots": 4,
      "stones": [
       [
-       "Attack",
-       "+1",
-       "Common"
-      ],
-      [
-       "Defense",
-       "+10",
+       "HP",
+       "+30",
        "Common"
       ],
       [
        "Evasion Bonus",
-       "+5",
-       "Common"
+       "+7",
+       "Rare"
+      ],
+      [
+       "Evasion Bonus",
+       "+7",
+       "Rare"
       ],
       [
        "Accuracy Bonus",
@@ -28122,24 +28138,24 @@
      "slots": 4,
      "stones": [
       [
-       "Critical Hit",
+       "Critical Hit Resist",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
        "+5",
        "Common"
       ],
       [
-       "Attack",
-       "+1",
+       "HP",
+       "+30",
        "Common"
       ],
       [
-       "Attack",
-       "+1",
-       "Common"
-      ],
-      [
-       "MP",
-       "+15",
-       "Common"
+       "Defense",
+       "+30",
+       "Rare"
       ]
      ],
      "godSlots": 0,
@@ -28194,13 +28210,13 @@
      "slots": 4,
      "stones": [
       [
-       "Evasion Bonus",
-       "+5",
-       "Common"
+       "Accuracy Bonus",
+       "+7",
+       "Rare"
       ],
       [
-       "MP",
-       "+15",
+       "Accuracy Bonus",
+       "+5",
        "Common"
       ],
       [
@@ -28209,8 +28225,8 @@
        "Rare"
       ],
       [
-       "Attack",
-       "+1",
+       "Critical Hit Resist",
+       "+5",
        "Common"
       ]
      ],
@@ -28574,7 +28590,7 @@
      "grade": "Legend",
      "enchantLevel": 0,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_DefenceSet2.png",
-     "max": 3,
+     "max": 4,
      "slots": 0,
      "stones": [],
      "godSlots": 0,
@@ -30119,6 +30135,11 @@
      "date": "2026-11-28",
      "cp": 25763,
      "il": 472
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 25763,
+     "il": 472
     }
    ],
    "server": "Tassin",
@@ -31378,12 +31399,17 @@
      "date": "2026-11-28",
      "cp": 405617,
      "il": 2716
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 145316,
+     "il": 2716
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 405617,
+   "cp": 145316,
    "il": 2716,
    "gear": [
     {
@@ -33615,6 +33641,11 @@
      "date": "2026-11-28",
      "cp": 76843,
      "il": 1493
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 76843,
+     "il": 1493
     }
    ],
    "server": "Tassin",
@@ -35703,6 +35734,11 @@
      "date": "2026-11-28",
      "cp": 70335,
      "il": 1268
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 70335,
+     "il": 1268
     }
    ],
    "server": "Tassin",
@@ -37735,6 +37771,11 @@
      "date": "2026-11-28",
      "cp": 70980,
      "il": 1351
+    },
+    {
+     "date": "2026-11-29",
+     "cp": 70980,
+     "il": 1351
     }
    ],
    "server": "Tassin",
@@ -39561,8 +39602,28 @@
    "race": 2
   }
  },
- "updated": "2026-11-28 23:35 UTC",
+ "updated": "2026-11-29 00:19 UTC",
  "feed": [
+  {
+   "t": "2026-11-29 00:07",
+   "n": "IBrook",
+   "x": "new Nuakum Gloves +4"
+  },
+  {
+   "t": "2026-11-29 00:07",
+   "n": "IBrook",
+   "x": "new Nuakum Boots +11"
+  },
+  {
+   "t": "2026-11-29 00:07",
+   "n": "IBrook",
+   "x": "skills up: Cold Snap 11, Delayed Explosion 10"
+  },
+  {
+   "t": "2026-11-29 00:06",
+   "n": "DeathRunner",
+   "x": "1 new title"
+  },
   {
    "t": "2026-11-28 22:04",
    "n": "CutieCatty",
@@ -41042,26 +41103,6 @@
    "t": "2026-11-19 20:04",
    "n": "YasuoMain4",
    "x": "12 new titles"
-  },
-  {
-   "t": "2026-11-19 20:04",
-   "n": "YasuoMain4",
-   "x": "opened 17 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-19 20:04",
-   "n": "YasuoMain4",
-   "x": "skills up: Rushing Smash 14, Gust Rampage 14, Recuperation 11, Defiance 4 and 5 more"
-  },
-  {
-   "t": "2026-11-19 20:03",
-   "n": "uTril",
-   "x": "opened 5 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-19 20:03",
-   "n": "uTril",
-   "x": "skills up: Empyrean Lords' Benediction 16, Healing Enhancement 16"
   }
  ]
 }

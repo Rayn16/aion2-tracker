@@ -7024,15 +7024,15 @@
     },
     {
      "date": "2026-11-29",
-     "cp": 155258,
-     "il": 2825
+     "cp": 155301,
+     "il": 2827
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 155258,
-   "il": 2825,
+   "cp": 155301,
+   "il": 2827,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7894,7 +7894,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2825
+     "value": 2827
     }
    ],
    "title": {
@@ -8024,8 +8024,8 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 40,
-      "openPercent": 26,
+      "openNodeCount": 42,
+      "openPercent": 28,
       "totalNodeCount": 152
      },
      {
@@ -8458,8 +8458,8 @@
      "3|14|Common|0|PvE Accuracy",
      "3|15|Rare|0|PvE Attack, PvE Defense",
      "4|2|Common|0|PvE Attack",
-     "3|10|Common|0|Boss Defense",
-     "3|11|Common|0|PvE Attack",
+     "3|10|Common|1|Boss Defense",
+     "3|11|Common|1|PvE Attack",
      "3|12|Common|0|PvE Evasion",
      "3|13|Common|0|PvE Defense",
      "3|7|Common|1|Boss Attack",
@@ -8968,7 +8968,7 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_022.png",
       "id": 18220000,
       "name": "Obliterate",
@@ -9068,7 +9068,7 @@
      {
       "acquired": 0,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_042.png",
       "id": 18420000,
       "name": "Guardian Blessing",
@@ -16354,14 +16354,14 @@
     },
     {
      "date": "2026-11-29",
-     "cp": 201176,
+     "cp": 201287,
      "il": 2963
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 201176,
+   "cp": 201287,
    "il": 2963,
    "gear": [
     {
@@ -17127,10 +17127,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.9%"
+      "HP increase +1.8%"
      ],
      "type": "CON",
-     "value": 39
+     "value": 18
     },
     {
      "name": "Precision",
@@ -18598,15 +18598,15 @@
     },
     {
      "date": "2026-11-29",
-     "cp": 136107,
-     "il": 2643
+     "cp": 137544,
+     "il": 2644
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 136107,
-   "il": 2643,
+   "cp": 137544,
+   "il": 2644,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19440,7 +19440,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2643
+     "value": 2644
     }
    ],
    "title": {
@@ -19570,8 +19570,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 3,
-      "openPercent": 2,
+      "openNodeCount": 4,
+      "openPercent": 3,
       "totalNodeCount": 152
      },
      {
@@ -20038,7 +20038,7 @@
      "7|5|Common|0|Boss Defense",
      "7|4|Rare|0|PvE Attack, PvE Defense",
      "6|6|Legend|0|Critical Hit",
-     "6|8|Common|0|Max HP",
+     "6|8|Common|1|Max HP",
      "6|7|Common|0|PvE Evasion",
      "6|10|Common|0|Boss Attack",
      "6|9|Rare|0|PvE Attack, PvE Defense",
@@ -39774,8 +39774,18 @@
    "race": 2
   }
  },
- "updated": "2026-11-29 00:34 UTC",
+ "updated": "2026-11-29 01:05 UTC",
  "feed": [
+  {
+   "t": "2026-11-29 01:04",
+   "n": "CutieCatty",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-11-29 01:02",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-11-29 00:34",
    "n": "CutieCatty",
@@ -41265,16 +41275,6 @@
    "t": "2026-11-19 20:34",
    "n": "uTril",
    "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-19 20:32",
-   "n": "DeathRunner",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-19 20:04",
-   "n": "YasuoMain4",
-   "x": "new Liberator Necklace +0"
   }
  ]
 }

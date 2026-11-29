@@ -28180,15 +28180,15 @@
     },
     {
      "date": "2026-11-29",
-     "cp": 106619,
-     "il": 2140
+     "cp": 107375,
+     "il": 2188
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 106619,
-   "il": 2140,
+   "cp": 107375,
+   "il": 2188,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -28461,31 +28461,31 @@
     },
     {
      "slotPosName": "Necklace",
-     "name": "Aulamus Necklace",
+     "name": "Enraged Kromede Necklace",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0072.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Evasion Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "Critical Hit Resist",
-       "+7",
+       "MP",
+       "+30",
        "Rare"
       ],
       [
        "HP",
        "+60",
+       "Rare"
+      ],
+      [
+       "Block",
+       "+7",
+       "Common"
+      ],
+      [
+       "Defense",
+       "+30",
        "Rare"
       ]
      ],
@@ -28832,10 +28832,10 @@
     {
      "name": "Intelligence",
      "statSecondList": [
-      "Status Effect Chance +1.7%"
+      "Status Effect Chance +3.4%"
      ],
      "type": "INT",
-     "value": 17
+     "value": 34
     },
     {
      "name": "Constitution",
@@ -28956,7 +28956,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2140
+     "value": 2188
     }
    ],
    "title": {
@@ -29932,7 +29932,7 @@
       "id": 18710000,
       "name": "Blessing of Life",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -29962,7 +29962,7 @@
       "id": 18740000,
       "name": "Inspiring Spell",
       "needLevel": 11,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -30022,7 +30022,7 @@
       "id": 18800000,
       "name": "Wind's Promise",
       "needLevel": 25,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -39774,8 +39774,18 @@
    "race": 2
   }
  },
- "updated": "2026-11-29 14:05 UTC",
+ "updated": "2026-11-29 14:34 UTC",
  "feed": [
+  {
+   "t": "2026-11-29 14:33",
+   "n": "iLen",
+   "x": "new Enraged Kromede Necklace +10"
+  },
+  {
+   "t": "2026-11-29 14:33",
+   "n": "iLen",
+   "x": "skills up: Inspiring Spell 14"
+  },
   {
    "t": "2026-11-29 14:03",
    "n": "iLen",
@@ -41264,16 +41274,6 @@
   {
    "t": "2026-11-20 10:44",
    "n": "uTril",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-20 10:43",
-   "n": "DeathRunner",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-20 10:32",
-   "n": "DeathRunner",
    "x": "1 new title"
   }
  ]

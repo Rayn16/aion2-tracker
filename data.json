@@ -16354,15 +16354,15 @@
     },
     {
      "date": "2026-11-29",
-     "cp": 201544,
-     "il": 2964
+     "cp": 201706,
+     "il": 2965
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 201544,
-   "il": 2964,
+   "cp": 201706,
+   "il": 2965,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17060,7 +17060,7 @@
      "slotPosName": "Arcana3",
      "name": "Compass of Vigor",
      "grade": "Unique",
-     "enchantLevel": 3,
+     "enchantLevel": 4,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -17159,11 +17159,11 @@
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +5.1%",
-      "Evasion increase +5.1%"
+      "Accuracy increase +5.2%",
+      "Evasion increase +5.2%"
      ],
      "type": "Freedom",
-     "value": 51
+     "value": 52
     },
     {
      "name": "Illusion [Kaisinel]",
@@ -17241,7 +17241,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2964
+     "value": 2965
     }
    ],
    "title": {
@@ -18210,7 +18210,7 @@
       "id": 13260000,
       "name": "Defiance",
       "needLevel": 16,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -39774,8 +39774,18 @@
    "race": 2
   }
  },
- "updated": "2026-11-29 01:35 UTC",
+ "updated": "2026-11-29 01:48 UTC",
  "feed": [
+  {
+   "t": "2026-11-29 01:46",
+   "n": "DeathRunner",
+   "x": "Compass of Vigor +3 → +4"
+  },
+  {
+   "t": "2026-11-29 01:46",
+   "n": "DeathRunner",
+   "x": "skills up: Defiance 13"
+  },
   {
    "t": "2026-11-29 01:32",
    "n": "IBrook",
@@ -41264,16 +41274,6 @@
   {
    "t": "2026-11-19 21:02",
    "n": "DeathRunner",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-19 21:02",
-   "n": "DeathRunner",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-19 20:34",
-   "n": "YasuoMain4",
    "x": "2 new titles"
   }
  ]

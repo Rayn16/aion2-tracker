@@ -28180,15 +28180,15 @@
     },
     {
      "date": "2026-11-29",
-     "cp": 105921,
-     "il": 2130
+     "cp": 106619,
+     "il": 2140
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 105921,
-   "il": 2130,
+   "cp": 106619,
+   "il": 2140,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -28615,7 +28615,7 @@
      "slotPosName": "Ring2",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 10,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
@@ -28956,7 +28956,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2130
+     "value": 2140
     }
    ],
    "title": {
@@ -39774,8 +39774,13 @@
    "race": 2
   }
  },
- "updated": "2026-11-29 13:35 UTC",
+ "updated": "2026-11-29 14:05 UTC",
  "feed": [
+  {
+   "t": "2026-11-29 14:03",
+   "n": "iLen",
+   "x": "Enraged Kromede Ring +0 → +10"
+  },
   {
    "t": "2026-11-29 12:32",
    "n": "DeathRunner",
@@ -41270,11 +41275,6 @@
    "t": "2026-11-20 10:32",
    "n": "DeathRunner",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-11-20 10:32",
-   "n": "DeathRunner",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

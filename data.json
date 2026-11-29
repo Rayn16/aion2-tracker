@@ -16354,15 +16354,15 @@
     },
     {
      "date": "2026-11-29",
-     "cp": 201287,
-     "il": 2963
+     "cp": 201544,
+     "il": 2964
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 201287,
-   "il": 2963,
+   "cp": 201544,
+   "il": 2964,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17073,7 +17073,7 @@
      "slotPosName": "Arcana4",
      "name": "Bell of Magic",
      "grade": "Unique",
-     "enchantLevel": 4,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
      "max": 5,
      "slots": 0,
@@ -17195,11 +17195,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +7.5%",
-      "Perfect Resist +7.5%"
+      "Attack increase +7.6%",
+      "Perfect Resist +7.6%"
      ],
      "type": "Destruction",
-     "value": 75
+     "value": 76
     },
     {
      "name": "Death [Triniel]",
@@ -17241,7 +17241,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2963
+     "value": 2964
     }
    ],
    "title": {
@@ -18280,7 +18280,7 @@
       "id": 13770000,
       "name": "Ambush Stance",
       "needLevel": 17,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -18598,14 +18598,14 @@
     },
     {
      "date": "2026-11-29",
-     "cp": 137544,
+     "cp": 137944,
      "il": 2644
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 137544,
+   "cp": 137944,
    "il": 2644,
    "gear": [
     {
@@ -20609,7 +20609,7 @@
       "id": 15320000,
       "name": "Delayed Explosion",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 0,
@@ -39774,8 +39774,23 @@
    "race": 2
   }
  },
- "updated": "2026-11-29 01:05 UTC",
+ "updated": "2026-11-29 01:35 UTC",
  "feed": [
+  {
+   "t": "2026-11-29 01:32",
+   "n": "IBrook",
+   "x": "skills up: Delayed Explosion 11"
+  },
+  {
+   "t": "2026-11-29 01:32",
+   "n": "DeathRunner",
+   "x": "Bell of Magic +4 → +5"
+  },
+  {
+   "t": "2026-11-29 01:32",
+   "n": "DeathRunner",
+   "x": "skills up: Ambush Stance 17"
+  },
   {
    "t": "2026-11-29 01:04",
    "n": "CutieCatty",
@@ -41259,21 +41274,6 @@
   {
    "t": "2026-11-19 20:34",
    "n": "YasuoMain4",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-19 20:34",
-   "n": "YasuoMain4",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-19 20:34",
-   "n": "YasuoMain4",
-   "x": "skills up: Defiance 5"
-  },
-  {
-   "t": "2026-11-19 20:34",
-   "n": "uTril",
    "x": "2 new titles"
   }
  ]

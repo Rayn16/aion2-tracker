@@ -31774,14 +31774,14 @@
     },
     {
      "date": "2026-11-30",
-     "cp": 145316,
+     "cp": 145016,
      "il": 2716
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 145316,
+   "cp": 145016,
    "il": 2716,
    "gear": [
     {
@@ -33768,7 +33768,7 @@
       "id": 17430000,
       "name": "Prayer of Amplification",
       "needLevel": 22,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -39989,8 +39989,13 @@
    "race": 2
   }
  },
- "updated": "2026-11-30 07:35 UTC",
+ "updated": "2026-11-30 08:05 UTC",
  "feed": [
+  {
+   "t": "2026-11-30 08:04",
+   "n": "uTril",
+   "x": "skills up: Prayer of Amplification 17"
+  },
   {
    "t": "2026-11-30 06:04",
    "n": "CutieCatty",
@@ -41485,11 +41490,6 @@
    "t": "2026-11-20 12:02",
    "n": "DeathRunner",
    "x": "skills up: Rear Smite 18, Assault Stance 18"
-  },
-  {
-   "t": "2026-11-20 11:32",
-   "n": "DeathRunner",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

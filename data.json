@@ -181,6 +181,11 @@
      "date": "2026-11-29",
      "cp": 158945,
      "il": 2800
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 158945,
+     "il": 2800
     }
    ],
    "server": "Tassin",
@@ -2473,6 +2478,11 @@
      "date": "2026-11-29",
      "cp": 92431,
      "il": 2100
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 92431,
+     "il": 2100
     }
    ],
    "server": "Tassin",
@@ -4753,6 +4763,11 @@
      "date": "2026-11-29",
      "cp": 89471,
      "il": 2100
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 89471,
+     "il": 2100
     }
    ],
    "server": "Tassin",
@@ -7026,6 +7041,11 @@
      "date": "2026-11-29",
      "cp": 155301,
      "il": 2827
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 155301,
+     "il": 2827
     }
    ],
    "server": "Tassin",
@@ -9254,6 +9274,11 @@
      "date": "2026-11-29",
      "cp": 48995,
      "il": 1114
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 48995,
+     "il": 1114
     }
    ],
    "server": "Tassin",
@@ -11032,6 +11057,11 @@
     },
     {
      "date": "2026-11-29",
+     "cp": 62155,
+     "il": 1136
+    },
+    {
+     "date": "2026-11-30",
      "cp": 62155,
      "il": 1136
     }
@@ -12851,6 +12881,11 @@
     },
     {
      "date": "2026-11-29",
+     "cp": 91449,
+     "il": 1827
+    },
+    {
+     "date": "2026-11-30",
      "cp": 91449,
      "il": 1827
     }
@@ -15017,6 +15052,11 @@
      "date": "2026-11-29",
      "cp": 39732,
      "il": 647
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 39732,
+     "il": 647
     }
    ],
    "server": "Tassin",
@@ -16359,6 +16399,11 @@
     },
     {
      "date": "2026-11-29",
+     "cp": 203467,
+     "il": 2965
+    },
+    {
+     "date": "2026-11-30",
      "cp": 203467,
      "il": 2965
     }
@@ -18605,6 +18650,11 @@
      "date": "2026-11-29",
      "cp": 137944,
      "il": 2644
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 137944,
+     "il": 2644
     }
    ],
    "server": "Tassin",
@@ -20804,6 +20854,11 @@
      "date": "2026-11-29",
      "cp": 23827,
      "il": 496
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 23827,
+     "il": 496
     }
    ],
    "server": "Tassin",
@@ -22120,6 +22175,11 @@
     },
     {
      "date": "2026-11-29",
+     "cp": 91749,
+     "il": 1861
+    },
+    {
+     "date": "2026-11-30",
      "cp": 91749,
      "il": 1861
     }
@@ -23955,6 +24015,11 @@
      "date": "2026-11-29",
      "cp": 25540,
      "il": 450
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 25540,
+     "il": 450
     }
    ],
    "server": "Tassin",
@@ -25220,6 +25285,11 @@
     },
     {
      "date": "2026-11-29",
+     "cp": 43620,
+     "il": 799
+    },
+    {
+     "date": "2026-11-30",
      "cp": 43620,
      "il": 799
     }
@@ -26965,6 +27035,11 @@
      "date": "2026-11-29",
      "cp": 19266,
      "il": 361
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 19266,
+     "il": 361
     }
    ],
    "server": "Tassin",
@@ -28187,6 +28262,11 @@
      "date": "2026-11-29",
      "cp": 107375,
      "il": 2188
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 107375,
+     "il": 2188
     }
    ],
    "server": "Tassin",
@@ -28351,7 +28431,28 @@
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png",
      "max": 15,
      "slots": 4,
-     "stones": [],
+     "stones": [
+      [
+       "Accuracy Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+30",
+       "Rare"
+      ],
+      [
+       "Evasion Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
+       "+5",
+       "Common"
+      ]
+     ],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -28368,7 +28469,28 @@
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Shoulder.png",
      "max": 15,
      "slots": 4,
-     "stones": [],
+     "stones": [
+      [
+       "Accuracy Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+15",
+       "Common"
+      ],
+      [
+       "MP",
+       "+15",
+       "Common"
+      ],
+      [
+       "Critical Hit Resist",
+       "+7",
+       "Rare"
+      ]
+     ],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -28423,7 +28545,28 @@
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Boots.png",
      "max": 15,
      "slots": 4,
-     "stones": [],
+     "stones": [
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Defense",
+       "+10",
+       "Common"
+      ],
+      [
+       "MP",
+       "+30",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ]
+     ],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -28440,7 +28583,28 @@
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Cape.png",
      "max": 15,
      "slots": 4,
-     "stones": [],
+     "stones": [
+      [
+       "Attack",
+       "+3",
+       "Rare"
+      ],
+      [
+       "Critical Hit Resist",
+       "+7",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+15",
+       "Common"
+      ],
+      [
+       "HP",
+       "+60",
+       "Rare"
+      ]
+     ],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -28624,7 +28788,28 @@
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
-     "stones": [],
+     "stones": [
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ],
+      [
+       "Critical Hit Resist",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Critical Hit Resist",
+       "+5",
+       "Common"
+      ],
+      [
+       "Defense",
+       "+30",
+       "Rare"
+      ]
+     ],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -30317,6 +30502,11 @@
      "date": "2026-11-29",
      "cp": 25763,
      "il": 472
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 25763,
+     "il": 472
     }
    ],
    "server": "Tassin",
@@ -31579,6 +31769,11 @@
     },
     {
      "date": "2026-11-29",
+     "cp": 145316,
+     "il": 2716
+    },
+    {
+     "date": "2026-11-30",
      "cp": 145316,
      "il": 2716
     }
@@ -33823,6 +34018,11 @@
      "date": "2026-11-29",
      "cp": 76843,
      "il": 1493
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 76843,
+     "il": 1493
     }
    ],
    "server": "Tassin",
@@ -35916,6 +36116,11 @@
      "date": "2026-11-29",
      "cp": 70335,
      "il": 1268
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 70335,
+     "il": 1268
     }
    ],
    "server": "Tassin",
@@ -37953,6 +38158,11 @@
      "date": "2026-11-29",
      "cp": 70980,
      "il": 1351
+    },
+    {
+     "date": "2026-11-30",
+     "cp": 70980,
+     "il": 1351
     }
    ],
    "server": "Tassin",
@@ -39779,7 +39989,7 @@
    "race": 2
   }
  },
- "updated": "2026-11-29 23:35 UTC",
+ "updated": "2026-11-30 00:20 UTC",
  "feed": [
   {
    "t": "2026-11-29 20:32",

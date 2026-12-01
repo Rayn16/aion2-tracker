@@ -16449,14 +16449,14 @@
     },
     {
      "date": "2026-12-01",
-     "cp": 206184,
+     "cp": 407198,
      "il": 2979
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 206184,
+   "cp": 407198,
    "il": 2979,
    "gear": [
     {
@@ -18703,14 +18703,14 @@
     },
     {
      "date": "2026-12-01",
-     "cp": 137944,
+     "cp": 138066,
      "il": 2644
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 137944,
+   "cp": 138066,
    "il": 2644,
    "gear": [
     {
@@ -20684,7 +20684,7 @@
       "id": 15200000,
       "name": "Cold Storm",
       "needLevel": 22,
-      "skillLevel": 15
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -20694,7 +20694,7 @@
       "id": 15390000,
       "name": "Fire Wall",
       "needLevel": 22,
-      "skillLevel": 15
+      "skillLevel": 20
      },
      {
       "acquired": 0,
@@ -20714,7 +20714,7 @@
       "id": 15320000,
       "name": "Delayed Explosion",
       "needLevel": 22,
-      "skillLevel": 11
+      "skillLevel": 5
      },
      {
       "acquired": 0,
@@ -32784,23 +32784,23 @@
       "equipCategory": "Defense",
       "equipStatList": [
        {
-        "desc": "Defense Bonus +320"
+        "desc": "Defense Bonus +300"
        },
        {
-        "desc": "Back Attack Damage Tolerance +3%"
+        "desc": "Damage Tolerance +3%"
        },
        {
-        "desc": "Boss Damage Tolerance +4%"
+        "desc": "Block +100"
        }
       ],
       "grade": "Unique",
-      "id": 23010025,
-      "name": "Rule All Creation",
+      "id": 22030003,
+      "name": "Saint of Altgard",
       "ownedCount": 73,
       "ownedPercent": 74,
       "statList": [
        {
-        "desc": "Move Speed +1%"
+        "desc": "MP +20"
        }
       ],
       "totalCount": 99
@@ -33962,9 +33962,9 @@
     "wing": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_010.png",
-     "id": 40101000,
-     "name": "Forest Spirit Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
+     "id": 40201900,
+     "name": "Dark Veil Wings"
     },
     "wingSkin": {
      "enchantLevel": 0,
@@ -40094,8 +40094,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-01 22:35 UTC",
+ "updated": "2026-12-01 23:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-01 23:02",
+   "n": "IBrook",
+   "x": "skills up: Fire Wall 20"
+  },
   {
    "t": "2026-12-01 22:32",
    "n": "DeathRunner",
@@ -41590,11 +41595,6 @@
    "t": "2026-11-20 19:34",
    "n": "CutieCatty",
    "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-20 18:33",
-   "n": "uTril",
-   "x": "1 new title"
   }
  ]
 }

@@ -16444,14 +16444,14 @@
     },
     {
      "date": "2026-12-01",
-     "cp": 206027,
+     "cp": 206087,
      "il": 2976
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 206027,
+   "cp": 206087,
    "il": 2976,
    "gear": [
     {
@@ -17335,7 +17335,7 @@
     }
    ],
    "title": {
-    "ownedCount": 254,
+    "ownedCount": 255,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -17353,8 +17353,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 88,
-      "ownedPercent": 83,
+      "ownedCount": 89,
+      "ownedPercent": 84,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -40089,8 +40089,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-01 06:04 UTC",
+ "updated": "2026-12-01 06:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-01 06:32",
+   "n": "DeathRunner",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-01 06:02",
    "n": "DeathRunner",
@@ -41585,11 +41590,6 @@
    "t": "2026-11-20 17:02",
    "n": "DeathRunner",
    "x": "3 new titles"
-  },
-  {
-   "t": "2026-11-20 12:32",
-   "n": "DeathRunner",
-   "x": "Nuakum Gloves +14 → +15"
   }
  ]
 }

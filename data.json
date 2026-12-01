@@ -11421,10 +11421,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +4.8%"
+      "Attack increase +4.9%"
      ],
      "type": "STR",
-     "value": 48
+     "value": 49
     },
     {
      "name": "Dexterity",
@@ -15377,10 +15377,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +3.6%"
+      "Attack increase +3.7%"
      ],
      "type": "STR",
-     "value": 36
+     "value": 37
     },
     {
      "name": "Dexterity",
@@ -16444,15 +16444,15 @@
     },
     {
      "date": "2026-12-01",
-     "cp": 204290,
-     "il": 2965
+     "cp": 205099,
+     "il": 2967
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 204290,
-   "il": 2965,
+   "cp": 205099,
+   "il": 2967,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17191,10 +17191,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +7.9%"
+      "Attack increase +8%"
      ],
      "type": "STR",
-     "value": 79
+     "value": 80
     },
     {
      "name": "Dexterity",
@@ -17331,7 +17331,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2965
+     "value": 2967
     }
    ],
    "title": {
@@ -17461,7 +17461,7 @@
       "id": 45,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 63,
+      "openNodeCount": 62,
       "openPercent": 41,
       "totalNodeCount": 152
      },
@@ -17884,7 +17884,7 @@
      "5|7|Common|1|PvE Defense",
      "5|4|Legend|1|Boss Damage Tolerance",
      "6|4|Common|0|PvE Evasion",
-     "6|1|Common|1|PvE Defense",
+     "6|1|Common|0|PvE Defense",
      "5|14|Legend|0|Boss Damage Boost",
      "5|12|Common|0|PvE Accuracy",
      "5|13|Common|0|Boss Defense",
@@ -17921,7 +17921,7 @@
      "9|5|Legend|0|Boss Damage Tolerance",
      "9|2|Rare|0|PvE Accuracy, PvE Evasion",
      "9|3|Common|0|PvE Defense",
-     "8|15|Unique|0|PvE Damage Tolerance",
+     "8|15|Unique|1|PvE Damage Tolerance",
      "9|1|Common|0|PvE Attack",
      "9|14|Rare|1|PvE Attack, PvE Defense",
      "9|15|Common|1|Max HP",
@@ -18012,7 +18012,7 @@
      "2|11|Common|0|Boss Attack",
      "2|9|Rare|1|Boss Attack, Boss Defense",
      "3|8|Common|0|PvE Evasion",
-     "3|9|Common|1|PvE Accuracy",
+     "3|9|Common|0|PvE Accuracy",
      "3|7|Common|1|Boss Attack",
      "3|4|Rare|1|Boss Attack, Boss Defense",
      "3|2|Legend|1|Boss Damage Boost",
@@ -18400,7 +18400,7 @@
       "id": 13800000,
       "name": "Determination",
       "needLevel": 25,
-      "skillLevel": 18
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -18435,12 +18435,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_024.png",
       "id": 13080000,
       "name": "Evasion Stance",
       "needLevel": 22,
-      "skillLevel": 12
+      "skillLevel": 0
      },
      {
       "acquired": 0,
@@ -18515,17 +18515,17 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
       "id": 13700000,
       "name": "Assault Ambush",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 13
      },
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_014.png",
       "id": 13140000,
       "name": "Shadowstep",
@@ -40089,8 +40089,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-01 05:05 UTC",
+ "updated": "2026-12-01 05:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-01 05:32",
+   "n": "DeathRunner",
+   "x": "skills up: Determination 19, Assault Ambush 13"
+  },
   {
    "t": "2026-12-01 00:43",
    "n": "CutieCatty",
@@ -41585,11 +41590,6 @@
    "t": "2026-11-20 12:03",
    "n": "uTril",
    "x": "skills up: Light of Regeneration 16"
-  },
-  {
-   "t": "2026-11-20 12:02",
-   "n": "DeathRunner",
-   "x": "Nuakum Breastplate +14 → +15"
   }
  ]
 }

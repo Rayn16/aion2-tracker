@@ -12918,6 +12918,11 @@
      "date": "2026-11-30",
      "cp": 91449,
      "il": 1827
+    },
+    {
+     "date": "2026-12-01",
+     "cp": 91449,
+     "il": 1827
     }
    ],
    "server": "Tassin",
@@ -16444,15 +16449,15 @@
     },
     {
      "date": "2026-12-01",
-     "cp": 206087,
-     "il": 2976
+     "cp": 206184,
+     "il": 2979
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 206087,
-   "il": 2976,
+   "cp": 206184,
+   "il": 2979,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17331,7 +17336,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2976
+     "value": 2979
     }
    ],
    "title": {
@@ -17461,8 +17466,8 @@
       "id": 45,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 66,
-      "openPercent": 43,
+      "openNodeCount": 68,
+      "openPercent": 45,
       "totalNodeCount": 152
      },
      {
@@ -17909,8 +17914,8 @@
      "8|6|Common|0|PvE Accuracy",
      "8|3|Common|0|Max HP",
      "8|1|Unique|0|PvE Damage Tolerance",
-     "7|14|Rare|0|PvE Accuracy, PvE Evasion",
-     "7|15|Common|0|PvE Attack",
+     "7|14|Rare|1|PvE Accuracy, PvE Evasion",
+     "7|15|Common|1|PvE Attack",
      "8|13|Common|0|Max MP",
      "8|9|Common|0|PvE Defense",
      "8|10|Common|0|PvE Accuracy",
@@ -31859,14 +31864,14 @@
     },
     {
      "date": "2026-12-01",
-     "cp": 146041,
+     "cp": 405617,
      "il": 2716
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 146041,
+   "cp": 405617,
    "il": 2716,
    "gear": [
     {
@@ -40089,8 +40094,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-01 22:05 UTC",
+ "updated": "2026-12-01 22:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-01 22:32",
+   "n": "DeathRunner",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-01 22:04",
    "n": "uTril",
@@ -41584,11 +41594,6 @@
   {
    "t": "2026-11-20 18:33",
    "n": "uTril",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-20 17:32",
-   "n": "DeathRunner",
    "x": "1 new title"
   }
  ]

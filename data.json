@@ -18703,15 +18703,15 @@
     },
     {
      "date": "2026-12-01",
-     "cp": 138066,
-     "il": 2644
+     "cp": 139607,
+     "il": 2664
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 138066,
-   "il": 2644,
+   "cp": 139607,
+   "il": 2664,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19352,11 +19352,11 @@
     },
     {
      "slotPosName": "Arcana2",
-     "name": "Parchment of Vigor",
-     "grade": "Legend",
+     "name": "Parchment of Magic",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png",
-     "max": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_DefenceSet2.png",
+     "max": 5,
      "slots": 0,
      "stones": [],
      "godSlots": 0,
@@ -19481,11 +19481,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +3.5%",
-      "Regeneration +3.5%"
+      "HP increase +1.9%",
+      "Regeneration +1.9%"
      ],
      "type": "Life",
-     "value": 35
+     "value": 19
     },
     {
      "name": "Time [Siel]",
@@ -19526,11 +19526,11 @@
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +1.1%",
-      "Endurance +1.1%"
+      "MP increase +3.1%",
+      "Endurance +3.1%"
      ],
      "type": "Destiny",
-     "value": 11
+     "value": 31
     },
     {
      "name": "Space [Israphel]",
@@ -19545,11 +19545,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2644
+     "value": 2664
     }
    ],
    "title": {
-    "ownedCount": 202,
+    "ownedCount": 203,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -19617,8 +19617,8 @@
       "grade": "Unique",
       "id": 23050017,
       "name": "Golden Glow",
-      "ownedCount": 67,
-      "ownedPercent": 63,
+      "ownedCount": 68,
+      "ownedPercent": 64,
       "statList": [
        {
         "desc": "Critical Attack +3"
@@ -20404,7 +20404,7 @@
       "id": 15210000,
       "name": "Flame Arrow",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -20424,7 +20424,7 @@
       "id": 15040000,
       "name": "Firestorm",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -20444,7 +20444,7 @@
       "id": 15050000,
       "name": "Blaze",
       "needLevel": 4,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -20624,7 +20624,7 @@
       "id": 15360000,
       "name": "Divine Burst",
       "needLevel": 22,
-      "skillLevel": 1
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -20714,17 +20714,17 @@
       "id": 15320000,
       "name": "Delayed Explosion",
       "needLevel": 22,
-      "skillLevel": 5
+      "skillLevel": 8
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 1
      },
      {
       "acquired": 1,
@@ -31864,14 +31864,14 @@
     },
     {
      "date": "2026-12-01",
-     "cp": 405617,
+     "cp": 146018,
      "il": 2716
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 405617,
+   "cp": 146018,
    "il": 2716,
    "gear": [
     {
@@ -32753,7 +32753,7 @@
     }
    ],
    "title": {
-    "ownedCount": 214,
+    "ownedCount": 215,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -32821,8 +32821,8 @@
       "grade": "Unique",
       "id": 23050017,
       "name": "Golden Glow",
-      "ownedCount": 73,
-      "ownedPercent": 69,
+      "ownedCount": 74,
+      "ownedPercent": 70,
       "statList": [
        {
         "desc": "Critical Attack +3"
@@ -40094,8 +40094,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-01 23:05 UTC",
+ "updated": "2026-12-01 23:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-01 23:33",
+   "n": "uTril",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-01 23:32",
+   "n": "IBrook",
+   "x": "new Parchment of Magic +0"
+  },
+  {
+   "t": "2026-12-01 23:32",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-01 23:32",
+   "n": "IBrook",
+   "x": "skills up: Flame Arrow 15, Firestorm 16, Delayed Explosion 8, Glacial Smite 1"
+  },
   {
    "t": "2026-12-01 23:02",
    "n": "IBrook",
@@ -41575,26 +41595,6 @@
    "t": "2026-11-20 23:32",
    "n": "DeathRunner",
    "x": "8 new titles"
-  },
-  {
-   "t": "2026-11-20 23:02",
-   "n": "DeathRunner",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-20 20:34",
-   "n": "CutieCatty",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-20 20:04",
-   "n": "CutieCatty",
-   "x": "new Nuakum Boots +10"
-  },
-  {
-   "t": "2026-11-20 19:34",
-   "n": "CutieCatty",
-   "x": "2 new titles"
   }
  ]
 }

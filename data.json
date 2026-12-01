@@ -4778,6 +4778,11 @@
      "date": "2026-11-30",
      "cp": 89471,
      "il": 2100
+    },
+    {
+     "date": "2026-12-01",
+     "cp": 89471,
+     "il": 2100
     }
    ],
    "server": "Tassin",
@@ -7056,13 +7061,18 @@
      "date": "2026-11-30",
      "cp": 155351,
      "il": 2830
+    },
+    {
+     "date": "2026-12-01",
+     "cp": 155494,
+     "il": 2837
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 155351,
-   "il": 2830,
+   "cp": 155494,
+   "il": 2837,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7924,7 +7934,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2830
+     "value": 2837
     }
    ],
    "title": {
@@ -8054,8 +8064,8 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 45,
-      "openPercent": 30,
+      "openNodeCount": 50,
+      "openPercent": 33,
       "totalNodeCount": 152
      },
      {
@@ -8501,7 +8511,7 @@
      "5|2|Common|0|Boss Defense",
      "5|3|Common|0|Boss Attack",
      "4|12|Rare|0|Boss Attack, Boss Defense",
-     "4|14|Common|0|PvE Evasion",
+     "4|14|Common|1|PvE Evasion",
      "4|7|Rare|1|PvE Accuracy, PvE Evasion",
      "4|10|Legend|0|Critical Hit Resist",
      "4|4|Common|0|PvE Accuracy",
@@ -8511,7 +8521,7 @@
      "6|4|Common|0|PvE Evasion",
      "5|12|Common|0|PvE Accuracy",
      "5|13|Common|0|Boss Defense",
-     "5|14|Legend|0|Boss Damage Boost",
+     "5|14|Legend|1|Boss Damage Boost",
      "5|10|Common|0|PvE Defense",
      "5|4|Legend|0|Boss Damage Tolerance",
      "5|7|Common|1|PvE Defense",
@@ -8580,12 +8590,12 @@
      "12|2|Common|0|PvE Evasion",
      "11|12|Legend|0|Boss Damage Tolerance",
      "11|13|Common|0|Boss Attack",
-     "13|8|Common|0|PvE Evasion",
+     "13|8|Common|1|PvE Evasion",
      "13|9|Common|1|Boss Attack",
      "13|4|Common|0|PvE Evasion",
      "13|5|Common|0|PvE Attack",
-     "13|6|Common|0|Boss Defense",
-     "13|7|Common|0|PvE Accuracy",
+     "13|6|Common|1|Boss Defense",
+     "13|7|Common|1|PvE Accuracy",
      "13|1|Rare|0|Boss Attack, Boss Defense",
      "13|2|Common|0|PvE Accuracy",
      "13|3|Common|0|PvE Defense",
@@ -9287,6 +9297,11 @@
     },
     {
      "date": "2026-11-30",
+     "cp": 48995,
+     "il": 1114
+    },
+    {
+     "date": "2026-12-01",
      "cp": 48995,
      "il": 1114
     }
@@ -11072,6 +11087,11 @@
     },
     {
      "date": "2026-11-30",
+     "cp": 62155,
+     "il": 1136
+    },
+    {
+     "date": "2026-12-01",
      "cp": 62155,
      "il": 1136
     }
@@ -15067,6 +15087,11 @@
      "date": "2026-11-30",
      "cp": 39732,
      "il": 647
+    },
+    {
+     "date": "2026-12-01",
+     "cp": 39732,
+     "il": 647
     }
    ],
    "server": "Tassin",
@@ -16414,6 +16439,11 @@
     },
     {
      "date": "2026-11-30",
+     "cp": 204290,
+     "il": 2965
+    },
+    {
+     "date": "2026-12-01",
      "cp": 204290,
      "il": 2965
     }
@@ -18665,6 +18695,11 @@
      "date": "2026-11-30",
      "cp": 137944,
      "il": 2644
+    },
+    {
+     "date": "2026-12-01",
+     "cp": 137944,
+     "il": 2644
     }
    ],
    "server": "Tassin",
@@ -20869,6 +20904,11 @@
      "date": "2026-11-30",
      "cp": 23827,
      "il": 496
+    },
+    {
+     "date": "2026-12-01",
+     "cp": 23827,
+     "il": 496
     }
    ],
    "server": "Tassin",
@@ -22190,6 +22230,11 @@
     },
     {
      "date": "2026-11-30",
+     "cp": 91749,
+     "il": 1861
+    },
+    {
+     "date": "2026-12-01",
      "cp": 91749,
      "il": 1861
     }
@@ -24030,6 +24075,11 @@
      "date": "2026-11-30",
      "cp": 25540,
      "il": 450
+    },
+    {
+     "date": "2026-12-01",
+     "cp": 25540,
+     "il": 450
     }
    ],
    "server": "Tassin",
@@ -25300,6 +25350,11 @@
     },
     {
      "date": "2026-11-30",
+     "cp": 43620,
+     "il": 799
+    },
+    {
+     "date": "2026-12-01",
      "cp": 43620,
      "il": 799
     }
@@ -27050,6 +27105,11 @@
      "date": "2026-11-30",
      "cp": 19266,
      "il": 361
+    },
+    {
+     "date": "2026-12-01",
+     "cp": 19266,
+     "il": 361
     }
    ],
    "server": "Tassin",
@@ -28275,6 +28335,11 @@
     },
     {
      "date": "2026-11-30",
+     "cp": 107375,
+     "il": 2188
+    },
+    {
+     "date": "2026-12-01",
      "cp": 107375,
      "il": 2188
     }
@@ -30517,6 +30582,11 @@
      "date": "2026-11-30",
      "cp": 25763,
      "il": 472
+    },
+    {
+     "date": "2026-12-01",
+     "cp": 25763,
+     "il": 472
     }
    ],
    "server": "Tassin",
@@ -31784,6 +31854,11 @@
     },
     {
      "date": "2026-11-30",
+     "cp": 145816,
+     "il": 2716
+    },
+    {
+     "date": "2026-12-01",
      "cp": 145816,
      "il": 2716
     }
@@ -34033,6 +34108,11 @@
      "date": "2026-11-30",
      "cp": 76843,
      "il": 1493
+    },
+    {
+     "date": "2026-12-01",
+     "cp": 76843,
+     "il": 1493
     }
    ],
    "server": "Tassin",
@@ -36131,6 +36211,11 @@
      "date": "2026-11-30",
      "cp": 70335,
      "il": 1268
+    },
+    {
+     "date": "2026-12-01",
+     "cp": 70335,
+     "il": 1268
     }
    ],
    "server": "Tassin",
@@ -38173,6 +38258,11 @@
      "date": "2026-11-30",
      "cp": 70980,
      "il": 1351
+    },
+    {
+     "date": "2026-12-01",
+     "cp": 70980,
+     "il": 1351
     }
    ],
    "server": "Tassin",
@@ -39999,8 +40089,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-01 00:04 UTC",
+ "updated": "2026-12-01 00:46 UTC",
  "feed": [
+  {
+   "t": "2026-12-01 00:43",
+   "n": "CutieCatty",
+   "x": "opened 5 Daevanion nodes"
+  },
   {
    "t": "2026-11-30 08:34",
    "n": "uTril",
@@ -41495,11 +41590,6 @@
    "t": "2026-11-20 12:02",
    "n": "DeathRunner",
    "x": "Nuakum Breastplate +14 → +15"
-  },
-  {
-   "t": "2026-11-20 12:02",
-   "n": "DeathRunner",
-   "x": "opened 3 Daevanion nodes"
   }
  ]
 }

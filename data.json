@@ -31859,14 +31859,14 @@
     },
     {
      "date": "2026-12-01",
-     "cp": 145816,
+     "cp": 146041,
      "il": 2716
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 145816,
+   "cp": 146041,
    "il": 2716,
    "gear": [
     {
@@ -32748,7 +32748,7 @@
     }
    ],
    "title": {
-    "ownedCount": 212,
+    "ownedCount": 214,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -32766,8 +32766,8 @@
       "grade": "Unique",
       "id": 22010061,
       "name": "Through Hell and Back",
-      "ownedCount": 67,
-      "ownedPercent": 66,
+      "ownedCount": 68,
+      "ownedPercent": 67,
       "statList": [
        {
         "desc": "Block +10"
@@ -32791,8 +32791,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 72,
-      "ownedPercent": 73,
+      "ownedCount": 73,
+      "ownedPercent": 74,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -40089,8 +40089,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-01 21:35 UTC",
+ "updated": "2026-12-01 22:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-01 22:04",
+   "n": "uTril",
+   "x": "2 new titles"
+  },
   {
    "t": "2026-12-01 15:04",
    "n": "CutieCatty",
@@ -41585,11 +41590,6 @@
    "t": "2026-11-20 17:32",
    "n": "DeathRunner",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-11-20 17:32",
-   "n": "DeathRunner",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

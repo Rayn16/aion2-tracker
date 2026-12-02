@@ -16494,14 +16494,14 @@
     },
     {
      "date": "2026-12-02",
-     "cp": 206586,
+     "cp": 209159,
      "il": 2979
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 206586,
+   "cp": 209159,
    "il": 2979,
    "gear": [
     {
@@ -18340,7 +18340,7 @@
       "id": 13130000,
       "name": "Insignia Explosion",
       "needLevel": 14,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -18570,7 +18570,7 @@
       "id": 13700000,
       "name": "Assault Ambush",
       "needLevel": 22,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -40241,8 +40241,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-02 10:34 UTC",
+ "updated": "2026-12-02 11:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-02 11:02",
+   "n": "DeathRunner",
+   "x": "skills up: Insignia Explosion 17, Assault Ambush 15"
+  },
   {
    "t": "2026-12-02 00:32",
    "n": "IBrook",
@@ -41737,11 +41742,6 @@
    "t": "2026-11-21 03:04",
    "n": "CutieCatty",
    "x": "opened 13 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-21 03:04",
-   "n": "CutieCatty",
-   "x": "skills up: Incandescent Blow 16, Impactful Crush 11, Recuperation 9, Blessing of Life 15 and 5 more"
   }
  ]
 }

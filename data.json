@@ -18748,14 +18748,14 @@
     },
     {
      "date": "2026-12-02",
-     "cp": 141192,
+     "cp": 141292,
      "il": 2678
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 141192,
+   "cp": 141292,
    "il": 2678,
    "gear": [
     {
@@ -20811,7 +20811,7 @@
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 1
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -40236,8 +40236,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-02 00:19 UTC",
+ "updated": "2026-12-02 00:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-02 00:32",
+   "n": "IBrook",
+   "x": "skills up: Glacial Smite 2"
+  },
   {
    "t": "2026-12-02 00:07",
    "n": "IBrook",
@@ -41732,11 +41737,6 @@
    "t": "2026-11-21 03:04",
    "n": "CutieCatty",
    "x": "skills up: Incandescent Blow 16, Impactful Crush 11, Recuperation 9, Blessing of Life 15 and 5 more"
-  },
-  {
-   "t": "2026-11-21 02:32",
-   "n": "DeathRunner",
-   "x": "new Parchment of Magic +4"
   }
  ]
 }

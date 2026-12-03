@@ -16539,14 +16539,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 210766,
+     "cp": 211006,
      "il": 2986
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 210766,
+   "cp": 211006,
    "il": 2986,
    "gear": [
     {
@@ -18801,14 +18801,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 144897,
+     "cp": 149173,
      "il": 2680
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 144897,
+   "cp": 149173,
    "il": 2680,
    "gear": [
     {
@@ -19594,11 +19594,11 @@
     {
      "name": "Justice [Nezekan]",
      "statSecondList": [
-      "Defense increase +4.1%",
-      "Perfect Chance +4.1%"
+      "Defense increase +5.1%",
+      "Perfect Chance +5.1%"
      ],
      "type": "Justice",
-     "value": 41
+     "value": 51
     },
     {
      "name": "Freedom [Vaizel]",
@@ -19630,20 +19630,20 @@
     {
      "name": "Time [Siel]",
      "statSecondList": [
-      "Combat Speed +6.1%",
-      "Double Resist +6.1%"
+      "Combat Speed +7.1%",
+      "Double Resist +7.1%"
      ],
      "type": "Time",
-     "value": 61
+     "value": 71
     },
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +2.8%",
-      "Perfect Resist +2.8%"
+      "Attack increase +7.3%",
+      "Perfect Resist +7.3%"
      ],
      "type": "Destruction",
-     "value": 28
+     "value": 73
     },
     {
      "name": "Death [Triniel]",
@@ -20824,7 +20824,7 @@
       "id": 15200000,
       "name": "Cold Storm",
       "needLevel": 22,
-      "skillLevel": 11
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -20864,7 +20864,7 @@
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -32081,14 +32081,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 149546,
+     "cp": 405617,
      "il": 2728
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149546,
+   "cp": 405617,
    "il": 2728,
    "gear": [
     {
@@ -40320,8 +40320,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-03 23:05 UTC",
+ "updated": "2026-12-03 23:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-03 23:32",
+   "n": "IBrook",
+   "x": "skills up: Cold Storm 15"
+  },
   {
    "t": "2026-12-03 23:04",
    "n": "uTril",
@@ -41816,11 +41821,6 @@
    "t": "2026-11-21 15:34",
    "n": "uTril",
    "x": "skills up: Earth Punishment 17"
-  },
-  {
-   "t": "2026-11-21 15:04",
-   "n": "uTril",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

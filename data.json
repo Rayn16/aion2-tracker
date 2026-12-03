@@ -16539,14 +16539,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 209159,
+     "cp": 208459,
      "il": 2979
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 209159,
+   "cp": 208459,
    "il": 2979,
    "gear": [
     {
@@ -18803,14 +18803,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 142098,
+     "cp": 142916,
      "il": 2678
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 142098,
+   "cp": 142916,
    "il": 2678,
    "gear": [
     {
@@ -20866,7 +20866,7 @@
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 5
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -32083,14 +32083,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 146756,
+     "cp": 148955,
      "il": 2717
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 146756,
+   "cp": 148955,
    "il": 2717,
    "gear": [
     {
@@ -32830,10 +32830,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +3.2%"
+      "Attack increase +3.9%"
      ],
      "type": "STR",
-     "value": 32
+     "value": 39
     },
     {
      "name": "Dexterity",
@@ -33837,7 +33837,7 @@
       "id": 17040000,
       "name": "Judgment Thunder",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -33847,7 +33847,7 @@
       "id": 17080000,
       "name": "Debilitating Mark",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -33897,7 +33897,7 @@
       "id": 17350000,
       "name": "Condemnation",
       "needLevel": 8,
-      "skillLevel": 18
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -33917,7 +33917,7 @@
       "id": 17120000,
       "name": "Radiant Recovery",
       "needLevel": 12,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -34027,7 +34027,7 @@
       "id": 17790000,
       "name": "Survival Willpower",
       "needLevel": 23,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -34077,7 +34077,7 @@
       "id": 17430000,
       "name": "Prayer of Amplification",
       "needLevel": 22,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -40343,8 +40343,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-03 20:35 UTC",
+ "updated": "2026-12-03 21:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-03 21:04",
+   "n": "uTril",
+   "x": "skills up: Judgment Thunder 14, Debilitating Mark 12, Condemnation 19, Radiant Recovery 14 and 2 more"
+  },
+  {
+   "t": "2026-12-03 21:02",
+   "n": "IBrook",
+   "x": "skills up: Glacial Smite 9"
+  },
   {
    "t": "2026-12-03 20:34",
    "n": "uTril",
@@ -41834,16 +41844,6 @@
    "t": "2026-11-21 12:01",
    "n": "YasuoMain",
    "x": "Nuakum Pauldrons +12 → +15"
-  },
-  {
-   "t": "2026-11-21 05:04",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-21 05:04",
-   "n": "uTril",
-   "x": "skills up: Prayer of Concentration 18"
   }
  ]
 }

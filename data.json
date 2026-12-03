@@ -16539,14 +16539,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 206559,
+     "cp": 209159,
      "il": 2979
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 206559,
+   "cp": 209159,
    "il": 2979,
    "gear": [
     {
@@ -18803,14 +18803,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 407198,
+     "cp": 142098,
      "il": 2678
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 407198,
+   "cp": 142098,
    "il": 2678,
    "gear": [
     {
@@ -20866,7 +20866,7 @@
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 2
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -32083,15 +32083,15 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 146018,
-     "il": 2716
+     "cp": 146756,
+     "il": 2717
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 146018,
-   "il": 2716,
+   "cp": 146756,
+   "il": 2717,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -32968,7 +32968,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2716
+     "value": 2717
     }
    ],
    "title": {
@@ -33098,7 +33098,7 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 48,
+      "openNodeCount": 49,
       "openPercent": 32,
       "totalNodeCount": 152
      },
@@ -33579,7 +33579,7 @@
      "13|9|Common|1|Boss Attack",
      "13|8|Common|1|PvE Evasion",
      "12|14|Common|0|PvE Attack",
-     "12|12|Common|0|PvE Accuracy",
+     "12|12|Common|1|PvE Accuracy",
      "12|11|Common|1|PvE Attack",
      "13|3|Common|1|PvE Defense",
      "13|2|Common|1|PvE Accuracy",
@@ -34077,7 +34077,7 @@
       "id": 17430000,
       "name": "Prayer of Amplification",
       "needLevel": 22,
-      "skillLevel": 18
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -40343,8 +40343,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-03 20:05 UTC",
+ "updated": "2026-12-03 20:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-03 20:34",
+   "n": "uTril",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-03 20:34",
+   "n": "uTril",
+   "x": "skills up: Prayer of Amplification 19"
+  },
+  {
+   "t": "2026-12-03 20:32",
+   "n": "IBrook",
+   "x": "skills up: Glacial Smite 5"
+  },
   {
    "t": "2026-12-03 20:03",
    "n": "iLen",
@@ -41829,21 +41844,6 @@
    "t": "2026-11-21 05:04",
    "n": "uTril",
    "x": "skills up: Prayer of Concentration 18"
-  },
-  {
-   "t": "2026-11-21 04:34",
-   "n": "CutieCatty",
-   "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-21 04:34",
-   "n": "uTril",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-21 04:34",
-   "n": "uTril",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

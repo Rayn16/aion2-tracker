@@ -16539,15 +16539,15 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 208459,
-     "il": 2979
+     "cp": 407198,
+     "il": 2985
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 208459,
-   "il": 2979,
+   "cp": 407198,
+   "il": 2985,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -16914,7 +16914,7 @@
      "slotPosName": "Necklace",
      "name": "Enraged Kromede Necklace",
      "grade": "Unique",
-     "enchantLevel": 14,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
      "max": 15,
      "slots": 4,
@@ -17426,7 +17426,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2979
+     "value": 2985
     }
    ],
    "title": {
@@ -18530,12 +18530,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_024.png",
       "id": 13080000,
       "name": "Evasion Stance",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 16
      },
      {
       "acquired": 0,
@@ -18610,12 +18610,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
       "id": 13700000,
       "name": "Assault Ambush",
       "needLevel": 22,
-      "skillLevel": 15
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -18803,14 +18803,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 142916,
+     "cp": 407198,
      "il": 2678
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 142916,
+   "cp": 407198,
    "il": 2678,
    "gear": [
     {
@@ -32083,14 +32083,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 148955,
+     "cp": 405617,
      "il": 2717
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 148955,
+   "cp": 405617,
    "il": 2717,
    "gear": [
     {
@@ -40343,8 +40343,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-03 21:05 UTC",
+ "updated": "2026-12-03 21:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-03 21:32",
+   "n": "DeathRunner",
+   "x": "Enraged Kromede Necklace +14 → +15"
+  },
+  {
+   "t": "2026-12-03 21:32",
+   "n": "DeathRunner",
+   "x": "skills up: Evasion Stance 16"
+  },
   {
    "t": "2026-12-03 21:04",
    "n": "uTril",
@@ -41834,16 +41844,6 @@
    "t": "2026-11-21 12:34",
    "n": "CutieCatty",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-21 12:31",
-   "n": "YasuoMain",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-21 12:01",
-   "n": "YasuoMain",
-   "x": "Nuakum Pauldrons +12 → +15"
   }
  ]
 }

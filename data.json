@@ -16539,15 +16539,15 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 407198,
-     "il": 2985
+     "cp": 210766,
+     "il": 2986
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 407198,
-   "il": 2985,
+   "cp": 210766,
+   "il": 2986,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17245,7 +17245,7 @@
      "slotPosName": "Arcana3",
      "name": "Compass of Vigor",
      "grade": "Unique",
-     "enchantLevel": 4,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -17303,11 +17303,9 @@
     },
     {
      "name": "Intelligence",
-     "statSecondList": [
-      "Status Effect Chance +2.1%"
-     ],
+     "statSecondList": null,
      "type": "INT",
-     "value": 21
+     "value": 0
     },
     {
      "name": "Constitution",
@@ -17344,11 +17342,11 @@
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +5.2%",
-      "Evasion increase +5.2%"
+      "Accuracy increase +5.3%",
+      "Evasion increase +5.3%"
      ],
      "type": "Freedom",
-     "value": 52
+     "value": 53
     },
     {
      "name": "Illusion [Kaisinel]",
@@ -17426,7 +17424,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2985
+     "value": 2986
     }
    ],
    "title": {
@@ -18295,7 +18293,7 @@
       "id": 13100000,
       "name": "Savage Roar",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -18485,7 +18483,7 @@
       "id": 13790000,
       "name": "Revitalization Contract",
       "needLevel": 23,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -18803,15 +18801,15 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 407198,
-     "il": 2678
+     "cp": 144897,
+     "il": 2680
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 407198,
-   "il": 2678,
+   "cp": 144897,
+   "il": 2680,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19522,7 +19520,7 @@
      "slotPosName": "Arcana4",
      "name": "Bell of Magic",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 2,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
      "max": 5,
      "slots": 0,
@@ -19641,11 +19639,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +2.6%",
-      "Perfect Resist +2.6%"
+      "Attack increase +2.8%",
+      "Perfect Resist +2.8%"
      ],
      "type": "Destruction",
-     "value": 26
+     "value": 28
     },
     {
      "name": "Death [Triniel]",
@@ -19687,7 +19685,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2678
+     "value": 2680
     }
    ],
    "title": {
@@ -20716,7 +20714,7 @@
       "id": 15770000,
       "name": "Grace of Resistance",
       "needLevel": 15,
-      "skillLevel": 5
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -20746,7 +20744,7 @@
       "id": 15790000,
       "name": "Revitalization Contract",
       "needLevel": 23,
-      "skillLevel": 5
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -20826,7 +20824,7 @@
       "id": 15200000,
       "name": "Cold Storm",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -20866,7 +20864,7 @@
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 9
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -20900,16 +20898,16 @@
     "wing": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
-     "id": 40201900,
-     "name": "Dark Veil Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_010.png",
+     "id": 40101000,
+     "name": "Forest Spirit Wings"
     },
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
-     "id": 40201900,
-     "name": "Dark Veil Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_010.png",
+     "id": 40101000,
+     "name": "Forest Spirit Wings"
     }
    },
    "pcId": 27,
@@ -32083,15 +32081,15 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 405617,
-     "il": 2717
+     "cp": 149546,
+     "il": 2728
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 405617,
-   "il": 2717,
+   "cp": 149546,
+   "il": 2728,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -32493,44 +32491,6 @@
      ]
     },
     {
-     "slotPosName": "Earring2",
-     "name": "Aulamus Earrings",
-     "grade": "Unique",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0072.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Critical Hit Resist",
-       "+5",
-       "Common"
-      ],
-      [
-       "Evasion Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Critical Hit Resist",
-       "+5",
-       "Common"
-      ],
-      [
-       "Evasion Bonus",
-       "+5",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
      "slotPosName": "Earring1",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
@@ -32560,6 +32520,23 @@
        "Common"
       ]
      ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Earring2",
+     "name": "Enraged Kromede Earrings",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -32968,7 +32945,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2717
+     "value": 2728
     }
    ],
    "title": {
@@ -40343,8 +40320,33 @@
    "race": 2
   }
  },
- "updated": "2026-12-03 22:35 UTC",
+ "updated": "2026-12-03 23:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-03 23:04",
+   "n": "uTril",
+   "x": "new Enraged Kromede Earrings +10"
+  },
+  {
+   "t": "2026-12-03 23:02",
+   "n": "IBrook",
+   "x": "Bell of Magic +0 → +2"
+  },
+  {
+   "t": "2026-12-03 23:02",
+   "n": "IBrook",
+   "x": "skills up: Grace of Resistance 6, Revitalization Contract 6, Cold Storm 11, Glacial Smite 10"
+  },
+  {
+   "t": "2026-12-03 23:02",
+   "n": "DeathRunner",
+   "x": "Compass of Vigor +4 → +5"
+  },
+  {
+   "t": "2026-12-03 23:02",
+   "n": "DeathRunner",
+   "x": "skills up: Savage Roar 18, Revitalization Contract 17"
+  },
   {
    "t": "2026-12-03 21:32",
    "n": "DeathRunner",
@@ -41819,31 +41821,6 @@
    "t": "2026-11-21 15:04",
    "n": "uTril",
    "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-21 15:04",
-   "n": "uTril",
-   "x": "skills up: Noble Aura 5"
-  },
-  {
-   "t": "2026-11-21 14:31",
-   "n": "YasuoMain",
-   "x": "opened 4 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-21 14:01",
-   "n": "YasuoMain",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-21 13:31",
-   "n": "YasuoMain",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-21 12:34",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

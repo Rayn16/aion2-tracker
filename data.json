@@ -28547,14 +28547,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 107375,
+     "cp": 405617,
      "il": 2188
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 107375,
+   "cp": 405617,
    "il": 2188,
    "gear": [
     {
@@ -29432,33 +29432,8 @@
     }
    ],
    "title": {
-    "ownedCount": 203,
+    "ownedCount": 204,
     "titleList": [
-     {
-      "equipCategory": "Etc",
-      "equipStatList": [
-       {
-        "desc": "Cooldown Reduction +3%"
-       },
-       {
-        "desc": "HP +900"
-       },
-       {
-        "desc": "Stamina +225"
-       }
-      ],
-      "grade": "Unique",
-      "id": 22010061,
-      "name": "Through Hell and Back",
-      "ownedCount": 71,
-      "ownedPercent": 70,
-      "statList": [
-       {
-        "desc": "Block +10"
-       }
-      ],
-      "totalCount": 102
-     },
      {
       "equipCategory": "Defense",
       "equipStatList": [
@@ -29475,14 +29450,36 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 67,
-      "ownedPercent": 68,
+      "ownedCount": 68,
+      "ownedPercent": 69,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
       "totalCount": 99
+     },
+     {
+      "equipCategory": "Etc",
+      "equipStatList": [
+       {
+        "desc": "Combat Speed +2.5%"
+       },
+       {
+        "desc": "Move Speed +2.5%"
+       }
+      ],
+      "grade": "Legend",
+      "id": 23020030,
+      "name": "Executioner of High Commander Lagta",
+      "ownedCount": 71,
+      "ownedPercent": 70,
+      "statList": [
+       {
+        "desc": "Critical Hit +10"
+       }
+      ],
+      "totalCount": 102
      },
      {
       "equipCategory": "Attack",
@@ -40346,8 +40343,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-03 18:35 UTC",
+ "updated": "2026-12-03 19:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-03 19:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-02 11:02",
    "n": "DeathRunner",
@@ -41842,11 +41844,6 @@
    "t": "2026-11-21 04:04",
    "n": "CutieCatty",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-11-21 03:04",
-   "n": "CutieCatty",
-   "x": "opened 13 Daevanion nodes"
   }
  ]
 }

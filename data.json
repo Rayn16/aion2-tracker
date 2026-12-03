@@ -18803,14 +18803,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 141292,
+     "cp": 407198,
      "il": 2678
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 141292,
+   "cp": 407198,
    "il": 2678,
    "gear": [
     {
@@ -28547,14 +28547,14 @@
     },
     {
      "date": "2026-12-03",
-     "cp": 405617,
+     "cp": 110436,
      "il": 2188
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 405617,
+   "cp": 110436,
    "il": 2188,
    "gear": [
     {
@@ -30531,7 +30531,7 @@
       "id": 18160000,
       "name": "Sprint Mantra",
       "needLevel": 22,
-      "skillLevel": 5
+      "skillLevel": 10
      },
      {
       "acquired": 0,
@@ -40343,8 +40343,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-03 19:35 UTC",
+ "updated": "2026-12-03 20:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-03 20:03",
+   "n": "iLen",
+   "x": "skills up: Sprint Mantra 10"
+  },
   {
    "t": "2026-12-03 19:03",
    "n": "iLen",
@@ -41839,11 +41844,6 @@
    "t": "2026-11-21 04:34",
    "n": "uTril",
    "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-21 04:04",
-   "n": "CutieCatty",
-   "x": "1 new title"
   }
  ]
 }

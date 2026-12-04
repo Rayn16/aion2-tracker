@@ -16584,15 +16584,15 @@
     },
     {
      "date": "2026-12-04",
-     "cp": 210962,
-     "il": 2986
+     "cp": 211246,
+     "il": 2991
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 210962,
-   "il": 2986,
+   "cp": 211246,
+   "il": 2991,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17469,7 +17469,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2986
+     "value": 2991
     }
    ],
    "title": {
@@ -17599,8 +17599,8 @@
       "id": 45,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 68,
-      "openPercent": 45,
+      "openNodeCount": 70,
+      "openPercent": 46,
       "totalNodeCount": 152
      },
      {
@@ -18046,7 +18046,7 @@
      "7|6|Common|0|Boss Attack",
      "8|6|Common|0|PvE Accuracy",
      "8|3|Common|0|Max HP",
-     "8|1|Unique|0|PvE Damage Tolerance",
+     "8|1|Unique|1|PvE Damage Tolerance",
      "7|14|Rare|1|PvE Accuracy, PvE Evasion",
      "7|15|Common|1|PvE Attack",
      "8|13|Common|0|Max MP",
@@ -18060,7 +18060,7 @@
      "9|2|Rare|0|PvE Accuracy, PvE Evasion",
      "9|3|Common|0|PvE Defense",
      "8|15|Unique|1|PvE Damage Tolerance",
-     "9|1|Common|0|PvE Attack",
+     "9|1|Common|1|PvE Attack",
      "9|14|Rare|1|PvE Attack, PvE Defense",
      "9|15|Common|1|Max HP",
      "9|12|Rare|1|Boss Attack, Boss Defense",
@@ -40425,8 +40425,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-04 20:05 UTC",
+ "updated": "2026-12-04 20:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-04 20:32",
+   "n": "DeathRunner",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-04 01:03",
    "n": "IBrook",
@@ -41921,11 +41926,6 @@
    "t": "2026-11-21 23:04",
    "n": "CutieCatty",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-21 22:32",
-   "n": "DeathRunner",
-   "x": "1 new title"
   }
  ]
 }

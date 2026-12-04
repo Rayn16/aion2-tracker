@@ -4826,15 +4826,15 @@
     },
     {
      "date": "2026-12-04",
-     "cp": 89535,
-     "il": 2100
+     "cp": 89589,
+     "il": 2101
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 89535,
-   "il": 2100,
+   "cp": 89589,
+   "il": 2101,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5380,7 +5380,7 @@
      "slotPosName": "Bracelet1",
      "name": "Ascension Bracelet",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
      "max": 15,
      "slots": 4,
@@ -5701,7 +5701,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2100
+     "value": 2101
     }
    ],
    "title": {
@@ -16584,15 +16584,15 @@
     },
     {
      "date": "2026-12-04",
-     "cp": 211246,
-     "il": 2991
+     "cp": 210588,
+     "il": 2993
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 211246,
-   "il": 2991,
+   "cp": 210588,
+   "il": 2993,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17469,7 +17469,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2991
+     "value": 2993
     }
    ],
    "title": {
@@ -17599,8 +17599,8 @@
       "id": 45,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 70,
-      "openPercent": 46,
+      "openNodeCount": 71,
+      "openPercent": 47,
       "totalNodeCount": 152
      },
      {
@@ -18057,7 +18057,7 @@
      "9|6|Common|1|Boss Defense",
      "9|4|Common|0|PvE Evasion",
      "9|5|Legend|0|Boss Damage Tolerance",
-     "9|2|Rare|0|PvE Accuracy, PvE Evasion",
+     "9|2|Rare|1|PvE Accuracy, PvE Evasion",
      "9|3|Common|0|PvE Defense",
      "8|15|Unique|1|PvE Damage Tolerance",
      "9|1|Common|1|PvE Attack",
@@ -40425,8 +40425,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-04 20:35 UTC",
+ "updated": "2026-12-04 21:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-04 21:04",
+   "n": "CuteCatty",
+   "x": "Ascension Bracelet +12 → +13"
+  },
+  {
+   "t": "2026-12-04 21:02",
+   "n": "DeathRunner",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-04 20:32",
    "n": "DeathRunner",
@@ -41916,16 +41926,6 @@
    "t": "2026-11-21 23:34",
    "n": "CutieCatty",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-11-21 23:31",
-   "n": "YasuoMain",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-21 23:04",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

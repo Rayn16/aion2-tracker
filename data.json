@@ -18851,15 +18851,15 @@
     },
     {
      "date": "2026-12-04",
-     "cp": 149214,
-     "il": 2690
+     "cp": 149448,
+     "il": 2691
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149214,
-   "il": 2690,
+   "cp": 149448,
+   "il": 2691,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19337,44 +19337,6 @@
      ]
     },
     {
-     "slotPosName": "Ring1",
-     "name": "Enraged Kromede Ring",
-     "grade": "Unique",
-     "enchantLevel": 11,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+50",
-       "Rare"
-      ],
-      [
-       "Critical Hit Resist",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Attack",
-       "+5",
-       "Legend"
-      ],
-      [
-       "Evasion Bonus",
-       "+10",
-       "Legend"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
      "slotPosName": "Ring2",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
@@ -19413,7 +19375,45 @@
      ]
     },
     {
-     "slotPosName": "Bracelet1",
+     "slotPosName": "Ring1",
+     "name": "Enraged Kromede Ring",
+     "grade": "Unique",
+     "enchantLevel": 11,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "HP",
+       "+50",
+       "Rare"
+      ],
+      [
+       "Critical Hit Resist",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Attack",
+       "+5",
+       "Legend"
+      ],
+      [
+       "Evasion Bonus",
+       "+10",
+       "Legend"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Bracelet2",
      "name": "Ascension Bracelet",
      "grade": "Unique",
      "enchantLevel": 11,
@@ -19449,7 +19449,7 @@
      ]
     },
     {
-     "slotPosName": "Bracelet2",
+     "slotPosName": "Bracelet1",
      "name": "Liberator Bracelet",
      "grade": "Legend",
      "enchantLevel": 10,
@@ -19570,7 +19570,7 @@
      "slotPosName": "Arcana4",
      "name": "Bell of Magic",
      "grade": "Unique",
-     "enchantLevel": 2,
+     "enchantLevel": 3,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
      "max": 5,
      "slots": 0,
@@ -19689,11 +19689,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +7.3%",
-      "Perfect Resist +7.3%"
+      "Attack increase +7.4%",
+      "Perfect Resist +7.4%"
      ],
      "type": "Destruction",
-     "value": 73
+     "value": 74
     },
     {
      "name": "Death [Triniel]",
@@ -19735,7 +19735,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2690
+     "value": 2691
     }
    ],
    "title": {
@@ -20714,7 +20714,7 @@
       "id": 15710000,
       "name": "Fire Mark",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -40425,8 +40425,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-04 00:37 UTC",
+ "updated": "2026-12-04 01:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-04 01:03",
+   "n": "IBrook",
+   "x": "new Ascension Bracelet +11"
+  },
+  {
+   "t": "2026-12-04 01:03",
+   "n": "IBrook",
+   "x": "new Liberator Bracelet +10"
+  },
+  {
+   "t": "2026-12-04 01:03",
+   "n": "IBrook",
+   "x": "Bell of Magic +2 → +3"
+  },
+  {
+   "t": "2026-12-04 01:03",
+   "n": "IBrook",
+   "x": "skills up: Fire Mark 16"
+  },
   {
    "t": "2026-12-04 00:34",
    "n": "IBrook",
@@ -41906,26 +41926,6 @@
    "t": "2026-11-21 22:32",
    "n": "DeathRunner",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-11-21 22:04",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-21 21:34",
-   "n": "CutieCatty",
-   "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-21 17:32",
-   "n": "DeathRunner",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-21 16:32",
-   "n": "DeathRunner",
-   "x": "Parchment of Magic +4 → +5"
   }
  ]
 }

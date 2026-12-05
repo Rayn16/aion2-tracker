@@ -7144,14 +7144,14 @@
     },
     {
      "date": "2026-12-05",
-     "cp": 156314,
+     "cp": 156353,
      "il": 2842
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 156314,
+   "cp": 156353,
    "il": 2842,
    "gear": [
     {
@@ -8018,7 +8018,7 @@
     }
    ],
    "title": {
-    "ownedCount": 223,
+    "ownedCount": 224,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -8036,8 +8036,8 @@
       "grade": "Unique",
       "id": 22010061,
       "name": "Through Hell and Back",
-      "ownedCount": 74,
-      "ownedPercent": 73,
+      "ownedCount": 75,
+      "ownedPercent": 74,
       "statList": [
        {
         "desc": "Block +10"
@@ -40530,8 +40530,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-05 03:05 UTC",
+ "updated": "2026-12-05 03:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-05 03:34",
+   "n": "CutieCatty",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-05 01:34",
    "n": "CutieCatty",
@@ -42026,11 +42031,6 @@
    "t": "2026-11-22 07:32",
    "n": "DeathRunner",
    "x": "Clash Rune +5 → +6"
-  },
-  {
-   "t": "2026-11-22 07:32",
-   "n": "DeathRunner",
-   "x": "1 new title"
   }
  ]
 }

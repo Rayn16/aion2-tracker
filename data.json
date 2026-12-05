@@ -7144,15 +7144,15 @@
     },
     {
      "date": "2026-12-05",
-     "cp": 166519,
-     "il": 2847
+     "cp": 166612,
+     "il": 2850
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 166519,
-   "il": 2847,
+   "cp": 166612,
+   "il": 2850,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8014,7 +8014,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2847
+     "value": 2850
     }
    ],
    "title": {
@@ -8144,8 +8144,8 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 55,
-      "openPercent": 36,
+      "openNodeCount": 56,
+      "openPercent": 37,
       "totalNodeCount": 152
      },
      {
@@ -8654,7 +8654,7 @@
      "9|11|Common|0|Boss Defense",
      "11|6|Common|0|PvE Defense",
      "11|9|Common|1|PvE Defense",
-     "11|2|Legend|0|Boss Damage Boost",
+     "11|2|Legend|1|Boss Damage Boost",
      "11|3|Common|0|Boss Defense",
      "11|4|Common|0|PvE Accuracy",
      "10|15|Common|0|PvE Defense",
@@ -40530,8 +40530,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-05 06:05 UTC",
+ "updated": "2026-12-05 06:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-05 06:34",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-05 03:34",
    "n": "CutieCatty",
@@ -42021,11 +42026,6 @@
    "t": "2026-11-22 13:04",
    "n": "CutieCatty",
    "x": "skills up: Crossguard 17"
-  },
-  {
-   "t": "2026-11-22 07:32",
-   "n": "DeathRunner",
-   "x": "Clash Rune +5 → +6"
   },
   {
    "t": "2026-11-22 07:32",

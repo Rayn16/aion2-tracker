@@ -28705,14 +28705,14 @@
     },
     {
      "date": "2026-12-05",
-     "cp": 112772,
+     "cp": 112676,
      "il": 2275
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 112772,
+   "cp": 112676,
    "il": 2275,
    "gear": [
     {
@@ -28979,34 +28979,13 @@
     },
     {
      "slotPosName": "Boots",
-     "name": "Vakron Boots",
+     "name": "Nuakum Boots",
      "grade": "Unique",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Boots.png",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Defense",
-       "+10",
-       "Common"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -29590,7 +29569,7 @@
     }
    ],
    "title": {
-    "ownedCount": 204,
+    "ownedCount": 205,
     "titleList": [
      {
       "equipCategory": "Defense",
@@ -29608,8 +29587,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 68,
-      "ownedPercent": 69,
+      "ownedCount": 69,
+      "ownedPercent": 70,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -30579,7 +30558,7 @@
       "id": 18730000,
       "name": "Protection Circle",
       "needLevel": 9,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -40530,8 +40509,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-05 17:35 UTC",
+ "updated": "2026-12-05 18:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-05 18:03",
+   "n": "iLen",
+   "x": "new Nuakum Boots +0"
+  },
+  {
+   "t": "2026-12-05 18:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-05 18:03",
+   "n": "iLen",
+   "x": "skills up: Protection Circle 12"
+  },
   {
    "t": "2026-12-05 17:03",
    "n": "iLen",
@@ -42016,21 +42010,6 @@
    "t": "2026-11-22 19:04",
    "n": "uTril",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-22 19:04",
-   "n": "uTril",
-   "x": "skills up: Summon Resurrection 5"
-  },
-  {
-   "t": "2026-11-22 19:02",
-   "n": "DeathRunner",
-   "x": "skills up: Savage Fang 20"
-  },
-  {
-   "t": "2026-11-22 17:34",
-   "n": "YasuoMain8",
-   "x": "skills up: Warding Shield 8"
   }
  ]
 }

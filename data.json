@@ -7144,14 +7144,14 @@
     },
     {
      "date": "2026-12-05",
-     "cp": 167000,
+     "cp": 168217,
      "il": 2853
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 167000,
+   "cp": 168217,
    "il": 2853,
    "gear": [
     {
@@ -9013,7 +9013,7 @@
       "id": 18730000,
       "name": "Protection Circle",
       "needLevel": 9,
-      "skillLevel": 16
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -9033,7 +9033,7 @@
       "id": 18750000,
       "name": "Attack Preparation",
       "needLevel": 13,
-      "skillLevel": 18
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -9053,7 +9053,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 17,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -9063,7 +9063,7 @@
       "id": 18780000,
       "name": "Earth's Promise",
       "needLevel": 21,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -40530,8 +40530,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-05 07:05 UTC",
+ "updated": "2026-12-05 07:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-05 07:34",
+   "n": "CutieCatty",
+   "x": "skills up: Attack Preparation 20, Raging Spell 17, Earth's Promise 17"
+  },
   {
    "t": "2026-12-05 07:04",
    "n": "CutieCatty",
@@ -42026,11 +42031,6 @@
    "t": "2026-11-22 13:04",
    "n": "CutieCatty",
    "x": "Ascension Bracelet +12 → +15"
-  },
-  {
-   "t": "2026-11-22 13:04",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

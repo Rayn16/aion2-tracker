@@ -16629,15 +16629,15 @@
     },
     {
      "date": "2026-12-05",
-     "cp": 210588,
-     "il": 2993
+     "cp": 211435,
+     "il": 2998
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 210588,
-   "il": 2993,
+   "cp": 211435,
+   "il": 2998,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17514,7 +17514,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2993
+     "value": 2998
     }
    ],
    "title": {
@@ -17644,8 +17644,8 @@
       "id": 45,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 71,
-      "openPercent": 47,
+      "openNodeCount": 74,
+      "openPercent": 49,
       "totalNodeCount": 152
      },
      {
@@ -18082,7 +18082,7 @@
      "7|2|Rare|0|Boss Attack, Boss Defense",
      "7|3|Common|0|PvE Accuracy",
      "7|1|Common|1|Max MP",
-     "6|14|Common|0|Boss Attack",
+     "6|14|Common|1|Boss Attack",
      "7|12|Common|0|PvE Evasion",
      "7|13|Common|0|PvE Defense",
      "7|10|Common|0|Boss Defense",
@@ -18117,7 +18117,7 @@
      "10|8|Common|1|Max MP",
      "10|6|Common|1|Boss Attack",
      "10|4|Common|0|PvE Attack",
-     "10|2|Common|0|Boss Attack",
+     "10|2|Common|1|Boss Attack",
      "10|15|Common|0|PvE Defense",
      "10|12|Common|1|PvE Evasion",
      "10|9|Common|1|PvE Evasion",
@@ -18125,7 +18125,7 @@
      "11|9|Common|1|PvE Defense",
      "11|6|Common|0|PvE Defense",
      "11|4|Common|0|PvE Accuracy",
-     "11|2|Legend|0|Boss Damage Boost",
+     "11|2|Legend|1|Boss Damage Boost",
      "11|3|Common|0|Boss Defense",
      "12|2|Common|0|PvE Evasion",
      "11|14|Common|1|Boss Defense",
@@ -40530,8 +40530,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-05 09:05 UTC",
+ "updated": "2026-12-05 09:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-05 09:32",
+   "n": "DeathRunner",
+   "x": "opened 3 Daevanion nodes"
+  },
   {
    "t": "2026-12-05 07:34",
    "n": "CutieCatty",
@@ -42026,11 +42031,6 @@
    "t": "2026-11-22 13:04",
    "n": "CutieCatty",
    "x": "Enraged Kromede Earrings +10 → +15"
-  },
-  {
-   "t": "2026-11-22 13:04",
-   "n": "CutieCatty",
-   "x": "Ascension Bracelet +12 → +15"
   }
  ]
 }

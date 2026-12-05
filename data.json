@@ -16629,15 +16629,15 @@
     },
     {
      "date": "2026-12-05",
-     "cp": 211435,
-     "il": 2998
+     "cp": 211795,
+     "il": 3000
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 211435,
-   "il": 2998,
+   "cp": 211795,
+   "il": 3000,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17514,7 +17514,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2998
+     "value": 3000
     }
    ],
    "title": {
@@ -17644,8 +17644,8 @@
       "id": 45,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 74,
-      "openPercent": 49,
+      "openNodeCount": 76,
+      "openPercent": 50,
       "totalNodeCount": 152
      },
      {
@@ -18127,7 +18127,7 @@
      "11|4|Common|0|PvE Accuracy",
      "11|2|Legend|1|Boss Damage Boost",
      "11|3|Common|0|Boss Defense",
-     "12|2|Common|0|PvE Evasion",
+     "12|2|Common|1|PvE Evasion",
      "11|14|Common|1|Boss Defense",
      "11|15|Rare|0|PvE Accuracy, PvE Evasion",
      "11|12|Legend|1|Boss Damage Tolerance",
@@ -18136,7 +18136,7 @@
      "12|10|Common|0|Boss Defense",
      "12|6|Legend|0|Critical Hit Resist",
      "12|4|Rare|0|PvE Attack, PvE Defense",
-     "13|2|Common|0|PvE Accuracy",
+     "13|2|Common|1|PvE Accuracy",
      "13|3|Common|0|PvE Defense",
      "13|1|Rare|0|Boss Attack, Boss Defense",
      "12|14|Common|1|PvE Attack",
@@ -18533,7 +18533,7 @@
       "id": 13750000,
       "name": "Assault Stance",
       "needLevel": 13,
-      "skillLevel": 22
+      "skillLevel": 23
      },
      {
       "acquired": 1,
@@ -40530,8 +40530,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-05 09:35 UTC",
+ "updated": "2026-12-05 10:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-05 10:02",
+   "n": "DeathRunner",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-05 10:02",
+   "n": "DeathRunner",
+   "x": "skills up: Assault Stance 23"
+  },
   {
    "t": "2026-12-05 09:32",
    "n": "DeathRunner",
@@ -42019,16 +42029,6 @@
   },
   {
    "t": "2026-11-22 14:04",
-   "n": "CutieCatty",
-   "x": "Enraged Kromede Earrings +10 → +15"
-  },
-  {
-   "t": "2026-11-22 13:34",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-22 13:04",
    "n": "CutieCatty",
    "x": "Enraged Kromede Earrings +10 → +15"
   }

@@ -28705,15 +28705,15 @@
     },
     {
      "date": "2026-12-05",
-     "cp": 112676,
-     "il": 2275
+     "cp": 112926,
+     "il": 2294
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 112676,
-   "il": 2275,
+   "cp": 112926,
+   "il": 2294,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -28865,34 +28865,13 @@
     },
     {
      "slotPosName": "Helmet",
-     "name": "Vakron Helm",
+     "name": "Nuakum Helm",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Accuracy Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Evasion Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+5",
-       "Common"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -28981,7 +28960,7 @@
      "slotPosName": "Boots",
      "name": "Nuakum Boots",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 10,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
@@ -29565,7 +29544,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2275
+     "value": 2294
     }
    ],
    "title": {
@@ -40509,8 +40488,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-05 18:05 UTC",
+ "updated": "2026-12-05 18:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-05 18:33",
+   "n": "iLen",
+   "x": "new Nuakum Helm +10"
+  },
+  {
+   "t": "2026-12-05 18:33",
+   "n": "iLen",
+   "x": "Nuakum Boots +0 → +10"
+  },
   {
    "t": "2026-12-05 18:03",
    "n": "iLen",
@@ -42000,16 +41989,6 @@
    "t": "2026-11-22 20:32",
    "n": "DeathRunner",
    "x": "skills up: Triniel's Dagger 7"
-  },
-  {
-   "t": "2026-11-22 20:02",
-   "n": "DeathRunner",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-22 19:04",
-   "n": "uTril",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

@@ -5584,12 +5584,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +1.6%",
-      "Block increase +1.6%",
-      "Critical Hit Resist increase +1.6%"
+      "Evasion increase +1.7%",
+      "Block increase +1.7%",
+      "Critical Hit Resist increase +1.7%"
      ],
      "type": "DEX",
-     "value": 16
+     "value": 17
     },
     {
      "name": "Intelligence",
@@ -5602,10 +5602,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.3%"
+      "HP increase +3.4%"
      ],
      "type": "CON",
-     "value": 33
+     "value": 34
     },
     {
      "name": "Precision",
@@ -7144,14 +7144,14 @@
     },
     {
      "date": "2026-12-05",
-     "cp": 156353,
+     "cp": 405617,
      "il": 2842
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 156353,
+   "cp": 405617,
    "il": 2842,
    "gear": [
     {
@@ -7882,12 +7882,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +0.6%",
-      "Block increase +0.6%",
-      "Critical Hit Resist increase +0.6%"
+      "Evasion increase +0.7%",
+      "Block increase +0.7%",
+      "Critical Hit Resist increase +0.7%"
      ],
      "type": "DEX",
-     "value": 6
+     "value": 7
     },
     {
      "name": "Intelligence",
@@ -7900,10 +7900,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.3%"
+      "HP increase +1.4%"
      ],
      "type": "CON",
-     "value": 13
+     "value": 14
     },
     {
      "name": "Precision",
@@ -9088,7 +9088,7 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_022.png",
       "id": 18220000,
       "name": "Obliterate",
@@ -9188,7 +9188,7 @@
      {
       "acquired": 0,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_042.png",
       "id": 18420000,
       "name": "Guardian Blessing",
@@ -40530,7 +40530,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-05 03:35 UTC",
+ "updated": "2026-12-05 04:05 UTC",
  "feed": [
   {
    "t": "2026-12-05 03:34",

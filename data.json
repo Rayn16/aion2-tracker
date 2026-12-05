@@ -16629,14 +16629,14 @@
     },
     {
      "date": "2026-12-05",
-     "cp": 212858,
+     "cp": 212872,
      "il": 3014
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 212858,
+   "cp": 212872,
    "il": 3014,
    "gear": [
     {
@@ -28705,15 +28705,15 @@
     },
     {
      "date": "2026-12-05",
-     "cp": 111028,
-     "il": 2235
+     "cp": 111663,
+     "il": 2275
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 111028,
-   "il": 2235,
+   "cp": 111663,
+   "il": 2275,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29376,7 +29376,7 @@
     {
      "slotPosName": "Arcana1",
      "name": "Chalice of Vigor",
-     "grade": "Rare",
+     "grade": "Unique",
      "enchantLevel": 0,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
      "max": 3,
@@ -29531,11 +29531,11 @@
     {
      "name": "Time [Siel]",
      "statSecondList": [
-      "Combat Speed +5.3%",
-      "Double Resist +5.3%"
+      "Combat Speed +6.1%",
+      "Double Resist +6.1%"
      ],
      "type": "Time",
-     "value": 53
+     "value": 61
     },
     {
      "name": "Destruction [Zikel]",
@@ -29586,7 +29586,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2235
+     "value": 2275
     }
    ],
    "title": {
@@ -30479,7 +30479,7 @@
       "id": 18100000,
       "name": "Dark Crush",
       "needLevel": 4,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -30579,7 +30579,7 @@
       "id": 18730000,
       "name": "Protection Circle",
       "needLevel": 9,
-      "skillLevel": 12
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -30619,7 +30619,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 17,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -30629,7 +30629,7 @@
       "id": 18780000,
       "name": "Earth's Promise",
       "needLevel": 21,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -40530,8 +40530,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-05 16:35 UTC",
+ "updated": "2026-12-05 17:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-05 17:03",
+   "n": "iLen",
+   "x": "skills up: Dark Crush 17, Raging Spell 16, Earth's Promise 13"
+  },
   {
    "t": "2026-12-05 16:33",
    "n": "iLen",
@@ -42026,11 +42031,6 @@
    "t": "2026-11-22 17:34",
    "n": "YasuoMain8",
    "x": "skills up: Warding Shield 8"
-  },
-  {
-   "t": "2026-11-22 17:05",
-   "n": "YasuoMain8",
-   "x": "Noble Belt +0 → +8"
   }
  ]
 }

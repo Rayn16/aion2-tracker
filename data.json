@@ -7144,15 +7144,15 @@
     },
     {
      "date": "2026-12-05",
-     "cp": 155872,
-     "il": 2840
+     "cp": 156314,
+     "il": 2842
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 155872,
-   "il": 2840,
+   "cp": 156314,
+   "il": 2842,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7941,20 +7941,20 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -3.4%",
-      "Endurance Penetration +3.4%"
+      "Cooldown -3.9%",
+      "Endurance Penetration +3.9%"
      ],
      "type": "Illusion",
-     "value": 34
+     "value": 39
     },
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +3.9%",
-      "Regeneration +3.9%"
+      "HP increase +4.4%",
+      "Regeneration +4.4%"
      ],
      "type": "Life",
-     "value": 39
+     "value": 44
     },
     {
      "name": "Time [Siel]",
@@ -7986,11 +7986,11 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -1.5%",
-      "Double Chance +1.5%"
+      "MP Cost -2%",
+      "Double Chance +2%"
      ],
      "type": "Wisdom",
-     "value": 15
+     "value": 20
     },
     {
      "name": "Destiny [Marchutan]",
@@ -8014,7 +8014,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2840
+     "value": 2842
     }
    ],
    "title": {
@@ -8144,8 +8144,8 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 53,
-      "openPercent": 35,
+      "openNodeCount": 55,
+      "openPercent": 36,
       "totalNodeCount": 152
      },
      {
@@ -8667,7 +8667,7 @@
      "12|6|Legend|0|Critical Hit Resist",
      "11|14|Common|0|Boss Defense",
      "11|15|Rare|0|PvE Accuracy, PvE Evasion",
-     "12|2|Common|0|PvE Evasion",
+     "12|2|Common|1|PvE Evasion",
      "11|12|Legend|0|Boss Damage Tolerance",
      "11|13|Common|0|Boss Attack",
      "13|8|Common|1|PvE Evasion",
@@ -8677,7 +8677,7 @@
      "13|6|Common|1|Boss Defense",
      "13|7|Common|1|PvE Accuracy",
      "13|1|Rare|0|Boss Attack, Boss Defense",
-     "13|2|Common|0|PvE Accuracy",
+     "13|2|Common|1|PvE Accuracy",
      "13|3|Common|1|PvE Defense",
      "12|11|Common|0|PvE Attack",
      "12|12|Common|0|PvE Accuracy",
@@ -40530,8 +40530,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-05 01:05 UTC",
+ "updated": "2026-12-05 01:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-05 01:34",
+   "n": "CutieCatty",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-05 00:36",
    "n": "IBrook",
@@ -42026,11 +42031,6 @@
    "t": "2026-11-22 07:32",
    "n": "DeathRunner",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-11-22 03:34",
-   "n": "uTril",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

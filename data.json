@@ -28705,14 +28705,14 @@
     },
     {
      "date": "2026-12-05",
-     "cp": 114781,
+     "cp": 114817,
      "il": 2395
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 114781,
+   "cp": 114817,
    "il": 2395,
    "gear": [
     {
@@ -29548,7 +29548,7 @@
     }
    ],
    "title": {
-    "ownedCount": 205,
+    "ownedCount": 206,
     "titleList": [
      {
       "equipCategory": "Defense",
@@ -29588,8 +29588,8 @@
       "grade": "Legend",
       "id": 23020030,
       "name": "Executioner of High Commander Lagta",
-      "ownedCount": 71,
-      "ownedPercent": 70,
+      "ownedCount": 72,
+      "ownedPercent": 71,
       "statList": [
        {
         "desc": "Critical Hit +10"
@@ -40488,8 +40488,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-05 23:05 UTC",
+ "updated": "2026-12-05 23:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-05 23:33",
+   "n": "iLen",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-05 22:33",
    "n": "iLen",
@@ -41984,11 +41989,6 @@
    "t": "2026-11-22 20:34",
    "n": "YasuoMain8",
    "x": "Spiritforged Guard +9 → +10"
-  },
-  {
-   "t": "2026-11-22 20:34",
-   "n": "YasuoMain8",
-   "x": "Revelation Amulet +6 → +8"
   }
  ]
 }

@@ -28785,15 +28785,15 @@
     },
     {
      "date": "2026-12-06",
-     "cp": 115383,
-     "il": 2446
+     "cp": 118383,
+     "il": 2471
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 115383,
-   "il": 2446,
+   "cp": 118383,
+   "il": 2471,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -28909,11 +28909,32 @@
      "slotPosName": "Pants",
      "name": "Nuakum Greaves",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 10,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
      "max": 15,
      "slots": 4,
-     "stones": [],
+     "stones": [
+      [
+       "Accuracy Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+30",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+30",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+15",
+       "Common"
+      ]
+     ],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -29036,7 +29057,7 @@
      "slotPosName": "Cape",
      "name": "Nuakum Cloak",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 8,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
      "max": 15,
      "slots": 4,
@@ -29580,12 +29601,37 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2446
+     "value": 2471
     }
    ],
    "title": {
-    "ownedCount": 207,
+    "ownedCount": 212,
     "titleList": [
+     {
+      "equipCategory": "Attack",
+      "equipStatList": [
+       {
+        "desc": "PvE Damage Boost +4.5%"
+       },
+       {
+        "desc": "Attack Bonus +34"
+       },
+       {
+        "desc": "Critical Hit +68"
+       }
+      ],
+      "grade": "Unique",
+      "id": 23010021,
+      "name": "Unbound by Genus",
+      "ownedCount": 67,
+      "ownedPercent": 63,
+      "statList": [
+       {
+        "desc": "PvE Damage Boost +1%"
+       }
+      ],
+      "totalCount": 106
+     },
      {
       "equipCategory": "Defense",
       "equipStatList": [
@@ -29602,8 +29648,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 69,
-      "ownedPercent": 70,
+      "ownedCount": 72,
+      "ownedPercent": 73,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -29624,36 +29670,14 @@
       "grade": "Legend",
       "id": 23020030,
       "name": "Executioner of High Commander Lagta",
-      "ownedCount": 72,
-      "ownedPercent": 71,
+      "ownedCount": 73,
+      "ownedPercent": 72,
       "statList": [
        {
         "desc": "Critical Hit +10"
        }
       ],
       "totalCount": 102
-     },
-     {
-      "equipCategory": "Attack",
-      "equipStatList": [
-       {
-        "desc": "PvE Accuracy +58"
-       },
-       {
-        "desc": "PvE Damage Boost +3.1%"
-       }
-      ],
-      "grade": "Legend",
-      "id": 23030010,
-      "name": "Teleportation Specialist",
-      "ownedCount": 66,
-      "ownedPercent": 62,
-      "statList": [
-       {
-        "desc": "Critical Hit +10"
-       }
-      ],
-      "totalCount": 106
      }
     ],
     "totalCount": 307
@@ -40549,8 +40573,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-06 22:35 UTC",
+ "updated": "2026-12-06 23:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-06 23:03",
+   "n": "iLen",
+   "x": "Nuakum Greaves +0 → +10"
+  },
+  {
+   "t": "2026-12-06 23:03",
+   "n": "iLen",
+   "x": "Nuakum Cloak +0 → +8"
+  },
+  {
+   "t": "2026-12-06 23:03",
+   "n": "iLen",
+   "x": "5 new titles"
+  },
   {
    "t": "2026-12-06 22:33",
    "n": "iLen",
@@ -42035,21 +42074,6 @@
    "t": "2026-11-22 22:00",
    "n": "RyBear",
    "x": "new Bakarma Cloak +10"
-  },
-  {
-   "t": "2026-11-22 22:00",
-   "n": "RyBear",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-22 22:00",
-   "n": "RyBear",
-   "x": "skills up: Experienced Counterstrike 14"
-  },
-  {
-   "t": "2026-11-22 21:35",
-   "n": "YasuoMain8",
-   "x": "Noble Belt +8 → +0"
   }
  ]
 }

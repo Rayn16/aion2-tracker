@@ -28785,14 +28785,14 @@
     },
     {
      "date": "2026-12-06",
-     "cp": 114817,
+     "cp": 114847,
      "il": 2395
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 114817,
+   "cp": 114847,
    "il": 2395,
    "gear": [
     {
@@ -29628,7 +29628,7 @@
     }
    ],
    "title": {
-    "ownedCount": 206,
+    "ownedCount": 207,
     "titleList": [
      {
       "equipCategory": "Defense",
@@ -29690,8 +29690,8 @@
       "grade": "Legend",
       "id": 23030010,
       "name": "Teleportation Specialist",
-      "ownedCount": 65,
-      "ownedPercent": 61,
+      "ownedCount": 66,
+      "ownedPercent": 62,
       "statList": [
        {
         "desc": "Critical Hit +10"
@@ -40593,8 +40593,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-06 19:05 UTC",
+ "updated": "2026-12-06 19:29 UTC",
  "feed": [
+  {
+   "t": "2026-12-06 19:28",
+   "n": "iLen",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-05 23:33",
    "n": "iLen",
@@ -42089,11 +42094,6 @@
    "t": "2026-11-22 21:05",
    "n": "YasuoMain8",
    "x": "skills up: Shield Rush 14"
-  },
-  {
-   "t": "2026-11-22 20:34",
-   "n": "YasuoMain8",
-   "x": "Spiritforged Guard +9 → +10"
   }
  ]
 }

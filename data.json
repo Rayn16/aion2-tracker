@@ -28785,14 +28785,14 @@
     },
     {
      "date": "2026-12-06",
-     "cp": 114861,
+     "cp": 115383,
      "il": 2446
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 114861,
+   "cp": 115383,
    "il": 2446,
    "gear": [
     {
@@ -30743,7 +30743,7 @@
       "id": 18250000,
       "name": "Power of the Storm",
       "needLevel": 22,
-      "skillLevel": 12
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -40549,8 +40549,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-06 22:04 UTC",
+ "updated": "2026-12-06 22:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-06 22:33",
+   "n": "iLen",
+   "x": "skills up: Power of the Storm 14"
+  },
   {
    "t": "2026-12-06 22:03",
    "n": "iLen",
@@ -42045,11 +42050,6 @@
    "t": "2026-11-22 21:35",
    "n": "YasuoMain8",
    "x": "Noble Belt +8 → +0"
-  },
-  {
-   "t": "2026-11-22 21:35",
-   "n": "YasuoMain8",
-   "x": "new Berk Ring +0"
   }
  ]
 }

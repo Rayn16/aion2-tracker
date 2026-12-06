@@ -28785,15 +28785,15 @@
     },
     {
      "date": "2026-12-06",
-     "cp": 114744,
-     "il": 2415
+     "cp": 114468,
+     "il": 2435
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 114744,
-   "il": 2415,
+   "cp": 114468,
+   "il": 2435,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29426,11 +29426,11 @@
     },
     {
      "slotPosName": "Arcana2",
-     "name": "Parchment of Magic",
-     "grade": "Legend",
+     "name": "Parchment of Vigor",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_DefenceSet2.png",
-     "max": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png",
+     "max": 5,
      "slots": 0,
      "stones": [],
      "godSlots": 0,
@@ -29560,11 +29560,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +1.1%",
-      "Regeneration +1.1%"
+      "HP increase +3.1%",
+      "Regeneration +3.1%"
      ],
      "type": "Life",
-     "value": 11
+     "value": 31
     },
     {
      "name": "Time [Siel]",
@@ -29605,11 +29605,11 @@
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +2.7%",
-      "Endurance +2.7%"
+      "MP increase +1.1%",
+      "Endurance +1.1%"
      ],
      "type": "Destiny",
-     "value": 27
+     "value": 11
     },
     {
      "name": "Space [Israphel]",
@@ -29624,7 +29624,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2415
+     "value": 2435
     }
    ],
    "title": {
@@ -30497,7 +30497,7 @@
       "id": 18090000,
       "name": "Rushing Smash",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -30537,7 +30537,7 @@
       "id": 18150000,
       "name": "Heat Wave Blow",
       "needLevel": 7,
-      "skillLevel": 12
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -30567,7 +30567,7 @@
       "id": 18080000,
       "name": "Wave Blow",
       "needLevel": 12,
-      "skillLevel": 1
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -40593,8 +40593,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-06 20:35 UTC",
+ "updated": "2026-12-06 21:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-06 21:03",
+   "n": "iLen",
+   "x": "new Parchment of Vigor +0"
+  },
+  {
+   "t": "2026-12-06 21:03",
+   "n": "iLen",
+   "x": "skills up: Rushing Smash 14, Wave Blow 2"
+  },
   {
    "t": "2026-12-06 20:33",
    "n": "iLen",
@@ -42084,16 +42094,6 @@
    "t": "2026-11-22 21:35",
    "n": "YasuoMain8",
    "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-22 21:35",
-   "n": "YasuoMain8",
-   "x": "skills up: Punishment 15"
-  },
-  {
-   "t": "2026-11-22 21:34",
-   "n": "RyBear",
-   "x": "new Bakarma Breastplate +0"
   }
  ]
 }

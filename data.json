@@ -216,6 +216,11 @@
      "date": "2026-12-06",
      "cp": 158945,
      "il": 2800
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 158945,
+     "il": 2800
     }
    ],
    "server": "Tassin",
@@ -2543,6 +2548,11 @@
      "date": "2026-12-06",
      "cp": 92431,
      "il": 2100
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 92431,
+     "il": 2100
     }
    ],
    "server": "Tassin",
@@ -4858,6 +4868,11 @@
      "date": "2026-12-06",
      "cp": 89598,
      "il": 2101
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 89598,
+     "il": 2101
     }
    ],
    "server": "Tassin",
@@ -7166,6 +7181,11 @@
      "date": "2026-12-06",
      "cp": 168217,
      "il": 2853
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 168217,
+     "il": 2853
     }
    ],
    "server": "Tassin",
@@ -9429,6 +9449,11 @@
      "date": "2026-12-06",
      "cp": 48995,
      "il": 1114
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 48995,
+     "il": 1114
     }
    ],
    "server": "Tassin",
@@ -11242,6 +11267,11 @@
     },
     {
      "date": "2026-12-06",
+     "cp": 62155,
+     "il": 1136
+    },
+    {
+     "date": "2026-12-07",
      "cp": 62155,
      "il": 1136
     }
@@ -15297,6 +15327,11 @@
      "date": "2026-12-06",
      "cp": 39732,
      "il": 647
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 39732,
+     "il": 647
     }
    ],
    "server": "Tassin",
@@ -16674,6 +16709,11 @@
     },
     {
      "date": "2026-12-06",
+     "cp": 212872,
+     "il": 3014
+    },
+    {
+     "date": "2026-12-07",
      "cp": 212872,
      "il": 3014
     }
@@ -18953,6 +18993,11 @@
      "date": "2026-12-06",
      "cp": 135790,
      "il": 2702
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 135790,
+     "il": 2702
     }
    ],
    "server": "Tassin",
@@ -21229,6 +21274,11 @@
      "date": "2026-12-06",
      "cp": 23827,
      "il": 496
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 23827,
+     "il": 496
     }
    ],
    "server": "Tassin",
@@ -22580,6 +22630,11 @@
     },
     {
      "date": "2026-12-06",
+     "cp": 91749,
+     "il": 1861
+    },
+    {
+     "date": "2026-12-07",
      "cp": 91749,
      "il": 1861
     }
@@ -24450,6 +24505,11 @@
      "date": "2026-12-06",
      "cp": 25540,
      "il": 450
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 25540,
+     "il": 450
     }
    ],
    "server": "Tassin",
@@ -25750,6 +25810,11 @@
     },
     {
      "date": "2026-12-06",
+     "cp": 43620,
+     "il": 799
+    },
+    {
+     "date": "2026-12-07",
      "cp": 43620,
      "il": 799
     }
@@ -27530,6 +27595,11 @@
      "date": "2026-12-06",
      "cp": 19266,
      "il": 361
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 19266,
+     "il": 361
     }
    ],
    "server": "Tassin",
@@ -28787,13 +28857,18 @@
      "date": "2026-12-06",
      "cp": 118386,
      "il": 2471
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 118238,
+     "il": 2495
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 118386,
-   "il": 2471,
+   "cp": 118238,
+   "il": 2495,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -28951,7 +29026,28 @@
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
      "max": 15,
      "slots": 4,
-     "stones": [],
+     "stones": [
+      [
+       "Block",
+       "+7",
+       "Common"
+      ],
+      [
+       "Block",
+       "+10",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ],
+      [
+       "Accuracy Bonus",
+       "+7",
+       "Rare"
+      ]
+     ],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -29000,10 +29096,10 @@
     },
     {
      "slotPosName": "Gloves",
-     "name": "Vakron Gloves",
+     "name": "Nuakum Gloves",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Gloves.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
      "max": 15,
      "slots": 4,
      "stones": [
@@ -29013,18 +29109,18 @@
        "Rare"
       ],
       [
-       "Accuracy Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "HP",
-       "+60",
+       "Block",
+       "+10",
        "Rare"
       ],
       [
-       "Critical Hit Resist",
-       "+5",
+       "Defense",
+       "+10",
+       "Common"
+      ],
+      [
+       "MP",
+       "+15",
        "Common"
       ]
      ],
@@ -29044,7 +29140,28 @@
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
-     "stones": [],
+     "stones": [
+      [
+       "Defense",
+       "+10",
+       "Common"
+      ],
+      [
+       "Block",
+       "+7",
+       "Common"
+      ],
+      [
+       "Critical Hit Resist",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ]
+     ],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -29057,11 +29174,32 @@
      "slotPosName": "Cape",
      "name": "Nuakum Cloak",
      "grade": "Unique",
-     "enchantLevel": 8,
+     "enchantLevel": 10,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
      "max": 15,
      "slots": 4,
-     "stones": [],
+     "stones": [
+      [
+       "HP",
+       "+30",
+       "Common"
+      ],
+      [
+       "HP",
+       "+60",
+       "Rare"
+      ],
+      [
+       "Defense",
+       "+30",
+       "Rare"
+      ],
+      [
+       "Attack",
+       "+1",
+       "Common"
+      ]
+     ],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -29469,12 +29607,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.4%",
-      "Block increase +2.4%",
-      "Critical Hit Resist increase +2.4%"
+      "Evasion increase +3.6%",
+      "Block increase +3.6%",
+      "Critical Hit Resist increase +3.6%"
      ],
      "type": "DEX",
-     "value": 24
+     "value": 36
     },
     {
      "name": "Intelligence",
@@ -29601,7 +29739,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2471
+     "value": 2495
     }
    ],
    "title": {
@@ -30597,7 +30735,7 @@
       "id": 18730000,
       "name": "Protection Circle",
       "needLevel": 9,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -30627,7 +30765,7 @@
       "id": 18760000,
       "name": "Impact Hit",
       "needLevel": 15,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -30990,6 +31128,11 @@
     },
     {
      "date": "2026-12-06",
+     "cp": 25763,
+     "il": 472
+    },
+    {
+     "date": "2026-12-07",
      "cp": 25763,
      "il": 472
     }
@@ -32289,6 +32432,11 @@
     },
     {
      "date": "2026-12-06",
+     "cp": 149546,
+     "il": 2728
+    },
+    {
+     "date": "2026-12-07",
      "cp": 149546,
      "il": 2728
     }
@@ -34547,6 +34695,11 @@
      "date": "2026-12-06",
      "cp": 76843,
      "il": 1493
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 76843,
+     "il": 1493
     }
    ],
    "server": "Tassin",
@@ -36675,6 +36828,11 @@
      "date": "2026-12-06",
      "cp": 70335,
      "il": 1268
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 70335,
+     "il": 1268
     }
    ],
    "server": "Tassin",
@@ -38747,6 +38905,11 @@
      "date": "2026-12-06",
      "cp": 70980,
      "il": 1351
+    },
+    {
+     "date": "2026-12-07",
+     "cp": 70980,
+     "il": 1351
     }
    ],
    "server": "Tassin",
@@ -40573,8 +40736,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-06 23:34 UTC",
+ "updated": "2026-12-07 00:18 UTC",
  "feed": [
+  {
+   "t": "2026-12-07 00:11",
+   "n": "iLen",
+   "x": "new Nuakum Gloves +10"
+  },
+  {
+   "t": "2026-12-07 00:11",
+   "n": "iLen",
+   "x": "Nuakum Cloak +8 → +10"
+  },
+  {
+   "t": "2026-12-07 00:11",
+   "n": "iLen",
+   "x": "skills up: Protection Circle 13"
+  },
   {
    "t": "2026-12-06 23:03",
    "n": "iLen",
@@ -42059,21 +42237,6 @@
    "t": "2026-11-23 05:01",
    "n": "Carmella",
    "x": "7 new titles"
-  },
-  {
-   "t": "2026-11-22 22:00",
-   "n": "RyBear",
-   "x": "Bakarma Breastplate +0 → +10"
-  },
-  {
-   "t": "2026-11-22 22:00",
-   "n": "RyBear",
-   "x": "new Bakarma Boots +10"
-  },
-  {
-   "t": "2026-11-22 22:00",
-   "n": "RyBear",
-   "x": "new Bakarma Cloak +10"
   }
  ]
 }

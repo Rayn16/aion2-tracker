@@ -16714,15 +16714,15 @@
     },
     {
      "date": "2026-12-07",
-     "cp": 212872,
-     "il": 3014
+     "cp": 212890,
+     "il": 3015
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 212872,
-   "il": 3014,
+   "cp": 212890,
+   "il": 3015,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17036,7 +17036,7 @@
      "slotPosName": "Cape",
      "name": "Nuakum Cloak",
      "grade": "Unique",
-     "enchantLevel": 14,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
      "max": 15,
      "slots": 4,
@@ -17599,7 +17599,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3014
+     "value": 3015
     }
    ],
    "title": {
@@ -40736,8 +40736,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-07 11:35 UTC",
+ "updated": "2026-12-07 12:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-07 12:02",
+   "n": "DeathRunner",
+   "x": "Nuakum Cloak +14 → +15"
+  },
   {
    "t": "2026-12-07 00:11",
    "n": "iLen",
@@ -42232,11 +42237,6 @@
    "t": "2026-11-23 05:04",
    "n": "uTril",
    "x": "skills up: Noble Aura 5"
-  },
-  {
-   "t": "2026-11-23 05:01",
-   "n": "Carmella",
-   "x": "7 new titles"
   }
  ]
 }

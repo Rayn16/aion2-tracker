@@ -7204,15 +7204,15 @@
     },
     {
      "date": "2026-12-08",
-     "cp": 168217,
-     "il": 2853
+     "cp": 168450,
+     "il": 2859
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 168217,
-   "il": 2853,
+   "cp": 168450,
+   "il": 2859,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7868,7 +7868,7 @@
      "slotPosName": "Arcana1",
      "name": "Chalice of Magic",
      "grade": "Unique",
-     "enchantLevel": 3,
+     "enchantLevel": 4,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_DefenceSet2.png",
      "max": 5,
      "slots": 0,
@@ -8064,17 +8064,17 @@
     {
      "name": "Space [Israphel]",
      "statSecondList": [
-      "Move Speed +7.1%",
-      "Block increase +7.1%"
+      "Move Speed +7.2%",
+      "Block increase +7.2%"
      ],
      "type": "Space",
-     "value": 71
+     "value": 72
     },
     {
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2853
+     "value": 2859
     }
    ],
    "title": {
@@ -9023,7 +9023,7 @@
       "id": 18080000,
       "name": "Wave Blow",
       "needLevel": 12,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -40836,8 +40836,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-08 22:05 UTC",
+ "updated": "2026-12-08 22:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-08 22:34",
+   "n": "CutieCatty",
+   "x": "Chalice of Magic +3 → +4"
+  },
+  {
+   "t": "2026-12-08 22:34",
+   "n": "CutieCatty",
+   "x": "skills up: Wave Blow 15"
+  },
   {
    "t": "2026-12-07 12:02",
    "n": "DeathRunner",
@@ -42327,16 +42337,6 @@
    "t": "2026-11-23 09:04",
    "n": "RyBear",
    "x": "skills up: Focused Block 5"
-  },
-  {
-   "t": "2026-11-23 05:34",
-   "n": "uTril",
-   "x": "skills up: Summon Resurrection 2, Earth Punishment 18"
-  },
-  {
-   "t": "2026-11-23 05:04",
-   "n": "uTril",
-   "x": "skills up: Noble Aura 5"
   }
  ]
 }

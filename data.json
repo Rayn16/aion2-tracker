@@ -9279,10 +9279,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Rabbit_01.png",
-     "id": 1240,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_BabyBear_01.png",
+     "id": 1325,
      "level": 3,
-     "name": "White Bunny"
+     "name": "Goodnight Teddy Bear"
     },
     "wing": {
      "enchantLevel": 0,
@@ -40836,7 +40836,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-08 21:35 UTC",
+ "updated": "2026-12-08 22:05 UTC",
  "feed": [
   {
    "t": "2026-12-07 12:02",

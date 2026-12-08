@@ -7204,15 +7204,15 @@
     },
     {
      "date": "2026-12-08",
-     "cp": 168450,
-     "il": 2859
+     "cp": 169470,
+     "il": 2865
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 168450,
-   "il": 2859,
+   "cp": 169470,
+   "il": 2865,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7579,7 +7579,7 @@
      "slotPosName": "Necklace",
      "name": "Enraged Kromede Necklace",
      "grade": "Unique",
-     "enchantLevel": 10,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
      "max": 15,
      "slots": 4,
@@ -7693,7 +7693,7 @@
      "slotPosName": "Ring1",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
-     "enchantLevel": 10,
+     "enchantLevel": 11,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
@@ -8074,7 +8074,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2859
+     "value": 2865
     }
    ],
    "title": {
@@ -40836,8 +40836,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-08 22:34 UTC",
+ "updated": "2026-12-08 23:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-08 23:04",
+   "n": "CutieCatty",
+   "x": "Enraged Kromede Necklace +10 → +15"
+  },
+  {
+   "t": "2026-12-08 23:04",
+   "n": "CutieCatty",
+   "x": "Enraged Kromede Ring +10 → +11"
+  },
   {
    "t": "2026-12-08 22:34",
    "n": "CutieCatty",
@@ -42327,16 +42337,6 @@
    "t": "2026-11-23 09:34",
    "n": "RyBear",
    "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-23 09:34",
-   "n": "RyBear",
-   "x": "skills up: Rending Blow 15, Ankle Slice 3, Ruinous Blow 15, Experienced Counterstrike 15"
-  },
-  {
-   "t": "2026-11-23 09:04",
-   "n": "RyBear",
-   "x": "skills up: Focused Block 5"
   }
  ]
 }

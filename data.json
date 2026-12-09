@@ -1049,7 +1049,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +4.3%",
-      "Regeneration +4.3%"
+      "Restoration +4.3%"
      ],
      "type": "Life",
      "value": 43
@@ -1076,7 +1076,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +3.6%",
-      "Regeneration Penetration +3.6%"
+      "Restoration Penetration +3.6%"
      ],
      "type": "Death",
      "value": 36
@@ -3389,7 +3389,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +2.7%",
-      "Regeneration +2.7%"
+      "Restoration +2.7%"
      ],
      "type": "Life",
      "value": 27
@@ -3416,7 +3416,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +6.2%",
-      "Regeneration Penetration +6.2%"
+      "Restoration Penetration +6.2%"
      ],
      "type": "Death",
      "value": 62
@@ -5713,7 +5713,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +1.5%",
-      "Regeneration +1.5%"
+      "Restoration +1.5%"
      ],
      "type": "Life",
      "value": 15
@@ -5740,7 +5740,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +3.2%",
-      "Regeneration Penetration +3.2%"
+      "Restoration Penetration +3.2%"
      ],
      "type": "Death",
      "value": 32
@@ -8031,7 +8031,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +4.4%",
-      "Regeneration +4.4%"
+      "Restoration +4.4%"
      ],
      "type": "Life",
      "value": 44
@@ -8058,7 +8058,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +3.8%",
-      "Regeneration Penetration +3.8%"
+      "Restoration Penetration +3.8%"
      ],
      "type": "Death",
      "value": 38
@@ -11736,7 +11736,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +1.1%",
-      "Regeneration +1.1%"
+      "Restoration +1.1%"
      ],
      "type": "Life",
      "value": 11
@@ -11763,7 +11763,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +3.8%",
-      "Regeneration Penetration +3.8%"
+      "Restoration Penetration +3.8%"
      ],
      "type": "Death",
      "value": 38
@@ -15762,7 +15762,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +0.6%",
-      "Regeneration +0.6%"
+      "Restoration +0.6%"
      ],
      "type": "Life",
      "value": 6
@@ -15789,7 +15789,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +3.2%",
-      "Regeneration Penetration +3.2%"
+      "Restoration Penetration +3.2%"
      ],
      "type": "Death",
      "value": 32
@@ -17616,7 +17616,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +5.2%",
-      "Regeneration +5.2%"
+      "Restoration +5.2%"
      ],
      "type": "Life",
      "value": 52
@@ -17643,7 +17643,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +4.8%",
-      "Regeneration Penetration +4.8%"
+      "Restoration Penetration +4.8%"
      ],
      "type": "Death",
      "value": 48
@@ -19907,7 +19907,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +4.2%",
-      "Regeneration +4.2%"
+      "Restoration +4.2%"
      ],
      "type": "Life",
      "value": 42
@@ -19934,7 +19934,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +5.8%",
-      "Regeneration Penetration +5.8%"
+      "Restoration Penetration +5.8%"
      ],
      "type": "Death",
      "value": 58
@@ -21728,7 +21728,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +0.1%",
-      "Regeneration +0.1%"
+      "Restoration +0.1%"
      ],
      "type": "Life",
      "value": 1
@@ -21752,7 +21752,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +0.8%",
-      "Regeneration Penetration +0.8%"
+      "Restoration Penetration +0.8%"
      ],
      "type": "Death",
      "value": 8
@@ -23316,7 +23316,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +1.9%",
-      "Regeneration +1.9%"
+      "Restoration +1.9%"
      ],
      "type": "Life",
      "value": 19
@@ -23343,7 +23343,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +4.6%",
-      "Regeneration Penetration +4.6%"
+      "Restoration Penetration +4.6%"
      ],
      "type": "Death",
      "value": 46
@@ -25010,7 +25010,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +0.5%",
-      "Regeneration +0.5%"
+      "Restoration +0.5%"
      ],
      "type": "Life",
      "value": 5
@@ -25037,7 +25037,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +1.2%",
-      "Regeneration Penetration +1.2%"
+      "Restoration Penetration +1.2%"
      ],
      "type": "Death",
      "value": 12
@@ -26280,7 +26280,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +0.6%",
-      "Regeneration +0.6%"
+      "Restoration +0.6%"
      ],
      "type": "Life",
      "value": 6
@@ -26307,7 +26307,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +3.1%",
-      "Regeneration Penetration +3.1%"
+      "Restoration Penetration +3.1%"
      ],
      "type": "Death",
      "value": 31
@@ -28072,7 +28072,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +0.5%",
-      "Regeneration +0.5%"
+      "Restoration +0.5%"
      ],
      "type": "Life",
      "value": 5
@@ -28099,7 +28099,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +0.4%",
-      "Regeneration Penetration +0.4%"
+      "Restoration Penetration +0.4%"
      ],
      "type": "Death",
      "value": 4
@@ -29826,7 +29826,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +3.1%",
-      "Regeneration +3.1%"
+      "Restoration +3.1%"
      ],
      "type": "Life",
      "value": 31
@@ -29853,7 +29853,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +5.8%",
-      "Regeneration Penetration +5.8%"
+      "Restoration Penetration +5.8%"
      ],
      "type": "Death",
      "value": 58
@@ -31617,7 +31617,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +0.1%",
-      "Regeneration +0.1%"
+      "Restoration +0.1%"
      ],
      "type": "Life",
      "value": 1
@@ -31641,7 +31641,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +0.8%",
-      "Regeneration Penetration +0.8%"
+      "Restoration Penetration +0.8%"
      ],
      "type": "Death",
      "value": 8
@@ -33408,7 +33408,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +4.8%",
-      "Regeneration +4.8%"
+      "Restoration +4.8%"
      ],
      "type": "Life",
      "value": 48
@@ -33435,7 +33435,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +4.6%",
-      "Regeneration Penetration +4.6%"
+      "Restoration Penetration +4.6%"
      ],
      "type": "Death",
      "value": 46
@@ -35596,7 +35596,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +1.5%",
-      "Regeneration +1.5%"
+      "Restoration +1.5%"
      ],
      "type": "Life",
      "value": 15
@@ -35623,7 +35623,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +4.6%",
-      "Regeneration Penetration +4.6%"
+      "Restoration Penetration +4.6%"
      ],
      "type": "Death",
      "value": 46
@@ -37683,7 +37683,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +1.1%",
-      "Regeneration +1.1%"
+      "Restoration +1.1%"
      ],
      "type": "Life",
      "value": 11
@@ -37710,7 +37710,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +4.2%",
-      "Regeneration Penetration +4.2%"
+      "Restoration Penetration +4.2%"
      ],
      "type": "Death",
      "value": 42
@@ -39644,7 +39644,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +1.1%",
-      "Regeneration +1.1%"
+      "Restoration +1.1%"
      ],
      "type": "Life",
      "value": 11
@@ -39671,7 +39671,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +3.2%",
-      "Regeneration Penetration +3.2%"
+      "Restoration Penetration +3.2%"
      ],
      "type": "Death",
      "value": 32
@@ -40936,7 +40936,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-09 08:34 UTC",
+ "updated": "2026-12-09 09:04 UTC",
  "feed": [
   {
    "t": "2026-12-08 23:04",

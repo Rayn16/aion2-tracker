@@ -9778,7 +9778,7 @@
      ]
     },
     {
-     "slotPosName": "Rune1",
+     "slotPosName": "Rune2",
      "name": "Clash Rune",
      "grade": "Special",
      "enchantLevel": 1,
@@ -9794,7 +9794,7 @@
      ]
     },
     {
-     "slotPosName": "Rune2",
+     "slotPosName": "Rune1",
      "name": "Clash Rune",
      "grade": "Special",
      "enchantLevel": 1,
@@ -19496,44 +19496,6 @@
      ]
     },
     {
-     "slotPosName": "Earring1",
-     "name": "Enraged Kromede Earrings",
-     "grade": "Unique",
-     "enchantLevel": 11,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "MP",
-       "+15",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
      "slotPosName": "Earring2",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
@@ -19560,6 +19522,44 @@
       [
        "Attack",
        "+1",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Earring1",
+     "name": "Enraged Kromede Earrings",
+     "grade": "Unique",
+     "enchantLevel": 11,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "MP",
+       "+30",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+15",
        "Common"
       ]
      ],
@@ -22746,14 +22746,14 @@
     {
      "date": "2026-12-09",
      "cp": 91749,
-     "il": 0
+     "il": 1861
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
    "cp": 91749,
-   "il": 0,
+   "il": 1861,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -23238,33 +23238,46 @@
    "stats": [
     {
      "name": "Might",
-     "statSecondList": null,
+     "statSecondList": [
+      "Attack increase +1.5%"
+     ],
      "type": "STR",
-     "value": 0
+     "value": 15
     },
     {
      "name": "Dexterity",
-     "statSecondList": null,
+     "statSecondList": [
+      "Evasion increase +1.8%",
+      "Block increase +1.8%",
+      "Critical Hit Resist increase +1.8%"
+     ],
      "type": "DEX",
-     "value": 0
+     "value": 18
     },
     {
      "name": "Intelligence",
-     "statSecondList": null,
+     "statSecondList": [
+      "Status Effect Chance +1.5%"
+     ],
      "type": "INT",
-     "value": 0
+     "value": 15
     },
     {
      "name": "Constitution",
-     "statSecondList": null,
+     "statSecondList": [
+      "HP increase +1.8%"
+     ],
      "type": "CON",
-     "value": 0
+     "value": 18
     },
     {
      "name": "Precision",
-     "statSecondList": null,
+     "statSecondList": [
+      "Accuracy increase +2.3%",
+      "Critical Hit increase +2.3%"
+     ],
      "type": "AGI",
-     "value": 0
+     "value": 23
     },
     {
      "name": "Willpower",
@@ -23274,69 +23287,99 @@
     },
     {
      "name": "Justice [Nezekan]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Defense increase +4.9%",
+      "Perfect Chance +4.9%"
+     ],
      "type": "Justice",
-     "value": 41
+     "value": 49
     },
     {
      "name": "Freedom [Vaizel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Accuracy increase +3.8%",
+      "Evasion increase +3.8%"
+     ],
      "type": "Freedom",
      "value": 38
     },
     {
      "name": "Illusion [Kaisinel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Cooldown -2.7%",
+      "Endurance Penetration +2.7%"
+     ],
      "type": "Illusion",
-     "value": 19
+     "value": 27
     },
     {
      "name": "Life [Yustiel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "HP increase +1.9%",
+      "Regeneration +1.9%"
+     ],
      "type": "Life",
      "value": 19
     },
     {
      "name": "Time [Siel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Combat Speed +4.1%",
+      "Double Resist +4.1%"
+     ],
      "type": "Time",
      "value": 41
     },
     {
      "name": "Destruction [Zikel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Attack increase +0.6%",
+      "Perfect Resist +0.6%"
+     ],
      "type": "Destruction",
      "value": 6
     },
     {
      "name": "Death [Triniel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Critical Hit increase +4.6%",
+      "Regeneration Penetration +4.6%"
+     ],
      "type": "Death",
-     "value": 38
+     "value": 46
     },
     {
      "name": "Wisdom [Lumiel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "MP Cost -1.9%",
+      "Double Chance +1.9%"
+     ],
      "type": "Wisdom",
      "value": 19
     },
     {
      "name": "Destiny [Marchutan]",
-     "statSecondList": null,
+     "statSecondList": [
+      "MP increase +2.3%",
+      "Endurance +2.3%"
+     ],
      "type": "Destiny",
-     "value": 15
+     "value": 23
     },
     {
      "name": "Space [Israphel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Move Speed +4.6%",
+      "Block increase +4.6%"
+     ],
      "type": "Space",
-     "value": 38
+     "value": 46
     },
     {
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 0
+     "value": 1861
     }
    ],
    "title": {
@@ -24586,14 +24629,14 @@
     {
      "date": "2026-12-09",
      "cp": 25540,
-     "il": 373
+     "il": 450
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 24,
    "cp": 25540,
-   "il": 373,
+   "il": 450,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -24897,7 +24940,9 @@
    "stats": [
     {
      "name": "Might",
-     "statSecondList": null,
+     "statSecondList": [
+      "Attack increase +0.4%"
+     ],
      "type": "STR",
      "value": 4
     },
@@ -24921,7 +24966,10 @@
     },
     {
      "name": "Precision",
-     "statSecondList": null,
+     "statSecondList": [
+      "Accuracy increase +0.1%",
+      "Critical Hit increase +0.1%"
+     ],
      "type": "AGI",
      "value": 1
     },
@@ -24933,61 +24981,91 @@
     },
     {
      "name": "Justice [Nezekan]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Defense increase +0.5%",
+      "Perfect Chance +0.5%"
+     ],
      "type": "Justice",
      "value": 5
     },
     {
      "name": "Freedom [Vaizel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Accuracy increase +1.2%",
+      "Evasion increase +1.2%"
+     ],
      "type": "Freedom",
      "value": 12
     },
     {
      "name": "Illusion [Kaisinel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Cooldown -0.3%",
+      "Endurance Penetration +0.3%"
+     ],
      "type": "Illusion",
      "value": 3
     },
     {
      "name": "Life [Yustiel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "HP increase +0.5%",
+      "Regeneration +0.5%"
+     ],
      "type": "Life",
      "value": 5
     },
     {
      "name": "Time [Siel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Combat Speed +0.5%",
+      "Double Resist +0.5%"
+     ],
      "type": "Time",
      "value": 5
     },
     {
      "name": "Destruction [Zikel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Attack increase +0.5%",
+      "Perfect Resist +0.5%"
+     ],
      "type": "Destruction",
      "value": 5
     },
     {
      "name": "Death [Triniel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Critical Hit increase +1.2%",
+      "Regeneration Penetration +1.2%"
+     ],
      "type": "Death",
      "value": 12
     },
     {
      "name": "Wisdom [Lumiel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "MP Cost -0.3%",
+      "Double Chance +0.3%"
+     ],
      "type": "Wisdom",
      "value": 3
     },
     {
      "name": "Destiny [Marchutan]",
-     "statSecondList": null,
+     "statSecondList": [
+      "MP increase +0.5%",
+      "Endurance +0.5%"
+     ],
      "type": "Destiny",
      "value": 5
     },
     {
      "name": "Space [Israphel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Move Speed +0.5%",
+      "Block increase +0.5%"
+     ],
      "type": "Space",
      "value": 5
     },
@@ -24995,7 +25073,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 373
+     "value": 450
     }
    ],
    "title": {
@@ -25868,14 +25946,14 @@
     {
      "date": "2026-12-09",
      "cp": 43620,
-     "il": 622
+     "il": 799
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
    "cp": 43620,
-   "il": 622,
+   "il": 799,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -26130,7 +26208,9 @@
    "stats": [
     {
      "name": "Might",
-     "statSecondList": null,
+     "statSecondList": [
+      "Attack increase +1.9%"
+     ],
      "type": "STR",
      "value": 19
     },
@@ -26142,7 +26222,9 @@
     },
     {
      "name": "Intelligence",
-     "statSecondList": null,
+     "statSecondList": [
+      "Status Effect Chance +0.8%"
+     ],
      "type": "INT",
      "value": 8
     },
@@ -26154,7 +26236,10 @@
     },
     {
      "name": "Precision",
-     "statSecondList": null,
+     "statSecondList": [
+      "Accuracy increase +0.1%",
+      "Critical Hit increase +0.1%"
+     ],
      "type": "AGI",
      "value": 1
     },
@@ -26166,61 +26251,91 @@
     },
     {
      "name": "Justice [Nezekan]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Defense increase +4%",
+      "Perfect Chance +4%"
+     ],
      "type": "Justice",
      "value": 40
     },
     {
      "name": "Freedom [Vaizel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Accuracy increase +2.3%",
+      "Evasion increase +2.3%"
+     ],
      "type": "Freedom",
      "value": 23
     },
     {
      "name": "Illusion [Kaisinel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Cooldown -0.4%",
+      "Endurance Penetration +0.4%"
+     ],
      "type": "Illusion",
      "value": 4
     },
     {
      "name": "Life [Yustiel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "HP increase +0.6%",
+      "Regeneration +0.6%"
+     ],
      "type": "Life",
      "value": 6
     },
     {
      "name": "Time [Siel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Combat Speed +4%",
+      "Double Resist +4%"
+     ],
      "type": "Time",
      "value": 40
     },
     {
      "name": "Destruction [Zikel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Attack increase +0.5%",
+      "Perfect Resist +0.5%"
+     ],
      "type": "Destruction",
      "value": 5
     },
     {
      "name": "Death [Triniel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Critical Hit increase +3.1%",
+      "Regeneration Penetration +3.1%"
+     ],
      "type": "Death",
      "value": 31
     },
     {
      "name": "Wisdom [Lumiel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "MP Cost -0.4%",
+      "Double Chance +0.4%"
+     ],
      "type": "Wisdom",
      "value": 4
     },
     {
      "name": "Destiny [Marchutan]",
-     "statSecondList": null,
+     "statSecondList": [
+      "MP increase +0.6%",
+      "Endurance +0.6%"
+     ],
      "type": "Destiny",
      "value": 6
     },
     {
      "name": "Space [Israphel]",
-     "statSecondList": null,
+     "statSecondList": [
+      "Move Speed +1.3%",
+      "Block increase +1.3%"
+     ],
      "type": "Space",
      "value": 13
     },
@@ -26228,7 +26343,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 622
+     "value": 799
     }
    ],
    "title": {
@@ -33101,10 +33216,10 @@
      ]
     },
     {
-     "slotPosName": "Rune2",
+     "slotPosName": "Rune1",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 3,
+     "enchantLevel": 4,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -33117,10 +33232,10 @@
      ]
     },
     {
-     "slotPosName": "Rune1",
+     "slotPosName": "Rune2",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 4,
+     "enchantLevel": 3,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -40821,7 +40936,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-09 05:25 UTC",
+ "updated": "2026-12-09 05:34 UTC",
  "feed": [
   {
    "t": "2026-12-08 23:04",

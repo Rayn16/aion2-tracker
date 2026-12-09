@@ -9904,7 +9904,7 @@
      "name": "Life [Yustiel]",
      "statSecondList": [
       "HP increase +1.5%",
-      "Regeneration +1.5%"
+      "Restoration +1.5%"
      ],
      "type": "Life",
      "value": 15
@@ -9931,7 +9931,7 @@
      "name": "Death [Triniel]",
      "statSecondList": [
       "Critical Hit increase +3.8%",
-      "Regeneration Penetration +3.8%"
+      "Restoration Penetration +3.8%"
      ],
      "type": "Death",
      "value": 38
@@ -40936,7 +40936,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-09 08:04 UTC",
+ "updated": "2026-12-09 08:34 UTC",
  "feed": [
   {
    "t": "2026-12-08 23:04",

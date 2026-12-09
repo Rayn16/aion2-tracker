@@ -16794,14 +16794,14 @@
     },
     {
      "date": "2026-12-09",
-     "cp": 213278,
+     "cp": 213378,
      "il": 3020
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 213278,
+   "cp": 213378,
    "il": 3020,
    "gear": [
     {
@@ -18688,7 +18688,7 @@
       "id": 13740000,
       "name": "Rear Smite",
       "needLevel": 11,
-      "skillLevel": 23
+      "skillLevel": 24
      },
      {
       "acquired": 1,
@@ -18748,7 +18748,7 @@
       "id": 13800000,
       "name": "Determination",
       "needLevel": 25,
-      "skillLevel": 20
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -40936,8 +40936,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-09 12:04 UTC",
+ "updated": "2026-12-09 12:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-09 12:32",
+   "n": "DeathRunner",
+   "x": "skills up: Rear Smite 24"
+  },
   {
    "t": "2026-12-08 23:04",
    "n": "CutieCatty",
@@ -42432,11 +42437,6 @@
    "t": "2026-11-23 09:34",
    "n": "RyBear",
    "x": "new Wind Forest Ring +5"
-  },
-  {
-   "t": "2026-11-23 09:34",
-   "n": "RyBear",
-   "x": "2 new titles"
   }
  ]
 }

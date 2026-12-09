@@ -5662,10 +5662,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.4%"
+      "HP increase +3.5%"
      ],
      "type": "CON",
-     "value": 34
+     "value": 35
     },
     {
      "name": "Precision",
@@ -7224,14 +7224,14 @@
     },
     {
      "date": "2026-12-09",
-     "cp": 169470,
+     "cp": 169497,
      "il": 2865
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 169470,
+   "cp": 169497,
    "il": 2865,
    "gear": [
     {
@@ -7980,10 +7980,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +0.4%"
+      "HP increase +0.5%"
      ],
      "type": "CON",
-     "value": 4
+     "value": 5
     },
     {
      "name": "Precision",
@@ -40936,7 +40936,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-09 16:05 UTC",
+ "updated": "2026-12-09 16:34 UTC",
  "feed": [
   {
    "t": "2026-12-09 12:32",

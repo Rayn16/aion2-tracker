@@ -7224,15 +7224,15 @@
     },
     {
      "date": "2026-12-09",
-     "cp": 169497,
-     "il": 2865
+     "cp": 169586,
+     "il": 2868
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 169497,
-   "il": 2865,
+   "cp": 169586,
+   "il": 2868,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8094,7 +8094,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2865
+     "value": 2868
     }
    ],
    "title": {
@@ -8224,7 +8224,7 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 57,
+      "openNodeCount": 58,
       "openPercent": 38,
       "totalNodeCount": 152
      },
@@ -8694,7 +8694,7 @@
      "6|9|Rare|0|PvE Attack, PvE Defense",
      "6|10|Common|0|Boss Attack",
      "6|12|Common|0|PvE Attack",
-     "6|6|Legend|0|Critical Hit",
+     "6|6|Legend|1|Critical Hit",
      "6|7|Common|1|PvE Evasion",
      "6|8|Common|1|Max HP",
      "8|3|Common|0|Max HP",
@@ -40936,8 +40936,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-09 16:34 UTC",
+ "updated": "2026-12-09 17:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-09 17:03",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-09 12:32",
    "n": "DeathRunner",
@@ -42432,11 +42437,6 @@
    "t": "2026-11-23 09:34",
    "n": "RyBear",
    "x": "new Divine Canyon Ring +5"
-  },
-  {
-   "t": "2026-11-23 09:34",
-   "n": "RyBear",
-   "x": "new Wind Forest Ring +5"
   }
  ]
 }

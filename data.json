@@ -19141,15 +19141,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 153290,
-     "il": 2702
+     "cp": 153523,
+     "il": 2703
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 153290,
-   "il": 2702,
+   "cp": 153523,
+   "il": 2703,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19873,7 +19873,7 @@
      "slotPosName": "Arcana5",
      "name": "Mirror of Vigor",
      "grade": "Unique",
-     "enchantLevel": 2,
+     "enchantLevel": 3,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -19952,11 +19952,11 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -3.7%",
-      "Endurance Penetration +3.7%"
+      "Cooldown -3.8%",
+      "Endurance Penetration +3.8%"
      ],
      "type": "Illusion",
-     "value": 37
+     "value": 38
     },
     {
      "name": "Life [Yustiel]",
@@ -20025,7 +20025,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2702
+     "value": 2703
     }
    ],
    "title": {
@@ -21034,7 +21034,7 @@
       "id": 15740000,
       "name": "Robe of Flame",
       "needLevel": 11,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -41046,8 +41046,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 14:05 UTC",
+ "updated": "2026-12-10 14:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 14:32",
+   "n": "IBrook",
+   "x": "Mirror of Vigor +2 → +3"
+  },
+  {
+   "t": "2026-12-10 14:32",
+   "n": "IBrook",
+   "x": "skills up: Robe of Flame 17"
+  },
   {
    "t": "2026-12-10 14:02",
    "n": "IBrook",
@@ -42537,16 +42547,6 @@
    "t": "2026-11-23 18:04",
    "n": "CuteCatty",
    "x": "skills up: Lightning Strike Scattershot 11, Healing Light 16"
-  },
-  {
-   "t": "2026-11-23 18:02",
-   "n": "DeathRunner",
-   "x": "Nuakum Greaves +14 → +15"
-  },
-  {
-   "t": "2026-11-23 18:02",
-   "n": "DeathRunner",
-   "x": "skills up: Quick Slice 17"
   }
  ]
 }

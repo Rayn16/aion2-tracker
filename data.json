@@ -19141,15 +19141,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 156324,
-     "il": 2711
+     "cp": 156842,
+     "il": 2710
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 156324,
-   "il": 2711,
+   "cp": 156842,
+   "il": 2710,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19834,7 +19834,7 @@
      "slotPosName": "Arcana2",
      "name": "Parchment of Vigor",
      "grade": "Unique",
-     "enchantLevel": 3,
+     "enchantLevel": 4,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -19961,11 +19961,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +4.2%",
-      "Restoration +4.2%"
+      "HP increase +4.3%",
+      "Restoration +4.3%"
      ],
      "type": "Life",
-     "value": 42
+     "value": 43
     },
     {
      "name": "Time [Siel]",
@@ -20025,7 +20025,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2711
+     "value": 2710
     }
    ],
    "title": {
@@ -20119,8 +20119,8 @@
       "id": 61,
       "name": "Nezekan",
       "open": 1,
-      "openNodeCount": 64,
-      "openPercent": 73,
+      "openNodeCount": 62,
+      "openPercent": 70,
       "totalNodeCount": 88
      },
      {
@@ -20128,8 +20128,8 @@
       "id": 62,
       "name": "Zikel",
       "open": 1,
-      "openNodeCount": 59,
-      "openPercent": 67,
+      "openNodeCount": 62,
+      "openPercent": 70,
       "totalNodeCount": 88
      },
      {
@@ -20174,18 +20174,18 @@
     "61": [
      "3|11|Rare|0|Skill Level Up - Cold Snap",
      "3|13|Unique|1|Cooldown Reduction",
-     "3|12|Common|1|Critical Hit",
+     "3|12|Common|0|Critical Hit",
      "3|3|Unique|1|Combat Speed",
-     "3|5|Common|1|Critical Hit Resist",
+     "3|5|Common|0|Critical Hit Resist",
      "3|4|Common|1|Attack",
      "3|7|Rare|1|Skill Level Up - Earth Robe",
      "3|9|Legend|1|Skill Level Up - Wish of Concentration",
      "3|8|Common|0|Critical Hit Resist",
      "4|11|Common|1|Critical Hit Resist",
      "4|13|Common|1|Max MP",
-     "5|3|Rare|0|Skill Level Up - Fire Mark",
-     "4|3|Common|0|Critical Hit",
-     "4|6|Common|1|Max MP",
+     "5|3|Rare|1|Skill Level Up - Fire Mark",
+     "4|3|Common|1|Critical Hit",
+     "4|6|Common|0|Max MP",
      "4|5|Legend|1|Skill Level Up - Flame Explosion",
      "4|7|Common|1|Defense",
      "4|10|Common|1|Defense",
@@ -20193,8 +20193,8 @@
      "5|13|Rare|1|Skill Level Up - Flame Robe",
      "5|12|Common|1|Max HP",
      "6|4|Common|1|Max HP",
-     "5|5|Common|0|Max HP",
-     "5|4|Common|0|Defense",
+     "5|5|Common|1|Max HP",
+     "5|4|Common|1|Defense",
      "5|7|Common|1|Critical Hit",
      "5|9|Common|1|Max HP",
      "5|8|Legend|1|Skill Level Up - Firestorm",
@@ -20206,8 +20206,8 @@
      "6|7|Common|1|Critical Hit Resist",
      "6|9|Common|0|Defense",
      "6|11|Common|1|Attack",
-     "8|3|Legend|1|Skill Level Up - Defiance",
-     "8|6|Common|0|Defense",
+     "8|3|Legend|0|Skill Level Up - Defiance",
+     "8|6|Common|1|Defense",
      "7|7|Common|1|Max MP",
      "7|6|Common|1|Max HP",
      "7|9|Common|0|Critical Hit Resist",
@@ -20223,35 +20223,35 @@
      "9|6|Rare|1|Skill Level Up - Flame Robe",
      "8|8|Start|1|Nezekan - Start",
      "8|10|Common|1|Attack",
-     "8|13|Legend|1|Skill Level Up - Flame Scattershot",
+     "8|13|Legend|0|Skill Level Up - Flame Scattershot",
      "10|3|Common|1|Attack",
      "10|5|Common|0|Defense",
      "10|7|Common|1|Attack",
      "9|9|Common|1|Max HP",
-     "9|8|Common|1|Defense",
+     "9|8|Common|0|Defense",
      "9|11|Legend|1|Skill Level Up - Flame Arrow",
      "9|10|Common|1|Max MP",
      "9|13|Common|1|Max HP",
      "9|12|Common|1|Defense",
-     "11|3|Rare|0|Skill Level Up - Absorb Essence",
+     "11|3|Rare|1|Skill Level Up - Absorb Essence",
      "11|5|Legend|0|Skill Level Up - Frost Burst",
      "11|4|Common|0|Max MP",
      "11|7|Common|1|Max MP",
-     "11|9|Common|0|Critical Hit Resist",
+     "11|9|Common|1|Critical Hit Resist",
      "11|8|Legend|1|Skill Level Up - Bittercold Wind",
      "10|9|Common|1|Critical Hit",
      "10|12|Common|1|Max MP",
      "12|3|Common|1|Max HP",
      "12|6|Common|1|Attack",
-     "12|5|Common|1|Critical Hit",
+     "12|5|Common|0|Critical Hit",
      "12|7|Common|1|Max HP",
      "12|10|Common|1|Max HP",
      "12|9|Common|1|Attack",
      "11|11|Common|0|Max MP",
      "11|13|Rare|1|Skill Level Up - Earth Robe",
      "11|12|Common|1|Attack",
-     "13|5|Rare|1|Skill Level Up - Cold Snap",
-     "13|4|Common|1|Critical Hit Resist",
+     "13|5|Rare|0|Skill Level Up - Cold Snap",
+     "13|4|Common|0|Critical Hit Resist",
      "13|7|Legend|1|Skill Level Up - Hellfire",
      "13|9|Rare|1|Skill Level Up - Fire Mark",
      "13|8|Common|1|Critical Hit",
@@ -20269,7 +20269,7 @@
      "3|12|Common|1|Defense",
      "3|3|Unique|1|Damage Tolerance",
      "3|5|Common|0|Max MP",
-     "3|4|Common|0|Critical Hit",
+     "3|4|Common|1|Critical Hit",
      "3|7|Legend|1|Skill Level Up - Flame Scattershot",
      "3|6|Common|0|Critical Hit Resist",
      "3|9|Rare|0|Skill Level Up - Grace of Resistance",
@@ -20281,13 +20281,13 @@
      "4|7|Common|1|Max HP",
      "4|10|Common|0|Max MP",
      "5|13|Common|1|Attack",
-     "5|12|Rare|1|Skill Level Up - Revitalization Contract",
+     "5|12|Rare|0|Skill Level Up - Revitalization Contract",
      "6|3|Common|1|Critical Hit",
      "5|5|Common|0|Defense",
      "5|4|Common|1|Max HP",
      "5|7|Common|1|Attack",
      "5|9|Legend|1|Skill Level Up - Firestorm",
-     "5|8|Common|1|Max MP",
+     "5|8|Common|0|Max MP",
      "5|11|Common|0|Max MP",
      "5|10|Common|0|Critical Hit Resist",
      "6|13|Common|1|Critical Hit Resist",
@@ -20298,7 +20298,7 @@
      "6|5|Common|0|Max MP",
      "6|7|Rare|1|Skill Level Up - Grace of Enhancement",
      "6|9|Common|1|Critical Hit",
-     "6|11|Common|0|Critical Hit",
+     "6|11|Common|1|Critical Hit",
      "8|4|Common|1|Attack",
      "7|7|Common|1|Critical Hit",
      "7|9|Common|1|Max MP",
@@ -20307,17 +20307,17 @@
      "7|13|Legend|1|Skill Level Up - Ice Chain",
      "7|12|Common|1|Attack",
      "9|3|Legend|1|Skill Level Up - Winter's Shackles",
-     "9|5|Common|1|Max MP",
+     "9|5|Common|0|Max MP",
      "9|4|Common|1|Defense",
      "9|7|Common|1|Max HP",
-     "9|6|Rare|1|Skill Level Up - Revitalization Contract",
+     "9|6|Rare|0|Skill Level Up - Revitalization Contract",
      "8|8|Start|1|Zikel - Start",
      "8|7|Common|1|Defense",
      "8|9|Common|1|Attack",
      "8|12|Common|1|Defense",
      "10|3|Common|1|Critical Hit",
      "10|5|Common|0|Critical Hit Resist",
-     "10|7|Common|0|Critical Hit Resist",
+     "10|7|Common|1|Critical Hit Resist",
      "9|9|Common|0|Critical Hit Resist",
      "9|11|Legend|1|Skill Level Up - Wish of Concentration",
      "9|13|Common|1|Attack",
@@ -20325,12 +20325,12 @@
      "11|3|Common|1|Defense",
      "11|5|Common|1|Max HP",
      "11|4|Rare|1|Skill Level Up - Robe of Cold",
-     "11|7|Legend|0|Skill Level Up - Frost Burst",
+     "11|7|Legend|1|Skill Level Up - Frost Burst",
      "11|6|Common|1|Critical Hit",
      "11|9|Common|0|Defense",
-     "11|8|Common|0|Max HP",
-     "10|10|Common|0|Critical Hit",
-     "10|9|Rare|0|Skill Level Up - Vitality Evaporation",
+     "11|8|Common|1|Max HP",
+     "10|10|Common|1|Critical Hit",
+     "10|9|Rare|1|Skill Level Up - Vitality Evaporation",
      "10|11|Common|1|Max HP",
      "10|13|Common|0|Critical Hit Resist",
      "12|3|Common|1|Critical Hit Resist",
@@ -20354,9 +20354,9 @@
      "13|12|Common|1|Critical Hit Resist"
     ],
     "63": [
-     "3|11|Common|0|Critical Hit Resist",
-     "3|10|Rare|0|Skill Level Up - Cold Snap",
-     "3|13|Unique|1|Critical Damage Tolerance",
+     "3|11|Common|1|Critical Hit Resist",
+     "3|10|Rare|1|Skill Level Up - Cold Snap",
+     "3|13|Unique|0|Critical Damage Tolerance",
      "3|12|Common|1|Max HP",
      "3|3|Unique|1|Critical Damage Boost",
      "3|5|Rare|0|Skill Level Up - Fire Mark",
@@ -20364,41 +20364,41 @@
      "3|7|Common|1|Critical Hit Resist",
      "3|9|Common|1|Attack",
      "3|8|Legend|1|Skill Level Up - Flame Scattershot",
-     "4|11|Common|0|Defense",
-     "4|13|Common|1|Max MP",
+     "4|11|Common|1|Defense",
+     "4|13|Common|0|Max MP",
      "5|3|Common|1|Defense",
      "4|3|Common|1|Critical Hit",
      "4|6|Common|1|Critical Hit",
      "4|5|Common|1|Attack",
      "4|7|Common|1|Max MP",
      "4|9|Common|0|Defense",
-     "5|13|Rare|1|Skill Level Up - Absorb Essence",
+     "5|13|Rare|0|Skill Level Up - Absorb Essence",
      "5|12|Common|1|Attack",
-     "6|4|Common|1|Critical Hit Resist",
+     "6|4|Common|0|Critical Hit Resist",
      "5|5|Common|1|Max HP",
      "5|4|Legend|1|Skill Level Up - Firestorm",
      "5|7|Legend|1|Skill Level Up - Wish of Concentration",
-     "5|9|Common|1|Max MP",
+     "5|9|Common|0|Max MP",
      "5|8|Common|1|Critical Hit",
      "5|11|Legend|1|Skill Level Up - Winter's Shackles",
      "5|10|Common|1|Max HP",
-     "7|3|Common|1|Attack",
+     "7|3|Common|0|Attack",
      "7|5|Common|0|Defense",
-     "7|4|Common|1|Max MP",
+     "7|4|Common|0|Max MP",
      "6|7|Common|1|Critical Hit",
      "6|9|Rare|0|Skill Level Up - Grace of Enhancement",
-     "6|12|Common|0|Critical Hit Resist",
-     "8|3|Legend|0|Skill Level Up - Frost",
+     "6|12|Common|1|Critical Hit Resist",
+     "8|3|Legend|1|Skill Level Up - Frost",
      "8|6|Common|0|Max MP",
      "7|7|Common|1|Max HP",
      "7|6|Rare|1|Skill Level Up - Revitalization Contract",
      "7|9|Common|0|Critical Hit Resist",
      "7|8|Common|1|Attack",
      "7|11|Legend|1|Skill Level Up - Flame Explosion",
-     "7|10|Common|0|Defense",
+     "7|10|Common|1|Defense",
      "7|13|Common|1|Critical Hit",
      "7|12|Common|1|Max HP",
-     "9|3|Common|0|Critical Hit Resist",
+     "9|3|Common|1|Critical Hit Resist",
      "9|5|Legend|1|Skill Level Up - Hellfire",
      "9|4|Common|1|Max MP",
      "9|7|Common|1|Critical Hit",
@@ -20412,7 +20412,7 @@
      "9|8|Common|1|Defense",
      "9|11|Common|1|Attack",
      "9|10|Rare|1|Skill Level Up - Vitality Evaporation",
-     "9|13|Common|1|Defense",
+     "9|13|Common|0|Defense",
      "9|12|Common|1|Max HP",
      "11|3|Rare|1|Skill Level Up - Robe of Cold",
      "11|5|Legend|1|Skill Level Up - Ice Chain",
@@ -20924,7 +20924,7 @@
       "id": 15050000,
       "name": "Blaze",
       "needLevel": 4,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -20934,7 +20934,7 @@
       "id": 15010000,
       "name": "Flame Scattershot",
       "needLevel": 5,
-      "skillLevel": 20
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -20944,7 +20944,7 @@
       "id": 15150000,
       "name": "Frost",
       "needLevel": 7,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -20964,7 +20964,7 @@
       "id": 15220000,
       "name": "Frost Burst",
       "needLevel": 10,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -20994,7 +20994,7 @@
       "id": 15240000,
       "name": "Defiance",
       "needLevel": 16,
-      "skillLevel": 9
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -21014,7 +21014,7 @@
       "id": 15720000,
       "name": "Robe of Earth",
       "needLevel": 6,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -21024,7 +21024,7 @@
       "id": 15730000,
       "name": "Cold Snap",
       "needLevel": 9,
-      "skillLevel": 10
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -21064,7 +21064,7 @@
       "id": 15750000,
       "name": "Robe of Cold",
       "needLevel": 17,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -21074,7 +21074,7 @@
       "id": 15780000,
       "name": "Grace of Enhancement",
       "needLevel": 21,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -21084,7 +21084,7 @@
       "id": 15790000,
       "name": "Revitalization Contract",
       "needLevel": 23,
-      "skillLevel": 6
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -41046,8 +41046,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 20:35 UTC",
+ "updated": "2026-12-10 21:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 21:02",
+   "n": "IBrook",
+   "x": "Parchment of Vigor +3 → +4"
+  },
+  {
+   "t": "2026-12-10 21:02",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-10 21:02",
+   "n": "IBrook",
+   "x": "skills up: Blaze 16, Frost 11, Frost Burst 12, Robe of Earth 15 and 2 more"
+  },
   {
    "t": "2026-12-10 20:32",
    "n": "IBrook",
@@ -42532,21 +42547,6 @@
    "t": "2026-11-23 20:04",
    "n": "uTril",
    "x": "skills up: Prayer of Amplification 6, Summon Resurrection 5"
-  },
-  {
-   "t": "2026-11-23 19:34",
-   "n": "CuteCatty",
-   "x": "new Vakron Boots +10"
-  },
-  {
-   "t": "2026-11-23 19:34",
-   "n": "CuteCatty",
-   "x": "Noble Belt +8 → +9"
-  },
-  {
-   "t": "2026-11-23 19:04",
-   "n": "CuteCatty",
-   "x": "Vakron Breastplate +0 → +10"
   }
  ]
 }

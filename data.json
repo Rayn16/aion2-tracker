@@ -19141,15 +19141,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 153523,
-     "il": 2703
+     "cp": 156596,
+     "il": 2710
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 153523,
-   "il": 2703,
+   "cp": 156596,
+   "il": 2710,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19821,7 +19821,7 @@
      "slotPosName": "Arcana1",
      "name": "Chalice of Vigor",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 4,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -19845,10 +19845,10 @@
     },
     {
      "slotPosName": "Arcana3",
-     "name": "Compass of Magic",
+     "name": "Compass of Vigor",
      "grade": "Unique",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_DefenceSet2.png",
+     "enchantLevel": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
      "max": 5,
      "slots": 0,
      "stones": [],
@@ -19943,11 +19943,11 @@
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +3.8%",
-      "Evasion increase +3.8%"
+      "Accuracy increase +6.1%",
+      "Evasion increase +6.1%"
      ],
      "type": "Freedom",
-     "value": 38
+     "value": 61
     },
     {
      "name": "Illusion [Kaisinel]",
@@ -19970,11 +19970,11 @@
     {
      "name": "Time [Siel]",
      "statSecondList": [
-      "Combat Speed +7.1%",
-      "Double Resist +7.1%"
+      "Combat Speed +7.5%",
+      "Double Resist +7.5%"
      ],
      "type": "Time",
-     "value": 71
+     "value": 75
     },
     {
      "name": "Destruction [Zikel]",
@@ -19988,11 +19988,11 @@
     {
      "name": "Death [Triniel]",
      "statSecondList": [
-      "Critical Hit increase +5.8%",
-      "Restoration Penetration +5.8%"
+      "Critical Hit increase +3.8%",
+      "Restoration Penetration +3.8%"
      ],
      "type": "Death",
-     "value": 58
+     "value": 38
     },
     {
      "name": "Wisdom [Lumiel]",
@@ -20025,11 +20025,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2703
+     "value": 2710
     }
    ],
    "title": {
-    "ownedCount": 203,
+    "ownedCount": 205,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -20072,8 +20072,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 69,
-      "ownedPercent": 70,
+      "ownedCount": 71,
+      "ownedPercent": 72,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -20894,7 +20894,7 @@
       "id": 15090000,
       "name": "Ice Chain",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -20934,7 +20934,7 @@
       "id": 15010000,
       "name": "Flame Scattershot",
       "needLevel": 5,
-      "skillLevel": 16
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -20954,7 +20954,7 @@
       "id": 15110000,
       "name": "Winter's Shackles",
       "needLevel": 8,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -20984,7 +20984,7 @@
       "id": 15060000,
       "name": "Hellfire",
       "needLevel": 14,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -20994,7 +20994,7 @@
       "id": 15240000,
       "name": "Defiance",
       "needLevel": 16,
-      "skillLevel": 7
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -41046,8 +41046,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 14:35 UTC",
+ "updated": "2026-12-10 15:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 15:02",
+   "n": "IBrook",
+   "x": "Chalice of Vigor +0 → +4"
+  },
+  {
+   "t": "2026-12-10 15:02",
+   "n": "IBrook",
+   "x": "new Compass of Vigor +3"
+  },
+  {
+   "t": "2026-12-10 15:02",
+   "n": "IBrook",
+   "x": "2 new titles"
+  },
+  {
+   "t": "2026-12-10 15:02",
+   "n": "IBrook",
+   "x": "skills up: Ice Chain 16, Flame Scattershot 20, Hellfire 17, Defiance 9"
+  },
   {
    "t": "2026-12-10 14:32",
    "n": "IBrook",
@@ -42527,26 +42547,6 @@
    "t": "2026-11-23 18:34",
    "n": "CuteCatty",
    "x": "new Vakron Breastplate +0"
-  },
-  {
-   "t": "2026-11-23 18:34",
-   "n": "CuteCatty",
-   "x": "skills up: Empyrean Lord's Grace 16, Heal Block 9"
-  },
-  {
-   "t": "2026-11-23 18:32",
-   "n": "DeathRunner",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-23 18:04",
-   "n": "CuteCatty",
-   "x": "Noble Belt +6 → +8"
-  },
-  {
-   "t": "2026-11-23 18:04",
-   "n": "CuteCatty",
-   "x": "skills up: Lightning Strike Scattershot 11, Healing Light 16"
   }
  ]
 }

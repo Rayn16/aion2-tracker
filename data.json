@@ -7245,14 +7245,14 @@
     {
      "date": "2026-12-10",
      "cp": 169986,
-     "il": 2872
+     "il": 2873
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
    "cp": 169986,
-   "il": 2872,
+   "il": 2873,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7960,7 +7960,7 @@
      "slotPosName": "Arcana5",
      "name": "Mirror of Vigor",
      "grade": "Unique",
-     "enchantLevel": 3,
+     "enchantLevel": 4,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -8041,11 +8041,11 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -3.9%",
-      "Endurance Penetration +3.9%"
+      "Cooldown -4%",
+      "Endurance Penetration +4%"
      ],
      "type": "Illusion",
-     "value": 39
+     "value": 40
     },
     {
      "name": "Life [Yustiel]",
@@ -8114,7 +8114,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2872
+     "value": 2873
     }
    ],
    "title": {
@@ -9123,7 +9123,7 @@
       "id": 18740000,
       "name": "Inspiring Spell",
       "needLevel": 11,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -16844,14 +16844,14 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 213390,
+     "cp": 213990,
      "il": 3020
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 213390,
+   "cp": 213990,
    "il": 3020,
    "gear": [
     {
@@ -18588,7 +18588,7 @@
       "id": 13010000,
       "name": "Quick Slice",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 22
      },
      {
       "acquired": 1,
@@ -18628,7 +18628,7 @@
       "id": 13350000,
       "name": "Heart Gore",
       "needLevel": 4,
-      "skillLevel": 19
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -18638,7 +18638,7 @@
       "id": 13340000,
       "name": "Storm Rampage",
       "needLevel": 5,
-      "skillLevel": 16
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -18678,7 +18678,7 @@
       "id": 13220000,
       "name": "Shadow Fall",
       "needLevel": 12,
-      "skillLevel": 3
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -18718,7 +18718,7 @@
       "id": 13720000,
       "name": "Exploit Weakness",
       "needLevel": 6,
-      "skillLevel": 21
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -18748,7 +18748,7 @@
       "id": 13750000,
       "name": "Assault Stance",
       "needLevel": 13,
-      "skillLevel": 23
+      "skillLevel": 21
      },
      {
       "acquired": 1,
@@ -18778,7 +18778,7 @@
       "id": 13780000,
       "name": "Defense Break",
       "needLevel": 21,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -41046,8 +41046,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 00:34 UTC",
+ "updated": "2026-12-10 01:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 01:04",
+   "n": "CutieCatty",
+   "x": "Mirror of Vigor +3 → +4"
+  },
+  {
+   "t": "2026-12-10 01:04",
+   "n": "CutieCatty",
+   "x": "skills up: Inspiring Spell 17"
+  },
+  {
+   "t": "2026-12-10 01:02",
+   "n": "DeathRunner",
+   "x": "skills up: Quick Slice 22, Storm Rampage 19, Defense Break 15"
+  },
   {
    "t": "2026-12-10 00:14",
    "n": "CutieCatty",
@@ -42532,21 +42547,6 @@
    "t": "2026-11-23 14:31",
    "n": "YasuoMain",
    "x": "skills up: Defiance 7"
-  },
-  {
-   "t": "2026-11-23 13:05",
-   "n": "YasuoMain8",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-23 13:05",
-   "n": "YasuoMain4",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-23 09:34",
-   "n": "RyBear",
-   "x": "new Aulamus Necklace +5"
   }
  ]
 }

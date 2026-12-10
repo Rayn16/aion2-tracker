@@ -7244,14 +7244,14 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 185894,
+     "cp": 185930,
      "il": 2890
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 185894,
+   "cp": 185930,
    "il": 2890,
    "gear": [
     {
@@ -19141,14 +19141,14 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 152090,
+     "cp": 153290,
      "il": 2702
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 152090,
+   "cp": 153290,
    "il": 2702,
    "gear": [
     {
@@ -21204,7 +21204,7 @@
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 9
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -41046,8 +41046,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 13:34 UTC",
+ "updated": "2026-12-10 14:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 14:02",
+   "n": "IBrook",
+   "x": "skills up: Glacial Smite 10"
+  },
   {
    "t": "2026-12-10 05:02",
    "n": "DeathRunner",
@@ -42542,11 +42547,6 @@
    "t": "2026-11-23 18:02",
    "n": "DeathRunner",
    "x": "skills up: Quick Slice 17"
-  },
-  {
-   "t": "2026-11-23 18:01",
-   "n": "YasuoMain16",
-   "x": "new Compass of Magic +0"
   }
  ]
 }

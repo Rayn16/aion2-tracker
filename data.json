@@ -16845,14 +16845,14 @@
     {
      "date": "2026-12-10",
      "cp": 407198,
-     "il": 3041
+     "il": 3056
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
    "cp": 407198,
-   "il": 3041,
+   "il": 3056,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17729,7 +17729,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3041
+     "value": 3056
     }
    ],
    "title": {
@@ -17868,8 +17868,8 @@
       "id": 46,
       "name": "Azphel",
       "open": 1,
-      "openNodeCount": 23,
-      "openPercent": 15,
+      "openNodeCount": 31,
+      "openPercent": 20,
       "totalNodeCount": 152
      }
     ]
@@ -18513,8 +18513,8 @@
      "9|15|Common|0|PvP Critical Hit",
      "9|11|Common|0|PvP Attack",
      "9|10|Common|0|PvP Evasion",
-     "9|9|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
-     "9|8|Common|0|Max MP",
+     "9|9|Rare|1|PvP Critical Hit, PvP Critical Hit Resist",
+     "9|8|Common|1|Max MP",
      "10|6|Common|0|PvP Accuracy",
      "10|3|Common|0|PvP Critical Hit",
      "10|2|Common|0|PvP Accuracy",
@@ -18523,8 +18523,8 @@
      "10|13|Rare|0|PvP Attack, PvP Defense",
      "10|12|Common|0|PvP Accuracy",
      "10|11|Common|0|PvP Critical Hit",
-     "10|9|Common|0|PvP Accuracy",
-     "11|9|Common|0|PvP Defense",
+     "10|9|Common|1|PvP Accuracy",
+     "11|9|Common|1|PvP Defense",
      "11|8|Legend|0|Status Effect Chance",
      "11|7|Common|0|PvP Critical Hit Resist",
      "11|6|Rare|0|PvP Attack, PvP Defense",
@@ -18536,7 +18536,7 @@
      "11|13|Common|0|PvP Evasion",
      "11|11|Legend|0|Status Effect Resist",
      "11|10|Common|0|PvP Critical Hit Resist",
-     "12|9|Common|0|PvP Critical Hit",
+     "12|9|Common|1|PvP Critical Hit",
      "12|7|Common|0|PvP Evasion",
      "12|5|Common|0|PvP Attack",
      "12|3|Common|0|PvP Critical Hit Resist",
@@ -18545,8 +18545,8 @@
      "13|1|Rare|0|PvP Attack, PvP Defense",
      "12|13|Common|0|PvP Defense",
      "13|10|Common|0|PvP Critical Hit Resist",
-     "13|9|Rare|0|PvP Accuracy, PvP Evasion",
-     "13|8|Common|0|Max HP",
+     "13|9|Rare|1|PvP Accuracy, PvP Evasion",
+     "13|8|Common|1|Max HP",
      "13|7|Common|0|PvP Defense",
      "13|6|Legend|0|Status Effect Chance",
      "13|5|Common|0|PvP Critical Hit",
@@ -18560,7 +18560,7 @@
      "14|12|Common|0|PvP Evasion",
      "14|11|Common|0|PvP Attack",
      "14|10|Common|0|PvP Defense",
-     "14|8|Common|0|PvP Evasion",
+     "14|8|Common|1|PvP Evasion",
      "14|6|Common|0|PvP Accuracy",
      "15|5|Common|0|PvP Evasion",
      "15|4|Legend|0|Status Effect Resist",
@@ -41046,8 +41046,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 03:05 UTC",
+ "updated": "2026-12-10 03:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 03:32",
+   "n": "DeathRunner",
+   "x": "opened 8 Daevanion nodes"
+  },
   {
    "t": "2026-12-10 03:04",
    "n": "CutieCatty",
@@ -42542,11 +42547,6 @@
    "t": "2026-11-23 17:31",
    "n": "YasuoMain16",
    "x": "skills up: Vicious Strike 14"
-  },
-  {
-   "t": "2026-11-23 17:04",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

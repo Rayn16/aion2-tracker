@@ -16844,15 +16844,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 216990,
-     "il": 3060
+     "cp": 217646,
+     "il": 3080
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 216990,
-   "il": 3060,
+   "cp": 217646,
+   "il": 3080,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17729,7 +17729,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3060
+     "value": 3080
     }
    ],
    "title": {
@@ -17868,8 +17868,8 @@
       "id": 46,
       "name": "Azphel",
       "open": 1,
-      "openNodeCount": 31,
-      "openPercent": 20,
+      "openNodeCount": 35,
+      "openPercent": 23,
       "totalNodeCount": 152
      }
     ]
@@ -18435,8 +18435,8 @@
      "1|12|Legend|0|Status Effect Resist",
      "1|11|Common|0|PvP Evasion",
      "1|10|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
-     "1|8|Unique|0|PvP Damage Tolerance",
-     "2|8|Common|0|PvP Evasion",
+     "1|8|Unique|1|PvP Damage Tolerance",
+     "2|8|Common|1|PvP Evasion",
      "2|6|Common|0|PvP Defense",
      "2|5|Common|0|PvP Attack",
      "2|4|Common|0|PvP Evasion",
@@ -18458,7 +18458,7 @@
      "3|12|Common|1|Max HP",
      "3|11|Common|1|PvP Critical Hit",
      "3|10|Legend|1|Status Effect Chance",
-     "4|9|Common|0|PvP Evasion",
+     "4|9|Common|1|PvP Evasion",
      "4|7|Common|0|PvP Critical Hit",
      "4|3|Common|0|PvP Defense",
      "5|3|Common|0|PvP Evasion",
@@ -18572,7 +18572,7 @@
      "15|12|Legend|0|Status Effect Chance",
      "15|10|Rare|0|PvP Attack, PvP Defense",
      "15|9|Common|0|PvP Accuracy",
-     "15|8|Unique|0|PvP Damage Tolerance",
+     "15|8|Unique|1|PvP Damage Tolerance",
      "15|6|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
      "15|15|Unique|0|PvP Damage Tolerance",
      "15|14|Common|0|PvP Attack"
@@ -41046,8 +41046,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 04:34 UTC",
+ "updated": "2026-12-10 05:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 05:02",
+   "n": "DeathRunner",
+   "x": "opened 4 Daevanion nodes"
+  },
   {
    "t": "2026-12-10 04:34",
    "n": "CutieCatty",
@@ -42542,11 +42547,6 @@
    "t": "2026-11-23 18:01",
    "n": "YasuoMain16",
    "x": "new Compass of Magic +0"
-  },
-  {
-   "t": "2026-11-23 18:01",
-   "n": "YasuoMain16",
-   "x": "skills up: Warding Strike 13, Shield Rush 13"
   }
  ]
 }

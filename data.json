@@ -19141,14 +19141,14 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 157752,
+     "cp": 158552,
      "il": 2712
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 157752,
+   "cp": 158552,
    "il": 2712,
    "gear": [
     {
@@ -21164,7 +21164,7 @@
       "id": 15200000,
       "name": "Cold Storm",
       "needLevel": 22,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -41046,8 +41046,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 21:34 UTC",
+ "updated": "2026-12-10 22:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 22:02",
+   "n": "IBrook",
+   "x": "skills up: Cold Storm 16"
+  },
   {
    "t": "2026-12-10 21:32",
    "n": "IBrook",
@@ -42542,11 +42547,6 @@
    "t": "2026-11-23 22:33",
    "n": "uTril",
    "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-23 22:27",
-   "n": "CutieCatty",
-   "x": "1 new title"
   }
  ]
 }

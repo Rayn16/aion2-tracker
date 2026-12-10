@@ -16845,14 +16845,14 @@
     {
      "date": "2026-12-10",
      "cp": 217646,
-     "il": 3080
+     "il": 3082
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
    "cp": 217646,
-   "il": 3080,
+   "il": 3082,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17729,7 +17729,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3080
+     "value": 3082
     }
    ],
    "title": {
@@ -17868,8 +17868,8 @@
       "id": 46,
       "name": "Azphel",
       "open": 1,
-      "openNodeCount": 35,
-      "openPercent": 23,
+      "openNodeCount": 36,
+      "openPercent": 24,
       "totalNodeCount": 152
      }
     ]
@@ -18447,7 +18447,7 @@
      "2|10|Common|0|PvP Accuracy",
      "3|9|Common|1|PvP Defense",
      "3|8|Common|1|Max MP",
-     "3|7|Rare|0|PvP Accuracy, PvP Evasion",
+     "3|7|Rare|1|PvP Accuracy, PvP Evasion",
      "3|6|Common|0|PvP Critical Hit Resist",
      "3|4|Rare|0|PvP Attack, PvP Defense",
      "3|3|Common|0|PvP Accuracy",
@@ -19141,15 +19141,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 158552,
-     "il": 2712
+     "cp": 158591,
+     "il": 2715
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 158552,
-   "il": 2712,
+   "cp": 158591,
+   "il": 2715,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20025,7 +20025,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2712
+     "value": 2715
     }
    ],
    "title": {
@@ -20155,8 +20155,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 6,
-      "openPercent": 4,
+      "openNodeCount": 9,
+      "openPercent": 6,
       "totalNodeCount": 152
      },
      {
@@ -20624,8 +20624,8 @@
      "7|4|Rare|0|PvE Attack, PvE Defense",
      "6|6|Legend|0|Critical Hit",
      "6|8|Common|1|Max HP",
-     "6|7|Common|0|PvE Evasion",
-     "6|10|Common|0|Boss Attack",
+     "6|7|Common|1|PvE Evasion",
+     "6|10|Common|1|Boss Attack",
      "6|9|Rare|1|PvE Attack, PvE Defense",
      "6|12|Common|0|PvE Attack",
      "7|15|Common|0|PvE Attack",
@@ -20653,7 +20653,7 @@
      "8|13|Common|0|Max MP",
      "10|2|Common|0|Boss Attack",
      "10|4|Common|0|PvE Attack",
-     "10|6|Common|0|Boss Attack",
+     "10|6|Common|1|Boss Attack",
      "10|8|Common|1|Max MP",
      "10|7|Rare|1|Boss Attack, Boss Defense",
      "9|8|Common|1|PvE Attack",
@@ -21104,7 +21104,7 @@
       "id": 15360000,
       "name": "Divine Burst",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -21114,7 +21114,7 @@
       "id": 15160000,
       "name": "Steel Barrier",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -41046,8 +41046,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 22:04 UTC",
+ "updated": "2026-12-10 22:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 22:32",
+   "n": "IBrook",
+   "x": "opened 3 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-10 22:32",
+   "n": "IBrook",
+   "x": "skills up: Divine Burst 10"
+  },
+  {
+   "t": "2026-12-10 22:32",
+   "n": "DeathRunner",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-10 22:02",
    "n": "IBrook",
@@ -42532,21 +42547,6 @@
    "t": "2026-11-23 23:01",
    "n": "YasuoMain",
    "x": "Nuakum Gloves +12 → +15"
-  },
-  {
-   "t": "2026-11-23 23:01",
-   "n": "YasuoMain",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-23 23:01",
-   "n": "YasuoMain",
-   "x": "skills up: Destructive Impulse 17"
-  },
-  {
-   "t": "2026-11-23 22:33",
-   "n": "uTril",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

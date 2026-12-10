@@ -5685,11 +5685,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +4.6%",
-      "Critical Hit increase +4.6%"
+      "Accuracy increase +4.7%",
+      "Critical Hit increase +4.7%"
      ],
      "type": "AGI",
-     "value": 46
+     "value": 47
     },
     {
      "name": "Willpower",
@@ -7244,15 +7244,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 169986,
-     "il": 2873
+     "cp": 170445,
+     "il": 2874
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 169986,
-   "il": 2873,
+   "cp": 170445,
+   "il": 2874,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7934,7 +7934,7 @@
      "slotPosName": "Arcana3",
      "name": "Compass of Vigor",
      "grade": "Unique",
-     "enchantLevel": 3,
+     "enchantLevel": 4,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -8008,11 +8008,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.4%",
-      "Critical Hit increase +0.4%"
+      "Accuracy increase +0.5%",
+      "Critical Hit increase +0.5%"
      ],
      "type": "AGI",
-     "value": 4
+     "value": 5
     },
     {
      "name": "Willpower",
@@ -8032,11 +8032,11 @@
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +5.1%",
-      "Evasion increase +5.1%"
+      "Accuracy increase +5.2%",
+      "Evasion increase +5.2%"
      ],
      "type": "Freedom",
-     "value": 51
+     "value": 52
     },
     {
      "name": "Illusion [Kaisinel]",
@@ -8114,7 +8114,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2873
+     "value": 2874
     }
    ],
    "title": {
@@ -8983,7 +8983,7 @@
       "id": 18040000,
       "name": "Incandescent Blow",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -11723,11 +11723,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +1.8%",
-      "Critical Hit increase +1.8%"
+      "Accuracy increase +1.9%",
+      "Critical Hit increase +1.9%"
      ],
      "type": "AGI",
-     "value": 18
+     "value": 19
     },
     {
      "name": "Willpower",
@@ -15764,11 +15764,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +1.8%",
-      "Critical Hit increase +1.8%"
+      "Accuracy increase +1.9%",
+      "Critical Hit increase +1.9%"
      ],
      "type": "AGI",
-     "value": 18
+     "value": 19
     },
     {
      "name": "Willpower",
@@ -16844,15 +16844,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 213990,
-     "il": 3020
+     "cp": 214471,
+     "il": 3030
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 213990,
-   "il": 3020,
+   "cp": 214471,
+   "il": 3030,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17623,11 +17623,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +1.8%",
-      "Critical Hit increase +1.8%"
+      "Accuracy increase +1.9%",
+      "Critical Hit increase +1.9%"
      ],
      "type": "AGI",
-     "value": 18
+     "value": 19
     },
     {
      "name": "Willpower",
@@ -17729,7 +17729,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3020
+     "value": 3030
     }
    ],
    "title": {
@@ -18718,7 +18718,7 @@
       "id": 13720000,
       "name": "Exploit Weakness",
       "needLevel": 6,
-      "skillLevel": 18
+      "skillLevel": 21
      },
      {
       "acquired": 1,
@@ -18738,7 +18738,7 @@
       "id": 13740000,
       "name": "Rear Smite",
       "needLevel": 11,
-      "skillLevel": 24
+      "skillLevel": 22
      },
      {
       "acquired": 1,
@@ -18758,7 +18758,7 @@
       "id": 13760000,
       "name": "Impact Hit",
       "needLevel": 15,
-      "skillLevel": 20
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -18798,7 +18798,7 @@
       "id": 13800000,
       "name": "Determination",
       "needLevel": 25,
-      "skillLevel": 19
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -18934,10 +18934,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Guardit_03.png",
-     "id": 1206,
-     "level": 2,
-     "name": "Elite Guardite"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_ShugoBeast_01.png",
+     "id": 1111,
+     "level": 3,
+     "name": "Swift Lugi"
     },
     "wing": {
      "enchantLevel": 0,
@@ -41046,8 +41046,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 01:04 UTC",
+ "updated": "2026-12-10 01:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 01:34",
+   "n": "CutieCatty",
+   "x": "Compass of Vigor +3 → +4"
+  },
+  {
+   "t": "2026-12-10 01:34",
+   "n": "CutieCatty",
+   "x": "skills up: Incandescent Blow 17"
+  },
+  {
+   "t": "2026-12-10 01:32",
+   "n": "DeathRunner",
+   "x": "skills up: Exploit Weakness 21"
+  },
   {
    "t": "2026-12-10 01:04",
    "n": "CutieCatty",
@@ -42532,21 +42547,6 @@
    "t": "2026-11-23 15:34",
    "n": "uTril",
    "x": "opened 4 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-23 15:34",
-   "n": "uTril",
-   "x": "skills up: Lightning Strike Scattershot 15"
-  },
-  {
-   "t": "2026-11-23 14:32",
-   "n": "DeathRunner",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-23 14:31",
-   "n": "YasuoMain",
-   "x": "skills up: Defiance 7"
   }
  ]
 }

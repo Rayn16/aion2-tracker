@@ -19141,15 +19141,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 156842,
-     "il": 2710
+     "cp": 157752,
+     "il": 2712
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 156842,
-   "il": 2710,
+   "cp": 157752,
+   "il": 2712,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20025,7 +20025,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2710
+     "value": 2712
     }
    ],
    "title": {
@@ -20137,8 +20137,8 @@
       "id": 63,
       "name": "Vaizel",
       "open": 1,
-      "openNodeCount": 67,
-      "openPercent": 76,
+      "openNodeCount": 66,
+      "openPercent": 75,
       "totalNodeCount": 88
      },
      {
@@ -20146,8 +20146,8 @@
       "id": 64,
       "name": "Triniel",
       "open": 1,
-      "openNodeCount": 69,
-      "openPercent": 59,
+      "openNodeCount": 72,
+      "openPercent": 62,
       "totalNodeCount": 116
      },
      {
@@ -20382,7 +20382,7 @@
      "5|8|Common|1|Critical Hit",
      "5|11|Legend|1|Skill Level Up - Winter's Shackles",
      "5|10|Common|1|Max HP",
-     "7|3|Common|0|Attack",
+     "7|3|Common|1|Attack",
      "7|5|Common|0|Defense",
      "7|4|Common|0|Max MP",
      "6|7|Common|1|Critical Hit",
@@ -20409,7 +20409,7 @@
      "10|4|Common|1|Critical Hit",
      "10|7|Rare|0|Skill Level Up - Grace of Resistance",
      "9|9|Common|1|Max MP",
-     "9|8|Common|1|Defense",
+     "9|8|Common|0|Defense",
      "9|11|Common|1|Attack",
      "9|10|Rare|1|Skill Level Up - Vitality Evaporation",
      "9|13|Common|0|Defense",
@@ -20418,7 +20418,7 @@
      "11|5|Legend|1|Skill Level Up - Ice Chain",
      "11|4|Common|1|Defense",
      "11|7|Common|1|Max HP",
-     "11|6|Common|1|Critical Hit Resist",
+     "11|6|Common|0|Critical Hit Resist",
      "11|9|Legend|1|Skill Level Up - Bittercold Wind",
      "11|8|Common|0|Max MP",
      "10|9|Common|1|Critical Hit Resist",
@@ -20433,14 +20433,14 @@
      "11|12|Legend|0|Skill Level Up - Frost Burst",
      "13|5|Common|1|Critical Hit",
      "13|4|Common|0|Max MP",
-     "13|7|Common|0|Defense",
+     "13|7|Common|1|Defense",
      "13|6|Rare|1|Skill Level Up - Flame Robe",
      "13|9|Common|1|Critical Hit",
-     "13|8|Legend|0|Skill Level Up - Defiance",
+     "13|8|Legend|1|Skill Level Up - Defiance",
      "13|11|Rare|1|Skill Level Up - Earth Robe",
      "12|11|Common|1|Defense",
      "12|13|Common|1|Critical Hit Resist",
-     "13|3|Unique|1|Critical Damage Tolerance",
+     "13|3|Unique|0|Critical Damage Tolerance",
      "13|13|Unique|1|Critical Damage Boost",
      "13|12|Common|1|Critical Hit"
     ],
@@ -20448,7 +20448,7 @@
      "2|9|Common|0|Defense",
      "2|12|Common|1|Defense",
      "2|14|Unique|0|Multi-Hit Resist",
-     "2|13|Common|0|Max HP",
+     "2|13|Common|1|Max HP",
      "2|2|Unique|0|Multi-Hit Resist",
      "2|4|Common|1|Critical Hit",
      "2|3|Common|1|Attack",
@@ -20473,9 +20473,9 @@
      "4|8|Common|1|Max HP",
      "4|7|Common|1|Defense",
      "4|9|Common|0|Critical Hit Resist",
-     "5|13|Common|0|Max MP",
+     "5|13|Common|1|Max MP",
      "5|12|Common|1|Max HP",
-     "5|14|Rare|0|Skill Level Up - Flame Robe",
+     "5|14|Rare|1|Skill Level Up - Flame Robe",
      "6|4|Common|0|Defense",
      "5|5|Rare|1|Skill Level Up - Earth Robe",
      "5|4|Common|1|Max MP",
@@ -20994,7 +20994,7 @@
       "id": 15240000,
       "name": "Defiance",
       "needLevel": 16,
-      "skillLevel": 8
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -21034,7 +21034,7 @@
       "id": 15740000,
       "name": "Robe of Flame",
       "needLevel": 11,
-      "skillLevel": 18
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -21114,7 +21114,7 @@
       "id": 15160000,
       "name": "Steel Barrier",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -21199,12 +21199,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -21238,9 +21238,9 @@
     "wing": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_010.png",
-     "id": 40101000,
-     "name": "Forest Spirit Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
+     "id": 40201900,
+     "name": "Dark Veil Wings"
     },
     "wingSkin": {
      "enchantLevel": 0,
@@ -41046,8 +41046,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 21:05 UTC",
+ "updated": "2026-12-10 21:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 21:32",
+   "n": "IBrook",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-10 21:32",
+   "n": "IBrook",
+   "x": "skills up: Defiance 9, Robe of Flame 20, Steel Barrier 10"
+  },
   {
    "t": "2026-12-10 21:02",
    "n": "IBrook",
@@ -42537,16 +42547,6 @@
    "t": "2026-11-23 22:27",
    "n": "CutieCatty",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-11-23 21:33",
-   "n": "iLen",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-23 20:04",
-   "n": "uTril",
-   "x": "skills up: Prayer of Amplification 6, Summon Resurrection 5"
   }
  ]
 }

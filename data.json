@@ -7244,15 +7244,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 185817,
-     "il": 2887
+     "cp": 185894,
+     "il": 2890
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 185817,
-   "il": 2887,
+   "cp": 185894,
+   "il": 2890,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8114,7 +8114,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2887
+     "value": 2890
     }
    ],
    "title": {
@@ -8244,8 +8244,8 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 58,
-      "openPercent": 38,
+      "openNodeCount": 59,
+      "openPercent": 39,
       "totalNodeCount": 152
      },
      {
@@ -8759,7 +8759,7 @@
      "11|4|Common|0|PvE Accuracy",
      "10|15|Common|0|PvE Defense",
      "10|9|Common|1|PvE Evasion",
-     "10|10|Legend|0|Critical Hit",
+     "10|10|Legend|1|Critical Hit",
      "10|12|Common|0|PvE Evasion",
      "12|9|Rare|1|PvE Accuracy, PvE Evasion",
      "12|10|Common|0|Boss Defense",
@@ -16844,15 +16844,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 216380,
-     "il": 3056
+     "cp": 216990,
+     "il": 3060
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 216380,
-   "il": 3056,
+   "cp": 216990,
+   "il": 3060,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17631,11 +17631,9 @@
     },
     {
      "name": "Willpower",
-     "statSecondList": [
-      "Status Effect Resist +1%"
-     ],
+     "statSecondList": null,
      "type": "WIS",
-     "value": 10
+     "value": 0
     },
     {
      "name": "Justice [Nezekan]",
@@ -17731,7 +17729,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3056
+     "value": 3060
     }
    ],
    "title": {
@@ -17861,8 +17859,8 @@
       "id": 45,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 77,
-      "openPercent": 51,
+      "openNodeCount": 79,
+      "openPercent": 52,
       "totalNodeCount": 152
      },
      {
@@ -18366,7 +18364,7 @@
      "13|4|Common|0|PvE Evasion",
      "13|5|Common|0|PvE Attack",
      "14|3|Legend|0|Critical Hit",
-     "14|1|Common|0|Boss Attack",
+     "14|1|Common|1|Boss Attack",
      "13|14|Legend|1|Boss Damage Boost",
      "13|15|Common|1|PvE Defense",
      "13|12|Rare|1|PvE Attack, PvE Defense",
@@ -18378,10 +18376,10 @@
      "14|5|Common|0|Boss Attack",
      "15|4|Common|0|Boss Defense",
      "15|5|Rare|0|PvE Accuracy, PvE Evasion",
-     "15|2|Common|0|PvE Attack",
+     "15|2|Common|1|PvE Attack",
      "15|3|Common|0|PvE Evasion",
      "14|15|Common|1|PvE Accuracy",
-     "15|1|Unique|0|PvE Damage Tolerance",
+     "15|1|Unique|1|PvE Damage Tolerance",
      "14|13|Common|0|Boss Defense",
      "15|13|Rare|1|Boss Attack, Boss Defense",
      "15|8|Unique|1|PvE Damage Boost",
@@ -18414,7 +18412,7 @@
      "3|8|Common|0|PvE Evasion",
      "3|9|Common|1|PvE Accuracy",
      "3|7|Common|1|Boss Attack",
-     "3|4|Rare|1|Boss Attack, Boss Defense",
+     "3|4|Rare|0|Boss Attack, Boss Defense",
      "3|2|Legend|1|Boss Damage Boost",
      "4|2|Common|1|PvE Attack",
      "3|14|Common|0|PvE Accuracy",
@@ -18740,7 +18738,7 @@
       "id": 13740000,
       "name": "Rear Smite",
       "needLevel": 11,
-      "skillLevel": 22
+      "skillLevel": 23
      },
      {
       "acquired": 1,
@@ -41048,8 +41046,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 04:04 UTC",
+ "updated": "2026-12-10 04:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 04:34",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-10 04:32",
+   "n": "DeathRunner",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-10 04:32",
+   "n": "DeathRunner",
+   "x": "skills up: Rear Smite 23"
+  },
   {
    "t": "2026-12-10 03:32",
    "n": "DeathRunner",
@@ -42534,21 +42547,6 @@
    "t": "2026-11-23 18:01",
    "n": "YasuoMain16",
    "x": "skills up: Warding Strike 13, Shield Rush 13"
-  },
-  {
-   "t": "2026-11-23 17:33",
-   "n": "uTril",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-23 17:32",
-   "n": "DeathRunner",
-   "x": "skills up: Triniel's Dagger 10"
-  },
-  {
-   "t": "2026-11-23 17:31",
-   "n": "YasuoMain16",
-   "x": "skills up: Vicious Strike 14"
   }
  ]
 }

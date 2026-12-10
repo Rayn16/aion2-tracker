@@ -29095,14 +29095,14 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 405617,
+     "cp": 120138,
      "il": 2495
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 405617,
+   "cp": 120138,
    "il": 2495,
    "gear": [
     {
@@ -31140,7 +31140,7 @@
       "id": 18250000,
       "name": "Power of the Storm",
       "needLevel": 22,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -41046,8 +41046,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 16:04 UTC",
+ "updated": "2026-12-10 16:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 16:33",
+   "n": "iLen",
+   "x": "skills up: Power of the Storm 15"
+  },
   {
    "t": "2026-12-10 15:02",
    "n": "IBrook",
@@ -42542,11 +42547,6 @@
    "t": "2026-11-23 19:02",
    "n": "DeathRunner",
    "x": "skills up: Impact Hit 18, Revitalization Contract 15"
-  },
-  {
-   "t": "2026-11-23 18:34",
-   "n": "CuteCatty",
-   "x": "new Vakron Breastplate +0"
   }
  ]
 }

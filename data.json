@@ -7244,15 +7244,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 182287,
-     "il": 2876
+     "cp": 405617,
+     "il": 2887
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 182287,
-   "il": 2876,
+   "cp": 405617,
+   "il": 2887,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7858,10 +7858,10 @@
      ]
     },
     {
-     "slotPosName": "Rune2",
+     "slotPosName": "Rune1",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 3,
+     "enchantLevel": 4,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -7874,7 +7874,7 @@
      ]
     },
     {
-     "slotPosName": "Rune1",
+     "slotPosName": "Rune2",
      "name": "Clash Rune",
      "grade": "Special",
      "enchantLevel": 4,
@@ -8114,7 +8114,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2876
+     "value": 2887
     }
    ],
    "title": {
@@ -9013,7 +9013,7 @@
       "id": 18100000,
       "name": "Dark Crush",
       "needLevel": 4,
-      "skillLevel": 20
+      "skillLevel": 21
      },
      {
       "acquired": 1,
@@ -9073,7 +9073,7 @@
       "id": 18290000,
       "name": "Spinning Strike",
       "needLevel": 14,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -9133,7 +9133,7 @@
       "id": 18750000,
       "name": "Attack Preparation",
       "needLevel": 13,
-      "skillLevel": 18
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -9143,7 +9143,7 @@
       "id": 18760000,
       "name": "Impact Hit",
       "needLevel": 15,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -9153,7 +9153,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 17,
-      "skillLevel": 18
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -9183,7 +9183,7 @@
       "id": 18800000,
       "name": "Wind's Promise",
       "needLevel": 25,
-      "skillLevel": 19
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -16844,15 +16844,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 215452,
-     "il": 3040
+     "cp": 407198,
+     "il": 3041
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 215452,
-   "il": 3040,
+   "cp": 407198,
+   "il": 3041,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17493,7 +17493,7 @@
      "slotPosName": "Rune1",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 6,
+     "enchantLevel": 7,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -17729,7 +17729,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3040
+     "value": 3041
     }
    ],
    "title": {
@@ -41046,8 +41046,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 02:34 UTC",
+ "updated": "2026-12-10 03:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 03:04",
+   "n": "CutieCatty",
+   "x": "Clash Rune +3 → +4"
+  },
+  {
+   "t": "2026-12-10 03:04",
+   "n": "CutieCatty",
+   "x": "skills up: Dark Crush 21, Spinning Strike 17, Attack Preparation 19, Impact Hit 17 and 1 more"
+  },
+  {
+   "t": "2026-12-10 03:02",
+   "n": "DeathRunner",
+   "x": "Clash Rune +6 → +7"
+  },
   {
    "t": "2026-12-10 02:04",
    "n": "CutieCatty",
@@ -42532,21 +42547,6 @@
    "t": "2026-11-23 17:04",
    "n": "CutieCatty",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-23 17:04",
-   "n": "CuteCatty",
-   "x": "Noble Belt +5 → +6"
-  },
-  {
-   "t": "2026-11-23 17:04",
-   "n": "CuteCatty",
-   "x": "Revelation Amulet +5 → +10"
-  },
-  {
-   "t": "2026-11-23 17:04",
-   "n": "uTril",
-   "x": "skills up: Earth Punishment 19, Noble Aura 5"
   }
  ]
 }

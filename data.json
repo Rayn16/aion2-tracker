@@ -7244,15 +7244,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 170445,
-     "il": 2874
+     "cp": 176832,
+     "il": 2876
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 170445,
-   "il": 2874,
+   "cp": 176832,
+   "il": 2876,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7906,10 +7906,10 @@
     },
     {
      "slotPosName": "Arcana1",
-     "name": "Chalice of Magic",
+     "name": "Chalice of Vigor",
      "grade": "Unique",
      "enchantLevel": 4,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_DefenceSet2.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
      "max": 5,
      "slots": 0,
      "stones": [],
@@ -7921,7 +7921,7 @@
      "slotPosName": "Arcana2",
      "name": "Parchment of Vigor",
      "grade": "Unique",
-     "enchantLevel": 4,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -7945,10 +7945,10 @@
     },
     {
      "slotPosName": "Arcana4",
-     "name": "Bell of Vigor",
+     "name": "Bell of Magic",
      "grade": "Unique",
-     "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet2.png",
+     "enchantLevel": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
      "max": 5,
      "slots": 0,
      "stones": [],
@@ -8023,11 +8023,11 @@
     {
      "name": "Justice [Nezekan]",
      "statSecondList": [
-      "Defense increase +7.4%",
-      "Perfect Chance +7.4%"
+      "Defense increase +5.1%",
+      "Perfect Chance +5.1%"
      ],
      "type": "Justice",
-     "value": 74
+     "value": 51
     },
     {
      "name": "Freedom [Vaizel]",
@@ -8050,29 +8050,29 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +4.4%",
-      "Restoration +4.4%"
+      "HP increase +4.5%",
+      "Restoration +4.5%"
      ],
      "type": "Life",
-     "value": 44
+     "value": 45
     },
     {
      "name": "Time [Siel]",
      "statSecondList": [
-      "Combat Speed +5.1%",
-      "Double Resist +5.1%"
+      "Combat Speed +7.5%",
+      "Double Resist +7.5%"
      ],
      "type": "Time",
-     "value": 51
+     "value": 75
     },
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +5.1%",
-      "Perfect Resist +5.1%"
+      "Attack increase +7.5%",
+      "Perfect Resist +7.5%"
      ],
      "type": "Destruction",
-     "value": 51
+     "value": 75
     },
     {
      "name": "Death [Triniel]",
@@ -8104,17 +8104,17 @@
     {
      "name": "Space [Israphel]",
      "statSecondList": [
-      "Move Speed +7.2%",
-      "Block increase +7.2%"
+      "Move Speed +4.8%",
+      "Block increase +4.8%"
      ],
      "type": "Space",
-     "value": 72
+     "value": 48
     },
     {
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2874
+     "value": 2876
     }
    ],
    "title": {
@@ -8983,7 +8983,7 @@
       "id": 18040000,
       "name": "Incandescent Blow",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -9013,7 +9013,7 @@
       "id": 18100000,
       "name": "Dark Crush",
       "needLevel": 4,
-      "skillLevel": 17
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -9063,7 +9063,7 @@
       "id": 18080000,
       "name": "Wave Blow",
       "needLevel": 12,
-      "skillLevel": 15
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -9073,7 +9073,7 @@
       "id": 18290000,
       "name": "Spinning Strike",
       "needLevel": 14,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -9093,7 +9093,7 @@
       "id": 18710000,
       "name": "Blessing of Life",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -9103,7 +9103,7 @@
       "id": 18720000,
       "name": "Crossguard",
       "needLevel": 6,
-      "skillLevel": 15
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -9123,7 +9123,7 @@
       "id": 18740000,
       "name": "Inspiring Spell",
       "needLevel": 11,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -9133,7 +9133,7 @@
       "id": 18750000,
       "name": "Attack Preparation",
       "needLevel": 13,
-      "skillLevel": 20
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -9143,7 +9143,7 @@
       "id": 18760000,
       "name": "Impact Hit",
       "needLevel": 15,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -9153,7 +9153,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 17,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -9163,7 +9163,7 @@
       "id": 18780000,
       "name": "Earth's Promise",
       "needLevel": 21,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -9173,7 +9173,7 @@
       "id": 18790000,
       "name": "Survival Willpower",
       "needLevel": 23,
-      "skillLevel": 13
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -9183,7 +9183,7 @@
       "id": 18800000,
       "name": "Wind's Promise",
       "needLevel": 25,
-      "skillLevel": 17
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -16844,15 +16844,15 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 214471,
-     "il": 3030
+     "cp": 215452,
+     "il": 3040
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 214471,
-   "il": 3030,
+   "cp": 215452,
+   "il": 3040,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17729,7 +17729,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3030
+     "value": 3040
     }
    ],
    "title": {
@@ -41046,8 +41046,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 01:34 UTC",
+ "updated": "2026-12-10 02:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-10 02:04",
+   "n": "CutieCatty",
+   "x": "new Chalice of Vigor +4"
+  },
+  {
+   "t": "2026-12-10 02:04",
+   "n": "CutieCatty",
+   "x": "Parchment of Vigor +4 → +5"
+  },
+  {
+   "t": "2026-12-10 02:04",
+   "n": "CutieCatty",
+   "x": "new Bell of Magic +4"
+  },
+  {
+   "t": "2026-12-10 02:04",
+   "n": "CutieCatty",
+   "x": "skills up: Incandescent Blow 19, Dark Crush 20, Inspiring Spell 18, Impact Hit 16 and 3 more"
+  },
   {
    "t": "2026-12-10 01:34",
    "n": "CutieCatty",
@@ -42527,26 +42547,6 @@
    "t": "2026-11-23 17:04",
    "n": "uTril",
    "x": "skills up: Earth Punishment 19, Noble Aura 5"
-  },
-  {
-   "t": "2026-11-23 17:01",
-   "n": "YasuoMain16",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-23 17:01",
-   "n": "YasuoMain16",
-   "x": "skills up: Shield Smite 13"
-  },
-  {
-   "t": "2026-11-23 15:34",
-   "n": "uTril",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-23 15:34",
-   "n": "uTril",
-   "x": "opened 4 Daevanion nodes"
   }
  ]
 }

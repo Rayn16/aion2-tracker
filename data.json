@@ -7244,14 +7244,14 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 405617,
+     "cp": 185817,
      "il": 2887
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 405617,
+   "cp": 185817,
    "il": 2887,
    "gear": [
     {
@@ -16844,14 +16844,14 @@
     },
     {
      "date": "2026-12-10",
-     "cp": 407198,
+     "cp": 216380,
      "il": 3056
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 407198,
+   "cp": 216380,
    "il": 3056,
    "gear": [
     {
@@ -17631,9 +17631,11 @@
     },
     {
      "name": "Willpower",
-     "statSecondList": null,
+     "statSecondList": [
+      "Status Effect Resist +1%"
+     ],
      "type": "WIS",
-     "value": 0
+     "value": 10
     },
     {
      "name": "Justice [Nezekan]",
@@ -41046,7 +41048,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-10 03:34 UTC",
+ "updated": "2026-12-10 04:04 UTC",
  "feed": [
   {
    "t": "2026-12-10 03:32",

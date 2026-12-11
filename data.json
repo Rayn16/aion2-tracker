@@ -16889,14 +16889,14 @@
     },
     {
      "date": "2026-12-11",
-     "cp": 217646,
+     "cp": 217697,
      "il": 3082
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 217646,
+   "cp": 217697,
    "il": 3082,
    "gear": [
     {
@@ -17778,7 +17778,7 @@
     }
    ],
    "title": {
-    "ownedCount": 255,
+    "ownedCount": 256,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -17846,8 +17846,8 @@
       "grade": "Unique",
       "id": 23051004,
       "name": "Journey's Path",
-      "ownedCount": 83,
-      "ownedPercent": 81,
+      "ownedCount": 84,
+      "ownedPercent": 82,
       "statList": [
        {
         "desc": "Accuracy Bonus +10"
@@ -41151,8 +41151,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-11 04:04 UTC",
+ "updated": "2026-12-11 04:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-11 04:32",
+   "n": "DeathRunner",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-10 22:32",
    "n": "IBrook",
@@ -42647,11 +42652,6 @@
    "t": "2026-11-23 23:34",
    "n": "uTril",
    "x": "opened 4 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-23 23:01",
-   "n": "YasuoMain",
-   "x": "Nuakum Gloves +12 → +15"
   }
  ]
 }

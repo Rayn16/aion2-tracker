@@ -7264,14 +7264,14 @@
     },
     {
      "date": "2026-12-11",
-     "cp": 185930,
+     "cp": 405617,
      "il": 2890
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 185930,
+   "cp": 405617,
    "il": 2890,
    "gear": [
     {
@@ -11392,14 +11392,14 @@
     },
     {
      "date": "2026-12-11",
-     "cp": 62155,
+     "cp": 64577,
      "il": 1136
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 62155,
+   "cp": 64577,
    "il": 1136,
    "gear": [
     {
@@ -11863,7 +11863,7 @@
     }
    ],
    "title": {
-    "ownedCount": 106,
+    "ownedCount": 107,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -11931,8 +11931,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 37,
-      "ownedPercent": 37,
+      "ownedCount": 38,
+      "ownedPercent": 38,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -15485,14 +15485,14 @@
     },
     {
      "date": "2026-12-11",
-     "cp": 39732,
+     "cp": 40108,
      "il": 647
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 38,
-   "cp": 39732,
+   "cp": 40108,
    "il": 647,
    "gear": [
     {
@@ -15914,7 +15914,7 @@
     }
    ],
    "title": {
-    "ownedCount": 59,
+    "ownedCount": 60,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -15973,8 +15973,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 20,
-      "ownedPercent": 20,
+      "ownedCount": 21,
+      "ownedPercent": 21,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -16889,14 +16889,14 @@
     },
     {
      "date": "2026-12-11",
-     "cp": 220576,
+     "cp": 407198,
      "il": 3082
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 220576,
+   "cp": 407198,
    "il": 3082,
    "gear": [
     {
@@ -18833,7 +18833,7 @@
       "id": 13790000,
       "name": "Revitalization Contract",
       "needLevel": 23,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -19191,14 +19191,14 @@
     },
     {
      "date": "2026-12-11",
-     "cp": 158591,
+     "cp": 407198,
      "il": 2715
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 158591,
+   "cp": 407198,
    "il": 2715,
    "gear": [
     {
@@ -21154,7 +21154,7 @@
       "id": 15360000,
       "name": "Divine Burst",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -21249,12 +21249,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -32792,14 +32792,14 @@
     },
     {
      "date": "2026-12-11",
-     "cp": 149914,
+     "cp": 405617,
      "il": 2737
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149914,
+   "cp": 405617,
    "il": 2737,
    "gear": [
     {
@@ -41151,8 +41151,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-11 17:04 UTC",
+ "updated": "2026-12-11 17:22 UTC",
  "feed": [
+  {
+   "t": "2026-12-11 17:20",
+   "n": "IBrook",
+   "x": "skills up: Glacial Smite 10"
+  },
+  {
+   "t": "2026-12-11 17:19",
+   "n": "DeathLotus",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-11 17:19",
+   "n": "Carmella",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-11 17:03",
    "n": "uTril",
@@ -42637,21 +42652,6 @@
    "t": "2026-11-24 06:03",
    "n": "uTril",
    "x": "skills up: Noble Aura 5"
-  },
-  {
-   "t": "2026-11-23 23:34",
-   "n": "CutieCatty",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-23 23:34",
-   "n": "CutieCatty",
-   "x": "opened 5 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-23 23:34",
-   "n": "uTril",
-   "x": "Nuakum Guard +10 → +14"
   }
  ]
 }

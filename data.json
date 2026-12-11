@@ -32792,15 +32792,15 @@
     },
     {
      "date": "2026-12-11",
-     "cp": 149546,
-     "il": 2728
+     "cp": 149914,
+     "il": 2737
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149546,
-   "il": 2728,
+   "cp": 149914,
+   "il": 2737,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -33656,7 +33656,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2728
+     "value": 2737
     }
    ],
    "title": {
@@ -34855,7 +34855,7 @@
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 22,
-      "skillLevel": 5
+      "skillLevel": 6
      }
     ]
    },
@@ -41151,8 +41151,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-11 16:34 UTC",
+ "updated": "2026-12-11 17:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-11 17:03",
+   "n": "uTril",
+   "x": "skills up: Noble Aura 6"
+  },
   {
    "t": "2026-12-11 13:32",
    "n": "DeathRunner",
@@ -42647,11 +42652,6 @@
    "t": "2026-11-23 23:34",
    "n": "uTril",
    "x": "Nuakum Guard +10 → +14"
-  },
-  {
-   "t": "2026-11-23 23:34",
-   "n": "uTril",
-   "x": "Revelation Amulet +8 → +10"
   }
  ]
 }

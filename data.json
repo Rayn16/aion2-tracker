@@ -16889,14 +16889,14 @@
     },
     {
      "date": "2026-12-11",
-     "cp": 218004,
+     "cp": 220576,
      "il": 3082
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 218004,
+   "cp": 220576,
    "il": 3082,
    "gear": [
     {
@@ -17644,12 +17644,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.5%",
-      "Block increase +2.5%",
-      "Critical Hit Resist increase +2.5%"
+      "Evasion increase +3.9%",
+      "Block increase +3.9%",
+      "Critical Hit Resist increase +3.9%"
      ],
      "type": "DEX",
-     "value": 25
+     "value": 39
     },
     {
      "name": "Intelligence",
@@ -18783,7 +18783,7 @@
       "id": 13740000,
       "name": "Rear Smite",
       "needLevel": 11,
-      "skillLevel": 23
+      "skillLevel": 24
      },
      {
       "acquired": 1,
@@ -18813,7 +18813,7 @@
       "id": 13770000,
       "name": "Ambush Stance",
       "needLevel": 17,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -18823,7 +18823,7 @@
       "id": 13780000,
       "name": "Defense Break",
       "needLevel": 21,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -41151,8 +41151,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-11 13:04 UTC",
+ "updated": "2026-12-11 13:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-11 13:32",
+   "n": "DeathRunner",
+   "x": "skills up: Rear Smite 24"
+  },
   {
    "t": "2026-12-11 04:32",
    "n": "DeathRunner",
@@ -42647,11 +42652,6 @@
    "t": "2026-11-23 23:34",
    "n": "uTril",
    "x": "Revelation Amulet +8 → +10"
-  },
-  {
-   "t": "2026-11-23 23:34",
-   "n": "uTril",
-   "x": "opened 4 Daevanion nodes"
   }
  ]
 }

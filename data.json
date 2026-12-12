@@ -16934,14 +16934,14 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 221570,
+     "cp": 221030,
      "il": 3092
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221570,
+   "cp": 221030,
    "il": 3092,
    "gear": [
     {
@@ -18878,7 +18878,7 @@
       "id": 13790000,
       "name": "Revitalization Contract",
       "needLevel": 23,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -29253,15 +29253,15 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 125812,
-     "il": 2597
+     "cp": 125986,
+     "il": 2603
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 125812,
-   "il": 2597,
+   "cp": 125986,
+   "il": 2603,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -30136,11 +30136,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2597
+     "value": 2603
     }
    ],
    "title": {
-    "ownedCount": 217,
+    "ownedCount": 219,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -30158,8 +30158,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 69,
-      "ownedPercent": 65,
+      "ownedCount": 71,
+      "ownedPercent": 67,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -41279,8 +41279,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 20:05 UTC",
+ "updated": "2026-12-12 20:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 20:33",
+   "n": "iLen",
+   "x": "2 new titles"
+  },
+  {
+   "t": "2026-12-12 20:32",
+   "n": "DeathRunner",
+   "x": "skills up: Revitalization Contract 17"
+  },
   {
    "t": "2026-12-12 20:03",
    "n": "iLen",
@@ -42770,16 +42780,6 @@
    "t": "2026-11-26 06:34",
    "n": "uTril",
    "x": "Nuakum Helm +10 → +12"
-  },
-  {
-   "t": "2026-11-26 06:34",
-   "n": "uTril",
-   "x": "Nuakum Pauldrons +10 → +11"
-  },
-  {
-   "t": "2026-11-26 06:34",
-   "n": "uTril",
-   "x": "Nuakum Gloves +10 → +11"
   }
  ]
 }

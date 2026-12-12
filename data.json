@@ -4943,6 +4943,11 @@
      "date": "2026-12-11",
      "cp": 89598,
      "il": 2101
+    },
+    {
+     "date": "2026-12-12",
+     "cp": 89598,
+     "il": 2101
     }
    ],
    "server": "Tassin",
@@ -5710,11 +5715,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +4.7%",
-      "Critical Hit increase +4.7%"
+      "Accuracy increase +4.8%",
+      "Critical Hit increase +4.8%"
      ],
      "type": "AGI",
-     "value": 47
+     "value": 48
     },
     {
      "name": "Willpower",
@@ -7276,13 +7281,18 @@
      "date": "2026-12-11",
      "cp": 405617,
      "il": 2890
+    },
+    {
+     "date": "2026-12-12",
+     "cp": 188798,
+     "il": 2919
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 405617,
-   "il": 2890,
+   "cp": 188798,
+   "il": 2919,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7368,7 +7378,7 @@
      "slotPosName": "Torso",
      "name": "Nuakum Breastplate",
      "grade": "Unique",
-     "enchantLevel": 10,
+     "enchantLevel": 11,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
      "max": 15,
      "slots": 4,
@@ -7406,7 +7416,7 @@
      "slotPosName": "Pants",
      "name": "Nuakum Greaves",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
      "max": 15,
      "slots": 4,
@@ -7558,7 +7568,7 @@
      "slotPosName": "Boots",
      "name": "Nuakum Boots",
      "grade": "Unique",
-     "enchantLevel": 10,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
@@ -7801,7 +7811,7 @@
      "slotPosName": "Ring2",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
-     "enchantLevel": 10,
+     "enchantLevel": 11,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
@@ -7990,7 +8000,7 @@
      "slotPosName": "Arcana5",
      "name": "Mirror of Vigor",
      "grade": "Unique",
-     "enchantLevel": 4,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -8038,11 +8048,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.5%",
-      "Critical Hit increase +0.5%"
+      "Accuracy increase +0.6%",
+      "Critical Hit increase +0.6%"
      ],
      "type": "AGI",
-     "value": 5
+     "value": 6
     },
     {
      "name": "Willpower",
@@ -8071,11 +8081,11 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -4%",
-      "Endurance Penetration +4%"
+      "Cooldown -4.1%",
+      "Endurance Penetration +4.1%"
      ],
      "type": "Illusion",
-     "value": 40
+     "value": 41
     },
     {
      "name": "Life [Yustiel]",
@@ -8144,11 +8154,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2890
+     "value": 2919
     }
    ],
    "title": {
-    "ownedCount": 224,
+    "ownedCount": 225,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -8191,8 +8201,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 73,
-      "ownedPercent": 69,
+      "ownedCount": 74,
+      "ownedPercent": 70,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -8274,8 +8284,8 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 59,
-      "openPercent": 39,
+      "openNodeCount": 67,
+      "openPercent": 44,
       "totalNodeCount": 152
      },
      {
@@ -8686,7 +8696,7 @@
      "1|12|Common|0|Boss Defense",
      "1|13|Common|0|PvE Evasion",
      "1|14|Common|0|PvE Attack",
-     "1|15|Unique|0|PvE Damage Tolerance",
+     "1|15|Unique|1|PvE Damage Tolerance",
      "1|8|Unique|1|PvE Damage Boost",
      "1|9|Common|0|Max HP",
      "1|11|Rare|0|PvE Accuracy, PvE Evasion",
@@ -8695,7 +8705,7 @@
      "1|2|Common|1|Boss Attack",
      "1|3|Rare|1|PvE Attack, PvE Defense",
      "2|13|Legend|1|Critical Hit",
-     "2|15|Common|0|Boss Attack",
+     "2|15|Common|1|Boss Attack",
      "3|1|Common|1|PvE Defense",
      "2|9|Rare|0|Boss Attack, Boss Defense",
      "2|11|Common|0|Boss Attack",
@@ -8706,7 +8716,7 @@
      "2|3|Common|1|Boss Defense",
      "2|4|Common|1|PvE Evasion",
      "3|14|Common|1|PvE Accuracy",
-     "3|15|Rare|0|PvE Attack, PvE Defense",
+     "3|15|Rare|1|PvE Attack, PvE Defense",
      "4|2|Common|0|PvE Attack",
      "3|10|Common|1|Boss Defense",
      "3|11|Common|1|PvE Attack",
@@ -8741,7 +8751,7 @@
      "7|5|Common|0|Boss Defense",
      "6|14|Common|0|Boss Attack",
      "7|1|Common|0|Max MP",
-     "6|9|Rare|0|PvE Attack, PvE Defense",
+     "6|9|Rare|1|PvE Attack, PvE Defense",
      "6|10|Common|0|Boss Attack",
      "6|12|Common|0|PvE Attack",
      "6|6|Legend|1|Critical Hit",
@@ -8793,7 +8803,7 @@
      "10|12|Common|0|PvE Evasion",
      "12|9|Rare|1|PvE Accuracy, PvE Evasion",
      "12|10|Common|0|Boss Defense",
-     "12|4|Rare|0|PvE Attack, PvE Defense",
+     "12|4|Rare|1|PvE Attack, PvE Defense",
      "12|6|Legend|0|Critical Hit Resist",
      "11|14|Common|0|Boss Defense",
      "11|15|Rare|0|PvE Accuracy, PvE Evasion",
@@ -8806,7 +8816,7 @@
      "13|5|Common|1|PvE Attack",
      "13|6|Common|1|Boss Defense",
      "13|7|Common|1|PvE Accuracy",
-     "13|1|Rare|0|Boss Attack, Boss Defense",
+     "13|1|Rare|1|Boss Attack, Boss Defense",
      "13|2|Common|1|PvE Accuracy",
      "13|3|Common|1|PvE Defense",
      "12|11|Common|0|PvE Attack",
@@ -8818,8 +8828,8 @@
      "14|12|Common|1|PvE Evasion",
      "14|5|Common|0|Boss Attack",
      "14|7|Rare|0|PvE Attack, PvE Defense",
-     "14|1|Common|0|Boss Attack",
-     "14|3|Legend|0|Critical Hit",
+     "14|1|Common|1|Boss Attack",
+     "14|3|Legend|1|Critical Hit",
      "13|12|Rare|0|PvE Attack, PvE Defense",
      "13|14|Legend|1|Boss Damage Boost",
      "13|15|Common|1|PvE Defense",
@@ -9183,7 +9193,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 17,
-      "skillLevel": 19
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -9193,7 +9203,7 @@
       "id": 18780000,
       "name": "Earth's Promise",
       "needLevel": 21,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -9562,6 +9572,11 @@
     },
     {
      "date": "2026-12-11",
+     "cp": 48995,
+     "il": 1114
+    },
+    {
+     "date": "2026-12-12",
      "cp": 48995,
      "il": 1114
     }
@@ -11402,6 +11417,11 @@
     },
     {
      "date": "2026-12-11",
+     "cp": 64577,
+     "il": 1136
+    },
+    {
+     "date": "2026-12-12",
      "cp": 64577,
      "il": 1136
     }
@@ -13271,6 +13291,11 @@
     },
     {
      "date": "2026-12-11",
+     "cp": 91449,
+     "il": 1827
+    },
+    {
+     "date": "2026-12-12",
      "cp": 91449,
      "il": 1827
     }
@@ -15497,6 +15522,11 @@
      "date": "2026-12-11",
      "cp": 40108,
      "il": 647
+    },
+    {
+     "date": "2026-12-12",
+     "cp": 40108,
+     "il": 647
     }
    ],
    "server": "Tassin",
@@ -16901,13 +16931,18 @@
      "date": "2026-12-11",
      "cp": 407198,
      "il": 3082
+    },
+    {
+     "date": "2026-12-12",
+     "cp": 221570,
+     "il": 3092
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 407198,
-   "il": 3082,
+   "cp": 221570,
+   "il": 3092,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17654,12 +17689,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.9%",
-      "Block increase +3.9%",
-      "Critical Hit Resist increase +3.9%"
+      "Evasion increase +2.5%",
+      "Block increase +2.5%",
+      "Critical Hit Resist increase +2.5%"
      ],
      "type": "DEX",
-     "value": 39
+     "value": 25
     },
     {
      "name": "Intelligence",
@@ -17784,11 +17819,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3082
+     "value": 3092
     }
    ],
    "title": {
-    "ownedCount": 256,
+    "ownedCount": 257,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -17806,8 +17841,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 89,
-      "ownedPercent": 84,
+      "ownedCount": 90,
+      "ownedPercent": 85,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -18643,7 +18678,7 @@
       "id": 13010000,
       "name": "Quick Slice",
       "needLevel": 1,
-      "skillLevel": 22
+      "skillLevel": 21
      },
      {
       "acquired": 1,
@@ -18683,7 +18718,7 @@
       "id": 13350000,
       "name": "Heart Gore",
       "needLevel": 4,
-      "skillLevel": 17
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -18693,7 +18728,7 @@
       "id": 13340000,
       "name": "Storm Rampage",
       "needLevel": 5,
-      "skillLevel": 19
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -18773,7 +18808,7 @@
       "id": 13720000,
       "name": "Exploit Weakness",
       "needLevel": 6,
-      "skillLevel": 21
+      "skillLevel": 22
      },
      {
       "acquired": 1,
@@ -18793,7 +18828,7 @@
       "id": 13740000,
       "name": "Rear Smite",
       "needLevel": 11,
-      "skillLevel": 24
+      "skillLevel": 26
      },
      {
       "acquired": 1,
@@ -18823,7 +18858,7 @@
       "id": 13770000,
       "name": "Ambush Stance",
       "needLevel": 17,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -18833,7 +18868,7 @@
       "id": 13780000,
       "name": "Defense Break",
       "needLevel": 21,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -19203,13 +19238,18 @@
      "date": "2026-12-11",
      "cp": 407198,
      "il": 2715
+    },
+    {
+     "date": "2026-12-12",
+     "cp": 162345,
+     "il": 2775
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 407198,
-   "il": 2715,
+   "cp": 162345,
+   "il": 2775,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19261,18 +19301,18 @@
      "slots": 4,
      "stones": [
       [
-       "Critical Hit",
-       "+6",
+       "HP",
+       "+45",
        "Common"
       ],
       [
-       "HP",
-       "+80",
-       "Rare"
+       "Attack",
+       "+8",
+       "Legend"
       ],
       [
-       "Attack",
-       "+4",
+       "MP",
+       "+40",
        "Rare"
       ],
       [
@@ -19295,7 +19335,7 @@
      "slotPosName": "Torso",
      "name": "Nuakum Breastplate",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
      "max": 15,
      "slots": 4,
@@ -19333,30 +19373,30 @@
      "slotPosName": "Pants",
      "name": "Nuakum Greaves",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 12,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Attack",
-       "+8",
+       "Accuracy Bonus",
+       "+13",
        "Legend"
       ],
       [
-       "Critical Hit Resist",
+       "Evasion Bonus",
        "+6",
        "Common"
       ],
       [
-       "Accuracy Bonus",
+       "Critical Hit Resist",
        "+9",
        "Rare"
       ],
       [
-       "MP",
-       "+23",
-       "Common"
+       "HP",
+       "+130",
+       "Legend"
       ]
      ],
      "godSlots": 0,
@@ -19371,7 +19411,7 @@
      "slotPosName": "Helmet",
      "name": "Nuakum Helm",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
      "max": 15,
      "slots": 4,
@@ -19409,7 +19449,7 @@
      "slotPosName": "Shoulder",
      "name": "Nuakum Pauldrons",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
      "max": 15,
      "slots": 4,
@@ -19447,30 +19487,30 @@
      "slotPosName": "Gloves",
      "name": "Nuakum Gloves",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Block",
-       "+9",
-       "Common"
-      ],
-      [
-       "MP",
-       "+40",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
+       "Accuracy Bonus",
        "+9",
        "Rare"
       ],
       [
-       "Attack",
-       "+2",
+       "Accuracy Bonus",
+       "+6",
        "Common"
+      ],
+      [
+       "Critical Hit Resist",
+       "+9",
+       "Rare"
+      ],
+      [
+       "Critical Hit Resist",
+       "+9",
+       "Rare"
       ]
      ],
      "godSlots": 0,
@@ -19485,7 +19525,7 @@
      "slotPosName": "Boots",
      "name": "Nuakum Boots",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 12,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
@@ -19523,7 +19563,7 @@
      "slotPosName": "Cape",
      "name": "Nuakum Cloak",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 12,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
      "max": 15,
      "slots": 4,
@@ -19576,7 +19616,7 @@
      "slotPosName": "Necklace",
      "name": "Enraged Kromede Necklace",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
      "max": 15,
      "slots": 4,
@@ -19611,48 +19651,10 @@
      ]
     },
     {
-     "slotPosName": "Earring2",
-     "name": "Enraged Kromede Earrings",
-     "grade": "Unique",
-     "enchantLevel": 12,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+60",
-       "Rare"
-      ],
-      [
-       "Critical Hit Resist",
-       "+5",
-       "Common"
-      ],
-      [
-       "Accuracy Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Attack",
-       "+1",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
      "slotPosName": "Earring1",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
      "max": 15,
      "slots": 4,
@@ -19687,10 +19689,48 @@
      ]
     },
     {
+     "slotPosName": "Earring2",
+     "name": "Enraged Kromede Earrings",
+     "grade": "Unique",
+     "enchantLevel": 12,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "HP",
+       "+130",
+       "Legend"
+      ],
+      [
+       "Attack",
+       "+8",
+       "Legend"
+      ],
+      [
+       "Attack",
+       "+8",
+       "Legend"
+      ],
+      [
+       "Attack",
+       "+2",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
      "slotPosName": "Ring2",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
@@ -19728,7 +19768,7 @@
      "slotPosName": "Ring1",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 12,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
@@ -19766,30 +19806,30 @@
      "slotPosName": "Bracelet2",
      "name": "Ascension Bracelet",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Attack",
-       "+1",
-       "Common"
+       "MP",
+       "+40",
+       "Rare"
       ],
       [
-       "Attack",
-       "+3",
+       "HP",
+       "+80",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+9",
        "Rare"
       ],
       [
        "Critical Hit Resist",
-       "+5",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
+       "+9",
+       "Rare"
       ]
      ],
      "godSlots": 0,
@@ -19809,17 +19849,17 @@
      "stones": [
       [
        "MP",
-       "+30",
+       "+40",
        "Rare"
       ],
       [
-       "Critical Hit Resist",
-       "+5",
-       "Common"
+       "Evasion Bonus",
+       "+9",
+       "Rare"
       ],
       [
-       "Attack",
-       "+1",
+       "MP",
+       "+23",
        "Common"
       ]
      ],
@@ -19985,11 +20025,9 @@
     },
     {
      "name": "Willpower",
-     "statSecondList": [
-      "Status Effect Resist +3.5%"
-     ],
+     "statSecondList": null,
      "type": "WIS",
-     "value": 35
+     "value": 0
     },
     {
      "name": "Justice [Nezekan]",
@@ -20085,11 +20123,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2715
+     "value": 2775
     }
    ],
    "title": {
-    "ownedCount": 206,
+    "ownedCount": 207,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -20132,8 +20170,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 72,
-      "ownedPercent": 73,
+      "ownedCount": 73,
+      "ownedPercent": 74,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -20215,8 +20253,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 9,
-      "openPercent": 6,
+      "openNodeCount": 27,
+      "openPercent": 18,
       "totalNodeCount": 152
      },
      {
@@ -20654,27 +20692,27 @@
      "3|14|Common|0|PvE Accuracy",
      "4|2|Common|0|PvE Attack",
      "3|2|Legend|0|Boss Damage Boost",
-     "3|4|Rare|0|Boss Attack, Boss Defense",
-     "3|7|Common|0|Boss Attack",
+     "3|4|Rare|1|Boss Attack, Boss Defense",
+     "3|7|Common|1|Boss Attack",
      "3|9|Common|0|PvE Accuracy",
      "3|8|Common|0|PvE Evasion",
      "4|12|Rare|0|Boss Attack, Boss Defense",
      "4|14|Common|0|PvE Evasion",
-     "5|1|Rare|0|PvE Accuracy, PvE Evasion",
-     "5|3|Common|0|Boss Attack",
-     "5|2|Common|0|Boss Defense",
-     "4|4|Common|0|PvE Accuracy",
-     "4|6|Common|0|Boss Defense",
-     "4|5|Common|0|PvE Attack",
-     "4|7|Rare|0|PvE Accuracy, PvE Evasion",
+     "5|1|Rare|1|PvE Accuracy, PvE Evasion",
+     "5|3|Common|1|Boss Attack",
+     "5|2|Common|1|Boss Defense",
+     "4|4|Common|1|PvE Accuracy",
+     "4|6|Common|1|Boss Defense",
+     "4|5|Common|1|PvE Attack",
+     "4|7|Rare|1|PvE Accuracy, PvE Evasion",
      "4|10|Legend|0|Critical Hit Resist",
      "5|13|Common|0|Boss Defense",
      "5|12|Common|0|PvE Accuracy",
      "5|14|Legend|0|Boss Damage Boost",
      "6|1|Common|0|PvE Defense",
-     "6|4|Common|0|PvE Evasion",
-     "5|4|Legend|0|Boss Damage Tolerance",
-     "5|7|Common|0|PvE Defense",
+     "6|4|Common|1|PvE Evasion",
+     "5|4|Legend|1|Boss Damage Tolerance",
+     "5|7|Common|1|PvE Defense",
      "5|10|Common|0|PvE Defense",
      "6|14|Common|0|Boss Attack",
      "7|1|Common|0|Max MP",
@@ -20682,7 +20720,7 @@
      "7|2|Rare|0|Boss Attack, Boss Defense",
      "7|5|Common|0|Boss Defense",
      "7|4|Rare|0|PvE Attack, PvE Defense",
-     "6|6|Legend|0|Critical Hit",
+     "6|6|Legend|1|Critical Hit",
      "6|8|Common|1|Max HP",
      "6|7|Common|1|PvE Evasion",
      "6|10|Common|1|Boss Attack",
@@ -20693,7 +20731,7 @@
      "8|1|Unique|0|PvE Damage Tolerance",
      "8|3|Common|0|Max HP",
      "8|6|Common|0|PvE Accuracy",
-     "7|6|Common|0|Boss Attack",
+     "7|6|Common|1|Boss Attack",
      "7|8|Common|1|PvE Attack",
      "7|11|Legend|0|Boss Damage Tolerance",
      "7|10|Common|0|Boss Defense",
@@ -20718,7 +20756,7 @@
      "10|7|Rare|1|Boss Attack, Boss Defense",
      "9|8|Common|1|PvE Attack",
      "9|11|Common|0|Boss Defense",
-     "9|10|Common|0|Boss Attack",
+     "9|10|Common|1|Boss Attack",
      "9|13|Common|0|PvE Accuracy",
      "9|12|Rare|0|Boss Attack, Boss Defense",
      "9|15|Common|0|Max HP",
@@ -20727,9 +20765,9 @@
      "11|2|Legend|0|Boss Damage Boost",
      "11|4|Common|0|PvE Accuracy",
      "11|6|Common|0|PvE Defense",
-     "11|9|Common|0|PvE Defense",
-     "10|10|Legend|0|Critical Hit",
-     "10|9|Common|0|PvE Evasion",
+     "11|9|Common|1|PvE Defense",
+     "10|10|Legend|1|Critical Hit",
+     "10|9|Common|1|PvE Evasion",
      "10|12|Common|0|PvE Evasion",
      "10|15|Common|0|PvE Defense",
      "12|4|Rare|0|PvE Attack, PvE Defense",
@@ -21224,7 +21262,7 @@
       "id": 15200000,
       "name": "Cold Storm",
       "needLevel": 22,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -21502,6 +21540,11 @@
     },
     {
      "date": "2026-12-11",
+     "cp": 23827,
+     "il": 496
+    },
+    {
+     "date": "2026-12-12",
      "cp": 23827,
      "il": 496
     }
@@ -22880,6 +22923,11 @@
     },
     {
      "date": "2026-12-11",
+     "cp": 91749,
+     "il": 1861
+    },
+    {
+     "date": "2026-12-12",
      "cp": 91749,
      "il": 1861
     }
@@ -24775,6 +24823,11 @@
      "date": "2026-12-11",
      "cp": 25540,
      "il": 450
+    },
+    {
+     "date": "2026-12-12",
+     "cp": 25540,
+     "il": 450
     }
    ],
    "server": "Tassin",
@@ -26100,6 +26153,11 @@
     },
     {
      "date": "2026-12-11",
+     "cp": 43620,
+     "il": 799
+    },
+    {
+     "date": "2026-12-12",
      "cp": 43620,
      "il": 799
     }
@@ -27905,6 +27963,11 @@
      "date": "2026-12-11",
      "cp": 19266,
      "il": 361
+    },
+    {
+     "date": "2026-12-12",
+     "cp": 19266,
+     "il": 361
     }
    ],
    "server": "Tassin",
@@ -28170,12 +28233,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +1.2%",
-      "Block increase +1.2%",
-      "Critical Hit Resist increase +1.2%"
+      "Evasion increase +1.3%",
+      "Block increase +1.3%",
+      "Critical Hit Resist increase +1.3%"
      ],
      "type": "DEX",
-     "value": 12
+     "value": 13
     },
     {
      "name": "Intelligence",
@@ -29187,13 +29250,18 @@
      "date": "2026-12-11",
      "cp": 120138,
      "il": 2495
+    },
+    {
+     "date": "2026-12-12",
+     "cp": 122620,
+     "il": 2553
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 120138,
-   "il": 2495,
+   "cp": 122620,
+   "il": 2553,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29235,37 +29303,41 @@
     },
     {
      "slotPosName": "SubHand",
-     "name": "Spiritforged Guard",
+     "name": "Nuakum Guard",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_001.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
+       "Block",
+       "+20",
+       "Unique"
+      ],
+      [
+       "Attack",
+       "+5",
+       "Legend"
+      ],
+      [
        "HP",
-       "+60",
-       "Rare"
+       "+160",
+       "Unique"
       ],
       [
        "MP",
-       "+15",
-       "Common"
-      ],
-      [
-       "HP",
        "+30",
-       "Common"
-      ],
-      [
-       "Block",
-       "+10",
        "Rare"
       ]
      ],
      "godSlots": 1,
      "god": [],
-     "src": []
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
     },
     {
      "slotPosName": "Torso",
@@ -29467,24 +29539,24 @@
      "slots": 4,
      "stones": [
       [
-       "Defense",
-       "+10",
+       "Evasion Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "HP",
+       "+30",
        "Common"
       ],
       [
        "Block",
-       "+7",
-       "Common"
-      ],
-      [
-       "Critical Hit Resist",
-       "+7",
+       "+10",
        "Rare"
       ],
       [
        "Critical Hit",
-       "+7",
-       "Rare"
+       "+5",
+       "Common"
       ]
      ],
      "godSlots": 0,
@@ -29778,7 +29850,7 @@
      "slotPosName": "Bracelet1",
      "name": "Liberator Bracelet",
      "grade": "Legend",
-     "enchantLevel": 0,
+     "enchantLevel": 10,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0071.png",
      "max": 10,
      "slots": 3,
@@ -29907,10 +29979,10 @@
     },
     {
      "slotPosName": "Arcana5",
-     "name": "Mirror of Magic",
+     "name": "Mirror of Vigor",
      "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_DefenceSet2.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet2.png",
      "max": 5,
      "slots": 0,
      "stones": [],
@@ -29924,20 +29996,20 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +2.3%"
+      "Attack increase +1.3%"
      ],
      "type": "STR",
-     "value": 23
+     "value": 13
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.6%",
-      "Block increase +3.6%",
-      "Critical Hit Resist increase +3.6%"
+      "Evasion increase +3.7%",
+      "Block increase +3.7%",
+      "Critical Hit Resist increase +3.7%"
      ],
      "type": "DEX",
-     "value": 36
+     "value": 37
     },
     {
      "name": "Intelligence",
@@ -29991,11 +30063,11 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -0.7%",
-      "Endurance Penetration +0.7%"
+      "Cooldown -2.7%",
+      "Endurance Penetration +2.7%"
      ],
      "type": "Illusion",
-     "value": 7
+     "value": 27
     },
     {
      "name": "Life [Yustiel]",
@@ -30036,11 +30108,11 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -2.7%",
-      "Double Chance +2.7%"
+      "MP Cost -0.7%",
+      "Double Chance +0.7%"
      ],
      "type": "Wisdom",
-     "value": 27
+     "value": 7
     },
     {
      "name": "Destiny [Marchutan]",
@@ -30064,11 +30136,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2495
+     "value": 2553
     }
    ],
    "title": {
-    "ownedCount": 212,
+    "ownedCount": 214,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -30086,8 +30158,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 67,
-      "ownedPercent": 63,
+      "ownedCount": 68,
+      "ownedPercent": 64,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -30111,8 +30183,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 72,
-      "ownedPercent": 73,
+      "ownedCount": 73,
+      "ownedPercent": 74,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -31030,7 +31102,7 @@
       "id": 18200000,
       "name": "Defiance",
       "needLevel": 16,
-      "skillLevel": 8
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -31060,7 +31132,7 @@
       "id": 18730000,
       "name": "Protection Circle",
       "needLevel": 9,
-      "skillLevel": 13
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -31070,7 +31142,7 @@
       "id": 18740000,
       "name": "Inspiring Spell",
       "needLevel": 11,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -31478,6 +31550,11 @@
     },
     {
      "date": "2026-12-11",
+     "cp": 25763,
+     "il": 472
+    },
+    {
+     "date": "2026-12-12",
      "cp": 25763,
      "il": 472
     }
@@ -32804,13 +32881,18 @@
      "date": "2026-12-11",
      "cp": 405617,
      "il": 2737
+    },
+    {
+     "date": "2026-12-12",
+     "cp": 152956,
+     "il": 2751
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 405617,
-   "il": 2737,
+   "cp": 152956,
+   "il": 2751,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -33257,7 +33339,28 @@
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
      "max": 15,
      "slots": 4,
-     "stones": [],
+     "stones": [
+      [
+       "Accuracy Bonus",
+       "+9",
+       "Rare"
+      ],
+      [
+       "Block",
+       "+18",
+       "Legend"
+      ],
+      [
+       "HP",
+       "+80",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
+       "+9",
+       "Rare"
+      ]
+     ],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -33459,10 +33562,10 @@
     },
     {
      "slotPosName": "Arcana1",
-     "name": "Chalice of Magic",
+     "name": "Chalice of Vigor",
      "grade": "Unique",
      "enchantLevel": 4,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_DefenceSet2.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
      "max": 5,
      "slots": 0,
      "stones": [],
@@ -33611,11 +33714,11 @@
     {
      "name": "Time [Siel]",
      "statSecondList": [
-      "Combat Speed +5.1%",
-      "Double Resist +5.1%"
+      "Combat Speed +7.5%",
+      "Double Resist +7.5%"
      ],
      "type": "Time",
-     "value": 51
+     "value": 75
     },
     {
      "name": "Destruction [Zikel]",
@@ -33656,21 +33759,21 @@
     {
      "name": "Space [Israphel]",
      "statSecondList": [
-      "Move Speed +6%",
-      "Block increase +6%"
+      "Move Speed +3.6%",
+      "Block increase +3.6%"
      ],
      "type": "Space",
-     "value": 60
+     "value": 36
     },
     {
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2737
+     "value": 2751
     }
    ],
    "title": {
-    "ownedCount": 215,
+    "ownedCount": 216,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -33688,8 +33791,8 @@
       "grade": "Unique",
       "id": 22010061,
       "name": "Through Hell and Back",
-      "ownedCount": 68,
-      "ownedPercent": 67,
+      "ownedCount": 69,
+      "ownedPercent": 68,
       "statList": [
        {
         "desc": "Block +10"
@@ -33796,8 +33899,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 49,
-      "openPercent": 32,
+      "openNodeCount": 57,
+      "openPercent": 38,
       "totalNodeCount": 152
      },
      {
@@ -34217,7 +34320,7 @@
      "6|12|Common|0|PvE Attack",
      "6|10|Common|0|Boss Attack",
      "6|9|Rare|0|PvE Attack, PvE Defense",
-     "8|1|Unique|0|PvE Damage Tolerance",
+     "8|1|Unique|1|PvE Damage Tolerance",
      "7|15|Common|0|PvE Attack",
      "7|14|Rare|0|PvE Accuracy, PvE Evasion",
      "8|6|Common|0|PvE Accuracy",
@@ -34248,7 +34351,7 @@
      "9|11|Common|0|Boss Defense",
      "9|10|Common|0|Boss Attack",
      "9|8|Common|1|PvE Attack",
-     "9|15|Common|0|Max HP",
+     "9|15|Common|1|Max HP",
      "9|14|Rare|0|PvE Attack, PvE Defense",
      "9|13|Common|0|PvE Accuracy",
      "9|12|Rare|0|Boss Attack, Boss Defense",
@@ -34260,23 +34363,23 @@
      "10|12|Common|0|PvE Evasion",
      "10|10|Legend|0|Critical Hit",
      "10|9|Common|1|PvE Evasion",
-     "10|15|Common|0|PvE Defense",
+     "10|15|Common|1|PvE Defense",
      "12|6|Legend|0|Critical Hit Resist",
      "12|4|Rare|0|PvE Attack, PvE Defense",
      "12|10|Common|1|Boss Defense",
      "12|9|Rare|1|PvE Accuracy, PvE Evasion",
-     "11|13|Common|0|Boss Attack",
-     "11|12|Legend|0|Boss Damage Tolerance",
+     "11|13|Common|1|Boss Attack",
+     "11|12|Legend|1|Boss Damage Tolerance",
      "12|2|Common|1|PvE Evasion",
-     "11|15|Rare|0|PvE Accuracy, PvE Evasion",
-     "11|14|Common|0|Boss Defense",
+     "11|15|Rare|1|PvE Accuracy, PvE Evasion",
+     "11|14|Common|1|Boss Defense",
      "13|7|Common|1|PvE Accuracy",
      "13|6|Common|1|Boss Defense",
      "13|5|Common|1|PvE Attack",
      "13|4|Common|1|PvE Evasion",
      "13|9|Common|1|Boss Attack",
      "13|8|Common|1|PvE Evasion",
-     "12|14|Common|0|PvE Attack",
+     "12|14|Common|1|PvE Attack",
      "12|12|Common|1|PvE Accuracy",
      "12|11|Common|1|PvE Attack",
      "13|3|Common|1|PvE Defense",
@@ -34535,7 +34638,7 @@
       "id": 17040000,
       "name": "Judgment Thunder",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -34555,7 +34658,7 @@
       "id": 17150000,
       "name": "Divine Aura",
       "needLevel": 3,
-      "skillLevel": 4
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -34575,7 +34678,7 @@
       "id": 17370000,
       "name": "Lightning Strike Scattershot",
       "needLevel": 5,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -34595,7 +34698,7 @@
       "id": 17350000,
       "name": "Condemnation",
       "needLevel": 8,
-      "skillLevel": 19
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -34705,7 +34808,7 @@
       "id": 17770000,
       "name": "Prayer of Concentration",
       "needLevel": 17,
-      "skillLevel": 17
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -34715,7 +34818,7 @@
       "id": 17780000,
       "name": "Earth's Grace",
       "needLevel": 21,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -34725,7 +34828,7 @@
       "id": 17790000,
       "name": "Survival Willpower",
       "needLevel": 23,
-      "skillLevel": 17
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -34865,7 +34968,7 @@
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 22,
-      "skillLevel": 6
+      "skillLevel": 9
      }
     ]
    },
@@ -34879,9 +34982,9 @@
     "wing": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
-     "id": 40201900,
-     "name": "Dark Veil Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_010.png",
+     "id": 40101000,
+     "name": "Forest Spirit Wings"
     },
     "wingSkin": {
      "enchantLevel": 0,
@@ -35083,6 +35186,11 @@
     },
     {
      "date": "2026-12-11",
+     "cp": 76843,
+     "il": 1493
+    },
+    {
+     "date": "2026-12-12",
      "cp": 76843,
      "il": 1493
     }
@@ -37238,6 +37346,11 @@
      "date": "2026-12-11",
      "cp": 70335,
      "il": 1268
+    },
+    {
+     "date": "2026-12-12",
+     "cp": 70335,
+     "il": 1268
     }
    ],
    "server": "Tassin",
@@ -39335,6 +39448,11 @@
      "date": "2026-12-11",
      "cp": 70980,
      "il": 1351
+    },
+    {
+     "date": "2026-12-12",
+     "cp": 70980,
+     "il": 1351
     }
    ],
    "server": "Tassin",
@@ -41161,8 +41279,178 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 00:04 UTC",
+ "updated": "2026-12-12 00:45 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 00:43",
+   "n": "CutieCatty",
+   "x": "Nuakum Breastplate +10 → +11"
+  },
+  {
+   "t": "2026-12-12 00:43",
+   "n": "CutieCatty",
+   "x": "Nuakum Greaves +11 → +15"
+  },
+  {
+   "t": "2026-12-12 00:43",
+   "n": "CutieCatty",
+   "x": "Nuakum Boots +10 → +15"
+  },
+  {
+   "t": "2026-12-12 00:43",
+   "n": "CutieCatty",
+   "x": "Enraged Kromede Ring +10 → +11"
+  },
+  {
+   "t": "2026-12-12 00:43",
+   "n": "CutieCatty",
+   "x": "Mirror of Vigor +4 → +5"
+  },
+  {
+   "t": "2026-12-12 00:43",
+   "n": "CutieCatty",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-12 00:43",
+   "n": "CutieCatty",
+   "x": "opened 8 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-12 00:43",
+   "n": "CutieCatty",
+   "x": "skills up: Earth's Promise 17"
+  },
+  {
+   "t": "2026-12-12 00:41",
+   "n": "uTril",
+   "x": "new Chalice of Vigor +4"
+  },
+  {
+   "t": "2026-12-12 00:41",
+   "n": "uTril",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-12 00:41",
+   "n": "uTril",
+   "x": "opened 8 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-12 00:41",
+   "n": "uTril",
+   "x": "skills up: Judgment Thunder 17, Divine Aura 6, Earth's Grace 16, Noble Aura 9"
+  },
+  {
+   "t": "2026-12-12 00:40",
+   "n": "iLen",
+   "x": "new Nuakum Guard +10"
+  },
+  {
+   "t": "2026-12-12 00:40",
+   "n": "iLen",
+   "x": "Liberator Bracelet +0 → +10"
+  },
+  {
+   "t": "2026-12-12 00:40",
+   "n": "iLen",
+   "x": "new Mirror of Vigor +0"
+  },
+  {
+   "t": "2026-12-12 00:40",
+   "n": "iLen",
+   "x": "2 new titles"
+  },
+  {
+   "t": "2026-12-12 00:40",
+   "n": "iLen",
+   "x": "skills up: Defiance 9, Inspiring Spell 15"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "Nuakum Breastplate +11 → +13"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "Nuakum Greaves +11 → +12"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "Nuakum Helm +11 → +13"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "Nuakum Pauldrons +12 → +13"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "Nuakum Gloves +12 → +13"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "Nuakum Boots +11 → +12"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "Nuakum Cloak +11 → +12"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "Enraged Kromede Necklace +12 → +13"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "Enraged Kromede Earrings +11 → +13"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "Enraged Kromede Ring +12 → +13"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "Enraged Kromede Ring +11 → +12"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "Ascension Bracelet +11 → +13"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "opened 18 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "IBrook",
+   "x": "skills up: Cold Storm 17"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "DeathRunner",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-12 00:35",
+   "n": "DeathRunner",
+   "x": "skills up: Heart Gore 19, Exploit Weakness 22, Rear Smite 26, Ambush Stance 17"
+  },
   {
    "t": "2026-12-11 17:20",
    "n": "IBrook",
@@ -42492,176 +42780,6 @@
    "t": "2026-11-26 04:32",
    "n": "DeathRunner",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-26 04:32",
-   "n": "DeathRunner",
-   "x": "skills up: Evasion Contract 11"
-  },
-  {
-   "t": "2026-11-26 04:02",
-   "n": "DeathRunner",
-   "x": "skills up: Rear Smite 22"
-  },
-  {
-   "t": "2026-11-26 01:05",
-   "n": "YasuoMain4",
-   "x": "Spiritforged Staff +0 → +10"
-  },
-  {
-   "t": "2026-11-26 00:16",
-   "n": "CutieCatty",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-25 22:04",
-   "n": "CutieCatty",
-   "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-25 22:02",
-   "n": "DeathRunner",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-25 22:02",
-   "n": "DeathRunner",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-25 20:04",
-   "n": "uTril",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-25 19:34",
-   "n": "uTril",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-25 19:34",
-   "n": "uTril",
-   "x": "skills up: Light of Protection 20"
-  },
-  {
-   "t": "2026-11-25 19:32",
-   "n": "DeathRunner",
-   "x": "skills up: Impact Hit 19"
-  },
-  {
-   "t": "2026-11-25 19:04",
-   "n": "uTril",
-   "x": "Nuakum Guard +14 → +15"
-  },
-  {
-   "t": "2026-11-25 19:04",
-   "n": "uTril",
-   "x": "skills up: Absolution 20, Prayer of Amplification 15, Noble Aura 5"
-  },
-  {
-   "t": "2026-11-25 19:02",
-   "n": "DeathRunner",
-   "x": "skills up: Evasion Contract 10"
-  },
-  {
-   "t": "2026-11-25 17:32",
-   "n": "DeathRunner",
-   "x": "Bell of Vigor +3 → +4"
-  },
-  {
-   "t": "2026-11-25 17:32",
-   "n": "DeathRunner",
-   "x": "skills up: Heart Gore 20, Exploit Weakness 21, Apply Poison 16"
-  },
-  {
-   "t": "2026-11-25 16:32",
-   "n": "DeathRunner",
-   "x": "Mirror of Vigor +4 → +5"
-  },
-  {
-   "t": "2026-11-25 16:32",
-   "n": "DeathRunner",
-   "x": "skills up: Rear Smite 21, Evasion Contract 8"
-  },
-  {
-   "t": "2026-11-25 15:01",
-   "n": "YasuoMain",
-   "x": "skills up: Ruinous Blow 19"
-  },
-  {
-   "t": "2026-11-25 14:32",
-   "n": "DeathRunner",
-   "x": "skills up: Triniel's Dagger 15, Evasion Contract 6"
-  },
-  {
-   "t": "2026-11-25 06:32",
-   "n": "DeathRunner",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-25 06:02",
-   "n": "DeathRunner",
-   "x": "skills up: Triniel's Dagger 13"
-  },
-  {
-   "t": "2026-11-24 23:34",
-   "n": "uTril",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-24 23:04",
-   "n": "uTril",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-24 23:04",
-   "n": "uTril",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-24 19:32",
-   "n": "DeathRunner",
-   "x": "skills up: Defense Break 14, Triniel's Dagger 12"
-  },
-  {
-   "t": "2026-11-24 19:02",
-   "n": "DeathRunner",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-24 14:04",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-24 10:02",
-   "n": "DeathRunner",
-   "x": "skills up: Triniel's Dagger 11"
-  },
-  {
-   "t": "2026-11-24 09:02",
-   "n": "DeathRunner",
-   "x": "Chalice of Vigor +4 → +5"
-  },
-  {
-   "t": "2026-11-24 09:02",
-   "n": "DeathRunner",
-   "x": "skills up: Rear Smite 20, Determination 18"
-  },
-  {
-   "t": "2026-11-24 08:03",
-   "n": "uTril",
-   "x": "skills up: Summon Resurrection 5"
-  },
-  {
-   "t": "2026-11-24 07:33",
-   "n": "uTril",
-   "x": "skills up: Power Burst 5, Prayer of Amplification 10, Earth Punishment 20"
-  },
-  {
-   "t": "2026-11-24 06:03",
-   "n": "uTril",
-   "x": "skills up: Noble Aura 5"
   }
  ]
 }

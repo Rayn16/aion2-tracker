@@ -29253,15 +29253,15 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 125994,
-     "il": 2570
+     "cp": 125812,
+     "il": 2597
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 125994,
-   "il": 2570,
+   "cp": 125812,
+   "il": 2597,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29341,30 +29341,30 @@
     },
     {
      "slotPosName": "Torso",
-     "name": "Vakron Breastplate",
+     "name": "Nuakum Breastplate",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Torso.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "HP",
-       "+30",
+       "Evasion Bonus",
+       "+10",
+       "Legend"
+      ],
+      [
+       "Critical Hit Resist",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Block",
+       "+7",
        "Common"
       ],
       [
-       "Evasion Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Evasion Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
+       "Critical Hit",
        "+5",
        "Common"
       ]
@@ -29455,27 +29455,27 @@
     },
     {
      "slotPosName": "Shoulder",
-     "name": "Vakron Pauldrons",
+     "name": "Nuakum Pauldrons",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Shoulder.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Accuracy Bonus",
+       "Critical Hit Resist",
        "+7",
        "Rare"
       ],
       [
-       "MP",
-       "+15",
+       "Evasion Bonus",
+       "+5",
        "Common"
       ],
       [
        "MP",
-       "+15",
-       "Common"
+       "+30",
+       "Rare"
       ],
       [
        "Critical Hit Resist",
@@ -30004,12 +30004,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.7%",
-      "Block increase +3.7%",
-      "Critical Hit Resist increase +3.7%"
+      "Evasion increase +2.5%",
+      "Block increase +2.5%",
+      "Critical Hit Resist increase +2.5%"
      ],
      "type": "DEX",
-     "value": 37
+     "value": 25
     },
     {
      "name": "Intelligence",
@@ -30022,10 +30022,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +4.4%"
+      "HP increase +2.7%"
      ],
      "type": "CON",
-     "value": 44
+     "value": 27
     },
     {
      "name": "Precision",
@@ -30136,11 +30136,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2570
+     "value": 2597
     }
    ],
    "title": {
-    "ownedCount": 216,
+    "ownedCount": 217,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -30158,8 +30158,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 68,
-      "ownedPercent": 64,
+      "ownedCount": 69,
+      "ownedPercent": 65,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -31112,7 +31112,7 @@
       "id": 18710000,
       "name": "Blessing of Life",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -31122,7 +31122,7 @@
       "id": 18720000,
       "name": "Crossguard",
       "needLevel": 6,
-      "skillLevel": 13
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -31172,7 +31172,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 17,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -41279,8 +41279,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 19:34 UTC",
+ "updated": "2026-12-12 20:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 20:03",
+   "n": "iLen",
+   "x": "new Nuakum Breastplate +10"
+  },
+  {
+   "t": "2026-12-12 20:03",
+   "n": "iLen",
+   "x": "new Nuakum Pauldrons +10"
+  },
+  {
+   "t": "2026-12-12 20:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-12 20:03",
+   "n": "iLen",
+   "x": "skills up: Blessing of Life 14, Raging Spell 17"
+  },
   {
    "t": "2026-12-12 19:33",
    "n": "iLen",
@@ -42760,26 +42780,6 @@
    "t": "2026-11-26 06:34",
    "n": "uTril",
    "x": "Nuakum Gloves +10 → +11"
-  },
-  {
-   "t": "2026-11-26 06:34",
-   "n": "uTril",
-   "x": "Nuakum Boots +10 → +11"
-  },
-  {
-   "t": "2026-11-26 06:34",
-   "n": "uTril",
-   "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-26 06:04",
-   "n": "uTril",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-26 06:04",
-   "n": "uTril",
-   "x": "skills up: Summon Resurrection 5"
   }
  ]
 }

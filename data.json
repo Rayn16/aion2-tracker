@@ -19241,15 +19241,15 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 162345,
-     "il": 2775
+     "cp": 162413,
+     "il": 2779
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 162345,
-   "il": 2775,
+   "cp": 162413,
+   "il": 2779,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19525,7 +19525,7 @@
      "slotPosName": "Boots",
      "name": "Nuakum Boots",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
@@ -19651,44 +19651,6 @@
      ]
     },
     {
-     "slotPosName": "Earring1",
-     "name": "Enraged Kromede Earrings",
-     "grade": "Unique",
-     "enchantLevel": 13,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "MP",
-       "+15",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
      "slotPosName": "Earring2",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
@@ -19715,6 +19677,44 @@
       [
        "Attack",
        "+2",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Earring1",
+     "name": "Enraged Kromede Earrings",
+     "grade": "Unique",
+     "enchantLevel": 13,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "MP",
+       "+30",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+15",
        "Common"
       ]
      ],
@@ -20123,7 +20123,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2775
+     "value": 2779
     }
    ],
    "title": {
@@ -20253,8 +20253,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 27,
-      "openPercent": 18,
+      "openNodeCount": 29,
+      "openPercent": 19,
       "totalNodeCount": 152
      },
      {
@@ -20764,7 +20764,7 @@
      "11|3|Common|0|Boss Defense",
      "11|2|Legend|0|Boss Damage Boost",
      "11|4|Common|0|PvE Accuracy",
-     "11|6|Common|0|PvE Defense",
+     "11|6|Common|1|PvE Defense",
      "11|9|Common|1|PvE Defense",
      "10|10|Legend|1|Critical Hit",
      "10|9|Common|1|PvE Evasion",
@@ -20773,7 +20773,7 @@
      "12|4|Rare|0|PvE Attack, PvE Defense",
      "12|6|Legend|0|Critical Hit Resist",
      "12|10|Common|0|Boss Defense",
-     "12|9|Rare|0|PvE Accuracy, PvE Evasion",
+     "12|9|Rare|1|PvE Accuracy, PvE Evasion",
      "11|13|Common|0|Boss Attack",
      "11|12|Legend|0|Boss Damage Tolerance",
      "11|15|Rare|0|PvE Accuracy, PvE Evasion",
@@ -29253,43 +29253,43 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 122620,
-     "il": 2553
+     "cp": 123519,
+     "il": 2570
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 122620,
-   "il": 2553,
+   "cp": 123519,
+   "il": 2570,
    "gear": [
     {
      "slotPosName": "MainHand",
-     "name": "Aulamus Staff",
+     "name": "Enraged Kromede Rod",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_ST_0028_T05.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_ST_0041_T06.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Evasion Bonus",
-       "+7",
+       "HP",
+       "+45",
+       "Common"
+      ],
+      [
+       "Critical Hit",
+       "+13",
+       "Legend"
+      ],
+      [
+       "Defense",
+       "+40",
        "Rare"
       ],
       [
        "Block",
-       "+10",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "Accuracy Bonus",
-       "+7",
+       "+13",
        "Rare"
       ]
      ],
@@ -30136,7 +30136,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2553
+     "value": 2570
     }
    ],
    "title": {
@@ -41279,8 +41279,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 00:45 UTC",
+ "updated": "2026-12-12 01:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 01:03",
+   "n": "iLen",
+   "x": "new Enraged Kromede Rod +10"
+  },
+  {
+   "t": "2026-12-12 01:02",
+   "n": "IBrook",
+   "x": "Nuakum Boots +12 → +13"
+  },
+  {
+   "t": "2026-12-12 01:02",
+   "n": "IBrook",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-12 00:43",
    "n": "CutieCatty",
@@ -42765,21 +42780,6 @@
    "t": "2026-11-26 05:04",
    "n": "uTril",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-11-26 05:02",
-   "n": "DeathRunner",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-26 05:02",
-   "n": "DeathRunner",
-   "x": "skills up: Impact Hit 20"
-  },
-  {
-   "t": "2026-11-26 04:32",
-   "n": "DeathRunner",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

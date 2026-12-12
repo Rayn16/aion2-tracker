@@ -29253,15 +29253,15 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 125986,
-     "il": 2603
+     "cp": 129931,
+     "il": 2604
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 125986,
-   "il": 2603,
+   "cp": 129931,
+   "il": 2604,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -30004,12 +30004,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.5%",
-      "Block increase +2.5%",
-      "Critical Hit Resist increase +2.5%"
+      "Evasion increase +3.7%",
+      "Block increase +3.7%",
+      "Critical Hit Resist increase +3.7%"
      ],
      "type": "DEX",
-     "value": 25
+     "value": 37
     },
     {
      "name": "Intelligence",
@@ -30022,10 +30022,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.7%"
+      "HP increase +4.4%"
      ],
      "type": "CON",
-     "value": 27
+     "value": 44
     },
     {
      "name": "Precision",
@@ -30136,7 +30136,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2603
+     "value": 2604
     }
    ],
    "title": {
@@ -31132,7 +31132,7 @@
       "id": 18730000,
       "name": "Protection Circle",
       "needLevel": 9,
-      "skillLevel": 12
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -31172,7 +31172,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 17,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -31302,7 +31302,7 @@
       "id": 18250000,
       "name": "Power of the Storm",
       "needLevel": 22,
-      "skillLevel": 18
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -41279,8 +41279,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 20:34 UTC",
+ "updated": "2026-12-12 21:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 21:03",
+   "n": "iLen",
+   "x": "skills up: Power of the Storm 20"
+  },
   {
    "t": "2026-12-12 20:33",
    "n": "iLen",
@@ -42775,11 +42780,6 @@
    "t": "2026-11-26 06:34",
    "n": "uTril",
    "x": "Nuakum Greaves +10 → +11"
-  },
-  {
-   "t": "2026-11-26 06:34",
-   "n": "uTril",
-   "x": "Nuakum Helm +10 → +12"
   }
  ]
 }

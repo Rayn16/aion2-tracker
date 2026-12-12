@@ -32884,15 +32884,15 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 152956,
-     "il": 2751
+     "cp": 153219,
+     "il": 2755
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 152956,
-   "il": 2751,
+   "cp": 153219,
+   "il": 2755,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -33769,7 +33769,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2751
+     "value": 2755
     }
    ],
    "title": {
@@ -33899,7 +33899,7 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 57,
+      "openNodeCount": 58,
       "openPercent": 38,
       "totalNodeCount": 152
      },
@@ -34334,7 +34334,7 @@
      "9|3|Common|0|PvE Defense",
      "9|2|Rare|1|PvE Accuracy, PvE Evasion",
      "9|1|Common|1|PvE Attack",
-     "8|15|Unique|0|PvE Damage Tolerance",
+     "8|15|Unique|1|PvE Damage Tolerance",
      "9|6|Common|0|Boss Defense",
      "9|5|Legend|0|Boss Damage Tolerance",
      "9|4|Common|0|PvE Evasion",
@@ -41279,8 +41279,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 13:04 UTC",
+ "updated": "2026-12-12 13:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 13:33",
+   "n": "uTril",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-12 01:03",
    "n": "iLen",
@@ -42775,11 +42780,6 @@
    "t": "2026-11-26 05:32",
    "n": "DeathRunner",
    "x": "skills up: Evasion Contract 12"
-  },
-  {
-   "t": "2026-11-26 05:04",
-   "n": "uTril",
-   "x": "1 new title"
   }
  ]
 }

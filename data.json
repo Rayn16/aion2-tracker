@@ -28257,11 +28257,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.9%",
-      "Critical Hit increase +2.9%"
+      "Accuracy increase +3%",
+      "Critical Hit increase +3%"
      ],
      "type": "AGI",
-     "value": 29
+     "value": 30
     },
     {
      "name": "Willpower",
@@ -29253,14 +29253,14 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 119089,
+     "cp": 125989,
      "il": 2570
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 119089,
+   "cp": 125989,
    "il": 2570,
    "gear": [
     {
@@ -30030,11 +30030,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +1.4%",
-      "Critical Hit increase +1.4%"
+      "Accuracy increase +1.5%",
+      "Critical Hit increase +1.5%"
      ],
      "type": "AGI",
-     "value": 14
+     "value": 15
     },
     {
      "name": "Willpower",
@@ -31302,7 +31302,7 @@
       "id": 18250000,
       "name": "Power of the Storm",
       "needLevel": 22,
-      "skillLevel": 15
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -41279,8 +41279,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 18:34 UTC",
+ "updated": "2026-12-12 19:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 19:03",
+   "n": "iLen",
+   "x": "skills up: Power of the Storm 18"
+  },
   {
    "t": "2026-12-12 17:33",
    "n": "iLen",
@@ -42775,11 +42780,6 @@
    "t": "2026-11-26 05:34",
    "n": "uTril",
    "x": "skills up: Summon Resurrection 2"
-  },
-  {
-   "t": "2026-11-26 05:32",
-   "n": "DeathRunner",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

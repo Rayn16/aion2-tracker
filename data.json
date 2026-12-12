@@ -16934,15 +16934,15 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 221792,
-     "il": 3095
+     "cp": 221690,
+     "il": 3096
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221792,
-   "il": 3095,
+   "cp": 221690,
+   "il": 3096,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17705,10 +17705,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.8%"
+      "HP increase +3.5%"
      ],
      "type": "CON",
-     "value": 18
+     "value": 35
     },
     {
      "name": "Precision",
@@ -17819,7 +17819,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3095
+     "value": 3096
     }
    ],
    "title": {
@@ -17958,8 +17958,8 @@
       "id": 46,
       "name": "Azphel",
       "open": 1,
-      "openNodeCount": 38,
-      "openPercent": 25,
+      "openNodeCount": 39,
+      "openPercent": 26,
       "totalNodeCount": 152
      }
     ]
@@ -18625,7 +18625,7 @@
      "11|14|Common|0|PvP Attack",
      "11|13|Common|0|PvP Evasion",
      "11|11|Legend|0|Status Effect Resist",
-     "11|10|Common|0|PvP Critical Hit Resist",
+     "11|10|Common|1|PvP Critical Hit Resist",
      "12|9|Common|1|PvP Critical Hit",
      "12|7|Common|0|PvP Evasion",
      "12|5|Common|0|PvP Attack",
@@ -18878,7 +18878,7 @@
       "id": 13790000,
       "name": "Revitalization Contract",
       "needLevel": 23,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -41279,8 +41279,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 22:04 UTC",
+ "updated": "2026-12-12 22:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 22:32",
+   "n": "DeathRunner",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-12 22:02",
    "n": "DeathRunner",
@@ -42775,11 +42780,6 @@
    "t": "2026-11-26 12:34",
    "n": "uTril",
    "x": "skills up: Empyrean Lord's Grace 16"
-  },
-  {
-   "t": "2026-11-26 12:31",
-   "n": "YasuoMain",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

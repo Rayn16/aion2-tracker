@@ -16934,15 +16934,15 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 221030,
-     "il": 3092
+     "cp": 221768,
+     "il": 3095
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221030,
-   "il": 3092,
+   "cp": 221768,
+   "il": 3095,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17819,7 +17819,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3092
+     "value": 3095
     }
    ],
    "title": {
@@ -17958,8 +17958,8 @@
       "id": 46,
       "name": "Azphel",
       "open": 1,
-      "openNodeCount": 36,
-      "openPercent": 24,
+      "openNodeCount": 38,
+      "openPercent": 25,
       "totalNodeCount": 152
      }
     ]
@@ -18513,8 +18513,8 @@
      "3|11|Common|0|PvE Attack"
     ],
     "46": [
-     "1|7|Common|0|PvP Accuracy",
-     "1|6|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
+     "1|7|Common|1|PvP Accuracy",
+     "1|6|Rare|1|PvP Critical Hit, PvP Critical Hit Resist",
      "1|4|Legend|0|Status Effect Chance",
      "1|3|Common|0|PvP Defense",
      "1|2|Common|0|PvP Attack",
@@ -29253,14 +29253,14 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 129931,
+     "cp": 125447,
      "il": 2604
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 129931,
+   "cp": 125447,
    "il": 2604,
    "gear": [
     {
@@ -29996,28 +29996,28 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +1.3%"
+      "Attack increase +2.4%"
      ],
      "type": "STR",
-     "value": 13
+     "value": 24
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.7%",
-      "Block increase +3.7%",
-      "Critical Hit Resist increase +3.7%"
+      "Evasion increase +2.5%",
+      "Block increase +2.5%",
+      "Critical Hit Resist increase +2.5%"
      ],
      "type": "DEX",
-     "value": 37
+     "value": 25
     },
     {
      "name": "Intelligence",
      "statSecondList": [
-      "Status Effect Chance +3.4%"
+      "Status Effect Chance +1.7%"
      ],
      "type": "INT",
-     "value": 34
+     "value": 17
     },
     {
      "name": "Constitution",
@@ -31032,7 +31032,7 @@
       "id": 18100000,
       "name": "Dark Crush",
       "needLevel": 4,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -31102,7 +31102,7 @@
       "id": 18200000,
       "name": "Defiance",
       "needLevel": 16,
-      "skillLevel": 9
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -31122,7 +31122,7 @@
       "id": 18720000,
       "name": "Crossguard",
       "needLevel": 6,
-      "skillLevel": 12
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -31132,7 +31132,7 @@
       "id": 18730000,
       "name": "Protection Circle",
       "needLevel": 9,
-      "skillLevel": 11
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -31152,7 +31152,7 @@
       "id": 18750000,
       "name": "Attack Preparation",
       "needLevel": 13,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -31202,7 +31202,7 @@
       "id": 18800000,
       "name": "Wind's Promise",
       "needLevel": 25,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -32884,14 +32884,14 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 153243,
+     "cp": 153334,
      "il": 2755
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 153243,
+   "cp": 153334,
    "il": 2755,
    "gear": [
     {
@@ -41279,8 +41279,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 21:05 UTC",
+ "updated": "2026-12-12 21:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 21:33",
+   "n": "iLen",
+   "x": "skills up: Dark Crush 18, Attack Preparation 16, Wind's Promise 17"
+  },
+  {
+   "t": "2026-12-12 21:32",
+   "n": "DeathRunner",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-12 21:03",
    "n": "iLen",
@@ -42770,16 +42780,6 @@
    "t": "2026-11-26 11:51",
    "n": "uTril",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-11-26 06:34",
-   "n": "uTril",
-   "x": "Nuakum Breastplate +10 → +11"
-  },
-  {
-   "t": "2026-11-26 06:34",
-   "n": "uTril",
-   "x": "Nuakum Greaves +10 → +11"
   }
  ]
 }

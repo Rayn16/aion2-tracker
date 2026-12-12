@@ -16934,14 +16934,14 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 221768,
+     "cp": 221792,
      "il": 3095
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221768,
+   "cp": 221792,
    "il": 3095,
    "gear": [
     {
@@ -17823,7 +17823,7 @@
     }
    ],
    "title": {
-    "ownedCount": 257,
+    "ownedCount": 259,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -17841,8 +17841,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 90,
-      "ownedPercent": 85,
+      "ownedCount": 91,
+      "ownedPercent": 86,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -17866,8 +17866,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 83,
-      "ownedPercent": 84,
+      "ownedCount": 84,
+      "ownedPercent": 85,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -29253,14 +29253,14 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 125447,
+     "cp": 135947,
      "il": 2604
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 125447,
+   "cp": 135947,
    "il": 2604,
    "gear": [
     {
@@ -41279,8 +41279,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 21:34 UTC",
+ "updated": "2026-12-12 22:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 22:02",
+   "n": "DeathRunner",
+   "x": "2 new titles"
+  },
   {
    "t": "2026-12-12 21:33",
    "n": "iLen",
@@ -42775,11 +42780,6 @@
    "t": "2026-11-26 12:31",
    "n": "YasuoMain",
    "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-26 11:51",
-   "n": "uTril",
-   "x": "1 new title"
   }
  ]
 }

@@ -7284,15 +7284,15 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 188798,
-     "il": 2919
+     "cp": 189222,
+     "il": 2927
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 188798,
-   "il": 2919,
+   "cp": 189222,
+   "il": 2927,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7378,7 +7378,7 @@
      "slotPosName": "Torso",
      "name": "Nuakum Breastplate",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 12,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
      "max": 15,
      "slots": 4,
@@ -7492,7 +7492,7 @@
      "slotPosName": "Shoulder",
      "name": "Nuakum Pauldrons",
      "grade": "Unique",
-     "enchantLevel": 10,
+     "enchantLevel": 12,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
      "max": 15,
      "slots": 4,
@@ -7811,7 +7811,7 @@
      "slotPosName": "Ring2",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 12,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
@@ -8154,7 +8154,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2919
+     "value": 2927
     }
    ],
    "title": {
@@ -8284,8 +8284,8 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 67,
-      "openPercent": 44,
+      "openNodeCount": 68,
+      "openPercent": 45,
       "totalNodeCount": 152
      },
      {
@@ -8843,7 +8843,7 @@
      "15|5|Rare|0|PvE Accuracy, PvE Evasion",
      "14|13|Common|1|Boss Defense",
      "14|15|Common|1|PvE Accuracy",
-     "15|1|Unique|0|PvE Damage Tolerance",
+     "15|1|Unique|1|PvE Damage Tolerance",
      "15|14|Common|1|Boss Attack",
      "15|15|Unique|1|PvE Damage Boost"
     ],
@@ -41279,8 +41279,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 23:04 UTC",
+ "updated": "2026-12-12 23:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 23:34",
+   "n": "CutieCatty",
+   "x": "Nuakum Breastplate +11 → +12"
+  },
+  {
+   "t": "2026-12-12 23:34",
+   "n": "CutieCatty",
+   "x": "Nuakum Pauldrons +10 → +12"
+  },
+  {
+   "t": "2026-12-12 23:34",
+   "n": "CutieCatty",
+   "x": "Enraged Kromede Ring +11 → +12"
+  },
+  {
+   "t": "2026-12-12 23:34",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-12 22:32",
    "n": "DeathRunner",
@@ -42760,26 +42780,6 @@
    "t": "2026-11-26 13:34",
    "n": "uTril",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-26 13:04",
-   "n": "uTril",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-26 12:34",
-   "n": "uTril",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-26 12:34",
-   "n": "uTril",
-   "x": "opened 5 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-26 12:34",
-   "n": "uTril",
-   "x": "skills up: Empyrean Lord's Grace 16"
   }
  ]
 }

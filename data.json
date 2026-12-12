@@ -29253,14 +29253,14 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 123519,
+     "cp": 123579,
      "il": 2570
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 123519,
+   "cp": 123579,
    "il": 2570,
    "gear": [
     {
@@ -30140,7 +30140,7 @@
     }
    ],
    "title": {
-    "ownedCount": 214,
+    "ownedCount": 215,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -30205,8 +30205,8 @@
       "grade": "Legend",
       "id": 23020030,
       "name": "Executioner of High Commander Lagta",
-      "ownedCount": 73,
-      "ownedPercent": 72,
+      "ownedCount": 74,
+      "ownedPercent": 73,
       "statList": [
        {
         "desc": "Critical Hit +10"
@@ -41279,8 +41279,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 17:04 UTC",
+ "updated": "2026-12-12 17:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 17:33",
+   "n": "iLen",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-12 13:33",
    "n": "uTril",
@@ -42775,11 +42780,6 @@
    "t": "2026-11-26 05:32",
    "n": "DeathRunner",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-26 05:32",
-   "n": "DeathRunner",
-   "x": "skills up: Evasion Contract 12"
   }
  ]
 }

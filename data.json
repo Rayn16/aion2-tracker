@@ -29253,14 +29253,14 @@
     },
     {
      "date": "2026-12-12",
-     "cp": 125989,
+     "cp": 125994,
      "il": 2570
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 125989,
+   "cp": 125994,
    "il": 2570,
    "gear": [
     {
@@ -30140,7 +30140,7 @@
     }
    ],
    "title": {
-    "ownedCount": 215,
+    "ownedCount": 216,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -30183,8 +30183,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 73,
-      "ownedPercent": 74,
+      "ownedCount": 74,
+      "ownedPercent": 75,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -41279,8 +41279,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-12 19:04 UTC",
+ "updated": "2026-12-12 19:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-12 19:33",
+   "n": "iLen",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-12 19:03",
    "n": "iLen",
@@ -42775,11 +42780,6 @@
    "t": "2026-11-26 06:04",
    "n": "uTril",
    "x": "skills up: Summon Resurrection 5"
-  },
-  {
-   "t": "2026-11-26 05:34",
-   "n": "uTril",
-   "x": "skills up: Summon Resurrection 2"
   }
  ]
 }

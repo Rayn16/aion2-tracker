@@ -41359,9 +41359,2104 @@
    },
    "pcId": 12,
    "race": 2
+  },
+  "cupcakegx911": {
+   "history": [
+    {
+     "date": "2026-12-13",
+     "cp": 88449,
+     "il": 1917
+    }
+   ],
+   "server": "Tassin",
+   "owner": "CutieCatty#meo",
+   "level": 45,
+   "cp": 88449,
+   "il": 1917,
+   "gear": [
+    {
+     "slotPosName": "MainHand",
+     "name": "Aulamus Orb",
+     "grade": "Unique",
+     "enchantLevel": 15,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_OR_0028_T05.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Evasion Bonus",
+       "+5",
+       "Common"
+      ],
+      [
+       "Attack",
+       "+1",
+       "Common"
+      ],
+      [
+       "Evasion Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ]
+     ],
+     "godSlots": 1,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "SubHand",
+     "name": "Bakarma Guard",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_011.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Defense",
+       "+30",
+       "Rare"
+      ],
+      [
+       "Defense",
+       "+10",
+       "Common"
+      ],
+      [
+       "HP",
+       "+60",
+       "Rare"
+      ],
+      [
+       "Defense",
+       "+10",
+       "Common"
+      ]
+     ],
+     "godSlots": 1,
+     "god": [
+      "Theostone: Zikel's Vestige"
+     ],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Torso",
+     "name": "Bakarma Breastplate",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Torso.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "MP",
+       "+30",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
+       "+5",
+       "Common"
+      ],
+      [
+       "Evasion Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Defense",
+       "+30",
+       "Rare"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Pants",
+     "name": "Divine Canyon Greaves",
+     "grade": "Legend",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0072_T05_Pants.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [
+      [
+       "HP",
+       "+30",
+       "Common"
+      ],
+      [
+       "Attack",
+       "+1",
+       "Common"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Helmet",
+     "name": "Divine Canyon Helm",
+     "grade": "Legend",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0072_T05_Helmet.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [
+      [
+       "Critical Hit Resist",
+       "+5",
+       "Common"
+      ],
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ],
+      [
+       "HP",
+       "+30",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Shoulder",
+     "name": "Bakarma Pauldrons",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Shoulder.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Evasion Bonus",
+       "+5",
+       "Common"
+      ],
+      [
+       "Attack",
+       "+1",
+       "Common"
+      ],
+      [
+       "Evasion Bonus",
+       "+5",
+       "Common"
+      ],
+      [
+       "Attack",
+       "+3",
+       "Rare"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Gloves",
+     "name": "Divine Canyon Gloves",
+     "grade": "Legend",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0072_T05_Gloves.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ],
+      [
+       "MP",
+       "+30",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
+       "+5",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Boots",
+     "name": "Divine Canyon Boots",
+     "grade": "Legend",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0072_T05_Boots.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [
+      [
+       "Evasion Bonus",
+       "+5",
+       "Common"
+      ],
+      [
+       "Block",
+       "+7",
+       "Common"
+      ],
+      [
+       "Attack",
+       "+3",
+       "Rare"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Cape",
+     "name": "Bakarma Cloak",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Cape.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Block",
+       "+7",
+       "Common"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Attack",
+       "+1",
+       "Common"
+      ],
+      [
+       "Critical Hit Resist",
+       "+5",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Belt",
+     "name": "Noble Belt",
+     "grade": "Unique",
+     "enchantLevel": 2,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Substance Morph"
+     ]
+    },
+    {
+     "slotPosName": "Necklace",
+     "name": "Aulamus Necklace",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0072.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ],
+      [
+       "HP",
+       "+30",
+       "Common"
+      ],
+      [
+       "Attack",
+       "+3",
+       "Rare"
+      ],
+      [
+       "Critical Hit Resist",
+       "+5",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Earring1",
+     "name": "Aulamus Earrings",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0072.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Attack",
+       "+3",
+       "Rare"
+      ],
+      [
+       "Evasion Bonus",
+       "+5",
+       "Common"
+      ],
+      [
+       "Critical Hit Resist",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Attack",
+       "+3",
+       "Rare"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Earring2",
+     "name": "Aulamus Earrings",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0072.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Attack",
+       "+3",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+15",
+       "Common"
+      ],
+      [
+       "Evasion Bonus",
+       "+5",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Ring1",
+     "name": "Berk Ring",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0066.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Evasion Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+15",
+       "Common"
+      ],
+      [
+       "Block",
+       "+7",
+       "Common"
+      ],
+      [
+       "HP",
+       "+30",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Ring2",
+     "name": "Aulamus Ring",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Evasion Bonus",
+       "+5",
+       "Common"
+      ],
+      [
+       "Attack",
+       "+1",
+       "Common"
+      ],
+      [
+       "MP",
+       "+30",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Bracelet2",
+     "name": "Ascension Bracelet",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ],
+      [
+       "HP",
+       "+30",
+       "Common"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ],
+      [
+       "HP",
+       "+60",
+       "Rare"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Ascension"
+     ]
+    },
+    {
+     "slotPosName": "Bracelet1",
+     "name": "Liberator Bracelet",
+     "grade": "Legend",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0071.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ],
+      [
+       "Defense",
+       "+10",
+       "Common"
+      ],
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Crafting",
+      "Quest"
+     ]
+    },
+    {
+     "slotPosName": "Rune2",
+     "name": "Clash Rune",
+     "grade": "Special",
+     "enchantLevel": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Quest"
+     ]
+    },
+    {
+     "slotPosName": "Rune1",
+     "name": "Clash Rune",
+     "grade": "Special",
+     "enchantLevel": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Quest"
+     ]
+    },
+    {
+     "slotPosName": "Amulet",
+     "name": "Revelation Amulet",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Substance Morph"
+     ]
+    },
+    {
+     "slotPosName": "Arcana1",
+     "name": "Chalice of Vigor",
+     "grade": "Common",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
+     "max": 2,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
+    },
+    {
+     "slotPosName": "Arcana2",
+     "name": "Parchment of Magic",
+     "grade": "Rare",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_DefenceSet2.png",
+     "max": 3,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
+    },
+    {
+     "slotPosName": "Arcana3",
+     "name": "Compass of Vigor",
+     "grade": "Rare",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
+     "max": 3,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
+    },
+    {
+     "slotPosName": "Arcana4",
+     "name": "Bell of Magic",
+     "grade": "Common",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
+     "max": 2,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
+    },
+    {
+     "slotPosName": "Arcana5",
+     "name": "Mirror of Magic",
+     "grade": "Common",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_DefenceSet2.png",
+     "max": 2,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
+    }
+   ],
+   "pic": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=2323&charKey=653866370898960826",
+   "stats": [
+    {
+     "name": "Might",
+     "statSecondList": [
+      "Attack increase +2%"
+     ],
+     "type": "STR",
+     "value": 20
+    },
+    {
+     "name": "Dexterity",
+     "statSecondList": [
+      "Evasion increase +0.9%",
+      "Block increase +0.9%",
+      "Critical Hit Resist increase +0.9%"
+     ],
+     "type": "DEX",
+     "value": 9
+    },
+    {
+     "name": "Intelligence",
+     "statSecondList": null,
+     "type": "INT",
+     "value": 0
+    },
+    {
+     "name": "Constitution",
+     "statSecondList": [
+      "HP increase +1.4%"
+     ],
+     "type": "CON",
+     "value": 14
+    },
+    {
+     "name": "Precision",
+     "statSecondList": [
+      "Accuracy increase +0.7%",
+      "Critical Hit increase +0.7%"
+     ],
+     "type": "AGI",
+     "value": 7
+    },
+    {
+     "name": "Willpower",
+     "statSecondList": null,
+     "type": "WIS",
+     "value": 0
+    },
+    {
+     "name": "Justice [Nezekan]",
+     "statSecondList": [
+      "Defense increase +4.1%",
+      "Perfect Chance +4.1%"
+     ],
+     "type": "Justice",
+     "value": 41
+    },
+    {
+     "name": "Freedom [Vaizel]",
+     "statSecondList": [
+      "Accuracy increase +4%",
+      "Evasion increase +4%"
+     ],
+     "type": "Freedom",
+     "value": 40
+    },
+    {
+     "name": "Illusion [Kaisinel]",
+     "statSecondList": [
+      "Cooldown -0.7%",
+      "Endurance Penetration +0.7%"
+     ],
+     "type": "Illusion",
+     "value": 7
+    },
+    {
+     "name": "Life [Yustiel]",
+     "statSecondList": [
+      "HP increase +1.5%",
+      "Restoration +1.5%"
+     ],
+     "type": "Life",
+     "value": 15
+    },
+    {
+     "name": "Time [Siel]",
+     "statSecondList": [
+      "Combat Speed +4.9%",
+      "Double Resist +4.9%"
+     ],
+     "type": "Time",
+     "value": 49
+    },
+    {
+     "name": "Destruction [Zikel]",
+     "statSecondList": [
+      "Attack increase +1.4%",
+      "Perfect Resist +1.4%"
+     ],
+     "type": "Destruction",
+     "value": 14
+    },
+    {
+     "name": "Death [Triniel]",
+     "statSecondList": [
+      "Critical Hit increase +4.6%",
+      "Restoration Penetration +4.6%"
+     ],
+     "type": "Death",
+     "value": 46
+    },
+    {
+     "name": "Wisdom [Lumiel]",
+     "statSecondList": [
+      "MP Cost -1.9%",
+      "Double Chance +1.9%"
+     ],
+     "type": "Wisdom",
+     "value": 19
+    },
+    {
+     "name": "Destiny [Marchutan]",
+     "statSecondList": [
+      "MP increase +2.7%",
+      "Endurance +2.7%"
+     ],
+     "type": "Destiny",
+     "value": 27
+    },
+    {
+     "name": "Space [Israphel]",
+     "statSecondList": [
+      "Move Speed +3.6%",
+      "Block increase +3.6%"
+     ],
+     "type": "Space",
+     "value": 36
+    },
+    {
+     "name": "아이템레벨",
+     "statSecondList": null,
+     "type": "ItemLevel",
+     "value": 1917
+    }
+   ],
+   "title": {
+    "ownedCount": 176,
+    "titleList": [
+     {
+      "equipCategory": "Etc",
+      "equipStatList": [
+       {
+        "desc": "Cooldown Reduction +3%"
+       },
+       {
+        "desc": "HP +900"
+       },
+       {
+        "desc": "Stamina +225"
+       }
+      ],
+      "grade": "Unique",
+      "id": 22010061,
+      "name": "Through Hell and Back",
+      "ownedCount": 59,
+      "ownedPercent": 58,
+      "statList": [
+       {
+        "desc": "Block +10"
+       }
+      ],
+      "totalCount": 102
+     },
+     {
+      "equipCategory": "Defense",
+      "equipStatList": [
+       {
+        "desc": "Defense Bonus +300"
+       },
+       {
+        "desc": "Damage Tolerance +3%"
+       },
+       {
+        "desc": "Block +100"
+       }
+      ],
+      "grade": "Unique",
+      "id": 22030003,
+      "name": "Saint of Altgard",
+      "ownedCount": 56,
+      "ownedPercent": 57,
+      "statList": [
+       {
+        "desc": "MP +20"
+       }
+      ],
+      "totalCount": 99
+     },
+     {
+      "equipCategory": "Attack",
+      "equipStatList": [
+       {
+        "desc": "Critical Attack +45"
+       },
+       {
+        "desc": "Critical Damage Boost +3%"
+       },
+       {
+        "desc": "Accuracy Bonus +60"
+       }
+      ],
+      "grade": "Unique",
+      "id": 23050017,
+      "name": "Golden Glow",
+      "ownedCount": 61,
+      "ownedPercent": 58,
+      "statList": [
+       {
+        "desc": "Critical Attack +3"
+       }
+      ],
+      "totalCount": 106
+     }
+    ],
+    "totalCount": 307
+   },
+   "ranking": {
+    "rankingList": null
+   },
+   "daevanion": {
+    "boardList": [
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+      "id": 51,
+      "name": "Nezekan",
+      "open": 1,
+      "openNodeCount": 66,
+      "openPercent": 75,
+      "totalNodeCount": 88
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Mace.png",
+      "id": 52,
+      "name": "Zikel",
+      "open": 1,
+      "openNodeCount": 59,
+      "openPercent": 67,
+      "totalNodeCount": 88
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+      "id": 53,
+      "name": "Vaizel",
+      "open": 1,
+      "openNodeCount": 66,
+      "openPercent": 75,
+      "totalNodeCount": 88
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Mace.png",
+      "id": 54,
+      "name": "Triniel",
+      "open": 1,
+      "openNodeCount": 55,
+      "openPercent": 47,
+      "totalNodeCount": 116
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+      "id": 55,
+      "name": "Ariel",
+      "open": 1,
+      "openNodeCount": 0,
+      "openPercent": 0,
+      "totalNodeCount": 152
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Mace.png",
+      "id": 56,
+      "name": "Azphel",
+      "open": 1,
+      "openNodeCount": 0,
+      "openPercent": 0,
+      "totalNodeCount": 152
+     }
+    ]
+   },
+   "boards": {
+    "51": [
+     "3|9|Legend|1|Skill Level Up - Soul's Cry",
+     "3|8|Common|0|Critical Hit Resist",
+     "3|7|Rare|1|Skill Level Up - Spirit Protection",
+     "3|5|Common|1|Critical Hit Resist",
+     "3|4|Common|1|Attack",
+     "3|3|Unique|1|Combat Speed",
+     "3|13|Unique|1|Cooldown Reduction",
+     "3|12|Common|1|Critical Hit",
+     "3|11|Rare|1|Skill Level Up - Spirit's Descent",
+     "4|10|Common|0|Defense",
+     "4|9|Common|1|Max MP",
+     "4|7|Common|1|Defense",
+     "4|6|Common|1|Max MP",
+     "4|5|Legend|1|Skill Level Up - Jointstrike: Curse",
+     "4|3|Common|1|Critical Hit",
+     "5|3|Rare|1|Skill Level Up - Spirit Strike",
+     "4|13|Common|1|Max MP",
+     "4|11|Common|1|Critical Hit Resist",
+     "5|11|Legend|1|Skill Level Up - Dimensional Control",
+     "5|9|Common|1|Max HP",
+     "5|8|Legend|1|Skill Level Up - Summon: Fire Spirit",
+     "5|7|Common|1|Critical Hit",
+     "5|5|Common|0|Max HP",
+     "5|4|Common|0|Defense",
+     "6|4|Common|0|Max HP",
+     "5|13|Rare|1|Skill Level Up - Corrode",
+     "5|12|Common|0|Max HP",
+     "6|11|Common|1|Attack",
+     "6|9|Common|1|Defense",
+     "6|7|Common|0|Critical Hit Resist",
+     "7|5|Legend|1|Skill Level Up - Combustion",
+     "7|4|Common|1|Attack",
+     "7|3|Common|1|Max MP",
+     "6|13|Common|0|Defense",
+     "7|13|Common|1|Critical Hit Resist",
+     "7|12|Common|1|Critical Hit",
+     "7|11|Common|1|Max MP",
+     "7|10|Rare|1|Skill Level Up - Spirit Revitalization",
+     "7|9|Common|1|Critical Hit Resist",
+     "7|8|Common|1|Attack",
+     "7|7|Common|1|Max MP",
+     "7|6|Common|1|Max HP",
+     "8|6|Common|0|Defense",
+     "8|3|Legend|1|Skill Level Up - Defiance",
+     "8|13|Legend|1|Skill Level Up - Rapid Scattershot",
+     "8|10|Common|0|Attack",
+     "8|8|Start|1|Nezekan - Start",
+     "9|7|Common|1|Critical Hit",
+     "9|6|Rare|1|Skill Level Up - Corrode",
+     "9|5|Common|1|Max HP",
+     "9|4|Common|0|Critical Hit Resist",
+     "9|3|Common|0|Critical Hit",
+     "9|13|Common|1|Max HP",
+     "9|12|Common|1|Defense",
+     "9|11|Legend|1|Skill Level Up - Cold Shock",
+     "9|10|Common|0|Max MP",
+     "9|9|Common|0|Max HP",
+     "9|8|Common|1|Defense",
+     "10|7|Common|1|Attack",
+     "10|5|Common|1|Defense",
+     "10|3|Common|0|Attack",
+     "10|12|Common|1|Max MP",
+     "10|9|Common|0|Critical Hit",
+     "11|9|Common|0|Critical Hit Resist",
+     "11|8|Legend|1|Skill Level Up - Summon: Water Spirit",
+     "11|7|Common|1|Max MP",
+     "11|5|Legend|1|Skill Level Up - Summon: Wind Spirit",
+     "11|4|Common|1|Max MP",
+     "11|3|Rare|1|Skill Level Up - Spirit Revitalization",
+     "11|13|Rare|1|Skill Level Up - Spirit Protection",
+     "11|12|Common|1|Attack",
+     "11|11|Common|1|Max MP",
+     "12|10|Common|0|Max HP",
+     "12|9|Common|0|Attack",
+     "12|7|Common|1|Max HP",
+     "12|6|Common|0|Attack",
+     "12|5|Common|1|Critical Hit",
+     "12|3|Common|0|Max HP",
+     "13|3|Unique|1|Cooldown Reduction",
+     "12|13|Common|0|Critical Hit Resist",
+     "12|11|Legend|1|Skill Level Up - Summon: Earth Spirit",
+     "13|11|Common|1|Critical Hit",
+     "13|9|Rare|1|Skill Level Up - Spirit Strike",
+     "13|8|Common|1|Critical Hit",
+     "13|7|Legend|1|Skill Level Up - Elemental Fusion",
+     "13|5|Rare|1|Skill Level Up - Spirit's Descent",
+     "13|4|Common|1|Critical Hit Resist",
+     "13|13|Unique|1|Combat Speed",
+     "13|12|Common|1|Defense"
+    ],
+    "52": [
+     "13|13|Unique|1|Damage Tolerance",
+     "13|12|Common|0|Critical Hit Resist",
+     "3|9|Rare|1|Skill Level Up - Mental Focus",
+     "3|8|Common|1|Defense",
+     "3|7|Legend|1|Skill Level Up - Rapid Scattershot",
+     "3|6|Common|1|Critical Hit Resist",
+     "3|5|Common|1|Max MP",
+     "3|4|Common|1|Critical Hit",
+     "3|3|Unique|1|Damage Tolerance",
+     "3|13|Unique|1|Damage Boost",
+     "3|12|Common|1|Defense",
+     "3|11|Legend|1|Skill Level Up - Elemental Fusion",
+     "3|10|Common|1|Attack",
+     "4|10|Common|1|Max MP",
+     "4|7|Common|0|Max HP",
+     "4|5|Rare|1|Skill Level Up - Element Unification",
+     "4|3|Common|1|Attack",
+     "5|3|Legend|1|Skill Level Up - Cold Shock",
+     "4|13|Common|0|Critical Hit",
+     "5|11|Common|0|Max MP",
+     "5|10|Common|1|Critical Hit Resist",
+     "5|9|Legend|1|Skill Level Up - Summon: Fire Spirit",
+     "5|8|Common|0|Max MP",
+     "5|7|Common|0|Attack",
+     "5|5|Common|1|Defense",
+     "5|4|Common|0|Max HP",
+     "6|3|Common|0|Critical Hit",
+     "5|13|Common|0|Attack",
+     "5|12|Rare|0|Skill Level Up - Revitalization Contract",
+     "6|11|Common|0|Critical Hit",
+     "6|9|Common|1|Critical Hit",
+     "6|7|Rare|1|Skill Level Up - Spirit Communion",
+     "6|6|Common|1|Critical Hit Resist",
+     "6|5|Common|1|Max MP",
+     "7|5|Legend|1|Skill Level Up - Summon: Water Spirit",
+     "7|4|Common|0|Max HP",
+     "7|3|Common|0|Defense",
+     "6|13|Common|0|Critical Hit Resist",
+     "7|13|Legend|1|Skill Level Up - Combustion",
+     "7|12|Common|1|Attack",
+     "7|11|Common|1|Max HP",
+     "7|10|Rare|1|Skill Level Up - Consecutive Countercurrent",
+     "7|9|Common|1|Max MP",
+     "7|7|Common|0|Critical Hit",
+     "8|4|Common|0|Attack",
+     "8|12|Common|0|Defense",
+     "8|9|Common|1|Attack",
+     "8|8|Start|1|Zikel - Start",
+     "8|7|Common|1|Defense",
+     "9|7|Common|1|Max HP",
+     "9|6|Rare|1|Skill Level Up - Revitalization Contract",
+     "9|5|Common|0|Max MP",
+     "9|4|Common|0|Defense",
+     "9|3|Legend|1|Skill Level Up - Dimensional Control",
+     "9|13|Common|0|Attack",
+     "9|12|Common|0|Max MP",
+     "9|11|Legend|1|Skill Level Up - Soul's Cry",
+     "9|9|Common|1|Critical Hit Resist",
+     "10|7|Common|1|Critical Hit Resist",
+     "10|5|Common|0|Critical Hit Resist",
+     "10|3|Common|1|Critical Hit",
+     "10|13|Common|0|Critical Hit Resist",
+     "10|11|Common|1|Max HP",
+     "10|10|Common|1|Critical Hit",
+     "10|9|Rare|1|Skill Level Up - Element Unification",
+     "11|9|Common|0|Defense",
+     "11|8|Common|0|Max HP",
+     "11|7|Legend|1|Skill Level Up - Summon: Wind Spirit",
+     "11|6|Common|1|Critical Hit",
+     "11|5|Common|0|Max HP",
+     "11|4|Rare|1|Skill Level Up - Consecutive Countercurrent",
+     "11|3|Common|1|Defense",
+     "11|13|Legend|1|Skill Level Up - Summon: Earth Spirit",
+     "11|12|Common|1|Max MP",
+     "11|11|Common|1|Attack",
+     "12|9|Common|0|Max MP",
+     "12|6|Common|1|Max MP",
+     "12|3|Common|1|Critical Hit Resist",
+     "13|3|Unique|1|Damage Boost",
+     "12|13|Common|1|Defense",
+     "12|11|Rare|1|Skill Level Up - Spirit Communion",
+     "13|11|Common|0|Max HP",
+     "13|10|Common|0|Critical Hit",
+     "13|9|Legend|1|Skill Level Up - Defiance",
+     "13|8|Common|1|Attack",
+     "13|7|Rare|1|Skill Level Up - Mental Focus",
+     "13|6|Common|1|Defense",
+     "13|5|Legend|1|Skill Level Up - Jointstrike: Curse",
+     "13|4|Common|1|Attack"
+    ],
+    "53": [
+     "3|10|Rare|1|Skill Level Up - Spirit's Descent",
+     "3|11|Common|0|Critical Hit Resist",
+     "3|12|Common|0|Max HP",
+     "3|13|Unique|1|Critical Damage Tolerance",
+     "3|3|Unique|1|Critical Damage Boost",
+     "3|4|Common|1|Critical Hit Resist",
+     "3|5|Rare|1|Skill Level Up - Spirit Strike",
+     "3|7|Common|1|Critical Hit Resist",
+     "3|8|Legend|1|Skill Level Up - Rapid Scattershot",
+     "3|9|Common|1|Attack",
+     "4|11|Common|0|Defense",
+     "4|13|Common|1|Max MP",
+     "5|3|Common|1|Defense",
+     "4|3|Common|1|Critical Hit",
+     "4|5|Common|1|Attack",
+     "4|6|Common|1|Critical Hit",
+     "4|7|Common|1|Max MP",
+     "4|9|Common|1|Defense",
+     "5|12|Common|1|Attack",
+     "5|13|Rare|1|Skill Level Up - Spirit Revitalization",
+     "6|4|Common|1|Critical Hit Resist",
+     "5|4|Legend|1|Skill Level Up - Summon: Fire Spirit",
+     "5|5|Common|1|Max HP",
+     "5|7|Legend|1|Skill Level Up - Soul's Cry",
+     "5|8|Common|0|Critical Hit",
+     "5|9|Common|1|Max MP",
+     "5|10|Common|0|Max HP",
+     "5|11|Legend|1|Skill Level Up - Dimensional Control",
+     "7|3|Common|1|Attack",
+     "7|4|Common|1|Max MP",
+     "7|5|Common|1|Defense",
+     "6|7|Common|0|Critical Hit",
+     "6|9|Rare|1|Skill Level Up - Spirit Communion",
+     "6|12|Common|1|Critical Hit Resist",
+     "8|3|Legend|1|Skill Level Up - Summon: Earth Spirit",
+     "8|6|Common|1|Max MP",
+     "7|6|Rare|1|Skill Level Up - Revitalization Contract",
+     "7|7|Common|0|Max HP",
+     "7|8|Common|0|Attack",
+     "7|9|Common|0|Critical Hit Resist",
+     "7|10|Common|0|Defense",
+     "7|11|Legend|1|Skill Level Up - Jointstrike: Curse",
+     "7|12|Common|1|Max HP",
+     "7|13|Common|1|Critical Hit",
+     "9|3|Common|0|Critical Hit Resist",
+     "9|4|Common|0|Max MP",
+     "9|5|Legend|1|Skill Level Up - Elemental Fusion",
+     "9|6|Common|1|Attack",
+     "9|7|Common|1|Critical Hit",
+     "8|8|Start|1|Vaizel - Start",
+     "8|10|Common|0|Max HP",
+     "8|13|Legend|1|Skill Level Up - Cold Shock",
+     "10|4|Common|0|Critical Hit",
+     "10|7|Rare|1|Skill Level Up - Mental Focus",
+     "9|8|Common|1|Defense",
+     "9|9|Common|1|Max MP",
+     "9|10|Rare|1|Skill Level Up - Element Unification",
+     "9|11|Common|1|Attack",
+     "9|12|Common|1|Max HP",
+     "9|13|Common|1|Defense",
+     "11|3|Rare|1|Skill Level Up - Consecutive Countercurrent",
+     "11|4|Common|1|Defense",
+     "11|5|Legend|1|Skill Level Up - Combustion",
+     "11|6|Common|1|Critical Hit Resist",
+     "11|7|Common|1|Max HP",
+     "11|8|Common|0|Max MP",
+     "11|9|Legend|1|Skill Level Up - Summon: Water Spirit",
+     "10|9|Common|1|Critical Hit Resist",
+     "10|12|Common|1|Critical Hit",
+     "12|3|Common|1|Max HP",
+     "12|5|Common|1|Attack",
+     "12|7|Common|0|Attack",
+     "12|9|Common|0|Max HP",
+     "12|10|Common|0|Critical Hit Resist",
+     "11|11|Common|0|Max MP",
+     "11|12|Legend|1|Skill Level Up - Summon: Wind Spirit",
+     "11|13|Common|1|Attack",
+     "13|4|Common|0|Max MP",
+     "13|5|Common|1|Critical Hit",
+     "13|6|Rare|1|Skill Level Up - Corrode",
+     "13|7|Common|1|Defense",
+     "13|8|Legend|1|Skill Level Up - Defiance",
+     "13|9|Common|0|Critical Hit",
+     "13|11|Rare|1|Skill Level Up - Spirit Protection",
+     "12|11|Common|0|Defense",
+     "12|13|Common|1|Critical Hit Resist",
+     "13|3|Unique|1|Critical Damage Tolerance",
+     "13|12|Common|1|Critical Hit",
+     "13|13|Unique|1|Critical Damage Boost"
+    ],
+    "54": [
+     "12|4|Common|1|Defense",
+     "12|7|Common|0|Critical Hit",
+     "12|8|Common|0|Max MP",
+     "12|9|Common|0|Attack",
+     "11|10|Common|0|Critical Hit",
+     "11|11|Rare|0|Skill Level Up - Spirit Strike",
+     "11|12|Common|1|Max HP",
+     "11|13|Common|0|Critical Hit",
+     "11|14|Legend|0|Skill Level Up - Defiance",
+     "12|2|Common|0|Critical Hit",
+     "13|4|Legend|1|Skill Level Up - Summon: Fire Spirit",
+     "13|5|Common|0|Critical Hit Resist",
+     "13|6|Common|0|Max HP",
+     "13|7|Rare|0|Skill Level Up - Spirit Communion",
+     "13|9|Rare|1|Skill Level Up - Revitalization Contract",
+     "13|10|Common|1|Max MP",
+     "13|11|Common|1|Max HP",
+     "12|12|Common|1|Max MP",
+     "12|14|Common|0|Critical Hit Resist",
+     "13|2|Common|0|Critical Hit Resist",
+     "14|7|Common|0|Attack",
+     "14|8|Unique|1|Multi-Hit Resist",
+     "14|9|Common|1|Defense",
+     "14|12|Common|1|Critical Hit Resist",
+     "13|12|Legend|1|Skill Level Up - Cold Shock",
+     "13|14|Common|0|Max HP",
+     "14|2|Unique|1|Multi-Hit Chance",
+     "14|3|Common|1|Max MP",
+     "14|4|Common|1|Attack",
+     "14|13|Common|1|Defense",
+     "14|14|Unique|1|Multi-Hit Chance",
+     "2|9|Common|1|Defense",
+     "2|12|Common|1|Defense",
+     "2|13|Common|1|Max HP",
+     "2|14|Unique|0|Multi-Hit Resist",
+     "2|2|Unique|1|Multi-Hit Resist",
+     "2|3|Common|1|Attack",
+     "2|4|Common|1|Critical Hit",
+     "2|7|Common|1|Attack",
+     "2|8|Unique|1|Multi-Hit Chance",
+     "3|10|Common|1|Max MP",
+     "3|11|Common|1|Critical Hit",
+     "3|12|Legend|1|Skill Level Up - Combustion",
+     "3|14|Common|0|Critical Hit",
+     "4|2|Common|0|Critical Hit",
+     "3|2|Common|0|Max MP",
+     "3|4|Legend|1|Skill Level Up - Summon: Water Spirit",
+     "3|5|Common|1|Max MP",
+     "3|6|Common|1|Max HP",
+     "3|7|Rare|1|Skill Level Up - Element Unification",
+     "3|9|Rare|1|Skill Level Up - Mental Focus",
+     "4|12|Common|0|Attack",
+     "4|14|Common|0|Critical Hit Resist",
+     "5|2|Legend|0|Skill Level Up - Rapid Scattershot",
+     "5|3|Common|0|Critical Hit Resist",
+     "4|4|Common|1|Max HP",
+     "4|7|Common|0|Defense",
+     "4|8|Common|0|Max HP",
+     "4|9|Common|1|Critical Hit Resist",
+     "5|12|Common|0|Max HP",
+     "5|13|Common|0|Max MP",
+     "5|14|Rare|0|Skill Level Up - Corrode",
+     "6|4|Common|1|Defense",
+     "5|4|Common|1|Max MP",
+     "5|5|Rare|0|Skill Level Up - Spirit Protection",
+     "5|6|Common|0|Critical Hit Resist",
+     "5|7|Common|0|Attack",
+     "5|9|Common|1|Defense",
+     "5|10|Legend|0|Skill Level Up - Summon: Wind Spirit",
+     "5|11|Common|0|Critical Hit",
+     "6|13|Common|0|Critical Hit Resist",
+     "7|2|Common|1|Critical Hit Resist",
+     "7|3|Common|1|Critical Hit",
+     "7|4|Common|1|Max HP",
+     "7|5|Common|1|Attack",
+     "6|6|Common|0|Critical Hit",
+     "6|10|Common|0|Max HP",
+     "7|14|Common|0|Max MP",
+     "8|2|Legend|0|Skill Level Up - Soul's Cry",
+     "8|4|Common|0|Defense",
+     "8|6|Common|1|Defense",
+     "7|6|Legend|1|Skill Level Up - Dimensional Control",
+     "7|7|Common|0|Max MP",
+     "7|8|Common|0|Defense",
+     "7|9|Common|0|Critical Hit Resist",
+     "7|10|Common|0|Max MP",
+     "7|11|Common|0|Critical Hit",
+     "7|12|Rare|0|Skill Level Up - Consecutive Countercurrent",
+     "7|13|Common|0|Defense",
+     "9|2|Common|0|Max HP",
+     "9|3|Common|0|Attack",
+     "9|4|Rare|0|Skill Level Up - Spirit Revitalization",
+     "9|5|Common|0|Critical Hit Resist",
+     "9|6|Common|1|Max HP",
+     "9|7|Common|1|Critical Hit",
+     "8|8|Start|1|Triniel - Start",
+     "8|10|Common|0|Attack",
+     "8|12|Common|0|Attack",
+     "8|14|Legend|0|Skill Level Up - Elemental Fusion",
+     "10|3|Common|0|Critical Hit",
+     "10|6|Common|1|Max MP",
+     "9|8|Common|1|Attack",
+     "9|9|Common|1|Max HP",
+     "9|10|Legend|1|Skill Level Up - Jointstrike: Curse",
+     "9|11|Common|1|Defense",
+     "9|12|Common|1|Max MP",
+     "9|13|Common|0|Critical Hit Resist",
+     "9|14|Common|0|Critical Hit",
+     "11|2|Rare|0|Skill Level Up - Spirit's Descent",
+     "11|3|Common|0|Max HP",
+     "11|4|Common|1|Max MP",
+     "11|5|Common|1|Critical Hit Resist",
+     "11|6|Legend|1|Skill Level Up - Summon: Earth Spirit",
+     "11|7|Common|0|Attack",
+     "11|9|Common|0|Defense",
+     "10|10|Common|0|Critical Hit Resist",
+     "10|12|Common|1|Attack"
+    ],
+    "55": [
+     "1|8|Unique|0|PvE Damage Boost",
+     "1|9|Common|0|Max HP",
+     "1|11|Rare|0|PvE Accuracy, PvE Evasion",
+     "1|12|Common|0|Boss Defense",
+     "1|13|Common|0|PvE Evasion",
+     "1|14|Common|0|PvE Attack",
+     "1|15|Unique|0|PvE Damage Tolerance",
+     "1|1|Unique|0|PvE Damage Boost",
+     "1|2|Common|0|Boss Attack",
+     "1|3|Rare|0|PvE Attack, PvE Defense",
+     "1|7|Common|0|PvE Accuracy",
+     "2|9|Rare|0|Boss Attack, Boss Defense",
+     "2|11|Common|0|Boss Attack",
+     "2|13|Legend|0|Critical Hit",
+     "2|15|Common|0|Boss Attack",
+     "3|1|Common|0|PvE Defense",
+     "2|1|Common|0|PvE Accuracy",
+     "2|3|Common|0|Boss Defense",
+     "2|4|Common|0|PvE Evasion",
+     "2|5|Common|0|PvE Defense",
+     "2|6|Legend|0|Critical Hit Resist",
+     "2|7|Common|0|PvE Attack",
+     "3|10|Common|0|Boss Defense",
+     "3|11|Common|0|PvE Attack",
+     "3|12|Common|0|PvE Evasion",
+     "3|13|Common|0|PvE Defense",
+     "3|14|Common|0|PvE Accuracy",
+     "3|15|Rare|0|PvE Attack, PvE Defense",
+     "4|2|Common|0|PvE Attack",
+     "3|2|Legend|0|Boss Damage Boost",
+     "3|4|Rare|0|Boss Attack, Boss Defense",
+     "3|7|Common|0|Boss Attack",
+     "3|8|Common|0|PvE Evasion",
+     "3|9|Common|0|PvE Accuracy",
+     "4|12|Rare|0|Boss Attack, Boss Defense",
+     "4|14|Common|0|PvE Evasion",
+     "5|1|Rare|0|PvE Accuracy, PvE Evasion",
+     "5|2|Common|0|Boss Defense",
+     "5|3|Common|0|Boss Attack",
+     "4|4|Common|0|PvE Accuracy",
+     "4|5|Common|0|PvE Attack",
+     "4|6|Common|0|Boss Defense",
+     "4|7|Rare|0|PvE Accuracy, PvE Evasion",
+     "4|10|Legend|0|Critical Hit Resist",
+     "5|12|Common|0|PvE Accuracy",
+     "5|13|Common|0|Boss Defense",
+     "5|14|Legend|0|Boss Damage Boost",
+     "6|1|Common|0|PvE Defense",
+     "6|4|Common|0|PvE Evasion",
+     "5|4|Legend|0|Boss Damage Tolerance",
+     "5|7|Common|0|PvE Defense",
+     "5|10|Common|0|PvE Defense",
+     "6|14|Common|0|Boss Attack",
+     "7|1|Common|0|Max MP",
+     "7|2|Rare|0|Boss Attack, Boss Defense",
+     "7|3|Common|0|PvE Accuracy",
+     "7|4|Rare|0|PvE Attack, PvE Defense",
+     "7|5|Common|0|Boss Defense",
+     "6|6|Legend|0|Critical Hit",
+     "6|7|Common|0|PvE Evasion",
+     "6|8|Common|0|Max HP",
+     "6|9|Rare|0|PvE Attack, PvE Defense",
+     "6|10|Common|0|Boss Attack",
+     "6|12|Common|0|PvE Attack",
+     "7|14|Rare|0|PvE Accuracy, PvE Evasion",
+     "7|15|Common|0|PvE Attack",
+     "8|1|Unique|0|PvE Damage Tolerance",
+     "8|3|Common|0|Max HP",
+     "8|6|Common|0|PvE Accuracy",
+     "7|6|Common|0|Boss Attack",
+     "7|8|Common|0|PvE Attack",
+     "7|10|Common|0|Boss Defense",
+     "7|11|Legend|0|Boss Damage Tolerance",
+     "7|12|Common|0|PvE Evasion",
+     "7|13|Common|0|PvE Defense",
+     "8|15|Unique|0|PvE Damage Tolerance",
+     "9|1|Common|0|PvE Attack",
+     "9|2|Rare|0|PvE Accuracy, PvE Evasion",
+     "9|3|Common|0|PvE Defense",
+     "9|4|Common|0|PvE Evasion",
+     "9|5|Legend|0|Boss Damage Tolerance",
+     "9|6|Common|0|Boss Defense",
+     "8|7|Common|0|PvE Defense",
+     "8|8|Start|1|Ariel - Start",
+     "8|9|Common|0|PvE Defense",
+     "8|10|Common|0|PvE Accuracy",
+     "8|13|Common|0|Max MP",
+     "10|2|Common|0|Boss Attack",
+     "10|4|Common|0|PvE Attack",
+     "10|6|Common|0|Boss Attack",
+     "10|7|Rare|0|Boss Attack, Boss Defense",
+     "10|8|Common|0|Max MP",
+     "9|8|Common|0|PvE Attack",
+     "9|10|Common|0|Boss Attack",
+     "9|11|Common|0|Boss Defense",
+     "9|12|Rare|0|Boss Attack, Boss Defense",
+     "9|13|Common|0|PvE Accuracy",
+     "9|14|Rare|0|PvE Attack, PvE Defense",
+     "9|15|Common|0|Max HP",
+     "11|2|Legend|0|Boss Damage Boost",
+     "11|3|Common|0|Boss Defense",
+     "11|4|Common|0|PvE Accuracy",
+     "11|6|Common|0|PvE Defense",
+     "11|9|Common|0|PvE Defense",
+     "10|9|Common|0|PvE Evasion",
+     "10|10|Legend|0|Critical Hit",
+     "10|12|Common|0|PvE Evasion",
+     "10|15|Common|0|PvE Defense",
+     "12|4|Rare|0|PvE Attack, PvE Defense",
+     "12|6|Legend|0|Critical Hit Resist",
+     "12|9|Rare|0|PvE Accuracy, PvE Evasion",
+     "12|10|Common|0|Boss Defense",
+     "11|12|Legend|0|Boss Damage Tolerance",
+     "11|13|Common|0|Boss Attack",
+     "11|14|Common|0|Boss Defense",
+     "11|15|Rare|0|PvE Accuracy, PvE Evasion",
+     "12|2|Common|0|PvE Evasion",
+     "13|4|Common|0|PvE Evasion",
+     "13|5|Common|0|PvE Attack",
+     "13|6|Common|0|Boss Defense",
+     "13|7|Common|0|PvE Accuracy",
+     "13|8|Common|0|PvE Evasion",
+     "13|9|Common|0|Boss Attack",
+     "12|11|Common|0|PvE Attack",
+     "12|12|Common|0|PvE Accuracy",
+     "12|14|Common|0|PvE Attack",
+     "13|1|Rare|0|Boss Attack, Boss Defense",
+     "13|2|Common|0|PvE Accuracy",
+     "13|3|Common|0|PvE Defense",
+     "14|5|Common|0|Boss Attack",
+     "14|7|Rare|0|PvE Attack, PvE Defense",
+     "14|9|Common|0|PvE Attack",
+     "14|10|Legend|0|Critical Hit Resist",
+     "14|11|Common|0|PvE Defense",
+     "14|12|Common|0|PvE Evasion",
+     "13|12|Rare|0|PvE Attack, PvE Defense",
+     "13|14|Legend|0|Boss Damage Boost",
+     "13|15|Common|0|PvE Defense",
+     "14|1|Common|0|Boss Attack",
+     "14|3|Legend|0|Critical Hit",
+     "15|7|Common|0|Max MP",
+     "15|8|Unique|0|PvE Damage Boost",
+     "15|9|Common|0|PvE Accuracy",
+     "15|13|Rare|0|Boss Attack, Boss Defense",
+     "14|13|Common|0|Boss Defense",
+     "14|15|Common|0|PvE Accuracy",
+     "15|1|Unique|0|PvE Damage Tolerance",
+     "15|2|Common|0|PvE Attack",
+     "15|3|Common|0|PvE Evasion",
+     "15|4|Common|0|Boss Defense",
+     "15|5|Rare|0|PvE Accuracy, PvE Evasion",
+     "15|14|Common|0|Boss Attack",
+     "15|15|Unique|0|PvE Damage Boost"
+    ],
+    "56": [
+     "10|1|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
+     "10|2|Common|0|PvP Accuracy",
+     "10|3|Common|0|PvP Critical Hit",
+     "10|6|Common|0|PvP Accuracy",
+     "9|8|Common|0|Max MP",
+     "9|9|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
+     "9|10|Common|0|PvP Evasion",
+     "9|11|Common|0|PvP Attack",
+     "9|15|Common|0|PvP Critical Hit",
+     "11|3|Legend|0|Status Effect Resist",
+     "11|4|Common|0|PvP Defense",
+     "11|5|Common|0|PvP Evasion",
+     "11|6|Rare|0|PvP Attack, PvP Defense",
+     "11|7|Common|0|PvP Critical Hit Resist",
+     "11|8|Legend|0|Status Effect Chance",
+     "11|9|Common|0|PvP Defense",
+     "10|9|Common|0|PvP Accuracy",
+     "10|11|Common|0|PvP Critical Hit",
+     "10|12|Common|0|PvP Accuracy",
+     "10|13|Rare|0|PvP Attack, PvP Defense",
+     "10|15|Common|0|PvP Critical Hit Resist",
+     "12|3|Common|0|PvP Critical Hit Resist",
+     "12|5|Common|0|PvP Attack",
+     "12|7|Common|0|PvP Evasion",
+     "12|9|Common|0|PvP Critical Hit",
+     "11|10|Common|0|PvP Critical Hit Resist",
+     "11|11|Legend|0|Status Effect Resist",
+     "11|13|Common|0|PvP Evasion",
+     "11|14|Common|0|PvP Attack",
+     "11|15|Legend|0|Status Effect Chance",
+     "13|4|Common|0|Max MP",
+     "13|5|Common|0|PvP Critical Hit",
+     "13|6|Legend|0|Status Effect Chance",
+     "13|7|Common|0|PvP Defense",
+     "13|8|Common|0|Max HP",
+     "13|9|Rare|0|PvP Accuracy, PvP Evasion",
+     "13|10|Common|0|PvP Critical Hit Resist",
+     "12|13|Common|0|PvP Defense",
+     "13|1|Rare|0|PvP Attack, PvP Defense",
+     "13|2|Common|0|PvP Critical Hit",
+     "13|3|Rare|0|PvP Accuracy, PvP Evasion",
+     "14|6|Common|0|PvP Accuracy",
+     "14|8|Common|0|PvP Evasion",
+     "14|10|Common|0|PvP Defense",
+     "14|11|Common|0|PvP Attack",
+     "14|12|Common|0|PvP Evasion",
+     "13|12|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
+     "13|13|Common|0|PvP Accuracy",
+     "13|14|Common|0|PvP Critical Hit Resist",
+     "13|15|Rare|0|PvP Accuracy, PvP Evasion",
+     "14|1|Common|0|PvP Accuracy",
+     "14|3|Common|0|PvP Defense",
+     "15|6|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
+     "15|8|Unique|0|PvP Damage Tolerance",
+     "15|9|Common|0|PvP Accuracy",
+     "15|10|Rare|0|PvP Attack, PvP Defense",
+     "15|12|Legend|0|Status Effect Chance",
+     "15|13|Common|0|PvP Defense",
+     "14|15|Common|0|PvP Critical Hit",
+     "15|1|Unique|0|PvP Damage Boost",
+     "15|2|Common|0|PvP Attack",
+     "15|3|Common|0|PvP Critical Hit Resist",
+     "15|4|Legend|0|Status Effect Resist",
+     "15|5|Common|0|PvP Evasion",
+     "15|14|Common|0|PvP Attack",
+     "15|15|Unique|0|PvP Damage Tolerance",
+     "1|8|Unique|0|PvP Damage Tolerance",
+     "1|10|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
+     "1|11|Common|0|PvP Evasion",
+     "1|12|Legend|0|Status Effect Resist",
+     "1|13|Common|0|PvP Critical Hit Resist",
+     "1|14|Common|0|PvP Attack",
+     "1|15|Unique|0|PvP Damage Boost",
+     "1|1|Unique|0|PvP Damage Tolerance",
+     "1|2|Common|0|PvP Attack",
+     "1|3|Common|0|PvP Defense",
+     "1|4|Legend|0|Status Effect Chance",
+     "1|6|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
+     "1|7|Common|0|PvP Accuracy",
+     "2|10|Common|0|PvP Accuracy",
+     "2|13|Common|0|PvP Defense",
+     "2|15|Common|0|PvP Accuracy",
+     "3|1|Rare|0|PvP Accuracy, PvP Evasion",
+     "2|1|Common|0|PvP Critical Hit",
+     "2|4|Common|0|PvP Evasion",
+     "2|5|Common|0|PvP Attack",
+     "2|6|Common|0|PvP Defense",
+     "2|8|Common|0|PvP Evasion",
+     "3|10|Legend|0|Status Effect Chance",
+     "3|11|Common|0|PvP Critical Hit",
+     "3|12|Common|0|Max HP",
+     "3|13|Rare|0|PvP Accuracy, PvP Evasion",
+     "3|14|Common|0|PvP Critical Hit",
+     "3|15|Rare|0|PvP Attack, PvP Defense",
+     "3|2|Common|0|PvP Critical Hit Resist",
+     "3|3|Common|0|PvP Accuracy",
+     "3|4|Rare|0|PvP Attack, PvP Defense",
+     "3|6|Common|0|PvP Critical Hit Resist",
+     "3|7|Rare|0|PvP Accuracy, PvP Evasion",
+     "3|8|Common|0|Max MP",
+     "3|9|Common|0|PvP Defense",
+     "4|11|Common|0|PvP Attack",
+     "4|13|Common|0|PvP Critical Hit Resist",
+     "5|1|Legend|0|Status Effect Chance",
+     "5|2|Common|0|PvP Attack",
+     "5|3|Common|0|PvP Evasion",
+     "4|3|Common|0|PvP Defense",
+     "4|7|Common|0|PvP Critical Hit",
+     "4|9|Common|0|PvP Evasion",
+     "5|12|Common|0|PvP Defense",
+     "5|13|Legend|0|Status Effect Resist",
+     "6|1|Common|0|PvP Critical Hit Resist",
+     "6|3|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
+     "6|4|Common|0|PvP Accuracy",
+     "5|5|Legend|0|Status Effect Resist",
+     "5|6|Common|0|PvP Critical Hit Resist",
+     "5|7|Common|0|PvP Defense",
+     "5|8|Legend|0|Status Effect Chance",
+     "5|9|Common|0|PvP Critical Hit Resist",
+     "5|10|Rare|0|PvP Attack, PvP Defense",
+     "5|11|Common|0|PvP Evasion",
+     "6|13|Common|0|PvP Critical Hit",
+     "6|14|Common|0|PvP Accuracy",
+     "6|15|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
+     "7|1|Common|0|PvP Critical Hit",
+     "7|5|Common|0|PvP Attack",
+     "6|5|Common|0|PvP Critical Hit",
+     "6|7|Common|0|PvP Accuracy",
+     "6|10|Common|0|PvP Accuracy",
+     "7|15|Common|0|PvP Evasion",
+     "8|1|Unique|0|PvP Damage Boost",
+     "8|2|Common|0|PvP Attack",
+     "8|3|Common|0|PvP Critical Hit Resist",
+     "8|6|Common|0|PvP Critical Hit",
+     "7|6|Common|0|PvP Evasion",
+     "7|7|Rare|0|PvP Attack, PvP Defense",
+     "7|8|Common|0|Max HP",
+     "7|9|Common|0|PvP Attack",
+     "7|10|Legend|0|Status Effect Resist",
+     "7|11|Common|0|PvP Defense",
+     "7|12|Common|0|Max MP",
+     "7|13|Rare|0|PvP Accuracy, PvP Evasion",
+     "8|15|Unique|0|PvP Damage Boost",
+     "9|1|Common|0|PvP Evasion",
+     "9|3|Rare|0|PvP Accuracy, PvP Evasion",
+     "9|4|Common|0|Max HP",
+     "9|5|Common|0|PvP Defense",
+     "9|6|Legend|0|Status Effect Resist",
+     "9|7|Common|0|PvP Attack",
+     "8|8|Start|1|Azphel - Start",
+     "8|10|Common|0|PvP Critical Hit",
+     "8|13|Common|0|PvP Critical Hit Resist",
+     "8|14|Common|0|PvP Attack"
+    ]
+   },
+   "skill": {
+    "skillList": [
+     {
+      "acquired": 1,
+      "category": "Active",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_001.png",
+      "id": 16010000,
+      "name": "Cold Shock",
+      "needLevel": 1,
+      "skillLevel": 14
+     },
+     {
+      "acquired": 1,
+      "category": "Active",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_004.png",
+      "id": 16040000,
+      "name": "Combustion",
+      "needLevel": 1,
+      "skillLevel": 14
+     },
+     {
+      "acquired": 1,
+      "category": "Active",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_010.png",
+      "id": 16100000,
+      "name": "Summon: Fire Spirit",
+      "needLevel": 1,
+      "skillLevel": 14
+     },
+     {
+      "acquired": 1,
+      "category": "Active",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_011.png",
+      "id": 16110000,
+      "name": "Summon: Water Spirit",
+      "needLevel": 3,
+      "skillLevel": 15
+     },
+     {
+      "acquired": 1,
+      "category": "Active",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_014.png",
+      "id": 16140000,
+      "name": "Jointstrike: Curse",
+      "needLevel": 4,
+      "skillLevel": 15
+     },
+     {
+      "acquired": 1,
+      "category": "Active",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_034.png",
+      "id": 16340000,
+      "name": "Rapid Scattershot",
+      "needLevel": 5,
+      "skillLevel": 11
+     },
+     {
+      "acquired": 1,
+      "category": "Active",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_013.png",
+      "id": 16130000,
+      "name": "Summon: Earth Spirit",
+      "needLevel": 7,
+      "skillLevel": 15
+     },
+     {
+      "acquired": 1,
+      "category": "Active",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_033.png",
+      "id": 16330000,
+      "name": "Dimensional Control",
+      "needLevel": 8,
+      "skillLevel": 15
+     },
+     {
+      "acquired": 1,
+      "category": "Active",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_012.png",
+      "id": 16120000,
+      "name": "Summon: Wind Spirit",
+      "needLevel": 10,
+      "skillLevel": 9
+     },
+     {
+      "acquired": 1,
+      "category": "Active",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_007.png",
+      "id": 16070000,
+      "name": "Soul's Cry",
+      "needLevel": 12,
+      "skillLevel": 9
+     },
+     {
+      "acquired": 1,
+      "category": "Active",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_030.png",
+      "id": 16300000,
+      "name": "Elemental Fusion",
+      "needLevel": 14,
+      "skillLevel": 13
+     },
+     {
+      "acquired": 1,
+      "category": "Active",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+      "id": 16200000,
+      "name": "Defiance",
+      "needLevel": 16,
+      "skillLevel": 4
+     },
+     {
+      "acquired": 1,
+      "category": "Passive",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_004.png",
+      "id": 16710000,
+      "name": "Spirit Strike",
+      "needLevel": 1,
+      "skillLevel": 13
+     },
+     {
+      "acquired": 1,
+      "category": "Passive",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_002.png",
+      "id": 16720000,
+      "name": "Spirit Protection",
+      "needLevel": 6,
+      "skillLevel": 16
+     },
+     {
+      "acquired": 1,
+      "category": "Passive",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_003.png",
+      "id": 16730000,
+      "name": "Spirit's Descent",
+      "needLevel": 9,
+      "skillLevel": 15
+     },
+     {
+      "acquired": 1,
+      "category": "Passive",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_012.png",
+      "id": 16740000,
+      "name": "Corrode",
+      "needLevel": 11,
+      "skillLevel": 15
+     },
+     {
+      "acquired": 1,
+      "category": "Passive",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_011.png",
+      "id": 16750000,
+      "name": "Spirit Revitalization",
+      "needLevel": 13,
+      "skillLevel": 15
+     },
+     {
+      "acquired": 1,
+      "category": "Passive",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_006.png",
+      "id": 16760000,
+      "name": "Mental Focus",
+      "needLevel": 15,
+      "skillLevel": 14
+     },
+     {
+      "acquired": 1,
+      "category": "Passive",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_013.png",
+      "id": 16800000,
+      "name": "Consecutive Countercurrent",
+      "needLevel": 17,
+      "skillLevel": 14
+     },
+     {
+      "acquired": 1,
+      "category": "Passive",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_007.png",
+      "id": 16770000,
+      "name": "Spirit Communion",
+      "needLevel": 21,
+      "skillLevel": 13
+     },
+     {
+      "acquired": 1,
+      "category": "Passive",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
+      "id": 16790000,
+      "name": "Revitalization Contract",
+      "needLevel": 23,
+      "skillLevel": 7
+     },
+     {
+      "acquired": 1,
+      "category": "Passive",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_008.png",
+      "id": 16780000,
+      "name": "Element Unification",
+      "needLevel": 25,
+      "skillLevel": 18
+     },
+     {
+      "acquired": 1,
+      "category": "Dp",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_024.png",
+      "id": 16240000,
+      "name": "Jointstrike: Destructive Attack",
+      "needLevel": 22,
+      "skillLevel": 7
+     },
+     {
+      "acquired": 1,
+      "category": "Dp",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_019.png",
+      "id": 16190000,
+      "name": "Enhance: Spirit's Benediction",
+      "needLevel": 22,
+      "skillLevel": 5
+     },
+     {
+      "acquired": 1,
+      "category": "Dp",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_037.png",
+      "id": 16370000,
+      "name": "Flame Blessing",
+      "needLevel": 22,
+      "skillLevel": 5
+     },
+     {
+      "acquired": 1,
+      "category": "Dp",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_025.png",
+      "id": 16250000,
+      "name": "Summon: Ancient Spirit",
+      "needLevel": 22,
+      "skillLevel": 11
+     },
+     {
+      "acquired": 1,
+      "category": "Dp",
+      "equip": 1,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_015.png",
+      "id": 16150000,
+      "name": "Jointstrike: Corrode",
+      "needLevel": 22,
+      "skillLevel": 5
+     },
+     {
+      "acquired": 0,
+      "category": "Dp",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_036.png",
+      "id": 16360000,
+      "name": "Kaisinel's Power",
+      "needLevel": 22,
+      "skillLevel": 0
+     },
+     {
+      "acquired": 0,
+      "category": "Dp",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_006.png",
+      "id": 16060000,
+      "name": "Siphon",
+      "needLevel": 22,
+      "skillLevel": 0
+     },
+     {
+      "acquired": 0,
+      "category": "Dp",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_008.png",
+      "id": 16080000,
+      "name": "Cry of Terror",
+      "needLevel": 22,
+      "skillLevel": 0
+     },
+     {
+      "acquired": 0,
+      "category": "Dp",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_022.png",
+      "id": 16220000,
+      "name": "Cursed Cloud",
+      "needLevel": 22,
+      "skillLevel": 0
+     },
+     {
+      "acquired": 0,
+      "category": "Dp",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_023.png",
+      "id": 16230000,
+      "name": "Seize Magic",
+      "needLevel": 22,
+      "skillLevel": 0
+     },
+     {
+      "acquired": 0,
+      "category": "Dp",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_026.png",
+      "id": 16260000,
+      "name": "Magic Block",
+      "needLevel": 22,
+      "skillLevel": 0
+     },
+     {
+      "acquired": 0,
+      "category": "Dp",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+      "id": 16700000,
+      "name": "Assault Terror",
+      "needLevel": 22,
+      "skillLevel": 0
+     },
+     {
+      "acquired": 0,
+      "category": "Dp",
+      "equip": 0,
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_017.png",
+      "id": 16170000,
+      "name": "Command: Proxy",
+      "needLevel": 22,
+      "skillLevel": 0
+     }
+    ]
+   },
+   "petwing": {
+    "pet": {
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Cat_01.png",
+     "id": 1243,
+     "level": 3,
+     "name": "Babymeow"
+    },
+    "wing": {
+     "enchantLevel": 0,
+     "grade": "Unique",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_001.png",
+     "id": 40200100,
+     "name": "Ultimate Daeva Wings"
+    },
+    "wingSkin": {
+     "enchantLevel": null,
+     "grade": null,
+     "icon": null,
+     "id": null,
+     "name": null
+    }
+   },
+   "pcId": 24,
+   "race": 2
   }
  },
- "updated": "2026-12-13 08:35 UTC",
+ "updated": "2026-12-13 09:05 UTC",
  "feed": [
   {
    "t": "2026-12-13 04:03",

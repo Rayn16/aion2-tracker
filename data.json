@@ -21252,7 +21252,7 @@
       "id": 15360000,
       "name": "Divine Burst",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -21347,12 +21347,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -29333,14 +29333,14 @@
     },
     {
      "date": "2026-12-13",
-     "cp": 145460,
+     "cp": 145510,
      "il": 2644
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 145460,
+   "cp": 145510,
    "il": 2644,
    "gear": [
     {
@@ -43456,8 +43456,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-13 19:35 UTC",
+ "updated": "2026-12-13 20:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-13 20:02",
+   "n": "IBrook",
+   "x": "skills up: Divine Burst 10"
+  },
   {
    "t": "2026-12-13 19:33",
    "n": "uTril",
@@ -44952,11 +44957,6 @@
    "t": "2026-11-27 23:04",
    "n": "uTril",
    "x": "skills up: Power Burst 5"
-  },
-  {
-   "t": "2026-11-27 23:03",
-   "n": "iLen",
-   "x": "new Bell of Magic +0"
   }
  ]
 }

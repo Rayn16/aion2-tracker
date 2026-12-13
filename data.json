@@ -19291,15 +19291,15 @@
     },
     {
      "date": "2026-12-13",
-     "cp": 162510,
-     "il": 2779
+     "cp": 162550,
+     "il": 2780
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 162510,
-   "il": 2779,
+   "cp": 162550,
+   "il": 2780,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20173,7 +20173,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2779
+     "value": 2780
     }
    ],
    "title": {
@@ -20303,8 +20303,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 29,
-      "openPercent": 19,
+      "openNodeCount": 30,
+      "openPercent": 20,
       "totalNodeCount": 152
      },
      {
@@ -20740,7 +20740,7 @@
      "3|12|Common|0|PvE Evasion",
      "3|15|Rare|0|PvE Attack, PvE Defense",
      "3|14|Common|0|PvE Accuracy",
-     "4|2|Common|0|PvE Attack",
+     "4|2|Common|1|PvE Attack",
      "3|2|Legend|0|Boss Damage Boost",
      "3|4|Rare|1|Boss Attack, Boss Defense",
      "3|7|Common|1|Boss Attack",
@@ -21252,7 +21252,7 @@
       "id": 15360000,
       "name": "Divine Burst",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -21347,12 +21347,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -43456,8 +43456,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-13 13:05 UTC",
+ "updated": "2026-12-13 13:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-13 13:32",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-13 13:32",
+   "n": "IBrook",
+   "x": "skills up: Divine Burst 10"
+  },
   {
    "t": "2026-12-13 04:03",
    "n": "iLen",
@@ -44947,16 +44957,6 @@
    "t": "2026-11-27 12:35",
    "n": "YasuoMain4",
    "x": "skills up: Heat Wave Blow 11, Blessing of Life 12, Crossguard 13, Inspiring Spell 13 and 2 more"
-  },
-  {
-   "t": "2026-11-27 08:02",
-   "n": "DeathRunner",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-27 07:32",
-   "n": "DeathRunner",
-   "x": "opened 3 Daevanion nodes"
   }
  ]
 }

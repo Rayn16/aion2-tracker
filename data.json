@@ -29333,14 +29333,14 @@
     },
     {
      "date": "2026-12-13",
-     "cp": 139057,
+     "cp": 139085,
      "il": 2614
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 139057,
+   "cp": 139085,
    "il": 2614,
    "gear": [
     {
@@ -31397,10 +31397,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Papis_01.png",
-     "id": 1066,
-     "level": 3,
-     "name": "Papis"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Guardit_02.png",
+     "id": 1197,
+     "level": 2,
+     "name": "Watcher Guardite"
     },
     "wing": {
      "enchantLevel": 0,
@@ -41363,7 +41363,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-13 03:04 UTC",
+ "updated": "2026-12-13 03:34 UTC",
  "feed": [
   {
    "t": "2026-12-13 02:03",

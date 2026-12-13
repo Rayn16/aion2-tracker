@@ -16979,14 +16979,14 @@
     },
     {
      "date": "2026-12-13",
-     "cp": 221696,
+     "cp": 221144,
      "il": 3096
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221696,
+   "cp": 221144,
    "il": 3096,
    "gear": [
     {
@@ -17750,10 +17750,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.5%"
+      "HP increase +1.8%"
      ],
      "type": "CON",
-     "value": 35
+     "value": 18
     },
     {
      "name": "Precision",
@@ -18903,7 +18903,7 @@
       "id": 13770000,
       "name": "Ambush Stance",
       "needLevel": 17,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -41384,8 +41384,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-13 00:47 UTC",
+ "updated": "2026-12-13 01:08 UTC",
  "feed": [
+  {
+   "t": "2026-12-13 01:06",
+   "n": "DeathRunner",
+   "x": "skills up: Ambush Stance 18"
+  },
   {
    "t": "2026-12-13 00:43",
    "n": "CutieCatty",
@@ -42880,11 +42885,6 @@
    "t": "2026-11-26 21:04",
    "n": "CuteCatty",
    "x": "Aulamus Mace +10 → +11"
-  },
-  {
-   "t": "2026-11-26 21:04",
-   "n": "CuteCatty",
-   "x": "Noble Belt +9 → +10"
   }
  ]
 }

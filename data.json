@@ -29333,14 +29333,14 @@
     },
     {
      "date": "2026-12-13",
-     "cp": 145808,
+     "cp": 145868,
      "il": 2656
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 145808,
+   "cp": 145868,
    "il": 2656,
    "gear": [
     {
@@ -30197,7 +30197,7 @@
     }
    ],
    "title": {
-    "ownedCount": 221,
+    "ownedCount": 222,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -30240,8 +30240,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 74,
-      "ownedPercent": 75,
+      "ownedCount": 75,
+      "ownedPercent": 76,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -31395,10 +31395,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Guardit_03.png",
-     "id": 1206,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Ferk_01.png",
+     "id": 1191,
      "level": 2,
-     "name": "Elite Guardite"
+     "name": "Furious Feruk"
     },
     "wing": {
      "enchantLevel": 0,
@@ -43456,8 +43456,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-13 21:35 UTC",
+ "updated": "2026-12-13 22:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-13 22:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-13 21:02",
    "n": "IBrook",
@@ -44952,11 +44957,6 @@
    "t": "2026-11-28 01:03",
    "n": "iLen",
    "x": "new Vakron Helm +0"
-  },
-  {
-   "t": "2026-11-28 01:03",
-   "n": "iLen",
-   "x": "Aulamus Earrings +0 → +10"
   }
  ]
 }

@@ -29333,14 +29333,14 @@
     },
     {
      "date": "2026-12-13",
-     "cp": 145060,
+     "cp": 145460,
      "il": 2644
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 145060,
+   "cp": 145460,
    "il": 2644,
    "gear": [
     {
@@ -31369,7 +31369,7 @@
       "id": 18420000,
       "name": "Guardian Blessing",
       "needLevel": 22,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 0,
@@ -43456,8 +43456,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-13 17:35 UTC",
+ "updated": "2026-12-13 18:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-13 18:03",
+   "n": "iLen",
+   "x": "skills up: Guardian Blessing 12"
+  },
   {
    "t": "2026-12-13 17:33",
    "n": "iLen",
@@ -44952,11 +44957,6 @@
    "t": "2026-11-27 21:46",
    "n": "iLen",
    "x": "new Chalice of Vigor +0"
-  },
-  {
-   "t": "2026-11-27 21:46",
-   "n": "iLen",
-   "x": "new Mirror of Vigor +0"
   }
  ]
 }

@@ -29333,15 +29333,15 @@
     },
     {
      "date": "2026-12-13",
-     "cp": 138387,
-     "il": 2604
+     "cp": 139057,
+     "il": 2614
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 138387,
-   "il": 2604,
+   "cp": 139057,
+   "il": 2614,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29740,34 +29740,13 @@
     },
     {
      "slotPosName": "Earring1",
-     "name": "Aulamus Earrings",
+     "name": "Enraged Kromede Earrings",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0072.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Attack",
-       "+1",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Defense",
-       "+30",
-       "Rare"
-      ],
-      [
-       "HP",
-       "+30",
-       "Common"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -30216,7 +30195,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2604
+     "value": 2614
     }
    ],
    "title": {
@@ -31262,7 +31241,7 @@
       "id": 18780000,
       "name": "Earth's Promise",
       "needLevel": 21,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -41384,8 +41363,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-13 01:35 UTC",
+ "updated": "2026-12-13 02:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-13 02:03",
+   "n": "iLen",
+   "x": "new Enraged Kromede Earrings +10"
+  },
+  {
+   "t": "2026-12-13 02:03",
+   "n": "iLen",
+   "x": "skills up: Earth's Promise 15"
+  },
   {
    "t": "2026-12-13 01:06",
    "n": "DeathRunner",
@@ -42875,16 +42864,6 @@
    "t": "2026-11-26 21:34",
    "n": "CuteCatty",
    "x": "Vakron Helm +10 → +11"
-  },
-  {
-   "t": "2026-11-26 21:31",
-   "n": "YasuoMain",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-26 21:04",
-   "n": "CuteCatty",
-   "x": "Aulamus Mace +10 → +11"
   }
  ]
 }

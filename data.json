@@ -19291,15 +19291,15 @@
     },
     {
      "date": "2026-12-13",
-     "cp": 162550,
-     "il": 2780
+     "cp": 163259,
+     "il": 2783
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 162550,
-   "il": 2780,
+   "cp": 163259,
+   "il": 2783,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19423,7 +19423,7 @@
      "slotPosName": "Pants",
      "name": "Nuakum Greaves",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
      "max": 15,
      "slots": 4,
@@ -19613,7 +19613,7 @@
      "slotPosName": "Cape",
      "name": "Nuakum Cloak",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
      "max": 15,
      "slots": 4,
@@ -19818,7 +19818,7 @@
      "slotPosName": "Ring1",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
@@ -20109,11 +20109,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +4.3%",
-      "Restoration +4.3%"
+      "HP increase +4.8%",
+      "Restoration +4.8%"
      ],
      "type": "Life",
-     "value": 43
+     "value": 48
     },
     {
      "name": "Time [Siel]",
@@ -20145,20 +20145,20 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -1.5%",
-      "Double Chance +1.5%"
+      "MP Cost -2%",
+      "Double Chance +2%"
      ],
      "type": "Wisdom",
-     "value": 15
+     "value": 20
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +1.1%",
-      "Endurance +1.1%"
+      "MP increase +1.6%",
+      "Endurance +1.6%"
      ],
      "type": "Destiny",
-     "value": 11
+     "value": 16
     },
     {
      "name": "Space [Israphel]",
@@ -20173,7 +20173,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2780
+     "value": 2783
     }
    ],
    "title": {
@@ -20303,7 +20303,7 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 30,
+      "openNodeCount": 31,
       "openPercent": 20,
       "totalNodeCount": 152
      },
@@ -20741,7 +20741,7 @@
      "3|15|Rare|0|PvE Attack, PvE Defense",
      "3|14|Common|0|PvE Accuracy",
      "4|2|Common|1|PvE Attack",
-     "3|2|Legend|0|Boss Damage Boost",
+     "3|2|Legend|1|Boss Damage Boost",
      "3|4|Rare|1|Boss Attack, Boss Defense",
      "3|7|Common|1|Boss Attack",
      "3|9|Common|0|PvE Accuracy",
@@ -43456,8 +43456,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-13 14:35 UTC",
+ "updated": "2026-12-13 15:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-13 15:02",
+   "n": "IBrook",
+   "x": "Nuakum Greaves +12 → +13"
+  },
+  {
+   "t": "2026-12-13 15:02",
+   "n": "IBrook",
+   "x": "Nuakum Cloak +12 → +13"
+  },
+  {
+   "t": "2026-12-13 15:02",
+   "n": "IBrook",
+   "x": "Enraged Kromede Ring +12 → +13"
+  },
+  {
+   "t": "2026-12-13 15:02",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-13 14:32",
    "n": "IBrook",
@@ -44937,26 +44957,6 @@
    "t": "2026-11-27 12:56",
    "n": "YasuoMain4",
    "x": "Noble Belt +4 → +0"
-  },
-  {
-   "t": "2026-11-27 12:56",
-   "n": "YasuoMain4",
-   "x": "new Berk Necklace +0"
-  },
-  {
-   "t": "2026-11-27 12:56",
-   "n": "YasuoMain4",
-   "x": "opened 7 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-27 12:56",
-   "n": "YasuoMain4",
-   "x": "skills up: Heat Wave Blow 14, Impact Hit 15, Earth's Promise 13"
-  },
-  {
-   "t": "2026-11-27 12:35",
-   "n": "YasuoMain4",
-   "x": "Noble Belt +0 → +4"
   }
  ]
 }

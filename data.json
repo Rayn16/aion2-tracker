@@ -29333,15 +29333,15 @@
     },
     {
      "date": "2026-12-13",
-     "cp": 139085,
-     "il": 2614
+     "cp": 140210,
+     "il": 2636
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 139085,
-   "il": 2614,
+   "cp": 140210,
+   "il": 2636,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29795,31 +29795,31 @@
     },
     {
      "slotPosName": "Ring1",
-     "name": "Aulamus Ring",
+     "name": "Enraged Kromede Ring",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
+       "Attack",
+       "+3",
+       "Rare"
+      ],
+      [
        "Critical Hit Resist",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
        "+5",
        "Common"
       ],
       [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "HP",
-       "+60",
-       "Rare"
-      ],
-      [
-       "Block",
-       "+7",
+       "Attack",
+       "+1",
        "Common"
       ]
      ],
@@ -30072,11 +30072,9 @@
     },
     {
      "name": "Intelligence",
-     "statSecondList": [
-      "Status Effect Chance +1.7%"
-     ],
+     "statSecondList": null,
      "type": "INT",
-     "value": 17
+     "value": 0
     },
     {
      "name": "Constitution",
@@ -30195,11 +30193,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2614
+     "value": 2636
     }
    ],
    "title": {
-    "ownedCount": 219,
+    "ownedCount": 220,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -30217,8 +30215,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 71,
-      "ownedPercent": 67,
+      "ownedCount": 72,
+      "ownedPercent": 68,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -31051,7 +31049,7 @@
       "id": 18010000,
       "name": "Onslaught",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -31091,7 +31089,7 @@
       "id": 18100000,
       "name": "Dark Crush",
       "needLevel": 4,
-      "skillLevel": 18
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -31131,7 +31129,7 @@
       "id": 18210000,
       "name": "Tremor Crush",
       "needLevel": 10,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -31371,7 +31369,7 @@
       "id": 18420000,
       "name": "Guardian Blessing",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 0,
@@ -41363,8 +41361,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-13 03:34 UTC",
+ "updated": "2026-12-13 04:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-13 04:03",
+   "n": "iLen",
+   "x": "new Enraged Kromede Ring +10"
+  },
+  {
+   "t": "2026-12-13 04:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-13 04:03",
+   "n": "iLen",
+   "x": "skills up: Onslaught 15, Tremor Crush 11, Guardian Blessing 11"
+  },
   {
    "t": "2026-12-13 02:03",
    "n": "iLen",
@@ -42849,21 +42862,6 @@
    "t": "2026-11-27 07:32",
    "n": "DeathRunner",
    "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-26 23:04",
-   "n": "YasuoMain4",
-   "x": "Spiritforged Staff +10 → +13"
-  },
-  {
-   "t": "2026-11-26 22:02",
-   "n": "DeathRunner",
-   "x": "Nuakum Boots +14 → +15"
-  },
-  {
-   "t": "2026-11-26 21:34",
-   "n": "CuteCatty",
-   "x": "Vakron Helm +10 → +11"
   }
  ]
 }

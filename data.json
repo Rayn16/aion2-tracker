@@ -21252,7 +21252,7 @@
       "id": 15360000,
       "name": "Divine Burst",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -21347,12 +21347,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -43456,8 +43456,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-13 14:02 UTC",
+ "updated": "2026-12-13 14:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-13 14:32",
+   "n": "IBrook",
+   "x": "skills up: Glacial Smite 10"
+  },
   {
    "t": "2026-12-13 13:32",
    "n": "IBrook",
@@ -44952,11 +44957,6 @@
    "t": "2026-11-27 12:35",
    "n": "YasuoMain4",
    "x": "Noble Belt +0 → +4"
-  },
-  {
-   "t": "2026-11-27 12:35",
-   "n": "YasuoMain4",
-   "x": "skills up: Heat Wave Blow 11, Blessing of Life 12, Crossguard 13, Inspiring Spell 13 and 2 more"
   }
  ]
 }

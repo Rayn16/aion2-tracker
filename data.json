@@ -19341,14 +19341,14 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 166134,
+     "cp": 166166,
      "il": 2811
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 166134,
+   "cp": 166166,
    "il": 2811,
    "gear": [
     {
@@ -20227,7 +20227,7 @@
     }
    ],
    "title": {
-    "ownedCount": 209,
+    "ownedCount": 210,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -20295,8 +20295,8 @@
       "grade": "Unique",
       "id": 23050017,
       "name": "Golden Glow",
-      "ownedCount": 68,
-      "ownedPercent": 64,
+      "ownedCount": 69,
+      "ownedPercent": 65,
       "statList": [
        {
         "desc": "Critical Attack +3"
@@ -29413,14 +29413,14 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 147130,
+     "cp": 147156,
      "il": 2671
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 147130,
+   "cp": 147156,
    "il": 2671,
    "gear": [
     {
@@ -43587,8 +43587,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-14 19:35 UTC",
+ "updated": "2026-12-14 20:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-14 20:02",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-14 18:32",
    "n": "IBrook",
@@ -45083,11 +45088,6 @@
    "t": "2026-11-28 08:34",
    "n": "uTril",
    "x": "2 new titles"
-  },
-  {
-   "t": "2026-11-28 08:34",
-   "n": "uTril",
-   "x": "skills up: Prayer of Amplification 16"
   }
  ]
 }

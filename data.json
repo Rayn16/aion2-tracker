@@ -19341,15 +19341,15 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 166727,
-     "il": 2808
+     "cp": 166765,
+     "il": 2804
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 166727,
-   "il": 2808,
+   "cp": 166765,
+   "il": 2804,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20223,7 +20223,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2808
+     "value": 2804
     }
    ],
    "title": {
@@ -21402,7 +21402,7 @@
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -29413,15 +29413,15 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 145579,
-     "il": 2661
+     "cp": 145589,
+     "il": 2668
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 145579,
-   "il": 2661,
+   "cp": 145589,
+   "il": 2668,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -30294,7 +30294,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2661
+     "value": 2668
     }
    ],
    "title": {
@@ -30430,8 +30430,8 @@
       "id": 86,
       "name": "Azphel",
       "open": 1,
-      "openNodeCount": 13,
-      "openPercent": 9,
+      "openNodeCount": 18,
+      "openPercent": 12,
       "totalNodeCount": 152
      }
     ]
@@ -31081,7 +31081,7 @@
      "5|9|Common|0|PvP Critical Hit Resist",
      "5|8|Legend|0|Status Effect Chance",
      "5|11|Common|0|PvP Evasion",
-     "5|10|Rare|0|PvP Attack, PvP Defense",
+     "5|10|Rare|1|PvP Attack, PvP Defense",
      "5|5|Legend|0|Status Effect Resist",
      "5|7|Common|0|PvP Defense",
      "5|6|Common|0|PvP Critical Hit Resist",
@@ -31089,13 +31089,13 @@
      "6|14|Common|0|PvP Accuracy",
      "6|13|Common|0|PvP Critical Hit",
      "7|1|Common|0|PvP Critical Hit",
-     "6|15|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
-     "6|10|Common|0|PvP Accuracy",
+     "6|15|Rare|1|PvP Critical Hit, PvP Critical Hit Resist",
+     "6|10|Common|1|PvP Accuracy",
      "6|5|Common|0|PvP Critical Hit",
      "6|7|Common|0|PvP Accuracy",
      "8|3|Common|0|PvP Critical Hit Resist",
      "8|6|Common|0|PvP Critical Hit",
-     "7|15|Common|0|PvP Evasion",
+     "7|15|Common|1|PvP Evasion",
      "8|2|Common|0|PvP Attack",
      "8|1|Unique|0|PvP Damage Boost",
      "7|11|Common|1|PvP Defense",
@@ -31108,7 +31108,7 @@
      "7|8|Common|1|Max HP",
      "9|5|Common|0|PvP Defense",
      "9|4|Common|0|Max HP",
-     "9|7|Common|0|PvP Attack",
+     "9|7|Common|1|PvP Attack",
      "9|6|Legend|0|Status Effect Resist",
      "9|1|Common|0|PvP Evasion",
      "8|15|Unique|1|PvP Damage Boost",
@@ -43587,8 +43587,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-14 14:04 UTC",
+ "updated": "2026-12-14 14:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-14 14:33",
+   "n": "iLen",
+   "x": "opened 5 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-14 14:32",
+   "n": "IBrook",
+   "x": "skills up: Glacial Smite 11"
+  },
   {
    "t": "2026-12-14 14:02",
    "n": "IBrook",
@@ -45078,16 +45088,6 @@
    "t": "2026-11-28 05:02",
    "n": "DeathRunner",
    "x": "new Parchment of Vigor +5"
-  },
-  {
-   "t": "2026-11-28 05:02",
-   "n": "DeathRunner",
-   "x": "new Bell of Magic +4"
-  },
-  {
-   "t": "2026-11-28 05:02",
-   "n": "DeathRunner",
-   "x": "skills up: Quick Slice 18, Shadowstrike 10, Assault Stance 21, Revitalization Contract 16"
   }
  ]
 }

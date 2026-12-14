@@ -29413,14 +29413,14 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 145589,
+     "cp": 146789,
      "il": 2668
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 145589,
+   "cp": 146789,
    "il": 2668,
    "gear": [
     {
@@ -31470,7 +31470,7 @@
       "id": 18420000,
       "name": "Guardian Blessing",
       "needLevel": 22,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 0,
@@ -43587,8 +43587,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-14 14:34 UTC",
+ "updated": "2026-12-14 15:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-14 15:03",
+   "n": "iLen",
+   "x": "skills up: Guardian Blessing 14"
+  },
   {
    "t": "2026-12-14 14:33",
    "n": "iLen",
@@ -45083,11 +45088,6 @@
    "t": "2026-11-28 05:03",
    "n": "iLen",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-11-28 05:02",
-   "n": "DeathRunner",
-   "x": "new Parchment of Vigor +5"
   }
  ]
 }

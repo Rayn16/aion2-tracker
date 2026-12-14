@@ -28375,10 +28375,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +1.3%"
+      "Attack increase +1.7%"
      ],
      "type": "STR",
-     "value": 13
+     "value": 17
     },
     {
      "name": "Dexterity",
@@ -28399,10 +28399,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +0.9%"
+      "HP increase +1%"
      ],
      "type": "CON",
-     "value": 9
+     "value": 10
     },
     {
      "name": "Precision",
@@ -29413,14 +29413,14 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 146789,
+     "cp": 146988,
      "il": 2668
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 146789,
+   "cp": 146988,
    "il": 2668,
    "gear": [
     {
@@ -30156,10 +30156,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +2.4%"
+      "Attack increase +2.8%"
      ],
      "type": "STR",
-     "value": 24
+     "value": 28
     },
     {
      "name": "Dexterity",
@@ -30180,10 +30180,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +4.4%"
+      "HP increase +4.5%"
      ],
      "type": "CON",
-     "value": 44
+     "value": 45
     },
     {
      "name": "Precision",
@@ -31496,10 +31496,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Guardit_02.png",
-     "id": 1197,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_EleGuard_01.png",
+     "id": 1178,
      "level": 2,
-     "name": "Watcher Guardite"
+     "name": "Spirit King's Bodyguard Warrior"
     },
     "wing": {
      "enchantLevel": 0,
@@ -43587,7 +43587,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-14 15:05 UTC",
+ "updated": "2026-12-14 15:35 UTC",
  "feed": [
   {
    "t": "2026-12-14 15:03",

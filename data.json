@@ -29413,15 +29413,15 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 146988,
-     "il": 2668
+     "cp": 147034,
+     "il": 2670
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 146988,
-   "il": 2668,
+   "cp": 147034,
+   "il": 2670,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -30294,7 +30294,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2668
+     "value": 2670
     }
    ],
    "title": {
@@ -30421,8 +30421,8 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 13,
-      "openPercent": 9,
+      "openNodeCount": 15,
+      "openPercent": 10,
       "totalNodeCount": 152
      },
      {
@@ -30904,7 +30904,7 @@
      "7|12|Common|0|PvE Evasion",
      "7|13|Common|0|PvE Defense",
      "7|6|Common|0|Boss Attack",
-     "7|8|Common|0|PvE Attack",
+     "7|8|Common|1|PvE Attack",
      "9|4|Common|1|PvE Evasion",
      "9|5|Legend|1|Boss Damage Tolerance",
      "9|6|Common|1|Boss Defense",
@@ -30930,7 +30930,7 @@
      "9|10|Common|0|Boss Attack",
      "9|11|Common|0|Boss Defense",
      "11|6|Common|0|PvE Defense",
-     "11|9|Common|0|PvE Defense",
+     "11|9|Common|1|PvE Defense",
      "11|2|Legend|0|Boss Damage Boost",
      "11|3|Common|0|Boss Defense",
      "11|4|Common|0|PvE Accuracy",
@@ -31496,10 +31496,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_EleGuard_01.png",
-     "id": 1178,
-     "level": 2,
-     "name": "Spirit King's Bodyguard Warrior"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Dratona_01.png",
+     "id": 1147,
+     "level": 3,
+     "name": "Dratona"
     },
     "wing": {
      "enchantLevel": 0,
@@ -43587,8 +43587,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-14 16:05 UTC",
+ "updated": "2026-12-14 16:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-14 16:33",
+   "n": "iLen",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-14 15:03",
    "n": "iLen",
@@ -45083,11 +45088,6 @@
    "t": "2026-11-28 05:03",
    "n": "iLen",
    "x": "new Vakron Boots +10"
-  },
-  {
-   "t": "2026-11-28 05:03",
-   "n": "iLen",
-   "x": "1 new title"
   }
  ]
 }

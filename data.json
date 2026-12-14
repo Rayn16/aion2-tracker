@@ -17024,15 +17024,15 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 221632,
-     "il": 3096
+     "cp": 221509,
+     "il": 3098
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221632,
-   "il": 3096,
+   "cp": 221509,
+   "il": 3098,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17909,7 +17909,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3096
+     "value": 3098
     }
    ],
    "title": {
@@ -18463,7 +18463,7 @@
      "5|4|Legend|1|Boss Damage Tolerance",
      "6|4|Common|0|PvE Evasion",
      "6|1|Common|1|PvE Defense",
-     "5|14|Legend|0|Boss Damage Boost",
+     "5|14|Legend|1|Boss Damage Boost",
      "5|12|Common|0|PvE Accuracy",
      "5|13|Common|0|Boss Defense",
      "6|12|Common|0|PvE Attack",
@@ -18556,7 +18556,7 @@
      "14|5|Common|0|Boss Attack",
      "15|4|Common|0|Boss Defense",
      "15|5|Rare|0|PvE Accuracy, PvE Evasion",
-     "15|2|Common|1|PvE Attack",
+     "15|2|Common|0|PvE Attack",
      "15|3|Common|0|PvE Evasion",
      "14|15|Common|1|PvE Accuracy",
      "15|1|Unique|1|PvE Damage Tolerance",
@@ -18948,7 +18948,7 @@
       "id": 13770000,
       "name": "Ambush Stance",
       "needLevel": 17,
-      "skillLevel": 18
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -29413,14 +29413,14 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 147121,
+     "cp": 147130,
      "il": 2671
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 147121,
+   "cp": 147130,
    "il": 2671,
    "gear": [
     {
@@ -43587,7 +43587,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-14 19:04 UTC",
+ "updated": "2026-12-14 19:35 UTC",
  "feed": [
   {
    "t": "2026-12-14 18:32",

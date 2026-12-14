@@ -19341,15 +19341,15 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 166643,
-     "il": 2803
+     "cp": 166727,
+     "il": 2808
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 166643,
-   "il": 2803,
+   "cp": 166727,
+   "il": 2808,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20223,7 +20223,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2803
+     "value": 2808
     }
    ],
    "title": {
@@ -20353,8 +20353,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 40,
-      "openPercent": 26,
+      "openNodeCount": 43,
+      "openPercent": 28,
       "totalNodeCount": 152
      },
      {
@@ -20771,7 +20771,7 @@
      "1|14|Common|0|PvE Attack",
      "1|1|Unique|1|PvE Damage Boost",
      "1|3|Rare|0|PvE Attack, PvE Defense",
-     "1|2|Common|0|Boss Attack",
+     "1|2|Common|1|Boss Attack",
      "1|7|Common|1|PvE Accuracy",
      "2|9|Rare|0|Boss Attack, Boss Defense",
      "2|11|Common|0|Boss Attack",
@@ -20853,7 +20853,7 @@
      "10|4|Common|0|PvE Attack",
      "10|6|Common|0|Boss Attack",
      "10|8|Common|1|Max MP",
-     "10|7|Rare|0|Boss Attack, Boss Defense",
+     "10|7|Rare|1|Boss Attack, Boss Defense",
      "9|8|Common|1|PvE Attack",
      "9|11|Common|0|Boss Defense",
      "9|10|Common|0|Boss Attack",
@@ -20897,7 +20897,7 @@
      "14|9|Common|0|PvE Attack",
      "14|12|Common|0|PvE Evasion",
      "14|11|Common|0|PvE Defense",
-     "13|12|Rare|0|PvE Attack, PvE Defense",
+     "13|12|Rare|1|PvE Attack, PvE Defense",
      "13|15|Common|1|PvE Defense",
      "13|14|Legend|1|Boss Damage Boost",
      "14|1|Common|0|Boss Attack",
@@ -21302,7 +21302,7 @@
       "id": 15360000,
       "name": "Divine Burst",
       "needLevel": 22,
-      "skillLevel": 10
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -21397,12 +21397,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -29413,14 +29413,14 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 146373,
+     "cp": 145579,
      "il": 2661
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 146373,
+   "cp": 145579,
    "il": 2661,
    "gear": [
     {
@@ -43587,8 +43587,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-14 13:35 UTC",
+ "updated": "2026-12-14 14:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-14 14:02",
+   "n": "IBrook",
+   "x": "opened 3 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-14 14:02",
+   "n": "IBrook",
+   "x": "skills up: Glacial Smite 10"
+  },
   {
    "t": "2026-12-14 01:33",
    "n": "iLen",
@@ -45078,16 +45088,6 @@
    "t": "2026-11-28 05:02",
    "n": "DeathRunner",
    "x": "skills up: Quick Slice 18, Shadowstrike 10, Assault Stance 21, Revitalization Contract 16"
-  },
-  {
-   "t": "2026-11-28 04:33",
-   "n": "iLen",
-   "x": "new Vakron Pauldrons +0"
-  },
-  {
-   "t": "2026-11-28 04:33",
-   "n": "iLen",
-   "x": "skills up: Crossguard 12, Raging Spell 14"
   }
  ]
 }

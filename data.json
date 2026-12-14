@@ -31496,10 +31496,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Ferk_01.png",
-     "id": 1191,
-     "level": 2,
-     "name": "Furious Feruk"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_DranaVar_06.png",
+     "id": 1217,
+     "level": 3,
+     "name": "Congealed Drana"
     },
     "wing": {
      "enchantLevel": 0,
@@ -43587,7 +43587,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-14 20:05 UTC",
+ "updated": "2026-12-14 20:35 UTC",
  "feed": [
   {
    "t": "2026-12-14 20:02",

@@ -11482,14 +11482,14 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 64577,
+     "cp": 64650,
      "il": 1136
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 64577,
+   "cp": 64650,
    "il": 1136,
    "gear": [
     {
@@ -11843,11 +11843,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +1.9%",
-      "Critical Hit increase +1.9%"
+      "Accuracy increase +2%",
+      "Critical Hit increase +2%"
      ],
      "type": "AGI",
-     "value": 19
+     "value": 20
     },
     {
      "name": "Willpower",
@@ -11876,11 +11876,11 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -0.6%",
-      "Endurance Penetration +0.6%"
+      "Cooldown -0.7%",
+      "Endurance Penetration +0.7%"
      ],
      "type": "Illusion",
-     "value": 6
+     "value": 7
     },
     {
      "name": "Life [Yustiel]",
@@ -11921,11 +11921,11 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -0.4%",
-      "Double Chance +0.4%"
+      "MP Cost -0.5%",
+      "Double Chance +0.5%"
      ],
      "type": "Wisdom",
-     "value": 4
+     "value": 5
     },
     {
      "name": "Destiny [Marchutan]",
@@ -11953,7 +11953,7 @@
     }
    ],
    "title": {
-    "ownedCount": 107,
+    "ownedCount": 108,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -12021,8 +12021,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 38,
-      "ownedPercent": 38,
+      "ownedCount": 39,
+      "ownedPercent": 39,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -15605,14 +15605,14 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 40108,
+     "cp": 40128,
      "il": 647
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 38,
-   "cp": 40108,
+   "cp": 40128,
    "il": 647,
    "gear": [
     {
@@ -15924,11 +15924,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +1.9%",
-      "Critical Hit increase +1.9%"
+      "Accuracy increase +2%",
+      "Critical Hit increase +2%"
      ],
      "type": "AGI",
-     "value": 19
+     "value": 20
     },
     {
      "name": "Willpower",
@@ -17024,14 +17024,14 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 221844,
+     "cp": 220932,
      "il": 3096
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221844,
+   "cp": 220932,
    "il": 3096,
    "gear": [
     {
@@ -17803,11 +17803,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +1.9%",
-      "Critical Hit increase +1.9%"
+      "Accuracy increase +2%",
+      "Critical Hit increase +2%"
      ],
      "type": "AGI",
-     "value": 19
+     "value": 20
     },
     {
      "name": "Willpower",
@@ -19341,15 +19341,15 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 166765,
-     "il": 2804
+     "cp": 166134,
+     "il": 2811
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 166765,
-   "il": 2804,
+   "cp": 166134,
+   "il": 2811,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20223,7 +20223,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2804
+     "value": 2811
     }
    ],
    "title": {
@@ -20353,8 +20353,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 43,
-      "openPercent": 28,
+      "openNodeCount": 47,
+      "openPercent": 31,
       "totalNodeCount": 152
      },
      {
@@ -20883,7 +20883,7 @@
      "13|4|Common|0|PvE Evasion",
      "13|7|Common|0|PvE Accuracy",
      "13|6|Common|0|Boss Defense",
-     "13|9|Common|0|Boss Attack",
+     "13|9|Common|1|Boss Attack",
      "13|8|Common|0|PvE Evasion",
      "12|12|Common|1|PvE Accuracy",
      "12|11|Common|1|PvE Attack",
@@ -20894,7 +20894,7 @@
      "14|5|Common|0|Boss Attack",
      "14|7|Rare|0|PvE Attack, PvE Defense",
      "14|10|Legend|0|Critical Hit Resist",
-     "14|9|Common|0|PvE Attack",
+     "14|9|Common|1|PvE Attack",
      "14|12|Common|0|PvE Evasion",
      "14|11|Common|0|PvE Defense",
      "13|12|Rare|1|PvE Attack, PvE Defense",
@@ -20903,8 +20903,8 @@
      "14|1|Common|0|Boss Attack",
      "14|3|Legend|0|Critical Hit",
      "15|7|Common|0|Max MP",
-     "15|9|Common|0|PvE Accuracy",
-     "15|8|Unique|0|PvE Damage Boost",
+     "15|9|Common|1|PvE Accuracy",
+     "15|8|Unique|1|PvE Damage Boost",
      "15|13|Rare|0|Boss Attack, Boss Defense",
      "14|13|Common|0|Boss Defense",
      "15|1|Unique|0|PvE Damage Tolerance",
@@ -21302,7 +21302,7 @@
       "id": 15360000,
       "name": "Divine Burst",
       "needLevel": 22,
-      "skillLevel": 11
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -21397,12 +21397,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -43587,8 +43587,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-14 18:05 UTC",
+ "updated": "2026-12-14 18:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-14 18:32",
+   "n": "IBrook",
+   "x": "opened 4 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-14 18:32",
+   "n": "IBrook",
+   "x": "skills up: Glacial Smite 11"
+  },
+  {
+   "t": "2026-12-14 18:31",
+   "n": "Carmella",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-14 18:02",
    "n": "IBrook",
@@ -45073,21 +45088,6 @@
    "t": "2026-11-28 08:34",
    "n": "uTril",
    "x": "skills up: Prayer of Amplification 16"
-  },
-  {
-   "t": "2026-11-28 05:33",
-   "n": "iLen",
-   "x": "new Vakron Cloak +0"
-  },
-  {
-   "t": "2026-11-28 05:33",
-   "n": "iLen",
-   "x": "skills up: Wind's Promise 17"
-  },
-  {
-   "t": "2026-11-28 05:03",
-   "n": "iLen",
-   "x": "Vakron Helm +0 → +10"
   }
  ]
 }

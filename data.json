@@ -29413,15 +29413,15 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 145868,
-     "il": 2656
+     "cp": 146373,
+     "il": 2661
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 145868,
-   "il": 2656,
+   "cp": 146373,
+   "il": 2661,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -30294,7 +30294,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2656
+     "value": 2661
     }
    ],
    "title": {
@@ -30421,8 +30421,8 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 9,
-      "openPercent": 6,
+      "openNodeCount": 13,
+      "openPercent": 9,
       "totalNodeCount": 152
      },
      {
@@ -30909,8 +30909,8 @@
      "9|5|Legend|1|Boss Damage Tolerance",
      "9|6|Common|1|Boss Defense",
      "8|15|Unique|0|PvE Damage Tolerance",
-     "9|1|Common|0|PvE Attack",
-     "9|2|Rare|0|PvE Accuracy, PvE Evasion",
+     "9|1|Common|1|PvE Attack",
+     "9|2|Rare|1|PvE Accuracy, PvE Evasion",
      "9|3|Common|1|PvE Defense",
      "8|13|Common|0|Max MP",
      "8|7|Common|0|PvE Defense",
@@ -30920,7 +30920,7 @@
      "10|6|Common|1|Boss Attack",
      "10|7|Rare|1|Boss Attack, Boss Defense",
      "10|8|Common|1|Max MP",
-     "10|2|Common|0|Boss Attack",
+     "10|2|Common|1|Boss Attack",
      "10|4|Common|1|PvE Attack",
      "9|12|Rare|0|Boss Attack, Boss Defense",
      "9|13|Common|0|PvE Accuracy",
@@ -30935,7 +30935,7 @@
      "11|3|Common|0|Boss Defense",
      "11|4|Common|0|PvE Accuracy",
      "10|15|Common|0|PvE Defense",
-     "10|9|Common|0|PvE Evasion",
+     "10|9|Common|1|PvE Evasion",
      "10|10|Legend|0|Critical Hit",
      "10|12|Common|0|PvE Evasion",
      "12|9|Rare|0|PvE Accuracy, PvE Evasion",
@@ -31470,7 +31470,7 @@
       "id": 18420000,
       "name": "Guardian Blessing",
       "needLevel": 22,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 0,
@@ -31496,10 +31496,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_OdSpider_03_V01.png",
-     "id": 1116,
-     "level": 3,
-     "name": "Withered Branch Spider"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Guardit_02.png",
+     "id": 1197,
+     "level": 2,
+     "name": "Watcher Guardite"
     },
     "wing": {
      "enchantLevel": 0,
@@ -43587,8 +43587,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-14 01:05 UTC",
+ "updated": "2026-12-14 01:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-14 01:33",
+   "n": "iLen",
+   "x": "opened 4 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-14 01:33",
+   "n": "iLen",
+   "x": "skills up: Guardian Blessing 13"
+  },
   {
    "t": "2026-12-13 22:03",
    "n": "iLen",
@@ -45078,16 +45088,6 @@
    "t": "2026-11-28 04:33",
    "n": "iLen",
    "x": "skills up: Crossguard 12, Raging Spell 14"
-  },
-  {
-   "t": "2026-11-28 04:32",
-   "n": "DeathRunner",
-   "x": "skills up: Triniel's Dagger 17"
-  },
-  {
-   "t": "2026-11-28 01:03",
-   "n": "iLen",
-   "x": "new Vakron Helm +0"
   }
  ]
 }

@@ -254,14 +254,14 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 159552,
-     "il": 2808
+     "cp": 161547,
+     "il": 2820
     }
    ],
    "server": "Tassin",
    "level": 45,
-   "cp": 159552,
-   "il": 2808,
+   "cp": 161547,
+   "il": 2820,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -345,7 +345,7 @@
      "slotPosName": "Torso",
      "name": "Nuakum Breastplate",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
      "max": 15,
      "slots": 4,
@@ -421,7 +421,7 @@
      "slotPosName": "Helmet",
      "name": "Nuakum Helm",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
      "max": 15,
      "slots": 4,
@@ -535,7 +535,7 @@
      "slotPosName": "Boots",
      "name": "Nuakum Boots",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
@@ -626,7 +626,7 @@
      "slotPosName": "Necklace",
      "name": "Enraged Kromede Necklace",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
      "max": 15,
      "slots": 4,
@@ -664,7 +664,7 @@
      "slotPosName": "Earring2",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
-     "enchantLevel": 10,
+     "enchantLevel": 11,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
      "max": 15,
      "slots": 4,
@@ -1137,7 +1137,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2808
+     "value": 2820
     }
    ],
    "title": {
@@ -1267,8 +1267,8 @@
       "id": 15,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 44,
-      "openPercent": 29,
+      "openNodeCount": 47,
+      "openPercent": 31,
       "totalNodeCount": 152
      },
      {
@@ -2071,18 +2071,18 @@
      "3|9|Common|1|PvE Accuracy",
      "3|7|Common|1|Boss Attack",
      "3|12|Common|1|PvE Evasion",
-     "3|13|Common|0|PvE Defense",
+     "3|13|Common|1|PvE Defense",
      "3|10|Common|1|Boss Defense",
      "3|11|Common|1|PvE Attack",
      "4|2|Common|0|PvE Attack",
-     "3|14|Common|0|PvE Accuracy",
+     "3|14|Common|1|PvE Accuracy",
      "3|15|Rare|0|PvE Attack, PvE Defense",
      "4|5|Common|0|PvE Attack",
      "4|6|Common|0|Boss Defense",
      "4|4|Common|0|PvE Accuracy",
      "4|10|Legend|0|Critical Hit Resist",
      "4|7|Rare|1|PvE Accuracy, PvE Evasion",
-     "4|14|Common|0|PvE Evasion",
+     "4|14|Common|1|PvE Evasion",
      "4|12|Rare|0|Boss Attack, Boss Defense",
      "5|2|Common|0|Boss Defense",
      "5|3|Common|0|Boss Attack",
@@ -33062,15 +33062,15 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 153560,
-     "il": 2781
+     "cp": 153580,
+     "il": 2783
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 153560,
-   "il": 2781,
+   "cp": 153580,
+   "il": 2783,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -33346,7 +33346,7 @@
      "slotPosName": "Boots",
      "name": "Nuakum Boots",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 12,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
@@ -33437,7 +33437,7 @@
      "slotPosName": "Necklace",
      "name": "Enraged Kromede Necklace",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 12,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
      "max": 15,
      "slots": 4,
@@ -33947,7 +33947,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2781
+     "value": 2783
     }
    ],
    "title": {
@@ -43587,8 +43587,48 @@
    "race": 2
   }
  },
- "updated": "2026-12-14 22:05 UTC",
+ "updated": "2026-12-14 22:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-14 22:34",
+   "n": "uTril",
+   "x": "Nuakum Boots +11 → +12"
+  },
+  {
+   "t": "2026-12-14 22:34",
+   "n": "uTril",
+   "x": "Enraged Kromede Necklace +11 → +12"
+  },
+  {
+   "t": "2026-12-14 22:31",
+   "n": "YasuoMain",
+   "x": "Nuakum Breastplate +12 → +13"
+  },
+  {
+   "t": "2026-12-14 22:31",
+   "n": "YasuoMain",
+   "x": "Nuakum Helm +12 → +15"
+  },
+  {
+   "t": "2026-12-14 22:31",
+   "n": "YasuoMain",
+   "x": "Nuakum Boots +12 → +15"
+  },
+  {
+   "t": "2026-12-14 22:31",
+   "n": "YasuoMain",
+   "x": "Enraged Kromede Necklace +12 → +13"
+  },
+  {
+   "t": "2026-12-14 22:31",
+   "n": "YasuoMain",
+   "x": "Enraged Kromede Earrings +10 → +11"
+  },
+  {
+   "t": "2026-12-14 22:31",
+   "n": "YasuoMain",
+   "x": "opened 3 Daevanion nodes"
+  },
   {
    "t": "2026-12-14 21:50",
    "n": "IBrook",
@@ -45048,46 +45088,6 @@
    "t": "2026-11-28 21:32",
    "n": "IBrook",
    "x": "skills up: Divine Burst 1"
-  },
-  {
-   "t": "2026-11-28 20:32",
-   "n": "IBrook",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-28 20:32",
-   "n": "IBrook",
-   "x": "skills up: Delayed Explosion 6"
-  },
-  {
-   "t": "2026-11-28 20:32",
-   "n": "DeathRunner",
-   "x": "skills up: Rear Smite 23, Assault Stance 22"
-  },
-  {
-   "t": "2026-11-28 16:32",
-   "n": "IBrook",
-   "x": "skills up: Cold Storm 15, Hibernation 1"
-  },
-  {
-   "t": "2026-11-28 16:02",
-   "n": "IBrook",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-28 12:03",
-   "n": "iLen",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-28 12:03",
-   "n": "iLen",
-   "x": "skills up: Defiance 8"
-  },
-  {
-   "t": "2026-11-28 11:33",
-   "n": "iLen",
-   "x": "Vakron Cloak +0 → +10"
   }
  ]
 }

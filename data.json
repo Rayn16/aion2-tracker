@@ -254,14 +254,14 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 159345,
-     "il": 2800
+     "cp": 159536,
+     "il": 2808
     }
    ],
    "server": "Tassin",
    "level": 45,
-   "cp": 159345,
-   "il": 2800,
+   "cp": 159536,
+   "il": 2808,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -1137,7 +1137,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2800
+     "value": 2808
     }
    ],
    "title": {
@@ -1267,8 +1267,8 @@
       "id": 15,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 38,
-      "openPercent": 25,
+      "openNodeCount": 44,
+      "openPercent": 29,
       "totalNodeCount": 152
      },
      {
@@ -2066,14 +2066,14 @@
      "3|1|Common|1|PvE Defense",
      "2|13|Legend|0|Critical Hit",
      "3|4|Rare|1|Boss Attack, Boss Defense",
-     "3|2|Legend|0|Boss Damage Boost",
-     "3|8|Common|0|PvE Evasion",
-     "3|9|Common|0|PvE Accuracy",
+     "3|2|Legend|1|Boss Damage Boost",
+     "3|8|Common|1|PvE Evasion",
+     "3|9|Common|1|PvE Accuracy",
      "3|7|Common|1|Boss Attack",
-     "3|12|Common|0|PvE Evasion",
+     "3|12|Common|1|PvE Evasion",
      "3|13|Common|0|PvE Defense",
-     "3|10|Common|0|Boss Defense",
-     "3|11|Common|0|PvE Attack",
+     "3|10|Common|1|Boss Defense",
+     "3|11|Common|1|PvE Attack",
      "4|2|Common|0|PvE Attack",
      "3|14|Common|0|PvE Accuracy",
      "3|15|Rare|0|PvE Attack, PvE Defense",
@@ -17024,15 +17024,15 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 221509,
-     "il": 3098
+     "cp": 220809,
+     "il": 3099
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221509,
-   "il": 3098,
+   "cp": 220809,
+   "il": 3099,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17909,7 +17909,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3098
+     "value": 3099
     }
    ],
    "title": {
@@ -18048,7 +18048,7 @@
       "id": 46,
       "name": "Azphel",
       "open": 1,
-      "openNodeCount": 39,
+      "openNodeCount": 40,
       "openPercent": 26,
       "totalNodeCount": 152
      }
@@ -18724,7 +18724,7 @@
      "13|2|Common|0|PvP Critical Hit",
      "13|1|Rare|0|PvP Attack, PvP Defense",
      "12|13|Common|0|PvP Defense",
-     "13|10|Common|0|PvP Critical Hit Resist",
+     "13|10|Common|1|PvP Critical Hit Resist",
      "13|9|Rare|1|PvP Accuracy, PvP Evasion",
      "13|8|Common|1|Max HP",
      "13|7|Common|0|PvP Defense",
@@ -19341,15 +19341,15 @@
     },
     {
      "date": "2026-12-14",
-     "cp": 166363,
-     "il": 2820
+     "cp": 166378,
+     "il": 2821
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 166363,
-   "il": 2820,
+   "cp": 166378,
+   "il": 2821,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20223,7 +20223,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2820
+     "value": 2821
     }
    ],
    "title": {
@@ -20353,8 +20353,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 53,
-      "openPercent": 35,
+      "openNodeCount": 54,
+      "openPercent": 36,
       "totalNodeCount": 152
      },
      {
@@ -20831,7 +20831,7 @@
      "8|1|Unique|0|PvE Damage Tolerance",
      "8|3|Common|0|Max HP",
      "8|6|Common|0|PvE Accuracy",
-     "7|6|Common|0|Boss Attack",
+     "7|6|Common|1|Boss Attack",
      "7|8|Common|1|PvE Attack",
      "7|11|Legend|0|Boss Damage Tolerance",
      "7|10|Common|0|Boss Defense",
@@ -43587,8 +43587,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-14 21:34 UTC",
+ "updated": "2026-12-14 21:52 UTC",
  "feed": [
+  {
+   "t": "2026-12-14 21:50",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-14 21:50",
+   "n": "DeathRunner",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-14 21:49",
+   "n": "YasuoMain",
+   "x": "opened 6 Daevanion nodes"
+  },
   {
    "t": "2026-12-14 21:32",
    "n": "IBrook",
@@ -45073,21 +45088,6 @@
    "t": "2026-11-28 11:33",
    "n": "iLen",
    "x": "Vakron Cloak +0 → +10"
-  },
-  {
-   "t": "2026-11-28 11:33",
-   "n": "iLen",
-   "x": "new Aulamus Earrings +10"
-  },
-  {
-   "t": "2026-11-28 11:33",
-   "n": "iLen",
-   "x": "new Enraged Kromede Earrings +10"
-  },
-  {
-   "t": "2026-11-28 11:33",
-   "n": "iLen",
-   "x": "new Enraged Kromede Ring +0"
   }
  ]
 }

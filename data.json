@@ -7344,14 +7344,14 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 192660,
+     "cp": 192864,
      "il": 2947
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 192660,
+   "cp": 192864,
    "il": 2947,
    "gear": [
     {
@@ -8082,12 +8082,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +0.7%",
-      "Block increase +0.7%",
-      "Critical Hit Resist increase +0.7%"
+      "Evasion increase +2.3%",
+      "Block increase +2.3%",
+      "Critical Hit Resist increase +2.3%"
      ],
      "type": "DEX",
-     "value": 7
+     "value": 23
     },
     {
      "name": "Intelligence",
@@ -19389,14 +19389,14 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 171838,
+     "cp": 172820,
      "il": 2864
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 171838,
+   "cp": 172820,
    "il": 2864,
    "gear": [
     {
@@ -20144,12 +20144,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.1%",
-      "Block increase +3.1%",
-      "Critical Hit Resist increase +3.1%"
+      "Evasion increase +1.9%",
+      "Block increase +1.9%",
+      "Critical Hit Resist increase +1.9%"
      ],
      "type": "DEX",
-     "value": 31
+     "value": 19
     },
     {
      "name": "Intelligence",
@@ -43701,7 +43701,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-15 16:05 UTC",
+ "updated": "2026-12-15 16:35 UTC",
  "feed": [
   {
    "t": "2026-12-15 16:02",

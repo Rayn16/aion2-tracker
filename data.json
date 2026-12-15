@@ -19389,15 +19389,15 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 173474,
-     "il": 2866
+     "cp": 173508,
+     "il": 2868
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 173474,
-   "il": 2866,
+   "cp": 173508,
+   "il": 2868,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20271,7 +20271,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2866
+     "value": 2868
     }
    ],
    "title": {
@@ -20401,7 +20401,7 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 65,
+      "openNodeCount": 66,
       "openPercent": 43,
       "totalNodeCount": 152
      },
@@ -20924,7 +20924,7 @@
      "12|9|Rare|1|PvE Accuracy, PvE Evasion",
      "11|13|Common|1|Boss Attack",
      "11|12|Legend|1|Boss Damage Tolerance",
-     "11|15|Rare|0|PvE Accuracy, PvE Evasion",
+     "11|15|Rare|1|PvE Accuracy, PvE Evasion",
      "11|14|Common|1|Boss Defense",
      "12|2|Common|0|PvE Evasion",
      "13|5|Common|0|PvE Attack",
@@ -29495,14 +29495,14 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 149388,
+     "cp": 149902,
      "il": 2674
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149388,
+   "cp": 149902,
    "il": 2674,
    "gear": [
     {
@@ -43701,8 +43701,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-15 20:05 UTC",
+ "updated": "2026-12-15 20:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-15 20:32",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-15 19:33",
    "n": "iLen",
@@ -45197,11 +45202,6 @@
    "t": "2026-12-01 00:43",
    "n": "CutieCatty",
    "x": "opened 5 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-30 08:34",
-   "n": "uTril",
-   "x": "skills up: Prayer of Amplification 18"
   }
  ]
 }

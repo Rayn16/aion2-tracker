@@ -17069,14 +17069,14 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 220809,
+     "cp": 221541,
      "il": 3099
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 220809,
+   "cp": 221541,
    "il": 3099,
    "gear": [
     {
@@ -19391,14 +19391,14 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 167540,
+     "cp": 168047,
      "il": 2845
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 167540,
+   "cp": 168047,
    "il": 2845,
    "gear": [
     {
@@ -21132,7 +21132,7 @@
       "id": 15210000,
       "name": "Flame Arrow",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -21493,9 +21493,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_010.png",
-     "id": 40101000,
-     "name": "Forest Spirit Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
+     "id": 40201900,
+     "name": "Dark Veil Wings"
     }
    },
    "pcId": 27,
@@ -29493,14 +29493,14 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 149056,
+     "cp": 147522,
      "il": 2671
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149056,
+   "cp": 147522,
    "il": 2671,
    "gear": [
     {
@@ -30378,7 +30378,7 @@
     }
    ],
    "title": {
-    "ownedCount": 222,
+    "ownedCount": 223,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -30396,8 +30396,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 72,
-      "ownedPercent": 68,
+      "ownedCount": 73,
+      "ownedPercent": 69,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -43697,8 +43697,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-15 13:05 UTC",
+ "updated": "2026-12-15 13:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-15 13:33",
+   "n": "iLen",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-15 13:32",
+   "n": "IBrook",
+   "x": "skills up: Flame Arrow 15"
+  },
   {
    "t": "2026-12-15 13:02",
    "n": "IBrook",
@@ -45188,16 +45198,6 @@
    "t": "2026-11-29 01:02",
    "n": "IBrook",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-29 00:34",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-29 00:32",
-   "n": "IBrook",
-   "x": "Nuakum Gloves +4 → +10"
   }
  ]
 }

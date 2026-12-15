@@ -5726,10 +5726,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +1%"
+      "Attack increase +1.1%"
      ],
      "type": "STR",
-     "value": 10
+     "value": 11
     },
     {
      "name": "Dexterity",
@@ -7344,14 +7344,14 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 192892,
+     "cp": 192957,
      "il": 2947
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 192892,
+   "cp": 192957,
    "il": 2947,
    "gear": [
     {
@@ -8074,20 +8074,20 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +7.3%"
+      "Attack increase +7.4%"
      ],
      "type": "STR",
-     "value": 73
+     "value": 74
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.3%",
-      "Block increase +2.3%",
-      "Critical Hit Resist increase +2.3%"
+      "Evasion increase +0.7%",
+      "Block increase +0.7%",
+      "Critical Hit Resist increase +0.7%"
      ],
      "type": "DEX",
-     "value": 23
+     "value": 7
     },
     {
      "name": "Intelligence",
@@ -19389,15 +19389,15 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 172520,
-     "il": 2864
+     "cp": 173423,
+     "il": 2865
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 172520,
-   "il": 2864,
+   "cp": 173423,
+   "il": 2865,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20082,7 +20082,7 @@
      "slotPosName": "Arcana2",
      "name": "Parchment of Vigor",
      "grade": "Unique",
-     "enchantLevel": 4,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -20207,11 +20207,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +4.8%",
-      "Restoration +4.8%"
+      "HP increase +4.9%",
+      "Restoration +4.9%"
      ],
      "type": "Life",
-     "value": 48
+     "value": 49
     },
     {
      "name": "Time [Siel]",
@@ -20271,7 +20271,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2864
+     "value": 2865
     }
    ],
    "title": {
@@ -21220,7 +21220,7 @@
       "id": 15310000,
       "name": "Wish of Concentration",
       "needLevel": 12,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -31578,10 +31578,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Keneir_01_V01.png",
-     "id": 1032,
-     "level": 2,
-     "name": "Elite Keneire"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Papis_01.png",
+     "id": 1066,
+     "level": 3,
+     "name": "Papis"
     },
     "wing": {
      "enchantLevel": 0,
@@ -31593,9 +31593,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_004.png",
-     "id": 40400400,
-     "name": "Blue Wave Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_003.png",
+     "id": 40400300,
+     "name": "Radiant Love Wings"
     }
    },
    "pcId": 36,
@@ -43701,8 +43701,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-15 17:05 UTC",
+ "updated": "2026-12-15 17:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-15 17:32",
+   "n": "IBrook",
+   "x": "Parchment of Vigor +4 → +5"
+  },
+  {
+   "t": "2026-12-15 17:32",
+   "n": "IBrook",
+   "x": "skills up: Wish of Concentration 16"
+  },
   {
    "t": "2026-12-15 16:02",
    "n": "IBrook",
@@ -45192,16 +45202,6 @@
    "t": "2026-11-30 05:34",
    "n": "CutieCatty",
    "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-29 20:32",
-   "n": "DeathRunner",
-   "x": "skills up: Evasion Stance 12"
-  },
-  {
-   "t": "2026-11-29 14:33",
-   "n": "iLen",
-   "x": "new Enraged Kromede Necklace +10"
   }
  ]
 }

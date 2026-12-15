@@ -19391,15 +19391,15 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 168047,
-     "il": 2845
+     "cp": 168740,
+     "il": 2855
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 168047,
-   "il": 2845,
+   "cp": 168740,
+   "il": 2855,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19766,29 +19766,29 @@
      "slotPosName": "Necklace",
      "name": "Enraged Kromede Necklace",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Attack",
-       "+2",
-       "Common"
-      ],
-      [
-       "Defense",
-       "+20",
-       "Common"
+       "Evasion Bonus",
+       "+13",
+       "Legend"
       ],
       [
        "Attack",
-       "+2",
-       "Common"
+       "+8",
+       "Legend"
       ],
       [
-       "Defense",
-       "+40",
+       "Attack",
+       "+4",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
+       "+9",
        "Rare"
       ]
      ],
@@ -19804,30 +19804,30 @@
      "slotPosName": "Earring1",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 14,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+7",
+       "Attack",
+       "+4",
        "Rare"
       ],
       [
        "Critical Hit",
-       "+7",
+       "+13",
+       "Legend"
+      ],
+      [
+       "Evasion Bonus",
+       "+9",
        "Rare"
       ],
       [
-       "MP",
-       "+15",
-       "Common"
+       "Critical Hit Resist",
+       "+9",
+       "Rare"
       ]
      ],
      "godSlots": 0,
@@ -20273,7 +20273,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2845
+     "value": 2855
     }
    ],
    "title": {
@@ -20403,8 +20403,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 60,
-      "openPercent": 39,
+      "openNodeCount": 62,
+      "openPercent": 41,
       "totalNodeCount": 152
      },
      {
@@ -20863,7 +20863,7 @@
      "6|4|Common|1|PvE Evasion",
      "5|4|Legend|1|Boss Damage Tolerance",
      "5|7|Common|1|PvE Defense",
-     "5|10|Common|0|PvE Defense",
+     "5|10|Common|1|PvE Defense",
      "6|14|Common|0|Boss Attack",
      "7|1|Common|0|Max MP",
      "7|3|Common|0|PvE Accuracy",
@@ -20906,7 +20906,7 @@
      "10|7|Rare|1|Boss Attack, Boss Defense",
      "9|8|Common|1|PvE Attack",
      "9|11|Common|0|Boss Defense",
-     "9|10|Common|0|Boss Attack",
+     "9|10|Common|1|Boss Attack",
      "9|13|Common|0|PvE Accuracy",
      "9|12|Rare|0|Boss Attack, Boss Defense",
      "9|15|Common|0|Max HP",
@@ -43697,8 +43697,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-15 13:34 UTC",
+ "updated": "2026-12-15 14:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-15 14:02",
+   "n": "IBrook",
+   "x": "Enraged Kromede Necklace +13 → +15"
+  },
+  {
+   "t": "2026-12-15 14:02",
+   "n": "IBrook",
+   "x": "Enraged Kromede Earrings +13 → +14"
+  },
+  {
+   "t": "2026-12-15 14:02",
+   "n": "IBrook",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-15 13:33",
    "n": "iLen",
@@ -45183,21 +45198,6 @@
    "t": "2026-11-29 01:32",
    "n": "DeathRunner",
    "x": "Bell of Magic +4 → +5"
-  },
-  {
-   "t": "2026-11-29 01:32",
-   "n": "DeathRunner",
-   "x": "skills up: Ambush Stance 17"
-  },
-  {
-   "t": "2026-11-29 01:04",
-   "n": "CutieCatty",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-29 01:02",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

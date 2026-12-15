@@ -7344,14 +7344,14 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 190646,
+     "cp": 405617,
      "il": 2947
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 190646,
+   "cp": 405617,
    "il": 2947,
    "gear": [
     {
@@ -8091,11 +8091,9 @@
     },
     {
      "name": "Intelligence",
-     "statSecondList": [
-      "Status Effect Chance +1.1%"
-     ],
+     "statSecondList": null,
      "type": "INT",
-     "value": 11
+     "value": 0
     },
     {
      "name": "Constitution",
@@ -9233,7 +9231,7 @@
       "id": 18750000,
       "name": "Attack Preparation",
       "needLevel": 13,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -9243,7 +9241,7 @@
       "id": 18760000,
       "name": "Impact Hit",
       "needLevel": 15,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -19392,14 +19390,14 @@
     {
      "date": "2026-12-15",
      "cp": 407198,
-     "il": 2859
+     "il": 2864
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
    "cp": 407198,
-   "il": 2859,
+   "il": 2864,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20146,12 +20144,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3%",
-      "Block increase +3%",
-      "Critical Hit Resist increase +3%"
+      "Evasion increase +3.1%",
+      "Block increase +3.1%",
+      "Critical Hit Resist increase +3.1%"
      ],
      "type": "DEX",
-     "value": 30
+     "value": 31
     },
     {
      "name": "Intelligence",
@@ -20162,10 +20160,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.1%"
+      "HP increase +1.3%"
      ],
      "type": "CON",
-     "value": 11
+     "value": 13
     },
     {
      "name": "Precision",
@@ -20273,7 +20271,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2859
+     "value": 2864
     }
    ],
    "title": {
@@ -20403,8 +20401,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 64,
-      "openPercent": 42,
+      "openNodeCount": 65,
+      "openPercent": 43,
       "totalNodeCount": 152
      },
      {
@@ -20830,7 +20828,7 @@
      "2|15|Common|0|Boss Attack",
      "2|1|Common|1|PvE Accuracy",
      "2|4|Common|0|PvE Evasion",
-     "2|3|Common|1|Boss Defense",
+     "2|3|Common|0|Boss Defense",
      "2|6|Legend|0|Critical Hit Resist",
      "2|5|Common|0|PvE Defense",
      "2|7|Common|1|PvE Attack",
@@ -20844,7 +20842,7 @@
      "3|2|Legend|1|Boss Damage Boost",
      "3|4|Rare|1|Boss Attack, Boss Defense",
      "3|7|Common|1|Boss Attack",
-     "3|9|Common|0|PvE Accuracy",
+     "3|9|Common|1|PvE Accuracy",
      "3|8|Common|0|PvE Evasion",
      "4|12|Rare|0|Boss Attack, Boss Defense",
      "4|14|Common|0|PvE Evasion",
@@ -20859,27 +20857,27 @@
      "5|13|Common|0|Boss Defense",
      "5|12|Common|0|PvE Accuracy",
      "5|14|Legend|0|Boss Damage Boost",
-     "6|1|Common|1|PvE Defense",
+     "6|1|Common|0|PvE Defense",
      "6|4|Common|1|PvE Evasion",
      "5|4|Legend|1|Boss Damage Tolerance",
      "5|7|Common|1|PvE Defense",
-     "5|10|Common|1|PvE Defense",
+     "5|10|Common|0|PvE Defense",
      "6|14|Common|0|Boss Attack",
      "7|1|Common|0|Max MP",
-     "7|3|Common|0|PvE Accuracy",
-     "7|2|Rare|0|Boss Attack, Boss Defense",
+     "7|3|Common|1|PvE Accuracy",
+     "7|2|Rare|1|Boss Attack, Boss Defense",
      "7|5|Common|1|Boss Defense",
      "7|4|Rare|1|PvE Attack, PvE Defense",
      "6|6|Legend|1|Critical Hit",
      "6|8|Common|1|Max HP",
      "6|7|Common|1|PvE Evasion",
-     "6|10|Common|1|Boss Attack",
+     "6|10|Common|0|Boss Attack",
      "6|9|Rare|1|PvE Attack, PvE Defense",
      "6|12|Common|0|PvE Attack",
      "7|15|Common|0|PvE Attack",
      "7|14|Rare|0|PvE Accuracy, PvE Evasion",
-     "8|1|Unique|0|PvE Damage Tolerance",
-     "8|3|Common|0|Max HP",
+     "8|1|Unique|1|PvE Damage Tolerance",
+     "8|3|Common|1|Max HP",
      "8|6|Common|0|PvE Accuracy",
      "7|6|Common|1|Boss Attack",
      "7|8|Common|1|PvE Attack",
@@ -20887,10 +20885,10 @@
      "7|10|Common|0|Boss Defense",
      "7|13|Common|0|PvE Defense",
      "7|12|Common|0|PvE Evasion",
-     "9|1|Common|0|PvE Attack",
+     "9|1|Common|1|PvE Attack",
      "8|15|Unique|0|PvE Damage Tolerance",
-     "9|3|Common|0|PvE Defense",
-     "9|2|Rare|0|PvE Accuracy, PvE Evasion",
+     "9|3|Common|1|PvE Defense",
+     "9|2|Rare|1|PvE Accuracy, PvE Evasion",
      "9|5|Legend|0|Boss Damage Tolerance",
      "9|4|Common|0|PvE Evasion",
      "9|6|Common|0|Boss Defense",
@@ -20901,12 +20899,12 @@
      "8|13|Common|0|Max MP",
      "10|2|Common|0|Boss Attack",
      "10|4|Common|0|PvE Attack",
-     "10|6|Common|1|Boss Attack",
+     "10|6|Common|0|Boss Attack",
      "10|8|Common|1|Max MP",
      "10|7|Rare|1|Boss Attack, Boss Defense",
      "9|8|Common|1|PvE Attack",
      "9|11|Common|0|Boss Defense",
-     "9|10|Common|1|Boss Attack",
+     "9|10|Common|0|Boss Attack",
      "9|13|Common|0|PvE Accuracy",
      "9|12|Rare|0|Boss Attack, Boss Defense",
      "9|15|Common|0|Max HP",
@@ -20926,7 +20924,7 @@
      "12|9|Rare|1|PvE Accuracy, PvE Evasion",
      "11|13|Common|1|Boss Attack",
      "11|12|Legend|1|Boss Damage Tolerance",
-     "11|15|Rare|1|PvE Accuracy, PvE Evasion",
+     "11|15|Rare|0|PvE Accuracy, PvE Evasion",
      "11|14|Common|1|Boss Defense",
      "12|2|Common|0|PvE Evasion",
      "13|5|Common|0|PvE Attack",
@@ -22006,9 +22004,13 @@
     },
     {
      "name": "Dexterity",
-     "statSecondList": null,
+     "statSecondList": [
+      "Evasion increase +0.1%",
+      "Block increase +0.1%",
+      "Critical Hit Resist increase +0.1%"
+     ],
      "type": "DEX",
-     "value": 0
+     "value": 1
     },
     {
      "name": "Intelligence",
@@ -22019,10 +22021,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +0.7%"
+      "HP increase +0.9%"
      ],
      "type": "CON",
-     "value": 7
+     "value": 9
     },
     {
      "name": "Precision",
@@ -29493,14 +29495,14 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 147522,
+     "cp": 149422,
      "il": 2671
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 147522,
+   "cp": 149422,
    "il": 2671,
    "gear": [
     {
@@ -31576,10 +31578,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_DranaVar_06.png",
-     "id": 1217,
-     "level": 3,
-     "name": "Congealed Drana"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Keneir_01_V01.png",
+     "id": 1032,
+     "level": 2,
+     "name": "Elite Keneire"
     },
     "wing": {
      "enchantLevel": 0,
@@ -31591,9 +31593,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_003.png",
-     "id": 40400300,
-     "name": "Radiant Love Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_004.png",
+     "id": 40400400,
+     "name": "Blue Wave Wings"
     }
    },
    "pcId": 36,
@@ -43699,8 +43701,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-15 15:04 UTC",
+ "updated": "2026-12-15 15:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-15 15:34",
+   "n": "CutieCatty",
+   "x": "skills up: Attack Preparation 20, Impact Hit 18"
+  },
+  {
+   "t": "2026-12-15 15:32",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-15 15:03",
    "n": "uTril",
@@ -45190,16 +45202,6 @@
    "t": "2026-11-29 14:33",
    "n": "iLen",
    "x": "skills up: Inspiring Spell 14"
-  },
-  {
-   "t": "2026-11-29 14:03",
-   "n": "iLen",
-   "x": "Enraged Kromede Ring +0 → +10"
-  },
-  {
-   "t": "2026-11-29 12:32",
-   "n": "DeathRunner",
-   "x": "skills up: Assault Ambush 12"
   }
  ]
 }

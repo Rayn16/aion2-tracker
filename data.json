@@ -19391,15 +19391,15 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 169158,
-     "il": 2857
+     "cp": 407198,
+     "il": 2859
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 169158,
-   "il": 2857,
+   "cp": 407198,
+   "il": 2859,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20273,7 +20273,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2857
+     "value": 2859
     }
    ],
    "title": {
@@ -20403,8 +20403,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 63,
-      "openPercent": 41,
+      "openNodeCount": 64,
+      "openPercent": 42,
       "totalNodeCount": 152
      },
      {
@@ -20926,7 +20926,7 @@
      "12|9|Rare|1|PvE Accuracy, PvE Evasion",
      "11|13|Common|1|Boss Attack",
      "11|12|Legend|1|Boss Damage Tolerance",
-     "11|15|Rare|0|PvE Accuracy, PvE Evasion",
+     "11|15|Rare|1|PvE Accuracy, PvE Evasion",
      "11|14|Common|1|Boss Defense",
      "12|2|Common|0|PvE Evasion",
      "13|5|Common|0|PvE Attack",
@@ -33152,15 +33152,15 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 154678,
-     "il": 2787
+     "cp": 155964,
+     "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 154678,
-   "il": 2787,
+   "cp": 155964,
+   "il": 2791,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -33939,9 +33939,11 @@
     },
     {
      "name": "Willpower",
-     "statSecondList": null,
+     "statSecondList": [
+      "Status Effect Resist +1.2%"
+     ],
      "type": "WIS",
-     "value": 0
+     "value": 12
     },
     {
      "name": "Justice [Nezekan]",
@@ -34037,7 +34039,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2787
+     "value": 2791
     }
    ],
    "title": {
@@ -34167,8 +34169,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 67,
-      "openPercent": 44,
+      "openNodeCount": 70,
+      "openPercent": 46,
       "totalNodeCount": 152
      },
      {
@@ -34691,7 +34693,7 @@
      "2|11|Common|0|Boss Attack",
      "2|9|Rare|0|Boss Attack, Boss Defense",
      "3|1|Common|1|PvE Defense",
-     "2|15|Common|0|Boss Attack",
+     "2|15|Common|1|Boss Attack",
      "2|13|Legend|0|Critical Hit",
      "2|4|Common|0|PvE Evasion",
      "2|3|Common|0|Boss Defense",
@@ -34704,8 +34706,8 @@
      "3|11|Common|0|PvE Attack",
      "3|10|Common|0|Boss Defense",
      "4|2|Common|1|PvE Attack",
-     "3|15|Rare|0|PvE Attack, PvE Defense",
-     "3|14|Common|0|PvE Accuracy",
+     "3|15|Rare|1|PvE Attack, PvE Defense",
+     "3|14|Common|1|PvE Accuracy",
      "3|4|Rare|0|Boss Attack, Boss Defense",
      "3|2|Legend|1|Boss Damage Boost",
      "3|9|Common|0|PvE Accuracy",
@@ -35236,7 +35238,7 @@
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 22,
-      "skillLevel": 9
+      "skillLevel": 10
      }
     ]
    },
@@ -43697,8 +43699,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-15 14:34 UTC",
+ "updated": "2026-12-15 15:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-15 15:03",
+   "n": "uTril",
+   "x": "opened 3 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-15 15:03",
+   "n": "uTril",
+   "x": "skills up: Noble Aura 10"
+  },
+  {
+   "t": "2026-12-15 15:02",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-15 14:33",
    "n": "uTril",
@@ -45183,21 +45200,6 @@
    "t": "2026-11-29 12:32",
    "n": "DeathRunner",
    "x": "skills up: Assault Ambush 12"
-  },
-  {
-   "t": "2026-11-29 09:02",
-   "n": "DeathRunner",
-   "x": "skills up: Evasion Stance 10"
-  },
-  {
-   "t": "2026-11-29 08:32",
-   "n": "DeathRunner",
-   "x": "skills up: Triniel's Dagger 20"
-  },
-  {
-   "t": "2026-11-29 01:46",
-   "n": "DeathRunner",
-   "x": "Compass of Vigor +3 → +4"
   }
  ]
 }

@@ -7344,15 +7344,15 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 189642,
-     "il": 2943
+     "cp": 189755,
+     "il": 2944
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 189642,
-   "il": 2943,
+   "cp": 189755,
+   "il": 2944,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7871,7 +7871,7 @@
      "slotPosName": "Ring2",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 14,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
@@ -8214,7 +8214,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2943
+     "value": 2944
     }
    ],
    "title": {
@@ -43697,8 +43697,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-15 11:35 UTC",
+ "updated": "2026-12-15 12:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-15 12:04",
+   "n": "CutieCatty",
+   "x": "Enraged Kromede Ring +13 → +14"
+  },
   {
    "t": "2026-12-15 11:34",
    "n": "CutieCatty",
@@ -45193,11 +45198,6 @@
    "t": "2026-11-29 00:07",
    "n": "IBrook",
    "x": "skills up: Cold Snap 11, Delayed Explosion 10"
-  },
-  {
-   "t": "2026-11-29 00:06",
-   "n": "DeathRunner",
-   "x": "1 new title"
   }
  ]
 }

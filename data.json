@@ -7344,15 +7344,15 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 189460,
-     "il": 2939
+     "cp": 189619,
+     "il": 2941
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 189460,
-   "il": 2939,
+   "cp": 189619,
+   "il": 2941,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7871,7 +7871,7 @@
      "slotPosName": "Ring2",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
@@ -8214,7 +8214,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2939
+     "value": 2941
     }
    ],
    "title": {
@@ -8344,8 +8344,8 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 75,
-      "openPercent": 49,
+      "openNodeCount": 76,
+      "openPercent": 50,
       "totalNodeCount": 152
      },
      {
@@ -8755,7 +8755,7 @@
     "85": [
      "1|12|Common|0|Boss Defense",
      "1|13|Common|0|PvE Evasion",
-     "1|14|Common|0|PvE Attack",
+     "1|14|Common|1|PvE Attack",
      "1|15|Unique|1|PvE Damage Tolerance",
      "1|8|Unique|1|PvE Damage Boost",
      "1|9|Common|0|Max HP",
@@ -43697,8 +43697,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-15 10:35 UTC",
+ "updated": "2026-12-15 11:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-15 11:04",
+   "n": "CutieCatty",
+   "x": "Enraged Kromede Ring +12 → +13"
+  },
+  {
+   "t": "2026-12-15 11:04",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-14 22:34",
    "n": "uTril",
@@ -45188,16 +45198,6 @@
    "t": "2026-11-28 22:04",
    "n": "CutieCatty",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-28 21:32",
-   "n": "IBrook",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-11-28 21:32",
-   "n": "IBrook",
-   "x": "skills up: Divine Burst 1"
   }
  ]
 }

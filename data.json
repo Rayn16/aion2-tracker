@@ -19389,15 +19389,15 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 173423,
-     "il": 2865
+     "cp": 173465,
+     "il": 2866
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 173423,
-   "il": 2865,
+   "cp": 173465,
+   "il": 2866,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20271,7 +20271,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2865
+     "value": 2866
     }
    ],
    "title": {
@@ -20392,8 +20392,8 @@
       "id": 64,
       "name": "Triniel",
       "open": 1,
-      "openNodeCount": 72,
-      "openPercent": 62,
+      "openNodeCount": 73,
+      "openPercent": 63,
       "totalNodeCount": 116
      },
      {
@@ -20782,7 +20782,7 @@
      "12|7|Common|0|Critical Hit",
      "12|9|Common|0|Attack",
      "11|11|Rare|1|Skill Level Up - Fire Mark",
-     "11|10|Common|0|Critical Hit",
+     "11|10|Common|1|Critical Hit",
      "11|13|Common|1|Critical Hit",
      "11|12|Common|1|Max HP",
      "11|14|Legend|0|Skill Level Up - Defiance",
@@ -29495,15 +29495,15 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 149422,
-     "il": 2671
+     "cp": 149476,
+     "il": 2674
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149422,
-   "il": 2671,
+   "cp": 149476,
+   "il": 2674,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -30376,7 +30376,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2671
+     "value": 2674
     }
    ],
    "title": {
@@ -30503,8 +30503,8 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 16,
-      "openPercent": 11,
+      "openNodeCount": 18,
+      "openPercent": 12,
       "totalNodeCount": 152
      },
      {
@@ -31020,7 +31020,7 @@
      "10|9|Common|1|PvE Evasion",
      "10|10|Legend|0|Critical Hit",
      "10|12|Common|0|PvE Evasion",
-     "12|9|Rare|0|PvE Accuracy, PvE Evasion",
+     "12|9|Rare|1|PvE Accuracy, PvE Evasion",
      "12|10|Common|0|Boss Defense",
      "12|4|Rare|0|PvE Attack, PvE Defense",
      "12|6|Legend|0|Critical Hit Resist",
@@ -31030,7 +31030,7 @@
      "11|12|Legend|0|Boss Damage Tolerance",
      "11|13|Common|0|Boss Attack",
      "13|8|Common|0|PvE Evasion",
-     "13|9|Common|0|Boss Attack",
+     "13|9|Common|1|Boss Attack",
      "13|4|Common|0|PvE Evasion",
      "13|5|Common|0|PvE Attack",
      "13|6|Common|0|Boss Defense",
@@ -43701,8 +43701,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-15 17:35 UTC",
+ "updated": "2026-12-15 18:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-15 18:03",
+   "n": "iLen",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-15 18:02",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-15 17:32",
    "n": "IBrook",
@@ -45192,16 +45202,6 @@
    "t": "2026-11-30 08:04",
    "n": "uTril",
    "x": "skills up: Prayer of Amplification 17"
-  },
-  {
-   "t": "2026-11-30 06:04",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-11-30 05:34",
-   "n": "CutieCatty",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

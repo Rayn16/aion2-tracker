@@ -19389,15 +19389,15 @@
     },
     {
      "date": "2026-12-15",
-     "cp": 173135,
-     "il": 2867
+     "cp": 173170,
+     "il": 2868
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 173135,
-   "il": 2867,
+   "cp": 173170,
+   "il": 2868,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20271,7 +20271,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2867
+     "value": 2868
     }
    ],
    "title": {
@@ -20365,8 +20365,8 @@
       "id": 61,
       "name": "Nezekan",
       "open": 1,
-      "openNodeCount": 62,
-      "openPercent": 70,
+      "openNodeCount": 63,
+      "openPercent": 72,
       "totalNodeCount": 88
      },
      {
@@ -20420,7 +20420,7 @@
     "61": [
      "3|11|Rare|0|Skill Level Up - Cold Snap",
      "3|13|Unique|1|Cooldown Reduction",
-     "3|12|Common|0|Critical Hit",
+     "3|12|Common|1|Critical Hit",
      "3|3|Unique|1|Combat Speed",
      "3|5|Common|0|Critical Hit Resist",
      "3|4|Common|1|Attack",
@@ -43701,8 +43701,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-15 21:05 UTC",
+ "updated": "2026-12-15 21:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-15 21:32",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-15 21:02",
    "n": "IBrook",
@@ -45197,11 +45202,6 @@
    "t": "2026-12-01 06:32",
    "n": "DeathRunner",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-01 06:02",
-   "n": "DeathRunner",
-   "x": "opened 4 Daevanion nodes"
   }
  ]
 }

@@ -17107,14 +17107,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 220841,
+     "cp": 221541,
      "il": 3099
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 220841,
+   "cp": 221541,
    "il": 3099,
    "gear": [
     {
@@ -19434,15 +19434,15 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 173766,
-     "il": 2871
+     "cp": 174029,
+     "il": 2873
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 173766,
-   "il": 2871,
+   "cp": 174029,
+   "il": 2873,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20166,7 +20166,7 @@
      "slotPosName": "Arcana5",
      "name": "Mirror of Vigor",
      "grade": "Unique",
-     "enchantLevel": 3,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -20243,11 +20243,11 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -3.8%",
-      "Endurance Penetration +3.8%"
+      "Cooldown -4%",
+      "Endurance Penetration +4%"
      ],
      "type": "Illusion",
-     "value": 38
+     "value": 40
     },
     {
      "name": "Life [Yustiel]",
@@ -20316,7 +20316,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2871
+     "value": 2873
     }
    ],
    "title": {
@@ -21335,7 +21335,7 @@
       "id": 15760000,
       "name": "Absorb Essence",
       "needLevel": 13,
-      "skillLevel": 9
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -21385,7 +21385,7 @@
       "id": 15800000,
       "name": "Vitality Evaporation",
       "needLevel": 25,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -21405,7 +21405,7 @@
       "id": 15160000,
       "name": "Steel Barrier",
       "needLevel": 22,
-      "skillLevel": 0
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -21490,12 +21490,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 22,
-      "skillLevel": 15
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -29570,14 +29570,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 149938,
+     "cp": 149444,
      "il": 2674
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149938,
+   "cp": 149444,
    "il": 2674,
    "gear": [
     {
@@ -43806,8 +43806,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 00:45 UTC",
+ "updated": "2026-12-16 01:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 01:02",
+   "n": "IBrook",
+   "x": "Mirror of Vigor +3 → +5"
+  },
+  {
+   "t": "2026-12-16 01:02",
+   "n": "IBrook",
+   "x": "skills up: Absorb Essence 10, Vitality Evaporation 13, Steel Barrier 15"
+  },
   {
    "t": "2026-12-16 00:40",
    "n": "uTril",
@@ -45296,16 +45306,6 @@
   {
    "t": "2026-12-01 23:33",
    "n": "uTril",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-01 23:32",
-   "n": "IBrook",
-   "x": "new Parchment of Magic +0"
-  },
-  {
-   "t": "2026-12-01 23:32",
-   "n": "IBrook",
    "x": "1 new title"
   }
  ]

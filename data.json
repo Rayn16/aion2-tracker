@@ -1289,6 +1289,15 @@
       "openNodeCount": 0,
       "openPercent": 0,
       "totalNodeCount": 152
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+      "id": 17,
+      "name": "Marchutan",
+      "open": 0,
+      "openNodeCount": 0,
+      "openPercent": 0,
+      "totalNodeCount": 152
      }
     ]
    },
@@ -16236,6 +16245,15 @@
       "openNodeCount": 0,
       "openPercent": 0,
       "totalNodeCount": 152
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+      "id": 67,
+      "name": "Marchutan",
+      "open": 0,
+      "openNodeCount": 0,
+      "openPercent": 0,
+      "totalNodeCount": 152
      }
     ]
    },
@@ -20457,6 +20475,15 @@
       "open": 1,
       "openNodeCount": 8,
       "openPercent": 5,
+      "totalNodeCount": 152
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+      "id": 67,
+      "name": "Marchutan",
+      "open": 0,
+      "openNodeCount": 0,
+      "openPercent": 0,
       "totalNodeCount": 152
      }
     ]
@@ -25651,6 +25678,15 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Mace.png",
       "id": 16,
       "name": "Azphel",
+      "open": 0,
+      "openNodeCount": 0,
+      "openPercent": 0,
+      "totalNodeCount": 152
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+      "id": 17,
+      "name": "Marchutan",
       "open": 0,
       "openNodeCount": 0,
       "openPercent": 0,
@@ -36491,6 +36527,15 @@
       "openNodeCount": 0,
       "openPercent": 0,
       "totalNodeCount": 152
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+      "id": 17,
+      "name": "Marchutan",
+      "open": 0,
+      "openNodeCount": 0,
+      "openPercent": 0,
+      "totalNodeCount": 152
      }
     ]
    },
@@ -43809,7 +43854,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 09:34 UTC",
+ "updated": "2026-12-16 10:04 UTC",
  "feed": [
   {
    "t": "2026-12-16 06:34",

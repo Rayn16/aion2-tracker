@@ -16027,12 +16027,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.5%",
-      "Block increase +2.5%",
-      "Critical Hit Resist increase +2.5%"
+      "Evasion increase +2.6%",
+      "Block increase +2.6%",
+      "Critical Hit Resist increase +2.6%"
      ],
      "type": "DEX",
-     "value": 25
+     "value": 26
     },
     {
      "name": "Intelligence",
@@ -17170,15 +17170,15 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 227071,
-     "il": 3103
+     "cp": 227087,
+     "il": 3104
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 227071,
-   "il": 3103,
+   "cp": 227087,
+   "il": 3104,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17925,12 +17925,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.5%",
-      "Block increase +2.5%",
-      "Critical Hit Resist increase +2.5%"
+      "Evasion increase +2.6%",
+      "Block increase +2.6%",
+      "Critical Hit Resist increase +2.6%"
      ],
      "type": "DEX",
-     "value": 25
+     "value": 26
     },
     {
      "name": "Intelligence",
@@ -18055,7 +18055,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3103
+     "value": 3104
     }
    ],
    "title": {
@@ -18203,7 +18203,7 @@
       "id": 47,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 1,
+      "openNodeCount": 2,
       "openPercent": 1,
       "totalNodeCount": 152
      }
@@ -18969,8 +18969,8 @@
      "7|13|Legend|0|Restoration",
      "7|12|Common|0|Block",
      "7|11|Common|0|Max HP",
-     "7|10|Rare|0|Defense, Accuracy",
-     "7|9|Common|0|Block",
+     "7|10|Rare|1|Defense, Accuracy",
+     "7|9|Common|1|Block",
      "7|8|Common|1|Attack",
      "7|7|Rare|0|Accuracy, Critical Hit Resist",
      "7|6|Common|0|Max HP",
@@ -28981,11 +28981,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.1%",
-      "Critical Hit increase +3.1%"
+      "Accuracy increase +3.2%",
+      "Critical Hit increase +3.2%"
      ],
      "type": "AGI",
-     "value": 31
+     "value": 32
     },
     {
      "name": "Willpower",
@@ -30015,14 +30015,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 156711,
+     "cp": 156986,
      "il": 2674
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 156711,
+   "cp": 156986,
    "il": 2674,
    "gear": [
     {
@@ -30790,11 +30790,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +1.6%",
-      "Critical Hit increase +1.6%"
+      "Accuracy increase +1.7%",
+      "Critical Hit increase +1.7%"
      ],
      "type": "AGI",
-     "value": 16
+     "value": 17
     },
     {
      "name": "Willpower",
@@ -33702,14 +33702,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 159221,
+     "cp": 159461,
      "il": 2800
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 159221,
+   "cp": 159461,
    "il": 2800,
    "gear": [
     {
@@ -34489,11 +34489,9 @@
     },
     {
      "name": "Willpower",
-     "statSecondList": [
-      "Status Effect Resist +1.2%"
-     ],
+     "statSecondList": null,
      "type": "WIS",
-     "value": 12
+     "value": 0
     },
     {
      "name": "Justice [Nezekan]",
@@ -44317,8 +44315,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 15:04 UTC",
+ "updated": "2026-12-16 15:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 15:32",
+   "n": "DeathRunner",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-16 15:03",
    "n": "uTril",
@@ -45813,11 +45816,6 @@
    "t": "2026-12-09 12:32",
    "n": "DeathRunner",
    "x": "skills up: Rear Smite 24"
-  },
-  {
-   "t": "2026-12-08 23:04",
-   "n": "CutieCatty",
-   "x": "Enraged Kromede Necklace +10 → +15"
   }
  ]
 }

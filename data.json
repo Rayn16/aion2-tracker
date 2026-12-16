@@ -11922,12 +11922,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.5%",
-      "Block increase +2.5%",
-      "Critical Hit Resist increase +2.5%"
+      "Evasion increase +2.6%",
+      "Block increase +2.6%",
+      "Critical Hit Resist increase +2.6%"
      ],
      "type": "DEX",
-     "value": 25
+     "value": 26
     },
     {
      "name": "Intelligence",
@@ -17170,50 +17170,48 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 227087,
-     "il": 3104
+     "cp": 229953,
+     "il": 3117
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 227087,
-   "il": 3104,
+   "cp": 229953,
+   "il": 3117,
    "gear": [
     {
      "slotPosName": "MainHand",
-     "name": "Enraged Kromede Silver Dagger",
+     "name": "Afflicted Bakarma Kukri",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_DA_0041_T06.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_DA_0106_T06.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Critical Hit",
-       "+13",
-       "Legend"
-      ],
-      [
-       "Attack",
-       "+8",
-       "Legend"
-      ],
-      [
-       "Critical Hit",
-       "+9",
+       "HP",
+       "+50",
        "Rare"
       ],
       [
-       "Block",
-       "+9",
-       "Common"
+       "HP",
+       "+100",
+       "Legend"
+      ],
+      [
+       "MP",
+       "+50",
+       "Legend"
+      ],
+      [
+       "Defense",
+       "+100",
+       "Unique"
       ]
      ],
      "godSlots": 1,
-     "god": [
-      "Theostone: Traufnir's Courage"
-     ],
+     "god": [],
      "src": [
       "Reward Chest",
       "Expedition",
@@ -17917,10 +17915,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +8%"
+      "Attack increase +8.1%"
      ],
      "type": "STR",
-     "value": 80
+     "value": 81
     },
     {
      "name": "Dexterity",
@@ -18055,7 +18053,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3104
+     "value": 3117
     }
    ],
    "title": {
@@ -18203,8 +18201,8 @@
       "id": 47,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 2,
-      "openPercent": 1,
+      "openNodeCount": 4,
+      "openPercent": 3,
       "totalNodeCount": 152
      }
     ]
@@ -18957,7 +18955,7 @@
      "5|14|Common|0|Block",
      "5|12|Rare|0|Increases Max HP",
      "6|11|Common|0|Critical Hit Resist",
-     "6|9|Common|0|Accuracy",
+     "6|9|Common|1|Accuracy",
      "6|5|Common|0|Critical Hit",
      "7|5|Legend|0|Restoration Penetration",
      "7|4|Common|0|Block",
@@ -19424,10 +19422,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_ShugoBeast_01.png",
-     "id": 1111,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Agrint_02.png",
+     "id": 1027,
      "level": 3,
-     "name": "Swift Lugi"
+     "name": "Withered Agrint"
     },
     "wing": {
      "enchantLevel": 0,
@@ -19661,15 +19659,15 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 180649,
-     "il": 2896
+     "cp": 180802,
+     "il": 2901
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 180649,
-   "il": 2896,
+   "cp": 180802,
+   "il": 2901,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20543,7 +20541,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2896
+     "value": 2901
     }
    ],
    "title": {
@@ -20691,8 +20689,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 1,
-      "openPercent": 1,
+      "openNodeCount": 4,
+      "openPercent": 3,
       "totalNodeCount": 152
      }
     ]
@@ -21485,7 +21483,7 @@
      "7|8|Common|1|Attack",
      "7|9|Common|0|Block",
      "7|6|Common|0|Max HP",
-     "7|7|Rare|0|Accuracy, Critical Hit Resist",
+     "7|7|Rare|1|Accuracy, Critical Hit Resist",
      "7|12|Common|0|Block",
      "7|13|Legend|0|Restoration",
      "7|10|Rare|0|Defense, Accuracy",
@@ -21507,8 +21505,8 @@
      "10|5|Common|0|Critical Hit",
      "9|10|Common|0|Max HP",
      "9|11|Legend|0|Endurance Penetration",
-     "9|8|Common|0|Defense",
-     "9|9|Rare|0|Attack, Critical Hit Resist",
+     "9|8|Common|1|Defense",
+     "9|9|Rare|1|Attack, Critical Hit Resist",
      "9|15|Common|0|Block",
      "9|12|Common|0|Attack",
      "9|13|Rare|0|Defense, Accuracy",
@@ -28690,14 +28688,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 22217,
+     "cp": 22226,
      "il": 361
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 22,
-   "cp": 22217,
+   "cp": 22226,
    "il": 361,
    "gear": [
     {
@@ -44315,8 +44313,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 15:34 UTC",
+ "updated": "2026-12-16 16:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 16:02",
+   "n": "IBrook",
+   "x": "opened 3 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-16 16:02",
+   "n": "DeathRunner",
+   "x": "new Afflicted Bakarma Kukri +15"
+  },
+  {
+   "t": "2026-12-16 16:02",
+   "n": "DeathRunner",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-16 15:32",
    "n": "DeathRunner",
@@ -45801,21 +45814,6 @@
    "t": "2026-12-10 01:02",
    "n": "DeathRunner",
    "x": "skills up: Quick Slice 22, Storm Rampage 19, Defense Break 15"
-  },
-  {
-   "t": "2026-12-10 00:14",
-   "n": "CutieCatty",
-   "x": "Enraged Kromede Ring +11 → +15"
-  },
-  {
-   "t": "2026-12-09 17:03",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-09 12:32",
-   "n": "DeathRunner",
-   "x": "skills up: Rear Smite 24"
   }
  ]
 }

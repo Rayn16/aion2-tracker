@@ -17170,14 +17170,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 224174,
+     "cp": 226999,
      "il": 3101
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 224174,
+   "cp": 226999,
    "il": 3101,
    "gear": [
     {
@@ -19173,7 +19173,7 @@
       "id": 13080000,
       "name": "Evasion Stance",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -19506,14 +19506,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 175764,
+     "cp": 176985,
      "il": 2885
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 175764,
+   "cp": 176985,
    "il": 2885,
    "gear": [
     {
@@ -20392,32 +20392,57 @@
     }
    ],
    "title": {
-    "ownedCount": 210,
+    "ownedCount": 212,
     "titleList": [
      {
       "equipCategory": "Etc",
       "equipStatList": [
        {
-        "desc": "HP Potion Recovery +400"
-       },
-       {
-        "desc": "Move Speed +3%"
+        "desc": "Cooldown Reduction +3%"
        },
        {
         "desc": "HP +900"
+       },
+       {
+        "desc": "Stamina +225"
        }
       ],
       "grade": "Unique",
-      "id": 23010010,
-      "name": "Encountering Zikel's Core",
+      "id": 22010061,
+      "name": "Through Hell and Back",
       "ownedCount": 68,
       "ownedPercent": 65,
       "statList": [
        {
-        "desc": "HP +120"
+        "desc": "Block +10"
        }
       ],
       "totalCount": 104
+     },
+     {
+      "equipCategory": "Attack",
+      "equipStatList": [
+       {
+        "desc": "PvE Damage Boost +4.5%"
+       },
+       {
+        "desc": "Attack Bonus +34"
+       },
+       {
+        "desc": "Critical Hit +68"
+       }
+      ],
+      "grade": "Unique",
+      "id": 23010021,
+      "name": "Unbound by Genus",
+      "ownedCount": 70,
+      "ownedPercent": 65,
+      "statList": [
+       {
+        "desc": "PvE Damage Boost +1%"
+       }
+      ],
+      "totalCount": 108
      },
      {
       "equipCategory": "Defense",
@@ -20435,39 +20460,14 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 73,
-      "ownedPercent": 72,
+      "ownedCount": 74,
+      "ownedPercent": 73,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
       "totalCount": 101
-     },
-     {
-      "equipCategory": "Attack",
-      "equipStatList": [
-       {
-        "desc": "Critical Attack +45"
-       },
-       {
-        "desc": "Critical Damage Boost +3%"
-       },
-       {
-        "desc": "Accuracy Bonus +60"
-       }
-      ],
-      "grade": "Unique",
-      "id": 23050017,
-      "name": "Golden Glow",
-      "ownedCount": 69,
-      "ownedPercent": 64,
-      "statList": [
-       {
-        "desc": "Critical Attack +3"
-       }
-      ],
-      "totalCount": 108
      }
     ],
     "totalCount": 313
@@ -43998,8 +43998,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 12:34 UTC",
+ "updated": "2026-12-16 13:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 13:02",
+   "n": "IBrook",
+   "x": "2 new titles"
+  },
+  {
+   "t": "2026-12-16 13:01",
+   "n": "DeathRunner",
+   "x": "skills up: Evasion Stance 20"
+  },
   {
    "t": "2026-12-16 12:32",
    "n": "IBrook",
@@ -45489,16 +45499,6 @@
    "t": "2026-12-06 22:03",
    "n": "iLen",
    "x": "new Nuakum Greaves +0"
-  },
-  {
-   "t": "2026-12-06 22:03",
-   "n": "iLen",
-   "x": "new Nuakum Cloak +0"
-  },
-  {
-   "t": "2026-12-06 21:03",
-   "n": "iLen",
-   "x": "new Parchment of Vigor +0"
   }
  ]
 }

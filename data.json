@@ -28979,11 +28979,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.2%",
-      "Critical Hit increase +3.2%"
+      "Accuracy increase +3.3%",
+      "Critical Hit increase +3.3%"
      ],
      "type": "AGI",
-     "value": 32
+     "value": 33
     },
     {
      "name": "Willpower",
@@ -44313,7 +44313,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 18:33 UTC",
+ "updated": "2026-12-16 19:04 UTC",
  "feed": [
   {
    "t": "2026-12-16 16:02",

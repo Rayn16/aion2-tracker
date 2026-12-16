@@ -19506,15 +19506,15 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 178535,
-     "il": 2885
+     "cp": 180587,
+     "il": 2895
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 178535,
-   "il": 2885,
+   "cp": 180587,
+   "il": 2895,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19752,29 +19752,29 @@
      "slotPosName": "Gloves",
      "name": "Nuakum Gloves",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Accuracy Bonus",
-       "+9",
+       "Critical Hit",
+       "+7",
        "Rare"
       ],
       [
-       "Accuracy Bonus",
-       "+6",
-       "Common"
+       "HP",
+       "+100",
+       "Legend"
       ],
       [
        "Critical Hit Resist",
-       "+9",
-       "Rare"
+       "+10",
+       "Legend"
       ],
       [
        "Critical Hit Resist",
-       "+9",
+       "+7",
        "Rare"
       ]
      ],
@@ -20388,11 +20388,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2885
+     "value": 2895
     }
    ],
    "title": {
-    "ownedCount": 212,
+    "ownedCount": 213,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -20435,8 +20435,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 70,
-      "ownedPercent": 65,
+      "ownedCount": 71,
+      "ownedPercent": 66,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -29696,14 +29696,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 151308,
+     "cp": 156711,
      "il": 2674
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 151308,
+   "cp": 156711,
    "il": 2674,
    "gear": [
     {
@@ -31692,7 +31692,7 @@
       "id": 18160000,
       "name": "Tempest's Call",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 15
      },
      {
       "acquired": 0,
@@ -31712,7 +31712,7 @@
       "id": 18330000,
       "name": "Marchutan's Wrath",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -31788,10 +31788,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Kailin_01.png",
-     "id": 1015,
-     "level": 3,
-     "name": "Kailin"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Guardit_02.png",
+     "id": 1197,
+     "level": 2,
+     "name": "Watcher Guardite"
     },
     "wing": {
      "enchantLevel": 0,
@@ -43998,8 +43998,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 13:34 UTC",
+ "updated": "2026-12-16 14:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 14:03",
+   "n": "iLen",
+   "x": "skills up: Tempest's Call 15, Marchutan's Wrath 15"
+  },
+  {
+   "t": "2026-12-16 14:02",
+   "n": "IBrook",
+   "x": "Nuakum Gloves +13 → +15"
+  },
+  {
+   "t": "2026-12-16 14:02",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-16 13:32",
    "n": "IBrook",
@@ -45484,21 +45499,6 @@
    "t": "2026-12-07 00:11",
    "n": "iLen",
    "x": "Nuakum Cloak +8 → +10"
-  },
-  {
-   "t": "2026-12-07 00:11",
-   "n": "iLen",
-   "x": "skills up: Protection Circle 13"
-  },
-  {
-   "t": "2026-12-06 23:03",
-   "n": "iLen",
-   "x": "Nuakum Greaves +0 → +10"
-  },
-  {
-   "t": "2026-12-06 23:03",
-   "n": "iLen",
-   "x": "Nuakum Cloak +0 → +8"
   }
  ]
 }

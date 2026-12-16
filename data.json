@@ -5003,6 +5003,11 @@
      "date": "2026-12-15",
      "cp": 89598,
      "il": 2101
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 89598,
+     "il": 2101
     }
    ],
    "server": "Tassin",
@@ -7356,6 +7361,11 @@
      "date": "2026-12-15",
      "cp": 192957,
      "il": 2947
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 192957,
+     "il": 2947
     }
    ],
    "server": "Tassin",
@@ -9662,6 +9672,11 @@
      "date": "2026-12-15",
      "cp": 48995,
      "il": 1114
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 48995,
+     "il": 1114
     }
    ],
    "server": "Tassin",
@@ -11520,6 +11535,11 @@
     },
     {
      "date": "2026-12-15",
+     "cp": 64650,
+     "il": 1136
+    },
+    {
+     "date": "2026-12-16",
      "cp": 64650,
      "il": 1136
     }
@@ -15655,6 +15675,11 @@
      "date": "2026-12-15",
      "cp": 40128,
      "il": 647
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 40128,
+     "il": 647
     }
    ],
    "server": "Tassin",
@@ -17079,12 +17104,17 @@
      "date": "2026-12-15",
      "cp": 221541,
      "il": 3099
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 220841,
+     "il": 3099
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221541,
+   "cp": 220841,
    "il": 3099,
    "gear": [
     {
@@ -19401,13 +19431,18 @@
      "date": "2026-12-15",
      "cp": 173170,
      "il": 2868
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 173766,
+     "il": 2871
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 173170,
-   "il": 2868,
+   "cp": 173766,
+   "il": 2871,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19933,23 +19968,23 @@
      "stones": [
       [
        "Block",
-       "+9",
+       "+18",
+       "Legend"
+      ],
+      [
+       "Accuracy Bonus",
+       "+6",
        "Common"
       ],
       [
-       "Attack",
-       "+2",
-       "Common"
+       "HP",
+       "+80",
+       "Rare"
       ],
       [
        "Accuracy Bonus",
        "+9",
        "Rare"
-      ],
-      [
-       "Critical Hit Resist",
-       "+6",
-       "Common"
       ]
      ],
      "godSlots": 0,
@@ -20006,18 +20041,18 @@
      "slots": 3,
      "stones": [
       [
-       "Attack",
-       "+1",
-       "Common"
+       "Block",
+       "+18",
+       "Legend"
       ],
       [
-       "Attack",
-       "+1",
-       "Common"
+       "MP",
+       "+65",
+       "Legend"
       ],
       [
-       "Critical Hit Resist",
-       "+5",
+       "Evasion Bonus",
+       "+6",
        "Common"
       ]
      ],
@@ -20131,7 +20166,7 @@
      "slotPosName": "Arcana5",
      "name": "Mirror of Vigor",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 3,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -20208,11 +20243,11 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -3.5%",
-      "Endurance Penetration +3.5%"
+      "Cooldown -3.8%",
+      "Endurance Penetration +3.8%"
      ],
      "type": "Illusion",
-     "value": 35
+     "value": 38
     },
     {
      "name": "Life [Yustiel]",
@@ -20281,7 +20316,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2868
+     "value": 2871
     }
    ],
    "title": {
@@ -21270,7 +21305,7 @@
       "id": 15720000,
       "name": "Robe of Earth",
       "needLevel": 6,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -21290,7 +21325,7 @@
       "id": 15740000,
       "name": "Robe of Flame",
       "needLevel": 11,
-      "skillLevel": 19
+      "skillLevel": 21
      },
      {
       "acquired": 1,
@@ -21300,7 +21335,7 @@
       "id": 15760000,
       "name": "Absorb Essence",
       "needLevel": 13,
-      "skillLevel": 8
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -21350,7 +21385,7 @@
       "id": 15800000,
       "name": "Vitality Evaporation",
       "needLevel": 25,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -21718,6 +21753,11 @@
     },
     {
      "date": "2026-12-15",
+     "cp": 23827,
+     "il": 496
+    },
+    {
+     "date": "2026-12-16",
      "cp": 23827,
      "il": 496
     }
@@ -23120,6 +23160,11 @@
     },
     {
      "date": "2026-12-15",
+     "cp": 91749,
+     "il": 1861
+    },
+    {
+     "date": "2026-12-16",
      "cp": 91749,
      "il": 1861
     }
@@ -25035,6 +25080,11 @@
      "date": "2026-12-15",
      "cp": 25540,
      "il": 450
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 25540,
+     "il": 450
     }
    ],
    "server": "Tassin",
@@ -26380,6 +26430,11 @@
     },
     {
      "date": "2026-12-15",
+     "cp": 43620,
+     "il": 799
+    },
+    {
+     "date": "2026-12-16",
      "cp": 43620,
      "il": 799
     }
@@ -28205,6 +28260,11 @@
      "date": "2026-12-15",
      "cp": 19266,
      "il": 361
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 19266,
+     "il": 361
     }
    ],
    "server": "Tassin",
@@ -29507,12 +29567,17 @@
      "date": "2026-12-15",
      "cp": 149922,
      "il": 2674
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 149938,
+     "il": 2674
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149922,
+   "cp": 149938,
    "il": 2674,
    "gear": [
     {
@@ -31822,6 +31887,11 @@
      "date": "2026-12-15",
      "cp": 25763,
      "il": 472
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 25763,
+     "il": 472
     }
    ],
    "server": "Tassin",
@@ -33166,13 +33236,18 @@
      "date": "2026-12-15",
      "cp": 155964,
      "il": 2791
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 158452,
+     "il": 2800
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 155964,
-   "il": 2791,
+   "cp": 158452,
+   "il": 2800,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -33855,10 +33930,10 @@
     },
     {
      "slotPosName": "Arcana2",
-     "name": "Parchment of Vigor",
+     "name": "Parchment of Magic",
      "grade": "Unique",
      "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_DefenceSet2.png",
      "max": 5,
      "slots": 0,
      "stones": [],
@@ -33883,7 +33958,7 @@
      "slotPosName": "Arcana4",
      "name": "Bell of Vigor",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 1,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -33896,7 +33971,7 @@
      "slotPosName": "Arcana5",
      "name": "Mirror of Vigor",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 3,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -33960,11 +34035,11 @@
     {
      "name": "Justice [Nezekan]",
      "statSecondList": [
-      "Defense increase +7.1%",
-      "Perfect Chance +7.1%"
+      "Defense increase +7.2%",
+      "Perfect Chance +7.2%"
      ],
      "type": "Justice",
-     "value": 71
+     "value": 72
     },
     {
      "name": "Freedom [Vaizel]",
@@ -33978,20 +34053,20 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -3.5%",
-      "Endurance Penetration +3.5%"
+      "Cooldown -4.2%",
+      "Endurance Penetration +4.2%"
      ],
      "type": "Illusion",
-     "value": 35
+     "value": 42
     },
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +4.8%",
-      "Restoration +4.8%"
+      "HP increase +2.9%",
+      "Restoration +2.9%"
      ],
      "type": "Life",
-     "value": 48
+     "value": 29
     },
     {
      "name": "Time [Siel]",
@@ -34023,20 +34098,20 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -2.3%",
-      "Double Chance +2.3%"
+      "MP Cost -2.7%",
+      "Double Chance +2.7%"
      ],
      "type": "Wisdom",
-     "value": 23
+     "value": 27
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +2.5%",
-      "Endurance +2.5%"
+      "MP increase +4.8%",
+      "Endurance +4.8%"
      ],
      "type": "Destiny",
-     "value": 25
+     "value": 48
     },
     {
      "name": "Space [Israphel]",
@@ -34051,7 +34126,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2791
+     "value": 2800
     }
    ],
    "title": {
@@ -34910,7 +34985,7 @@
       "id": 17010000,
       "name": "Earth's Retribution",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -34930,7 +35005,7 @@
       "id": 17080000,
       "name": "Debilitating Mark",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -34950,7 +35025,7 @@
       "id": 17070000,
       "name": "Chain of Torment",
       "needLevel": 4,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -34980,7 +35055,7 @@
       "id": 17350000,
       "name": "Condemnation",
       "needLevel": 8,
-      "skillLevel": 18
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -35000,7 +35075,7 @@
       "id": 17120000,
       "name": "Radiant Recovery",
       "needLevel": 12,
-      "skillLevel": 14
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -35010,7 +35085,7 @@
       "id": 17060000,
       "name": "Bolt",
       "needLevel": 14,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -35040,7 +35115,7 @@
       "id": 17720000,
       "name": "Empyrean Lords' Benediction",
       "needLevel": 6,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -35060,7 +35135,7 @@
       "id": 17740000,
       "name": "Healing Enhancement",
       "needLevel": 11,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -35090,7 +35165,7 @@
       "id": 17770000,
       "name": "Prayer of Concentration",
       "needLevel": 17,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -35100,7 +35175,7 @@
       "id": 17780000,
       "name": "Earth's Grace",
       "needLevel": 21,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -35264,9 +35339,9 @@
     "wing": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_010.png",
-     "id": 40101000,
-     "name": "Forest Spirit Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
+     "id": 40201900,
+     "name": "Dark Veil Wings"
     },
     "wingSkin": {
      "enchantLevel": 0,
@@ -35488,6 +35563,11 @@
     },
     {
      "date": "2026-12-15",
+     "cp": 76843,
+     "il": 1493
+    },
+    {
+     "date": "2026-12-16",
      "cp": 76843,
      "il": 1493
     }
@@ -37663,6 +37743,11 @@
      "date": "2026-12-15",
      "cp": 70335,
      "il": 1268
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 70335,
+     "il": 1268
     }
    ],
    "server": "Tassin",
@@ -39780,6 +39865,11 @@
      "date": "2026-12-15",
      "cp": 70980,
      "il": 1351
+    },
+    {
+     "date": "2026-12-16",
+     "cp": 70980,
+     "il": 1351
     }
    ],
    "server": "Tassin",
@@ -41619,6 +41709,11 @@
     },
     {
      "date": "2026-12-15",
+     "cp": 88449,
+     "il": 1917
+    },
+    {
+     "date": "2026-12-16",
      "cp": 88449,
      "il": 1917
     }
@@ -43711,8 +43806,38 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 00:04 UTC",
+ "updated": "2026-12-16 00:45 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 00:40",
+   "n": "uTril",
+   "x": "new Parchment of Magic +3"
+  },
+  {
+   "t": "2026-12-16 00:40",
+   "n": "uTril",
+   "x": "Bell of Vigor +0 → +1"
+  },
+  {
+   "t": "2026-12-16 00:40",
+   "n": "uTril",
+   "x": "Mirror of Vigor +0 → +3"
+  },
+  {
+   "t": "2026-12-16 00:40",
+   "n": "uTril",
+   "x": "skills up: Debilitating Mark 13, Chain of Torment 17, Condemnation 19, Bolt 14 and 4 more"
+  },
+  {
+   "t": "2026-12-16 00:35",
+   "n": "IBrook",
+   "x": "Mirror of Vigor +0 → +3"
+  },
+  {
+   "t": "2026-12-16 00:35",
+   "n": "IBrook",
+   "x": "skills up: Robe of Flame 21, Absorb Essence 9, Vitality Evaporation 12"
+  },
   {
    "t": "2026-12-15 21:32",
    "n": "IBrook",
@@ -45181,36 +45306,6 @@
   {
    "t": "2026-12-01 23:32",
    "n": "IBrook",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-01 23:32",
-   "n": "IBrook",
-   "x": "skills up: Flame Arrow 15, Firestorm 16, Delayed Explosion 8, Glacial Smite 1"
-  },
-  {
-   "t": "2026-12-01 23:02",
-   "n": "IBrook",
-   "x": "skills up: Fire Wall 20"
-  },
-  {
-   "t": "2026-12-01 22:32",
-   "n": "DeathRunner",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-01 22:04",
-   "n": "uTril",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-12-01 15:04",
-   "n": "CutieCatty",
-   "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-01 06:32",
-   "n": "DeathRunner",
    "x": "1 new title"
   }
  ]

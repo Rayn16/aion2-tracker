@@ -28971,10 +28971,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1%"
+      "HP increase +1.1%"
      ],
      "type": "CON",
-     "value": 10
+     "value": 11
     },
     {
      "name": "Precision",
@@ -30780,10 +30780,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +4.5%"
+      "HP increase +4.6%"
      ],
      "type": "CON",
-     "value": 45
+     "value": 46
     },
     {
      "name": "Precision",
@@ -44313,7 +44313,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 16:04 UTC",
+ "updated": "2026-12-16 16:34 UTC",
  "feed": [
   {
    "t": "2026-12-16 16:02",

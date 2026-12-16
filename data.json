@@ -8282,13 +8282,13 @@
       "id": 22010061,
       "name": "Through Hell and Back",
       "ownedCount": 75,
-      "ownedPercent": 74,
+      "ownedPercent": 72,
       "statList": [
        {
         "desc": "Block +10"
        }
       ],
-      "totalCount": 102
+      "totalCount": 104
      },
      {
       "equipCategory": "Attack",
@@ -8307,13 +8307,13 @@
       "id": 23010021,
       "name": "Unbound by Genus",
       "ownedCount": 74,
-      "ownedPercent": 70,
+      "ownedPercent": 69,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
        }
       ],
-      "totalCount": 106
+      "totalCount": 108
      },
      {
       "equipCategory": "Defense",
@@ -8332,16 +8332,16 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 76,
-      "ownedPercent": 77,
+      "ownedPercent": 75,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 99
+      "totalCount": 101
      }
     ],
-    "totalCount": 307
+    "totalCount": 313
    },
    "ranking": {
     "rankingList": null
@@ -8400,6 +8400,15 @@
       "open": 1,
       "openNodeCount": 14,
       "openPercent": 9,
+      "totalNodeCount": 152
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+      "id": 87,
+      "name": "Marchutan",
+      "open": 0,
+      "openNodeCount": 0,
+      "openPercent": 0,
       "totalNodeCount": 152
      }
     ]
@@ -9147,7 +9156,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_006.png",
       "id": 18060000,
       "name": "Impactful Crush",
-      "needLevel": 3,
+      "needLevel": 1,
       "skillLevel": 11
      },
      {
@@ -9157,7 +9166,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_010.png",
       "id": 18100000,
       "name": "Dark Crush",
-      "needLevel": 4,
+      "needLevel": 1,
       "skillLevel": 21
      },
      {
@@ -9167,7 +9176,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_030.png",
       "id": 18300000,
       "name": "Gust Rampage",
-      "needLevel": 5,
+      "needLevel": 1,
       "skillLevel": 11
      },
      {
@@ -9177,7 +9186,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_015.png",
       "id": 18150000,
       "name": "Heat Wave Blow",
-      "needLevel": 7,
+      "needLevel": 1,
       "skillLevel": 12
      },
      {
@@ -9187,7 +9196,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_013.png",
       "id": 18120000,
       "name": "Recuperation",
-      "needLevel": 8,
+      "needLevel": 1,
       "skillLevel": 9
      },
      {
@@ -9197,7 +9206,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_021.png",
       "id": 18210000,
       "name": "Tremor Crush",
-      "needLevel": 10,
+      "needLevel": 1,
       "skillLevel": 9
      },
      {
@@ -9207,7 +9216,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_008.png",
       "id": 18080000,
       "name": "Wave Blow",
-      "needLevel": 12,
+      "needLevel": 1,
       "skillLevel": 12
      },
      {
@@ -9217,7 +9226,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_029.png",
       "id": 18290000,
       "name": "Spinning Strike",
-      "needLevel": 14,
+      "needLevel": 1,
       "skillLevel": 17
      },
      {
@@ -9227,7 +9236,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
       "id": 18200000,
       "name": "Defiance",
-      "needLevel": 16,
+      "needLevel": 1,
       "skillLevel": 3
      },
      {
@@ -9247,7 +9256,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_002.png",
       "id": 18720000,
       "name": "Crossguard",
-      "needLevel": 6,
+      "needLevel": 1,
       "skillLevel": 12
      },
      {
@@ -9257,7 +9266,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_001.png",
       "id": 18730000,
       "name": "Protection Circle",
-      "needLevel": 9,
+      "needLevel": 1,
       "skillLevel": 15
      },
      {
@@ -9267,7 +9276,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_011.png",
       "id": 18740000,
       "name": "Inspiring Spell",
-      "needLevel": 11,
+      "needLevel": 1,
       "skillLevel": 18
      },
      {
@@ -9277,7 +9286,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
       "id": 18750000,
       "name": "Attack Preparation",
-      "needLevel": 13,
+      "needLevel": 1,
       "skillLevel": 20
      },
      {
@@ -9287,7 +9296,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
       "id": 18760000,
       "name": "Impact Hit",
-      "needLevel": 15,
+      "needLevel": 1,
       "skillLevel": 18
      },
      {
@@ -9297,7 +9306,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_007.png",
       "id": 18770000,
       "name": "Raging Spell",
-      "needLevel": 17,
+      "needLevel": 1,
       "skillLevel": 18
      },
      {
@@ -9307,7 +9316,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_010.png",
       "id": 18780000,
       "name": "Earth's Promise",
-      "needLevel": 21,
+      "needLevel": 1,
       "skillLevel": 17
      },
      {
@@ -9317,7 +9326,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
       "id": 18790000,
       "name": "Survival Willpower",
-      "needLevel": 23,
+      "needLevel": 1,
       "skillLevel": 16
      },
      {
@@ -9327,7 +9336,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_008.png",
       "id": 18800000,
       "name": "Wind's Promise",
-      "needLevel": 25,
+      "needLevel": 1,
       "skillLevel": 18
      },
      {
@@ -9337,7 +9346,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_022.png",
       "id": 18220000,
       "name": "Obliterate",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -9347,7 +9356,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_019.png",
       "id": 18190000,
       "name": "Undefeated Mantra",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 20
      },
      {
@@ -9357,17 +9366,17 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_014.png",
       "id": 18140000,
       "name": "Focused Defense",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 5
      },
      {
       "acquired": 1,
       "category": "Dp",
       "equip": 1,
-      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_016.png",
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_026.png",
       "id": 18160000,
-      "name": "Sprint Mantra",
-      "needLevel": 22,
+      "name": "Tempest's Call",
+      "needLevel": 1,
       "skillLevel": 15
      },
      {
@@ -9377,7 +9386,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_043.png",
       "id": 18130000,
       "name": "Fracturing Blow",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -9387,7 +9396,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_033.png",
       "id": 18330000,
       "name": "Marchutan's Wrath",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 5
      },
      {
@@ -9397,7 +9406,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_024.png",
       "id": 18240000,
       "name": "Impeding Authority",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -9407,7 +9416,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_023.png",
       "id": 18230000,
       "name": "Ensnaring Mark",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -9417,7 +9426,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_017.png",
       "id": 18170000,
       "name": "Healing Touch",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -9427,7 +9436,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_025.png",
       "id": 18250000,
       "name": "Power of the Storm",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -9437,7 +9446,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_042.png",
       "id": 18420000,
       "name": "Guardian Blessing",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -9447,7 +9456,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
       "id": 18700000,
       "name": "Assault Shock",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -9457,7 +9466,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_044.png",
       "id": 18440000,
       "name": "Barrier Spell",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      }
     ]
@@ -16165,13 +16174,13 @@
       "id": 21020018,
       "name": "Watch My Back",
       "ownedCount": 18,
-      "ownedPercent": 18,
+      "ownedPercent": 17,
       "statList": [
        {
         "desc": "Out-of-Combat Natural Stamina Regen +5"
        }
       ],
-      "totalCount": 102
+      "totalCount": 104
      },
      {
       "equipCategory": "Attack",
@@ -16187,13 +16196,13 @@
       "id": 21020038,
       "name": "Celebrity",
       "ownedCount": 21,
-      "ownedPercent": 20,
+      "ownedPercent": 19,
       "statList": [
        {
         "desc": "Penetration +20"
        }
       ],
-      "totalCount": 106
+      "totalCount": 108
      },
      {
       "equipCategory": "Defense",
@@ -16218,10 +16227,10 @@
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 99
+      "totalCount": 101
      }
     ],
-    "totalCount": 307
+    "totalCount": 313
    },
    "ranking": {
     "rankingList": null
@@ -16607,7 +16616,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_025.png",
       "id": 15280000,
       "name": "Bittercold Wind",
-      "needLevel": 3,
+      "needLevel": 1,
       "skillLevel": 10
      },
      {
@@ -16617,7 +16626,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_005.png",
       "id": 15050000,
       "name": "Blaze",
-      "needLevel": 4,
+      "needLevel": 1,
       "skillLevel": 12
      },
      {
@@ -16627,7 +16636,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_001.png",
       "id": 15010000,
       "name": "Flame Scattershot",
-      "needLevel": 5,
+      "needLevel": 1,
       "skillLevel": 1
      },
      {
@@ -16637,7 +16646,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_015.png",
       "id": 15150000,
       "name": "Frost",
-      "needLevel": 7,
+      "needLevel": 1,
       "skillLevel": 2
      },
      {
@@ -16647,7 +16656,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_011.png",
       "id": 15110000,
       "name": "Winter's Shackles",
-      "needLevel": 8,
+      "needLevel": 1,
       "skillLevel": 11
      },
      {
@@ -16657,7 +16666,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_022.png",
       "id": 15220000,
       "name": "Frost Burst",
-      "needLevel": 10,
+      "needLevel": 1,
       "skillLevel": 1
      },
      {
@@ -16667,7 +16676,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_028.png",
       "id": 15310000,
       "name": "Wish of Concentration",
-      "needLevel": 12,
+      "needLevel": 1,
       "skillLevel": 8
      },
      {
@@ -16677,7 +16686,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_006.png",
       "id": 15060000,
       "name": "Hellfire",
-      "needLevel": 14,
+      "needLevel": 1,
       "skillLevel": 10
      },
      {
@@ -16687,7 +16696,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
       "id": 15240000,
       "name": "Defiance",
-      "needLevel": 16,
+      "needLevel": 1,
       "skillLevel": 1
      },
      {
@@ -16707,7 +16716,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_006.png",
       "id": 15720000,
       "name": "Robe of Earth",
-      "needLevel": 6,
+      "needLevel": 1,
       "skillLevel": 3
      },
      {
@@ -16717,7 +16726,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_003.png",
       "id": 15730000,
       "name": "Cold Snap",
-      "needLevel": 9,
+      "needLevel": 1,
       "skillLevel": 3
      },
      {
@@ -16727,7 +16736,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_004.png",
       "id": 15740000,
       "name": "Robe of Flame",
-      "needLevel": 11,
+      "needLevel": 1,
       "skillLevel": 11
      },
      {
@@ -16737,7 +16746,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_001.png",
       "id": 15760000,
       "name": "Absorb Essence",
-      "needLevel": 13,
+      "needLevel": 1,
       "skillLevel": 1
      },
      {
@@ -16747,7 +16756,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_038.png",
       "id": 15770000,
       "name": "Grace of Resistance",
-      "needLevel": 15,
+      "needLevel": 1,
       "skillLevel": 1
      },
      {
@@ -16757,7 +16766,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
       "id": 15750000,
       "name": "Robe of Cold",
-      "needLevel": 17,
+      "needLevel": 1,
       "skillLevel": 7
      },
      {
@@ -16767,7 +16776,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
       "id": 15780000,
       "name": "Grace of Enhancement",
-      "needLevel": 21,
+      "needLevel": 1,
       "skillLevel": 1
      },
      {
@@ -16777,7 +16786,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
       "id": 15790000,
       "name": "Revitalization Contract",
-      "needLevel": 23,
+      "needLevel": 1,
       "skillLevel": 3
      },
      {
@@ -16787,7 +16796,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_008.png",
       "id": 15800000,
       "name": "Vitality Evaporation",
-      "needLevel": 25,
+      "needLevel": 1,
       "skillLevel": 2
      },
      {
@@ -16797,7 +16806,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_036.png",
       "id": 15360000,
       "name": "Divine Burst",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 5
      },
      {
@@ -16807,7 +16816,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_016.png",
       "id": 15160000,
       "name": "Steel Barrier",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -16817,7 +16826,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_040.png",
       "id": 15400000,
       "name": "Element Enhancement",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 5
      },
      {
@@ -16827,7 +16836,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_014.png",
       "id": 15140000,
       "name": "Curse: Tree",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -16837,7 +16846,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_021.png",
       "id": 15230000,
       "name": "Arctic Armor",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 2
      },
      {
@@ -16847,7 +16856,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_013.png",
       "id": 15130000,
       "name": "Soul Freeze",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -16857,7 +16866,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_019.png",
       "id": 15200000,
       "name": "Cold Storm",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 5
      },
      {
@@ -16867,7 +16876,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_039.png",
       "id": 15390000,
       "name": "Fire Wall",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -16877,7 +16886,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_027.png",
       "id": 15300000,
       "name": "Lumiel's Space",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -16887,7 +16896,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_032.png",
       "id": 15320000,
       "name": "Delayed Explosion",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -16897,7 +16906,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
       "id": 15120000,
       "name": "Glacial Smite",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -16907,7 +16916,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
       "id": 15700000,
       "name": "Assault Bombardment",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -16917,7 +16926,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_041.png",
       "id": 15410000,
       "name": "Hibernation",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      }
     ]
@@ -23903,13 +23912,13 @@
       "id": 22010061,
       "name": "Through Hell and Back",
       "ownedCount": 64,
-      "ownedPercent": 63,
+      "ownedPercent": 62,
       "statList": [
        {
         "desc": "Block +10"
        }
       ],
-      "totalCount": 102
+      "totalCount": 104
      },
      {
       "equipCategory": "Defense",
@@ -23928,13 +23937,13 @@
       "id": 22030003,
       "name": "Saint of Altgard",
       "ownedCount": 62,
-      "ownedPercent": 63,
+      "ownedPercent": 61,
       "statList": [
        {
         "desc": "MP +20"
        }
       ],
-      "totalCount": 99
+      "totalCount": 101
      },
      {
       "equipCategory": "Attack",
@@ -23950,16 +23959,16 @@
       "id": 23030010,
       "name": "Teleportation Specialist",
       "ownedCount": 64,
-      "ownedPercent": 60,
+      "ownedPercent": 59,
       "statList": [
        {
         "desc": "Critical Hit +10"
        }
       ],
-      "totalCount": 106
+      "totalCount": 108
      }
     ],
-    "totalCount": 307
+    "totalCount": 313
    },
    "ranking": {
     "rankingList": null
@@ -24018,6 +24027,15 @@
       "open": 1,
       "openNodeCount": 16,
       "openPercent": 11,
+      "totalNodeCount": 152
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+      "id": 57,
+      "name": "Marchutan",
+      "open": 0,
+      "openNodeCount": 0,
+      "openPercent": 0,
       "totalNodeCount": 152
      }
     ]
@@ -28653,11 +28671,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3%",
-      "Critical Hit increase +3%"
+      "Accuracy increase +3.1%",
+      "Critical Hit increase +3.1%"
      ],
      "type": "AGI",
-     "value": 30
+     "value": 31
     },
     {
      "name": "Willpower",
@@ -28785,7 +28803,7 @@
         "desc": "PvE Attack +4"
        }
       ],
-      "totalCount": 106
+      "totalCount": 108
      },
      {
       "equipCategory": "Defense",
@@ -28807,7 +28825,7 @@
         "desc": "Move Speed +0.7%"
        }
       ],
-      "totalCount": 99
+      "totalCount": 101
      },
      {
       "equipCategory": "Etc",
@@ -28820,16 +28838,16 @@
       "id": 23050015,
       "name": "Green Glow",
       "ownedCount": 15,
-      "ownedPercent": 15,
+      "ownedPercent": 14,
       "statList": [
        {
         "desc": "Critical Attack +2"
        }
       ],
-      "totalCount": 102
+      "totalCount": 104
      }
     ],
-    "totalCount": 307
+    "totalCount": 313
    },
    "ranking": {
     "rankingList": null
@@ -28885,6 +28903,15 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Mace.png",
       "id": 76,
       "name": "Azphel",
+      "open": 0,
+      "openNodeCount": 0,
+      "openPercent": 0,
+      "totalNodeCount": 152
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+      "id": 77,
+      "name": "Marchutan",
       "open": 0,
       "openNodeCount": 0,
       "openPercent": 0,
@@ -36498,13 +36525,13 @@
       "id": 23010010,
       "name": "Encountering Zikel's Core",
       "ownedCount": 56,
-      "ownedPercent": 55,
+      "ownedPercent": 54,
       "statList": [
        {
         "desc": "HP +120"
        }
       ],
-      "totalCount": 102
+      "totalCount": 104
      },
      {
       "equipCategory": "Attack",
@@ -36523,13 +36550,13 @@
       "id": 23010021,
       "name": "Unbound by Genus",
       "ownedCount": 59,
-      "ownedPercent": 56,
+      "ownedPercent": 55,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
        }
       ],
-      "totalCount": 106
+      "totalCount": 108
      },
      {
       "equipCategory": "Defense",
@@ -36548,16 +36575,16 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 60,
-      "ownedPercent": 61,
+      "ownedPercent": 59,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 99
+      "totalCount": 101
      }
     ],
-    "totalCount": 307
+    "totalCount": 313
    },
    "ranking": {
     "rankingList": null
@@ -43971,8 +43998,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 11:04 UTC",
+ "updated": "2026-12-16 11:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 11:33",
+   "n": "CutieCatty",
+   "x": "skills up: Tempest's Call 15"
+  },
   {
    "t": "2026-12-16 11:03",
    "n": "iLen",
@@ -45467,11 +45499,6 @@
    "t": "2026-12-06 20:33",
    "n": "iLen",
    "x": "skills up: Attack Preparation 15"
-  },
-  {
-   "t": "2026-12-06 19:28",
-   "n": "iLen",
-   "x": "1 new title"
   }
  ]
 }

@@ -19163,7 +19163,7 @@
       "id": 13250000,
       "name": "Smoke Bomb",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -43998,7 +43998,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 14:04 UTC",
+ "updated": "2026-12-16 14:34 UTC",
  "feed": [
   {
    "t": "2026-12-16 14:03",

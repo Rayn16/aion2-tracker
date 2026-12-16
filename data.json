@@ -29570,14 +29570,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 149950,
+     "cp": 151150,
      "il": 2674
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149950,
+   "cp": 151150,
    "il": 2674,
    "gear": [
     {
@@ -31577,7 +31577,7 @@
       "id": 18330000,
       "name": "Marchutan's Wrath",
       "needLevel": 22,
-      "skillLevel": 11
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -43806,8 +43806,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 02:05 UTC",
+ "updated": "2026-12-16 02:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 02:33",
+   "n": "iLen",
+   "x": "skills up: Marchutan's Wrath 14"
+  },
   {
    "t": "2026-12-16 01:32",
    "n": "DeathRunner",
@@ -45302,11 +45307,6 @@
    "t": "2026-12-02 00:07",
    "n": "IBrook",
    "x": "skills up: Delayed Explosion 10"
-  },
-  {
-   "t": "2026-12-02 00:06",
-   "n": "DeathRunner",
-   "x": "skills up: Assault Ambush 14"
   }
  ]
 }

@@ -17170,14 +17170,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 223985,
+     "cp": 224174,
      "il": 3101
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 223985,
+   "cp": 224174,
    "il": 3101,
    "gear": [
     {
@@ -19043,7 +19043,7 @@
       "id": 13710000,
       "name": "Heightened Sixth Sense",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -43998,8 +43998,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 11:34 UTC",
+ "updated": "2026-12-16 12:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 12:02",
+   "n": "DeathRunner",
+   "x": "skills up: Heightened Sixth Sense 17"
+  },
   {
    "t": "2026-12-16 11:33",
    "n": "CutieCatty",
@@ -45494,11 +45499,6 @@
    "t": "2026-12-06 20:33",
    "n": "iLen",
    "x": "new Bell of Vigor +0"
-  },
-  {
-   "t": "2026-12-06 20:33",
-   "n": "iLen",
-   "x": "skills up: Attack Preparation 15"
   }
  ]
 }

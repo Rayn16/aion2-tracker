@@ -41714,15 +41714,15 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 88503,
-     "il": 1951
+     "cp": 88569,
+     "il": 1985
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 88503,
-   "il": 1951,
+   "cp": 88569,
+   "il": 1985,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -41842,27 +41842,32 @@
     },
     {
      "slotPosName": "Pants",
-     "name": "Divine Canyon Greaves",
-     "grade": "Legend",
+     "name": "Vakron Greaves",
+     "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0072_T05_Pants.png",
-     "max": 10,
-     "slots": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Pants.png",
+     "max": 15,
+     "slots": 4,
      "stones": [
       [
-       "HP",
-       "+30",
-       "Common"
+       "MP",
+       "+65",
+       "Legend"
+      ],
+      [
+       "Block",
+       "+18",
+       "Legend"
       ],
       [
        "Attack",
-       "+1",
-       "Common"
+       "+8",
+       "Legend"
       ],
       [
-       "Critical Hit",
-       "+7",
-       "Rare"
+       "HP",
+       "+45",
+       "Common"
       ]
      ],
      "godSlots": 0,
@@ -42476,10 +42481,10 @@
     {
      "name": "Willpower",
      "statSecondList": [
-      "Status Effect Resist +2%"
+      "Status Effect Resist +3.1%"
      ],
      "type": "WIS",
-     "value": 20
+     "value": 31
     },
     {
      "name": "Justice [Nezekan]",
@@ -42575,7 +42580,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 1951
+     "value": 1985
     }
    ],
    "title": {
@@ -43564,7 +43569,7 @@
       "id": 16720000,
       "name": "Spirit Protection",
       "needLevel": 6,
-      "skillLevel": 16
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -43804,8 +43809,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 06:04 UTC",
+ "updated": "2026-12-16 06:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 06:34",
+   "n": "cupcakegx911",
+   "x": "new Vakron Greaves +10"
+  },
   {
    "t": "2026-12-16 06:04",
    "n": "cupcakegx911",
@@ -45300,11 +45310,6 @@
    "t": "2026-12-05 18:33",
    "n": "iLen",
    "x": "Nuakum Boots +0 → +10"
-  },
-  {
-   "t": "2026-12-05 18:03",
-   "n": "iLen",
-   "x": "new Nuakum Boots +0"
   }
  ]
 }

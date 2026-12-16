@@ -29570,14 +29570,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 151202,
+     "cp": 151250,
      "il": 2674
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 151202,
+   "cp": 151250,
    "il": 2674,
    "gear": [
     {
@@ -41714,15 +41714,15 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 88449,
-     "il": 1917
+     "cp": 88503,
+     "il": 1951
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 88449,
-   "il": 1917,
+   "cp": 88503,
+   "il": 1951,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -41804,31 +41804,31 @@
     },
     {
      "slotPosName": "Torso",
-     "name": "Bakarma Breastplate",
+     "name": "Vakron Breastplate",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Torso.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Torso.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "MP",
-       "+30",
+       "HP",
+       "+80",
        "Rare"
       ],
       [
-       "Accuracy Bonus",
-       "+5",
+       "Attack",
+       "+8",
+       "Legend"
+      ],
+      [
+       "Attack",
+       "+2",
        "Common"
       ],
       [
-       "Evasion Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Defense",
-       "+30",
+       "Accuracy Bonus",
+       "+9",
        "Rare"
       ]
      ],
@@ -41908,31 +41908,31 @@
     },
     {
      "slotPosName": "Shoulder",
-     "name": "Bakarma Pauldrons",
+     "name": "Vakron Pauldrons",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Shoulder.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Shoulder.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Evasion Bonus",
+       "Critical Hit",
        "+5",
        "Common"
       ],
       [
-       "Attack",
-       "+1",
-       "Common"
-      ],
-      [
-       "Evasion Bonus",
-       "+5",
+       "Block",
+       "+7",
        "Common"
       ],
       [
        "Attack",
        "+3",
+       "Rare"
+      ],
+      [
+       "HP",
+       "+60",
        "Rare"
       ]
      ],
@@ -42446,13 +42446,9 @@
     },
     {
      "name": "Dexterity",
-     "statSecondList": [
-      "Evasion increase +0.9%",
-      "Block increase +0.9%",
-      "Critical Hit Resist increase +0.9%"
-     ],
+     "statSecondList": null,
      "type": "DEX",
-     "value": 9
+     "value": 0
     },
     {
      "name": "Intelligence",
@@ -42479,9 +42475,11 @@
     },
     {
      "name": "Willpower",
-     "statSecondList": null,
+     "statSecondList": [
+      "Status Effect Resist +2%"
+     ],
      "type": "WIS",
-     "value": 0
+     "value": 20
     },
     {
      "name": "Justice [Nezekan]",
@@ -42577,7 +42575,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 1917
+     "value": 1951
     }
    ],
    "title": {
@@ -43646,7 +43644,7 @@
       "id": 16780000,
       "name": "Element Unification",
       "needLevel": 25,
-      "skillLevel": 18
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -43656,7 +43654,7 @@
       "id": 16240000,
       "name": "Jointstrike: Destructive Attack",
       "needLevel": 22,
-      "skillLevel": 7
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -43806,8 +43804,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 05:34 UTC",
+ "updated": "2026-12-16 06:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 06:04",
+   "n": "cupcakegx911",
+   "x": "new Vakron Breastplate +10"
+  },
+  {
+   "t": "2026-12-16 06:04",
+   "n": "cupcakegx911",
+   "x": "new Vakron Pauldrons +10"
+  },
+  {
+   "t": "2026-12-16 06:04",
+   "n": "cupcakegx911",
+   "x": "skills up: Jointstrike: Destructive Attack 8"
+  },
   {
    "t": "2026-12-16 04:04",
    "n": "CuteCatty",
@@ -45292,21 +45305,6 @@
    "t": "2026-12-05 18:03",
    "n": "iLen",
    "x": "new Nuakum Boots +0"
-  },
-  {
-   "t": "2026-12-05 18:03",
-   "n": "iLen",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-05 18:03",
-   "n": "iLen",
-   "x": "skills up: Protection Circle 12"
-  },
-  {
-   "t": "2026-12-05 17:03",
-   "n": "iLen",
-   "x": "skills up: Dark Crush 17, Raging Spell 16, Earth's Promise 13"
   }
  ]
 }

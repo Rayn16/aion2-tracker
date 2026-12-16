@@ -17107,15 +17107,15 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 221541,
-     "il": 3099
+     "cp": 221585,
+     "il": 3101
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221541,
-   "il": 3099,
+   "cp": 221585,
+   "il": 3101,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17992,7 +17992,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3099
+     "value": 3101
     }
    ],
    "title": {
@@ -18122,8 +18122,8 @@
       "id": 45,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 79,
-      "openPercent": 52,
+      "openNodeCount": 81,
+      "openPercent": 53,
       "totalNodeCount": 152
      },
      {
@@ -18539,7 +18539,7 @@
      "5|2|Common|1|Boss Defense",
      "5|3|Common|1|Boss Attack",
      "5|1|Rare|1|PvE Accuracy, PvE Evasion",
-     "4|14|Common|0|PvE Evasion",
+     "4|14|Common|1|PvE Evasion",
      "4|12|Rare|0|Boss Attack, Boss Defense",
      "5|10|Common|0|PvE Defense",
      "5|7|Common|1|PvE Defense",
@@ -18639,7 +18639,7 @@
      "14|5|Common|0|Boss Attack",
      "15|4|Common|0|Boss Defense",
      "15|5|Rare|0|PvE Accuracy, PvE Evasion",
-     "15|2|Common|0|PvE Attack",
+     "15|2|Common|1|PvE Attack",
      "15|3|Common|0|PvE Evasion",
      "14|15|Common|1|PvE Accuracy",
      "15|1|Unique|1|PvE Damage Tolerance",
@@ -28530,12 +28530,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +1.3%",
-      "Block increase +1.3%",
-      "Critical Hit Resist increase +1.3%"
+      "Evasion increase +1.4%",
+      "Block increase +1.4%",
+      "Critical Hit Resist increase +1.4%"
      ],
      "type": "DEX",
-     "value": 13
+     "value": 14
     },
     {
      "name": "Intelligence",
@@ -29570,14 +29570,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 149444,
+     "cp": 405617,
      "il": 2674
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149444,
+   "cp": 405617,
    "il": 2674,
    "gear": [
     {
@@ -30321,12 +30321,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.5%",
-      "Block increase +2.5%",
-      "Critical Hit Resist increase +2.5%"
+      "Evasion increase +2.6%",
+      "Block increase +2.6%",
+      "Critical Hit Resist increase +2.6%"
      ],
      "type": "DEX",
-     "value": 25
+     "value": 26
     },
     {
      "name": "Intelligence",
@@ -43806,8 +43806,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 01:04 UTC",
+ "updated": "2026-12-16 01:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 01:32",
+   "n": "DeathRunner",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-16 01:02",
    "n": "IBrook",
@@ -45302,11 +45307,6 @@
    "t": "2026-12-02 00:06",
    "n": "DeathRunner",
    "x": "skills up: Assault Ambush 14"
-  },
-  {
-   "t": "2026-12-01 23:33",
-   "n": "uTril",
-   "x": "1 new title"
   }
  ]
 }

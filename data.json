@@ -19506,15 +19506,15 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 174029,
-     "il": 2873
+     "cp": 175764,
+     "il": 2885
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 174029,
-   "il": 2873,
+   "cp": 175764,
+   "il": 2885,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20388,7 +20388,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2873
+     "value": 2885
     }
    ],
    "title": {
@@ -20482,8 +20482,8 @@
       "id": 61,
       "name": "Nezekan",
       "open": 1,
-      "openNodeCount": 63,
-      "openPercent": 72,
+      "openNodeCount": 68,
+      "openPercent": 77,
       "totalNodeCount": 88
      },
      {
@@ -20576,16 +20576,16 @@
      "7|5|Legend|1|Skill Level Up - Ice Chain",
      "7|4|Common|1|Attack",
      "6|7|Common|1|Critical Hit Resist",
-     "6|9|Common|0|Defense",
+     "6|9|Common|1|Defense",
      "6|11|Common|1|Attack",
-     "8|3|Legend|0|Skill Level Up - Defiance",
+     "8|3|Legend|1|Skill Level Up - Defiance",
      "8|6|Common|1|Defense",
      "7|7|Common|1|Max MP",
      "7|6|Common|1|Max HP",
      "7|9|Common|0|Critical Hit Resist",
      "7|8|Common|1|Attack",
      "7|11|Common|0|Max MP",
-     "7|10|Rare|0|Skill Level Up - Absorb Essence",
+     "7|10|Rare|1|Skill Level Up - Absorb Essence",
      "7|13|Common|0|Critical Hit Resist",
      "7|12|Common|0|Critical Hit",
      "9|3|Common|1|Critical Hit",
@@ -20595,7 +20595,7 @@
      "9|6|Rare|1|Skill Level Up - Flame Robe",
      "8|8|Start|1|Nezekan - Start",
      "8|10|Common|1|Attack",
-     "8|13|Legend|0|Skill Level Up - Flame Scattershot",
+     "8|13|Legend|1|Skill Level Up - Flame Scattershot",
      "10|3|Common|1|Attack",
      "10|5|Common|0|Defense",
      "10|7|Common|1|Attack",
@@ -20628,7 +20628,7 @@
      "13|9|Rare|1|Skill Level Up - Fire Mark",
      "13|8|Common|1|Critical Hit",
      "13|11|Common|0|Critical Hit",
-     "12|11|Legend|0|Skill Level Up - Frost",
+     "12|11|Legend|1|Skill Level Up - Frost",
      "12|13|Common|1|Critical Hit Resist",
      "13|3|Unique|1|Cooldown Reduction",
      "13|13|Unique|1|Combat Speed",
@@ -21306,7 +21306,7 @@
       "id": 15010000,
       "name": "Flame Scattershot",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -21316,7 +21316,7 @@
       "id": 15150000,
       "name": "Frost",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -21366,7 +21366,7 @@
       "id": 15240000,
       "name": "Defiance",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -21416,7 +21416,7 @@
       "id": 15760000,
       "name": "Absorb Essence",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -29696,14 +29696,14 @@
     },
     {
      "date": "2026-12-16",
-     "cp": 149579,
+     "cp": 151308,
      "il": 2674
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149579,
+   "cp": 151308,
    "il": 2674,
    "gear": [
     {
@@ -31788,10 +31788,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Guardit_02.png",
-     "id": 1197,
-     "level": 2,
-     "name": "Watcher Guardite"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Kailin_01.png",
+     "id": 1015,
+     "level": 3,
+     "name": "Kailin"
     },
     "wing": {
      "enchantLevel": 0,
@@ -43998,8 +43998,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 12:04 UTC",
+ "updated": "2026-12-16 12:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-16 12:32",
+   "n": "IBrook",
+   "x": "opened 5 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-16 12:32",
+   "n": "IBrook",
+   "x": "skills up: Flame Scattershot 20, Frost 12, Defiance 10, Absorb Essence 11"
+  },
   {
    "t": "2026-12-16 12:02",
    "n": "DeathRunner",
@@ -45489,16 +45499,6 @@
    "t": "2026-12-06 21:03",
    "n": "iLen",
    "x": "new Parchment of Vigor +0"
-  },
-  {
-   "t": "2026-12-06 21:03",
-   "n": "iLen",
-   "x": "skills up: Rushing Smash 14, Wave Blow 2"
-  },
-  {
-   "t": "2026-12-06 20:33",
-   "n": "iLen",
-   "x": "new Bell of Vigor +0"
   }
  ]
 }

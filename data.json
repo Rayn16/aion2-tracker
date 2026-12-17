@@ -5168,14 +5168,76 @@
      "name": "Vakron Greaves",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Pants.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Pants.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "HP",
+       "+30",
+       "Common"
+      ],
+      [
+       "Attack",
+       "+1",
+       "Common"
+      ],
+      [
+       "Defense",
+       "+30",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
     },
     {
      "slotPosName": "Helmet",
      "name": "Vakron Helm",
      "grade": "Unique",
      "enchantLevel": 11,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "HP",
+       "+60",
+       "Rare"
+      ],
+      [
+       "HP",
+       "+60",
+       "Rare"
+      ],
+      [
+       "Defense",
+       "+30",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+15",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
     },
     {
      "slotPosName": "Shoulder",
@@ -17162,15 +17224,15 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 236143,
-     "il": 3227
+     "cp": 236529,
+     "il": 3228
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 236143,
-   "il": 3227,
+   "cp": 236529,
+   "il": 3228,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -18037,7 +18099,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3227
+     "value": 3228
     }
    ],
    "title": {
@@ -18185,7 +18247,7 @@
       "id": 47,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 13,
+      "openNodeCount": 14,
       "openPercent": 9,
       "totalNodeCount": 152
      }
@@ -18908,7 +18970,7 @@
      "2|9|Common|1|Defense",
      "3|9|Rare|1|Attack, Critical Hit Resist",
      "3|8|Common|1|Block",
-     "3|6|Common|0|Defense",
+     "3|6|Common|1|Defense",
      "3|5|Common|0|Critical Hit",
      "3|4|Rare|0|Defense, Accuracy",
      "3|2|Rare|0|Defense, Critical Hit",
@@ -19421,9 +19483,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_004.png",
-     "id": 40400400,
-     "name": "Blue Wave Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_020.png",
+     "id": 40202000,
+     "name": "Dead Ego Wings"
     }
    },
    "pcId": 19,
@@ -44362,8 +44424,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 02:04 UTC",
+ "updated": "2026-12-17 02:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 02:32",
+   "n": "DeathRunner",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-17 02:02",
    "n": "IBrook",
@@ -45858,11 +45925,6 @@
    "t": "2026-12-10 03:32",
    "n": "DeathRunner",
    "x": "opened 8 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-10 03:04",
-   "n": "CutieCatty",
-   "x": "Clash Rune +3 → +4"
   }
  ]
 }

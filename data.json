@@ -475,7 +475,38 @@
      "name": "Nuakum Pauldrons",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Attack",
+       "+1",
+       "Common"
+      ],
+      [
+       "MP",
+       "+15",
+       "Common"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Evasion Bonus",
+       "+5",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
     },
     {
      "slotPosName": "Gloves",
@@ -2626,6 +2657,11 @@
      "date": "2026-12-16",
      "cp": 92431,
      "il": 2100
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 92431,
+     "il": 2100
     }
    ],
    "server": "Tassin",
@@ -2714,38 +2750,7 @@
      "name": "Vakron Breastplate",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Torso.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Block",
-       "+10",
-       "Rare"
-      ],
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Block",
-       "+10",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Torso.png"
     },
     {
      "slotPosName": "Pants",
@@ -7367,6 +7372,11 @@
      "date": "2026-12-16",
      "cp": 192957,
      "il": 2947
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 192957,
+     "il": 2947
     }
    ],
    "server": "Tassin",
@@ -9687,6 +9697,11 @@
      "date": "2026-12-16",
      "cp": 48995,
      "il": 1114
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 48995,
+     "il": 1114
     }
    ],
    "server": "Tassin",
@@ -11561,6 +11576,11 @@
      "date": "2026-12-16",
      "cp": 64650,
      "il": 1136
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 64650,
+     "il": 1136
     }
    ],
    "server": "Tassin",
@@ -11896,12 +11916,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.6%",
-      "Block increase +2.6%",
-      "Critical Hit Resist increase +2.6%"
+      "Evasion increase +2.7%",
+      "Block increase +2.7%",
+      "Critical Hit Resist increase +2.7%"
      ],
      "type": "DEX",
-     "value": 26
+     "value": 27
     },
     {
      "name": "Intelligence",
@@ -13459,6 +13479,11 @@
      "date": "2026-12-15",
      "cp": 91449,
      "il": 1827
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 91449,
+     "il": 1827
     }
    ],
    "server": "Tassin",
@@ -14287,13 +14312,13 @@
       "id": 22010061,
       "name": "Through Hell and Back",
       "ownedCount": 61,
-      "ownedPercent": 60,
+      "ownedPercent": 59,
       "statList": [
        {
         "desc": "Block +10"
        }
       ],
-      "totalCount": 102
+      "totalCount": 104
      },
      {
       "equipCategory": "Defense",
@@ -14312,13 +14337,13 @@
       "id": 22030003,
       "name": "Saint of Altgard",
       "ownedCount": 63,
-      "ownedPercent": 64,
+      "ownedPercent": 62,
       "statList": [
        {
         "desc": "MP +20"
        }
       ],
-      "totalCount": 99
+      "totalCount": 101
      },
      {
       "equipCategory": "Attack",
@@ -14337,16 +14362,16 @@
       "id": 23050017,
       "name": "Golden Glow",
       "ownedCount": 65,
-      "ownedPercent": 61,
+      "ownedPercent": 60,
       "statList": [
        {
         "desc": "Critical Attack +3"
        }
       ],
-      "totalCount": 106
+      "totalCount": 108
      }
     ],
-    "totalCount": 307
+    "totalCount": 313
    },
    "ranking": {
     "rankingList": null
@@ -14405,6 +14430,15 @@
       "open": 1,
       "openNodeCount": 5,
       "openPercent": 3,
+      "totalNodeCount": 152
+     },
+     {
+      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+      "id": 47,
+      "name": "Marchutan",
+      "open": 0,
+      "openNodeCount": 0,
+      "openPercent": 0,
       "totalNodeCount": 152
      }
     ]
@@ -15152,7 +15186,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_006.png",
       "id": 13060000,
       "name": "Ambush",
-      "needLevel": 3,
+      "needLevel": 1,
       "skillLevel": 14
      },
      {
@@ -15162,7 +15196,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_035.png",
       "id": 13350000,
       "name": "Heart Gore",
-      "needLevel": 4,
+      "needLevel": 1,
       "skillLevel": 14
      },
      {
@@ -15172,7 +15206,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_034.png",
       "id": 13340000,
       "name": "Storm Rampage",
-      "needLevel": 5,
+      "needLevel": 1,
       "skillLevel": 11
      },
      {
@@ -15182,7 +15216,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_019.png",
       "id": 13210000,
       "name": "Whirlwind Slice",
-      "needLevel": 7,
+      "needLevel": 1,
       "skillLevel": 10
      },
      {
@@ -15192,7 +15226,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_005.png",
       "id": 13050000,
       "name": "Flash Slice",
-      "needLevel": 8,
+      "needLevel": 1,
       "skillLevel": 14
      },
      {
@@ -15202,7 +15236,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_036.png",
       "id": 13360000,
       "name": "Infiltrate",
-      "needLevel": 10,
+      "needLevel": 1,
       "skillLevel": 1
      },
      {
@@ -15212,7 +15246,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_020.png",
       "id": 13220000,
       "name": "Shadow Fall",
-      "needLevel": 12,
+      "needLevel": 1,
       "skillLevel": 10
      },
      {
@@ -15222,7 +15256,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_013.png",
       "id": 13130000,
       "name": "Insignia Explosion",
-      "needLevel": 14,
+      "needLevel": 1,
       "skillLevel": 15
      },
      {
@@ -15232,7 +15266,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
       "id": 13260000,
       "name": "Defiance",
-      "needLevel": 16,
+      "needLevel": 1,
       "skillLevel": 1
      },
      {
@@ -15252,7 +15286,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_002.png",
       "id": 13720000,
       "name": "Exploit Weakness",
-      "needLevel": 6,
+      "needLevel": 1,
       "skillLevel": 17
      },
      {
@@ -15262,7 +15296,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_003.png",
       "id": 13730000,
       "name": "Apply Poison",
-      "needLevel": 9,
+      "needLevel": 1,
       "skillLevel": 13
      },
      {
@@ -15272,7 +15306,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_004.png",
       "id": 13740000,
       "name": "Rear Smite",
-      "needLevel": 11,
+      "needLevel": 1,
       "skillLevel": 16
      },
      {
@@ -15282,7 +15316,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_006.png",
       "id": 13750000,
       "name": "Assault Stance",
-      "needLevel": 13,
+      "needLevel": 1,
       "skillLevel": 16
      },
      {
@@ -15292,7 +15326,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_011.png",
       "id": 13760000,
       "name": "Impact Hit",
-      "needLevel": 15,
+      "needLevel": 1,
       "skillLevel": 14
      },
      {
@@ -15302,7 +15336,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_007.png",
       "id": 13770000,
       "name": "Ambush Stance",
-      "needLevel": 17,
+      "needLevel": 1,
       "skillLevel": 16
      },
      {
@@ -15312,7 +15346,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_008.png",
       "id": 13780000,
       "name": "Defense Break",
-      "needLevel": 21,
+      "needLevel": 1,
       "skillLevel": 4
      },
      {
@@ -15322,7 +15356,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
       "id": 13790000,
       "name": "Revitalization Contract",
-      "needLevel": 23,
+      "needLevel": 1,
       "skillLevel": 13
      },
      {
@@ -15332,7 +15366,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_010.png",
       "id": 13800000,
       "name": "Determination",
-      "needLevel": 25,
+      "needLevel": 1,
       "skillLevel": 11
      },
      {
@@ -15342,7 +15376,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_025.png",
       "id": 13270000,
       "name": "Savage Fang",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -15352,7 +15386,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_037.png",
       "id": 13390000,
       "name": "Swift Contract",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 15
      },
      {
@@ -15362,7 +15396,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_023.png",
       "id": 13250000,
       "name": "Smoke Bomb",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -15372,7 +15406,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_024.png",
       "id": 13080000,
       "name": "Evasion Stance",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 1
      },
      {
@@ -15382,7 +15416,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_022.png",
       "id": 13280000,
       "name": "Spiral Slice",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -15392,7 +15426,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_016.png",
       "id": 13180000,
       "name": "Shadow Walk",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -15402,7 +15436,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_031.png",
       "id": 13020000,
       "name": "Throw Shadowblade",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -15412,7 +15446,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_028.png",
       "id": 13300000,
       "name": "Triniel's Dagger",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 12
      },
      {
@@ -15422,7 +15456,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_026.png",
       "id": 13230000,
       "name": "Aerial Bind",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -15432,7 +15466,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_029.png",
       "id": 13310000,
       "name": "Illusive Clone",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 10
      },
      {
@@ -15442,7 +15476,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_039.png",
       "id": 13370000,
       "name": "Evasion Contract",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -15452,7 +15486,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
       "id": 13700000,
       "name": "Assault Ambush",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      },
      {
@@ -15462,7 +15496,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_014.png",
       "id": 13140000,
       "name": "Shadowstep",
-      "needLevel": 22,
+      "needLevel": 1,
       "skillLevel": 0
      }
     ]
@@ -15706,6 +15740,11 @@
     },
     {
      "date": "2026-12-16",
+     "cp": 40128,
+     "il": 647
+    },
+    {
+     "date": "2026-12-17",
      "cp": 40128,
      "il": 647
     }
@@ -16001,12 +16040,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.6%",
-      "Block increase +2.6%",
-      "Critical Hit Resist increase +2.6%"
+      "Evasion increase +2.7%",
+      "Block increase +2.7%",
+      "Critical Hit Resist increase +2.7%"
      ],
      "type": "DEX",
-     "value": 26
+     "value": 27
     },
     {
      "name": "Intelligence",
@@ -17146,13 +17185,18 @@
      "date": "2026-12-16",
      "cp": 229953,
      "il": 3117
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 234606,
+     "il": 3220
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 229953,
-   "il": 3117,
+   "cp": 234606,
+   "il": 3220,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17351,38 +17395,7 @@
      "name": "Nuakum Pauldrons",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Critical Hit",
-       "+15",
-       "Unique"
-      ],
-      [
-       "Evasion Bonus",
-       "+10",
-       "Legend"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Block",
-       "+20",
-       "Unique"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png"
     },
     {
      "slotPosName": "Gloves",
@@ -17552,44 +17565,6 @@
      ]
     },
     {
-     "slotPosName": "Earring1",
-     "name": "Enraged Kromede Earrings",
-     "grade": "Unique",
-     "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+15",
-       "Unique"
-      ],
-      [
-       "Block",
-       "+15",
-       "Legend"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
      "slotPosName": "Earring2",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
@@ -17617,6 +17592,44 @@
        "Defense",
        "+75",
        "Legend"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Earring1",
+     "name": "Enraged Kromede Earrings",
+     "grade": "Unique",
+     "enchantLevel": 15,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
+       "+15",
+       "Unique"
+      ],
+      [
+       "Block",
+       "+15",
+       "Legend"
+      ],
+      [
+       "MP",
+       "+30",
+       "Rare"
       ]
      ],
      "godSlots": 0,
@@ -17772,10 +17785,10 @@
      ]
     },
     {
-     "slotPosName": "Rune2",
+     "slotPosName": "Rune1",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 6,
+     "enchantLevel": 7,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -17788,10 +17801,10 @@
      ]
     },
     {
-     "slotPosName": "Rune1",
+     "slotPosName": "Rune2",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 7,
+     "enchantLevel": 6,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -17882,6 +17895,19 @@
      "godSlots": 0,
      "god": [],
      "src": []
+    },
+    {
+     "slotPosName": "Arcana6",
+     "name": "Scales of Indomitability",
+     "grade": "Unique",
+     "enchantLevel": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PvpSet1.png",
+     "max": 5,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     }
    ],
    "pic": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=2323&charKey=653866370898889389",
@@ -17897,12 +17923,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.6%",
-      "Block increase +2.6%",
-      "Critical Hit Resist increase +2.6%"
+      "Evasion increase +2.7%",
+      "Block increase +2.7%",
+      "Critical Hit Resist increase +2.7%"
      ],
      "type": "DEX",
-     "value": 26
+     "value": 27
     },
     {
      "name": "Intelligence",
@@ -17963,11 +17989,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +5.2%",
-      "Restoration +5.2%"
+      "HP increase +6.5%",
+      "Restoration +6.5%"
      ],
      "type": "Life",
-     "value": 52
+     "value": 65
     },
     {
      "name": "Time [Siel]",
@@ -17981,11 +18007,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +7.6%",
-      "Perfect Resist +7.6%"
+      "Attack increase +8.9%",
+      "Perfect Resist +8.9%"
      ],
      "type": "Destruction",
-     "value": 76
+     "value": 89
     },
     {
      "name": "Death [Triniel]",
@@ -18027,7 +18053,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3117
+     "value": 3220
     }
    ],
    "title": {
@@ -18175,8 +18201,8 @@
       "id": 47,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 4,
-      "openPercent": 3,
+      "openNodeCount": 11,
+      "openPercent": 7,
       "totalNodeCount": 152
      }
     ]
@@ -18895,9 +18921,9 @@
      "2|13|Common|0|Attack",
      "2|11|Common|0|Max HP",
      "2|10|Common|0|Accuracy",
-     "2|9|Common|0|Defense",
-     "3|9|Rare|0|Attack, Critical Hit Resist",
-     "3|8|Common|0|Block",
+     "2|9|Common|1|Defense",
+     "3|9|Rare|1|Attack, Critical Hit Resist",
+     "3|8|Common|1|Block",
      "3|6|Common|0|Defense",
      "3|5|Common|0|Critical Hit",
      "3|4|Rare|0|Defense, Accuracy",
@@ -18908,7 +18934,7 @@
      "3|13|Rare|0|Block, Critical Hit",
      "3|12|Common|0|Defense",
      "3|11|Legend|0|Endurance Penetration",
-     "4|8|Common|0|Critical Hit Resist",
+     "4|8|Common|1|Critical Hit Resist",
      "4|7|Common|0|Max HP",
      "4|6|Rare|0|Attack, Critical Hit Resist",
      "4|4|Common|0|Critical Hit Resist",
@@ -18918,8 +18944,8 @@
      "4|12|Common|0|Critical Hit",
      "5|11|Common|0|Attack",
      "5|10|Common|0|Max HP",
-     "5|9|Legend|0|Endurance",
-     "5|8|Common|0|Critical Hit",
+     "5|9|Legend|1|Endurance",
+     "5|8|Common|1|Critical Hit",
      "5|6|Common|0|Block",
      "5|5|Common|0|Accuracy",
      "5|4|Rare|0|Increases Max HP",
@@ -19036,7 +19062,7 @@
      "1|13|Common|0|Critical Hit Resist",
      "1|12|Rare|0|Attack, Block",
      "1|11|Common|0|Critical Hit",
-     "1|9|Common|0|Attack",
+     "1|9|Common|1|Attack",
      "1|8|Unique|0|Weapon Damage Boost"
     ]
    },
@@ -19080,7 +19106,7 @@
       "id": 13060000,
       "name": "Ambush",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -19090,7 +19116,7 @@
       "id": 13350000,
       "name": "Heart Gore",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 22
      },
      {
       "acquired": 1,
@@ -19130,7 +19156,7 @@
       "id": 13360000,
       "name": "Infiltrate",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -19170,7 +19196,7 @@
       "id": 13710000,
       "name": "Heightened Sixth Sense",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -19180,7 +19206,7 @@
       "id": 13720000,
       "name": "Exploit Weakness",
       "needLevel": 1,
-      "skillLevel": 22
+      "skillLevel": 23
      },
      {
       "acquired": 1,
@@ -19260,7 +19286,7 @@
       "id": 13800000,
       "name": "Determination",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -19635,13 +19661,18 @@
      "date": "2026-12-16",
      "cp": 180802,
      "il": 2901
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 180490,
+     "il": 2904
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 180802,
-   "il": 2901,
+   "cp": 180490,
+   "il": 2904,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19841,30 +19872,30 @@
      "slotPosName": "Shoulder",
      "name": "Nuakum Pauldrons",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 14,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "MP",
-       "+40",
-       "Rare"
-      ],
-      [
        "Critical Hit",
-       "+6",
-       "Common"
+       "+13",
+       "Legend"
       ],
       [
        "Attack",
-       "+4",
-       "Rare"
+       "+2",
+       "Common"
       ],
       [
-       "HP",
-       "+80",
-       "Rare"
+       "Evasion Bonus",
+       "+13",
+       "Legend"
+      ],
+      [
+       "Critical Hit Resist",
+       "+6",
+       "Common"
       ]
      ],
      "godSlots": 0,
@@ -20267,16 +20298,7 @@
      "name": "Clash Rune",
      "grade": "Special",
      "enchantLevel": 4,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
-     "max": 10,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
     },
     {
      "slotPosName": "Rune2",
@@ -20515,7 +20537,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2901
+     "value": 2904
     }
    ],
    "title": {
@@ -20663,7 +20685,7 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 4,
+      "openNodeCount": 5,
       "openPercent": 3,
       "totalNodeCount": 152
      }
@@ -21477,7 +21499,7 @@
      "10|2|Common|0|Max HP",
      "10|7|Common|0|Block",
      "10|5|Common|0|Critical Hit",
-     "9|10|Common|0|Max HP",
+     "9|10|Common|1|Max HP",
      "9|11|Legend|0|Endurance Penetration",
      "9|8|Common|1|Defense",
      "9|9|Rare|1|Attack, Critical Hit Resist",
@@ -21658,7 +21680,7 @@
       "id": 15710000,
       "name": "Fire Mark",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -21768,7 +21790,7 @@
       "id": 15160000,
       "name": "Steel Barrier",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -21818,7 +21840,7 @@
       "id": 15200000,
       "name": "Cold Storm",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -21884,10 +21906,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_ShugoBeast_01.png",
-     "id": 1111,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Kalnif_02.png",
+     "id": 1098,
      "level": 3,
-     "name": "Swift Lugi"
+     "name": "Modified Karnif"
     },
     "wing": {
      "enchantLevel": 0,
@@ -23539,6 +23561,11 @@
      "date": "2026-12-16",
      "cp": 91749,
      "il": 1861
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 91749,
+     "il": 1861
     }
    ],
    "server": "Tassin",
@@ -23965,13 +23992,7 @@
      "name": "Chalice of Magic",
      "grade": "Common",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_DefenceSet2.png",
-     "max": 2,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": []
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_DefenceSet2.png"
     },
     {
      "slotPosName": "Arcana2",
@@ -25466,6 +25487,11 @@
      "date": "2026-12-16",
      "cp": 25540,
      "il": 450
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 25540,
+     "il": 450
     }
    ],
    "server": "Tassin",
@@ -26827,6 +26853,11 @@
      "date": "2026-12-16",
      "cp": 43620,
      "il": 799
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 43620,
+     "il": 799
     }
    ],
    "server": "Tassin",
@@ -26993,17 +27024,7 @@
      "name": "Silent Necklace",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0020.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0020.png"
     },
     {
      "slotPosName": "Earring2",
@@ -28664,6 +28685,11 @@
      "date": "2026-12-16",
      "cp": 22226,
      "il": 361
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 22226,
+     "il": 361
     }
    ],
    "server": "Tassin",
@@ -29989,13 +30015,18 @@
      "date": "2026-12-16",
      "cp": 149902,
      "il": 2674
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 157079,
+     "il": 2678
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 149902,
-   "il": 2674,
+   "cp": 157079,
+   "il": 2678,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -30473,38 +30504,7 @@
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ],
-      [
-       "Critical Hit Resist",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+1",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png"
     },
     {
      "slotPosName": "Ring2",
@@ -30868,11 +30868,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2674
+     "value": 2678
     }
    ],
    "title": {
-    "ownedCount": 224,
+    "ownedCount": 228,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -30890,7 +30890,7 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 74,
+      "ownedCount": 75,
       "ownedPercent": 69,
       "statList": [
        {
@@ -30937,8 +30937,8 @@
       "grade": "Legend",
       "id": 23020030,
       "name": "Executioner of High Commander Lagta",
-      "ownedCount": 75,
-      "ownedPercent": 72,
+      "ownedCount": 78,
+      "ownedPercent": 75,
       "statList": [
        {
         "desc": "Critical Hit +10"
@@ -31004,8 +31004,8 @@
       "id": 86,
       "name": "Azphel",
       "open": 1,
-      "openNodeCount": 18,
-      "openPercent": 12,
+      "openNodeCount": 20,
+      "openPercent": 13,
       "totalNodeCount": 152
      },
      {
@@ -31572,7 +31572,7 @@
      "12|9|Common|0|PvP Critical Hit",
      "12|3|Common|0|PvP Critical Hit Resist",
      "12|5|Common|0|PvP Attack",
-     "11|15|Legend|0|Status Effect Chance",
+     "11|15|Legend|1|Status Effect Chance",
      "11|14|Common|0|PvP Attack",
      "11|11|Legend|0|Status Effect Resist",
      "11|10|Common|0|PvP Critical Hit Resist",
@@ -31717,7 +31717,7 @@
      "11|5|Common|0|PvP Evasion",
      "11|4|Common|0|PvP Defense",
      "10|13|Rare|0|PvP Attack, PvP Defense",
-     "10|15|Common|0|PvP Critical Hit Resist",
+     "10|15|Common|1|PvP Critical Hit Resist",
      "10|9|Common|0|PvP Accuracy",
      "10|12|Common|0|PvP Accuracy",
      "10|11|Common|0|PvP Critical Hit"
@@ -32318,6 +32318,11 @@
      "date": "2026-12-16",
      "cp": 25763,
      "il": 472
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 25763,
+     "il": 472
     }
    ],
    "server": "Tassin",
@@ -32526,15 +32531,7 @@
      "name": "Chaser Ring",
      "grade": "Rare",
      "enchantLevel": 5,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0030.png",
-     "max": 5,
-     "slots": 2,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0030.png"
     },
     {
      "slotPosName": "Bracelet1",
@@ -36012,6 +36009,11 @@
      "date": "2026-12-16",
      "cp": 76843,
      "il": 1493
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 76843,
+     "il": 1493
     }
    ],
    "server": "Tassin",
@@ -36135,38 +36137,7 @@
      "name": "Bakarma Greaves",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Pants.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Block",
-       "+7",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ],
-      [
-       "Block",
-       "+7",
-       "Common"
-      ],
-      [
-       "Evasion Bonus",
-       "+5",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Pants.png"
     },
     {
      "slotPosName": "Helmet",
@@ -36211,69 +36182,14 @@
      "name": "Liberator Pauldrons",
      "grade": "Legend",
      "enchantLevel": 5,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Shoulder.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [
-      [
-       "Defense",
-       "+30",
-       "Rare"
-      ],
-      [
-       "HP",
-       "+60",
-       "Rare"
-      ],
-      [
-       "HP",
-       "+30",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Shoulder.png"
     },
     {
      "slotPosName": "Gloves",
      "name": "Bakarma Gloves",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Gloves.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "MP",
-       "+15",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Block",
-       "+7",
-       "Common"
-      ],
-      [
-       "HP",
-       "+30",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Gloves.png"
     },
     {
      "slotPosName": "Boots",
@@ -36356,15 +36272,7 @@
      "name": "Noble Belt",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_021.png",
-     "max": 10,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Substance Morph"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_021.png"
     },
     {
      "slotPosName": "Necklace",
@@ -38199,6 +38107,11 @@
      "date": "2026-12-16",
      "cp": 70335,
      "il": 1268
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 70335,
+     "il": 1268
     }
    ],
    "server": "Tassin",
@@ -38766,15 +38679,7 @@
      "name": "Revelation Amulet",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv4_01.png",
-     "max": 10,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Substance Morph"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv4_01.png"
     }
    ],
    "pic": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=2323&charKey=653866370898986801",
@@ -40330,6 +40235,11 @@
      "date": "2026-12-16",
      "cp": 70980,
      "il": 1351
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 70980,
+     "il": 1351
     }
    ],
    "server": "Tassin",
@@ -40674,17 +40584,7 @@
      "name": "Berk Ring",
      "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0066.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0066.png"
     },
     {
      "slotPosName": "Ring1",
@@ -40708,15 +40608,7 @@
      "name": "Ascension Bracelet",
      "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Ascension"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png"
     },
     {
      "slotPosName": "Bracelet2",
@@ -42185,6 +42077,11 @@
      "date": "2026-12-16",
      "cp": 88569,
      "il": 1985
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 88569,
+     "il": 1985
     }
    ],
    "server": "Tassin",
@@ -42385,38 +42282,7 @@
      "name": "Vakron Pauldrons",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Shoulder.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ],
-      [
-       "Block",
-       "+7",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ],
-      [
-       "HP",
-       "+60",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Shoulder.png"
     },
     {
      "slotPosName": "Gloves",
@@ -44287,8 +44153,48 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 00:03 UTC",
+ "updated": "2026-12-17 00:44 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 00:39",
+   "n": "iLen",
+   "x": "4 new titles"
+  },
+  {
+   "t": "2026-12-17 00:39",
+   "n": "iLen",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-17 00:36",
+   "n": "IBrook",
+   "x": "Nuakum Pauldrons +13 → +14"
+  },
+  {
+   "t": "2026-12-17 00:36",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-17 00:36",
+   "n": "IBrook",
+   "x": "skills up: Cold Storm 20"
+  },
+  {
+   "t": "2026-12-17 00:35",
+   "n": "DeathRunner",
+   "x": "new Scales of Indomitability +3"
+  },
+  {
+   "t": "2026-12-17 00:35",
+   "n": "DeathRunner",
+   "x": "opened 7 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-17 00:35",
+   "n": "DeathRunner",
+   "x": "skills up: Ambush 15, Heart Gore 22, Infiltrate 13, Heightened Sixth Sense 18 and 1 more"
+  },
   {
    "t": "2026-12-16 16:02",
    "n": "IBrook",
@@ -45748,46 +45654,6 @@
    "t": "2026-12-10 02:04",
    "n": "CutieCatty",
    "x": "Parchment of Vigor +4 → +5"
-  },
-  {
-   "t": "2026-12-10 02:04",
-   "n": "CutieCatty",
-   "x": "new Bell of Magic +4"
-  },
-  {
-   "t": "2026-12-10 02:04",
-   "n": "CutieCatty",
-   "x": "skills up: Incandescent Blow 19, Dark Crush 20, Inspiring Spell 18, Impact Hit 16 and 3 more"
-  },
-  {
-   "t": "2026-12-10 01:34",
-   "n": "CutieCatty",
-   "x": "Compass of Vigor +3 → +4"
-  },
-  {
-   "t": "2026-12-10 01:34",
-   "n": "CutieCatty",
-   "x": "skills up: Incandescent Blow 17"
-  },
-  {
-   "t": "2026-12-10 01:32",
-   "n": "DeathRunner",
-   "x": "skills up: Exploit Weakness 21"
-  },
-  {
-   "t": "2026-12-10 01:04",
-   "n": "CutieCatty",
-   "x": "Mirror of Vigor +3 → +4"
-  },
-  {
-   "t": "2026-12-10 01:04",
-   "n": "CutieCatty",
-   "x": "skills up: Inspiring Spell 17"
-  },
-  {
-   "t": "2026-12-10 01:02",
-   "n": "DeathRunner",
-   "x": "skills up: Quick Slice 22, Storm Rampage 19, Defense Break 15"
   }
  ]
 }

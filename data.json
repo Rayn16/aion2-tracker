@@ -266,6 +266,11 @@
      "date": "2026-12-16",
      "cp": 161547,
      "il": 2820
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 161547,
+     "il": 2820
     }
    ],
    "server": "Tassin",
@@ -470,38 +475,7 @@
      "name": "Nuakum Pauldrons",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Attack",
-       "+1",
-       "Common"
-      ],
-      [
-       "MP",
-       "+15",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Evasion Bonus",
-       "+5",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png"
     },
     {
      "slotPosName": "Gloves",
@@ -44313,7 +44287,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-16 23:31 UTC",
+ "updated": "2026-12-17 00:03 UTC",
  "feed": [
   {
    "t": "2026-12-16 16:02",

@@ -5036,6 +5036,11 @@
      "date": "2026-12-16",
      "cp": 89598,
      "il": 2101
+    },
+    {
+     "date": "2026-12-17",
+     "cp": 89598,
+     "il": 2101
     }
    ],
    "server": "Tassin",
@@ -5163,76 +5168,14 @@
      "name": "Vakron Greaves",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Pants.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+30",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+1",
-       "Common"
-      ],
-      [
-       "Defense",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Pants.png"
     },
     {
      "slotPosName": "Helmet",
      "name": "Vakron Helm",
      "grade": "Unique",
      "enchantLevel": 11,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+60",
-       "Rare"
-      ],
-      [
-       "HP",
-       "+60",
-       "Rare"
-      ],
-      [
-       "Defense",
-       "+30",
-       "Rare"
-      ],
-      [
-       "MP",
-       "+15",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png"
     },
     {
      "slotPosName": "Shoulder",
@@ -17219,15 +17162,15 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 235238,
-     "il": 3220
+     "cp": 236143,
+     "il": 3227
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 235238,
-   "il": 3220,
+   "cp": 236143,
+   "il": 3227,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17742,34 +17685,13 @@
     },
     {
      "slotPosName": "Ring1",
-     "name": "Enraged Kromede Ring",
+     "name": "Afflicted Bakarma Ring",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Critical Hit Resist",
-       "+6",
-       "Common"
-      ],
-      [
-       "Accuracy Bonus",
-       "+13",
-       "Legend"
-      ],
-      [
-       "Evasion Bonus",
-       "+13",
-       "Legend"
-      ],
-      [
-       "HP",
-       "+130",
-       "Legend"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -18115,7 +18037,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3220
+     "value": 3227
     }
    ],
    "title": {
@@ -18263,8 +18185,8 @@
       "id": 47,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 11,
-      "openPercent": 7,
+      "openNodeCount": 13,
+      "openPercent": 9,
       "totalNodeCount": 152
      }
     ]
@@ -18997,8 +18919,8 @@
      "3|12|Common|0|Defense",
      "3|11|Legend|0|Endurance Penetration",
      "4|8|Common|1|Critical Hit Resist",
-     "4|7|Common|0|Max HP",
-     "4|6|Rare|0|Attack, Critical Hit Resist",
+     "4|7|Common|1|Max HP",
+     "4|6|Rare|1|Attack, Critical Hit Resist",
      "4|4|Common|0|Critical Hit Resist",
      "4|3|Common|0|Accuracy",
      "5|2|Common|0|Defense",
@@ -19029,7 +18951,7 @@
      "7|13|Legend|0|Restoration",
      "7|12|Common|0|Block",
      "7|11|Common|0|Max HP",
-     "7|10|Rare|1|Defense, Accuracy",
+     "7|10|Rare|0|Defense, Accuracy",
      "7|9|Common|1|Block",
      "7|8|Common|1|Attack",
      "7|7|Rare|0|Accuracy, Critical Hit Resist",
@@ -19125,7 +19047,7 @@
      "1|12|Rare|0|Attack, Block",
      "1|11|Common|0|Critical Hit",
      "1|9|Common|1|Attack",
-     "1|8|Unique|0|Weapon Damage Boost"
+     "1|8|Unique|1|Weapon Damage Boost"
     ]
    },
    "skill": {
@@ -19726,15 +19648,15 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 180575,
-     "il": 2907
+     "cp": 180580,
+     "il": 2908
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 180575,
-   "il": 2907,
+   "cp": 180580,
+   "il": 2908,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20608,7 +20530,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2907
+     "value": 2908
     }
    ],
    "title": {
@@ -20756,8 +20678,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 8,
-      "openPercent": 5,
+      "openNodeCount": 9,
+      "openPercent": 6,
       "totalNodeCount": 152
      }
     ]
@@ -21562,7 +21484,7 @@
      "9|7|Common|1|Accuracy",
      "9|4|Common|0|Accuracy",
      "9|5|Common|0|Max HP",
-     "8|10|Common|0|Critical Hit Resist",
+     "8|10|Common|1|Critical Hit Resist",
      "8|8|Start|1|Marchutan - Start",
      "8|12|Common|0|Accuracy",
      "10|3|Common|0|Attack",
@@ -27106,7 +27028,17 @@
      "name": "Silent Necklace",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0020.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0020.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Quest"
+     ]
     },
     {
      "slotPosName": "Earring2",
@@ -44430,8 +44362,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 01:34 UTC",
+ "updated": "2026-12-17 02:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 02:02",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-17 02:01",
+   "n": "DeathRunner",
+   "x": "new Afflicted Bakarma Ring +15"
+  },
+  {
+   "t": "2026-12-17 02:01",
+   "n": "DeathRunner",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-17 01:31",
    "n": "IBrook",
@@ -45916,21 +45863,6 @@
    "t": "2026-12-10 03:04",
    "n": "CutieCatty",
    "x": "Clash Rune +3 → +4"
-  },
-  {
-   "t": "2026-12-10 03:04",
-   "n": "CutieCatty",
-   "x": "skills up: Dark Crush 21, Spinning Strike 17, Attack Preparation 19, Impact Hit 17 and 1 more"
-  },
-  {
-   "t": "2026-12-10 03:02",
-   "n": "DeathRunner",
-   "x": "Clash Rune +6 → +7"
-  },
-  {
-   "t": "2026-12-10 02:04",
-   "n": "CutieCatty",
-   "x": "new Chalice of Vigor +4"
   }
  ]
 }

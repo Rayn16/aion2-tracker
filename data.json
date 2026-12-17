@@ -19710,15 +19710,15 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 159363,
-     "il": 2953
+     "cp": 199661,
+     "il": 2969
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 159363,
-   "il": 2953,
+   "cp": 199661,
+   "il": 2969,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20237,7 +20237,7 @@
      "slotPosName": "Ring1",
      "name": "Afflicted Bakarma Ring",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
      "max": 15,
      "slots": 4,
@@ -20481,10 +20481,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +0.3%"
+      "HP increase +1.3%"
      ],
      "type": "CON",
-     "value": 3
+     "value": 13
     },
     {
      "name": "Precision",
@@ -20592,7 +20592,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2953
+     "value": 2969
     }
    ],
    "title": {
@@ -20722,8 +20722,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 82,
-      "openPercent": 54,
+      "openNodeCount": 84,
+      "openPercent": 55,
       "totalNodeCount": 152
      },
      {
@@ -21145,7 +21145,7 @@
      "1|11|Rare|0|PvE Accuracy, PvE Evasion",
      "1|13|Common|0|PvE Evasion",
      "1|12|Common|0|Boss Defense",
-     "1|15|Unique|0|PvE Damage Tolerance",
+     "1|15|Unique|1|PvE Damage Tolerance",
      "1|14|Common|0|PvE Attack",
      "1|1|Unique|1|PvE Damage Boost",
      "1|3|Rare|1|PvE Attack, PvE Defense",
@@ -21155,7 +21155,7 @@
      "2|11|Common|0|Boss Attack",
      "2|13|Legend|0|Critical Hit",
      "3|1|Common|1|PvE Defense",
-     "2|15|Common|0|Boss Attack",
+     "2|15|Common|1|Boss Attack",
      "2|1|Common|1|PvE Accuracy",
      "2|4|Common|0|PvE Evasion",
      "2|3|Common|0|Boss Defense",
@@ -21166,13 +21166,13 @@
      "3|10|Common|0|Boss Defense",
      "3|13|Common|0|PvE Defense",
      "3|12|Common|0|PvE Evasion",
-     "3|15|Rare|0|PvE Attack, PvE Defense",
-     "3|14|Common|0|PvE Accuracy",
+     "3|15|Rare|1|PvE Attack, PvE Defense",
+     "3|14|Common|1|PvE Accuracy",
      "4|2|Common|1|PvE Attack",
      "3|2|Legend|1|Boss Damage Boost",
      "3|4|Rare|1|Boss Attack, Boss Defense",
      "3|7|Common|1|Boss Attack",
-     "3|9|Common|1|PvE Accuracy",
+     "3|9|Common|0|PvE Accuracy",
      "3|8|Common|0|PvE Evasion",
      "4|12|Rare|0|Boss Attack, Boss Defense",
      "4|14|Common|1|PvE Evasion",
@@ -21201,7 +21201,7 @@
      "6|6|Legend|1|Critical Hit",
      "6|8|Common|1|Max HP",
      "6|7|Common|1|PvE Evasion",
-     "6|10|Common|0|Boss Attack",
+     "6|10|Common|1|Boss Attack",
      "6|9|Rare|1|PvE Attack, PvE Defense",
      "6|12|Common|0|PvE Attack",
      "7|15|Common|1|PvE Attack",
@@ -21231,7 +21231,7 @@
      "10|4|Common|0|PvE Attack",
      "10|6|Common|0|Boss Attack",
      "10|8|Common|1|Max MP",
-     "10|7|Rare|1|Boss Attack, Boss Defense",
+     "10|7|Rare|0|Boss Attack, Boss Defense",
      "9|8|Common|1|PvE Attack",
      "9|11|Common|0|Boss Defense",
      "9|10|Common|0|Boss Attack",
@@ -21244,7 +21244,7 @@
      "11|4|Common|0|PvE Accuracy",
      "11|6|Common|0|PvE Defense",
      "11|9|Common|1|PvE Defense",
-     "10|10|Legend|1|Critical Hit",
+     "10|10|Legend|0|Critical Hit",
      "10|9|Common|1|PvE Evasion",
      "10|12|Common|0|PvE Evasion",
      "10|15|Common|1|PvE Defense",
@@ -21625,7 +21625,7 @@
       "id": 15090000,
       "name": "Ice Chain",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -21685,7 +21685,7 @@
       "id": 15110000,
       "name": "Winter's Shackles",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -21705,7 +21705,7 @@
       "id": 15310000,
       "name": "Wish of Concentration",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -21745,7 +21745,7 @@
       "id": 15720000,
       "name": "Robe of Earth",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -21785,7 +21785,7 @@
       "id": 15770000,
       "name": "Grace of Resistance",
       "needLevel": 1,
-      "skillLevel": 7
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -21795,7 +21795,7 @@
       "id": 15750000,
       "name": "Robe of Cold",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -21825,7 +21825,7 @@
       "id": 15800000,
       "name": "Vitality Evaporation",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -21845,7 +21845,7 @@
       "id": 15160000,
       "name": "Steel Barrier",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -30094,14 +30094,14 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 157092,
+     "cp": 157102,
      "il": 2678
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 157092,
+   "cp": 157102,
    "il": 2678,
    "gear": [
     {
@@ -32186,10 +32186,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Guardit_02.png",
-     "id": 1197,
-     "level": 2,
-     "name": "Watcher Guardite"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Papis_01.png",
+     "id": 1066,
+     "level": 3,
+     "name": "Papis"
     },
     "wing": {
      "enchantLevel": 0,
@@ -33791,14 +33791,14 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 162517,
+     "cp": 161617,
      "il": 2800
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 162517,
+   "cp": 161617,
    "il": 2800,
    "gear": [
     {
@@ -44424,8 +44424,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 19:04 UTC",
+ "updated": "2026-12-17 19:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 19:32",
+   "n": "IBrook",
+   "x": "Afflicted Bakarma Ring +12 → +15"
+  },
+  {
+   "t": "2026-12-17 19:32",
+   "n": "IBrook",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-17 19:32",
+   "n": "IBrook",
+   "x": "skills up: Winter's Shackles 15, Wish of Concentration 18, Robe of Earth 15, Robe of Cold 17 and 2 more"
+  },
   {
    "t": "2026-12-17 19:03",
    "n": "uTril",
@@ -45910,21 +45925,6 @@
    "t": "2026-12-10 21:32",
    "n": "IBrook",
    "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-10 21:32",
-   "n": "IBrook",
-   "x": "skills up: Defiance 9, Robe of Flame 20, Steel Barrier 10"
-  },
-  {
-   "t": "2026-12-10 21:02",
-   "n": "IBrook",
-   "x": "Parchment of Vigor +3 → +4"
-  },
-  {
-   "t": "2026-12-10 21:02",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

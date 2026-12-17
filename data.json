@@ -11952,12 +11952,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.7%",
-      "Block increase +2.7%",
-      "Critical Hit Resist increase +2.7%"
+      "Evasion increase +2.8%",
+      "Block increase +2.8%",
+      "Critical Hit Resist increase +2.8%"
      ],
      "type": "DEX",
-     "value": 27
+     "value": 28
     },
     {
      "name": "Intelligence",
@@ -16076,12 +16076,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.7%",
-      "Block increase +2.7%",
-      "Critical Hit Resist increase +2.7%"
+      "Evasion increase +2.8%",
+      "Block increase +2.8%",
+      "Critical Hit Resist increase +2.8%"
      ],
      "type": "DEX",
-     "value": 27
+     "value": 28
     },
     {
      "name": "Intelligence",
@@ -17224,14 +17224,14 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 237231,
+     "cp": 236706,
      "il": 3228
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 237231,
+   "cp": 236706,
    "il": 3228,
    "gear": [
     {
@@ -17969,12 +17969,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.7%",
-      "Block increase +2.7%",
-      "Critical Hit Resist increase +2.7%"
+      "Evasion increase +2.8%",
+      "Block increase +2.8%",
+      "Critical Hit Resist increase +2.8%"
      ],
      "type": "DEX",
-     "value": 27
+     "value": 28
     },
     {
      "name": "Intelligence",
@@ -33791,14 +33791,14 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 159494,
+     "cp": 162294,
      "il": 2800
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 159494,
+   "cp": 162294,
    "il": 2800,
    "gear": [
     {
@@ -35884,7 +35884,7 @@
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      }
     ]
    },
@@ -44424,8 +44424,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 16:04 UTC",
+ "updated": "2026-12-17 16:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 16:33",
+   "n": "uTril",
+   "x": "skills up: Noble Aura 15"
+  },
   {
    "t": "2026-12-17 16:02",
    "n": "IBrook",
@@ -45920,11 +45925,6 @@
    "t": "2026-12-10 15:02",
    "n": "IBrook",
    "x": "2 new titles"
-  },
-  {
-   "t": "2026-12-10 15:02",
-   "n": "IBrook",
-   "x": "skills up: Ice Chain 16, Flame Scattershot 20, Hellfire 17, Defiance 9"
   }
  ]
 }

@@ -33791,14 +33791,14 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 161607,
+     "cp": 162517,
      "il": 2800
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 161607,
+   "cp": 162517,
    "il": 2800,
    "gear": [
     {
@@ -34680,7 +34680,7 @@
     }
    ],
    "title": {
-    "ownedCount": 219,
+    "ownedCount": 220,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -34723,8 +34723,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 74,
-      "ownedPercent": 73,
+      "ownedCount": 75,
+      "ownedPercent": 74,
       "statList": [
        {
         "desc": "MP +20"
@@ -44424,8 +44424,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 18:48 UTC",
+ "updated": "2026-12-17 19:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 19:03",
+   "n": "uTril",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-17 18:46",
    "n": "IBrook",
@@ -45920,11 +45925,6 @@
    "t": "2026-12-10 21:02",
    "n": "IBrook",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-10 21:02",
-   "n": "IBrook",
-   "x": "skills up: Blaze 16, Frost 11, Frost Burst 12, Robe of Earth 15 and 2 more"
   }
  ]
 }

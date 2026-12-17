@@ -19710,15 +19710,15 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 180580,
-     "il": 2908
+     "cp": 180627,
+     "il": 2910
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 180580,
-   "il": 2908,
+   "cp": 180627,
+   "il": 2910,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20592,7 +20592,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2908
+     "value": 2910
     }
    ],
    "title": {
@@ -20740,8 +20740,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 9,
-      "openPercent": 6,
+      "openNodeCount": 10,
+      "openPercent": 7,
       "totalNodeCount": 152
      }
     ]
@@ -21542,7 +21542,7 @@
      "9|3|Legend|0|Endurance",
      "8|15|Unique|0|Weapon Damage Tolerance",
      "9|1|Common|0|Block",
-     "9|6|Rare|0|Defense, Critical Hit",
+     "9|6|Rare|1|Defense, Critical Hit",
      "9|7|Common|1|Accuracy",
      "9|4|Common|0|Accuracy",
      "9|5|Common|0|Max HP",
@@ -44424,8 +44424,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 02:34 UTC",
+ "updated": "2026-12-17 03:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 03:01",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-17 02:32",
    "n": "DeathRunner",
@@ -45920,11 +45925,6 @@
    "t": "2026-12-10 04:32",
    "n": "DeathRunner",
    "x": "skills up: Rear Smite 23"
-  },
-  {
-   "t": "2026-12-10 03:32",
-   "n": "DeathRunner",
-   "x": "opened 8 Daevanion nodes"
   }
  ]
 }

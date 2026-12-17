@@ -11952,12 +11952,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.8%",
-      "Block increase +2.8%",
-      "Critical Hit Resist increase +2.8%"
+      "Evasion increase +2.9%",
+      "Block increase +2.9%",
+      "Critical Hit Resist increase +2.9%"
      ],
      "type": "DEX",
-     "value": 28
+     "value": 29
     },
     {
      "name": "Intelligence",
@@ -11976,11 +11976,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2%",
-      "Critical Hit increase +2%"
+      "Accuracy increase +2.1%",
+      "Critical Hit increase +2.1%"
      ],
      "type": "AGI",
-     "value": 20
+     "value": 21
     },
     {
      "name": "Willpower",
@@ -16076,12 +16076,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.8%",
-      "Block increase +2.8%",
-      "Critical Hit Resist increase +2.8%"
+      "Evasion increase +2.9%",
+      "Block increase +2.9%",
+      "Critical Hit Resist increase +2.9%"
      ],
      "type": "DEX",
-     "value": 28
+     "value": 29
     },
     {
      "name": "Intelligence",
@@ -16100,11 +16100,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2%",
-      "Critical Hit increase +2%"
+      "Accuracy increase +2.1%",
+      "Critical Hit increase +2.1%"
      ],
      "type": "AGI",
-     "value": 20
+     "value": 21
     },
     {
      "name": "Willpower",
@@ -17224,15 +17224,15 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 236855,
-     "il": 3231
+     "cp": 236997,
+     "il": 3235
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 236855,
-   "il": 3231,
+   "cp": 236997,
+   "il": 3235,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17969,12 +17969,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.8%",
-      "Block increase +2.8%",
-      "Critical Hit Resist increase +2.8%"
+      "Evasion increase +2.9%",
+      "Block increase +2.9%",
+      "Critical Hit Resist increase +2.9%"
      ],
      "type": "DEX",
-     "value": 28
+     "value": 29
     },
     {
      "name": "Intelligence",
@@ -17993,11 +17993,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2%",
-      "Critical Hit increase +2%"
+      "Accuracy increase +2.1%",
+      "Critical Hit increase +2.1%"
      ],
      "type": "AGI",
-     "value": 20
+     "value": 21
     },
     {
      "name": "Willpower",
@@ -18099,7 +18099,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3231
+     "value": 3235
     }
    ],
    "title": {
@@ -18247,8 +18247,8 @@
       "id": 47,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 16,
-      "openPercent": 11,
+      "openNodeCount": 19,
+      "openPercent": 13,
       "totalNodeCount": 152
      }
     ]
@@ -18959,8 +18959,8 @@
     "47": [
      "2|7|Common|0|Attack",
      "2|6|Legend|0|Endurance Penetration",
-     "2|4|Common|0|Attack",
-     "2|3|Common|0|Accuracy",
+     "2|4|Common|1|Attack",
+     "2|3|Common|1|Accuracy",
      "2|1|Common|0|Critical Hit",
      "3|1|Common|0|Max HP",
      "2|15|Common|0|Critical Hit",
@@ -19013,7 +19013,7 @@
      "7|13|Legend|0|Restoration",
      "7|12|Common|0|Block",
      "7|11|Common|0|Max HP",
-     "7|10|Rare|0|Defense, Accuracy",
+     "7|10|Rare|1|Defense, Accuracy",
      "7|9|Common|1|Block",
      "7|8|Common|1|Attack",
      "7|7|Rare|0|Accuracy, Critical Hit Resist",
@@ -30100,14 +30100,14 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 157102,
+     "cp": 157918,
      "il": 2678
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 157102,
+   "cp": 157918,
    "il": 2678,
    "gear": [
     {
@@ -32096,7 +32096,7 @@
       "id": 18160000,
       "name": "Tempest's Call",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 0,
@@ -33797,15 +33797,15 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 162620,
-     "il": 2800
+     "cp": 166344,
+     "il": 2808
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 162620,
-   "il": 2800,
+   "cp": 166344,
+   "il": 2808,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -34430,7 +34430,7 @@
      "slotPosName": "Rune1",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 4,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -34446,7 +34446,7 @@
      "slotPosName": "Rune2",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 3,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -34477,7 +34477,7 @@
      "slotPosName": "Arcana1",
      "name": "Chalice of Vigor",
      "grade": "Unique",
-     "enchantLevel": 4,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -34627,11 +34627,11 @@
     {
      "name": "Time [Siel]",
      "statSecondList": [
-      "Combat Speed +7.5%",
-      "Double Resist +7.5%"
+      "Combat Speed +7.6%",
+      "Double Resist +7.6%"
      ],
      "type": "Time",
-     "value": 75
+     "value": 76
     },
     {
      "name": "Destruction [Zikel]",
@@ -34682,11 +34682,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2800
+     "value": 2808
     }
    ],
    "title": {
-    "ownedCount": 220,
+    "ownedCount": 221,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -34729,8 +34729,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 75,
-      "ownedPercent": 74,
+      "ownedCount": 76,
+      "ownedPercent": 75,
       "statList": [
        {
         "desc": "MP +20"
@@ -34812,8 +34812,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 70,
-      "openPercent": 46,
+      "openNodeCount": 71,
+      "openPercent": 47,
       "totalNodeCount": 152
      },
      {
@@ -35334,7 +35334,7 @@
      "1|11|Rare|0|PvE Accuracy, PvE Evasion",
      "1|9|Common|0|Max HP",
      "1|8|Unique|1|PvE Damage Boost",
-     "1|15|Unique|0|PvE Damage Tolerance",
+     "1|15|Unique|1|PvE Damage Tolerance",
      "1|14|Common|0|PvE Attack",
      "1|13|Common|0|PvE Evasion",
      "1|12|Common|0|Boss Defense",
@@ -35620,7 +35620,7 @@
       "id": 17350000,
       "name": "Condemnation",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -35690,7 +35690,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -35770,7 +35770,7 @@
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 7
      },
      {
       "acquired": 1,
@@ -35890,7 +35890,7 @@
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 18
      }
     ]
    },
@@ -44430,8 +44430,48 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 20:04 UTC",
+ "updated": "2026-12-17 20:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 20:33",
+   "n": "uTril",
+   "x": "Clash Rune +4 → +5"
+  },
+  {
+   "t": "2026-12-17 20:33",
+   "n": "uTril",
+   "x": "Clash Rune +3 → +5"
+  },
+  {
+   "t": "2026-12-17 20:33",
+   "n": "uTril",
+   "x": "Chalice of Vigor +4 → +5"
+  },
+  {
+   "t": "2026-12-17 20:33",
+   "n": "uTril",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-17 20:33",
+   "n": "uTril",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-17 20:33",
+   "n": "uTril",
+   "x": "skills up: Condemnation 20, Empyrean Lord's Grace 16, Power Burst 7, Noble Aura 18"
+  },
+  {
+   "t": "2026-12-17 20:33",
+   "n": "iLen",
+   "x": "skills up: Tempest's Call 16"
+  },
+  {
+   "t": "2026-12-17 20:32",
+   "n": "DeathRunner",
+   "x": "opened 3 Daevanion nodes"
+  },
   {
    "t": "2026-12-17 20:03",
    "n": "iLen",
@@ -45891,46 +45931,6 @@
    "t": "2026-12-12 00:35",
    "n": "DeathRunner",
    "x": "skills up: Heart Gore 19, Exploit Weakness 22, Rear Smite 26, Ambush Stance 17"
-  },
-  {
-   "t": "2026-12-11 17:20",
-   "n": "IBrook",
-   "x": "skills up: Glacial Smite 10"
-  },
-  {
-   "t": "2026-12-11 17:19",
-   "n": "DeathLotus",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-11 17:19",
-   "n": "Carmella",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-11 17:03",
-   "n": "uTril",
-   "x": "skills up: Noble Aura 6"
-  },
-  {
-   "t": "2026-12-11 13:32",
-   "n": "DeathRunner",
-   "x": "skills up: Rear Smite 24"
-  },
-  {
-   "t": "2026-12-11 04:32",
-   "n": "DeathRunner",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-10 22:32",
-   "n": "IBrook",
-   "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-10 22:32",
-   "n": "IBrook",
-   "x": "skills up: Divine Burst 10"
   }
  ]
 }

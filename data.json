@@ -19710,15 +19710,15 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 181546,
-     "il": 2925
+     "cp": 187029,
+     "il": 2927
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 181546,
-   "il": 2925,
+   "cp": 187029,
+   "il": 2927,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20343,7 +20343,7 @@
      "slotPosName": "Rune1",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 4,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -20359,7 +20359,7 @@
      "slotPosName": "Rune2",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 4,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -20592,11 +20592,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2925
+     "value": 2927
     }
    ],
    "title": {
-    "ownedCount": 214,
+    "ownedCount": 216,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -20614,8 +20614,8 @@
       "grade": "Unique",
       "id": 22010061,
       "name": "Through Hell and Back",
-      "ownedCount": 68,
-      "ownedPercent": 65,
+      "ownedCount": 69,
+      "ownedPercent": 66,
       "statList": [
        {
         "desc": "Block +10"
@@ -20639,8 +20639,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 71,
-      "ownedPercent": 66,
+      "ownedCount": 72,
+      "ownedPercent": 67,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -21845,7 +21845,7 @@
       "id": 15160000,
       "name": "Steel Barrier",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -30094,14 +30094,14 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 157079,
+     "cp": 149979,
      "il": 2678
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 157079,
+   "cp": 149979,
    "il": 2678,
    "gear": [
     {
@@ -44424,8 +44424,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 15:34 UTC",
+ "updated": "2026-12-17 16:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 16:02",
+   "n": "IBrook",
+   "x": "Clash Rune +4 → +5"
+  },
+  {
+   "t": "2026-12-17 16:02",
+   "n": "IBrook",
+   "x": "Clash Rune +4 → +5"
+  },
+  {
+   "t": "2026-12-17 16:02",
+   "n": "IBrook",
+   "x": "2 new titles"
+  },
+  {
+   "t": "2026-12-17 16:02",
+   "n": "IBrook",
+   "x": "skills up: Steel Barrier 15"
+  },
   {
    "t": "2026-12-17 15:32",
    "n": "DeathRunner",
@@ -45905,26 +45925,6 @@
    "t": "2026-12-10 15:02",
    "n": "IBrook",
    "x": "skills up: Ice Chain 16, Flame Scattershot 20, Hellfire 17, Defiance 9"
-  },
-  {
-   "t": "2026-12-10 14:32",
-   "n": "IBrook",
-   "x": "Mirror of Vigor +2 → +3"
-  },
-  {
-   "t": "2026-12-10 14:32",
-   "n": "IBrook",
-   "x": "skills up: Robe of Flame 17"
-  },
-  {
-   "t": "2026-12-10 14:02",
-   "n": "IBrook",
-   "x": "skills up: Glacial Smite 10"
-  },
-  {
-   "t": "2026-12-10 05:02",
-   "n": "DeathRunner",
-   "x": "opened 4 Daevanion nodes"
   }
  ]
 }

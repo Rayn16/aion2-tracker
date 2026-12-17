@@ -11968,10 +11968,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.8%"
+      "HP increase +1.9%"
      ],
      "type": "CON",
-     "value": 18
+     "value": 19
     },
     {
      "name": "Precision",
@@ -17224,14 +17224,14 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 236706,
+     "cp": 236721,
      "il": 3228
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 236706,
+   "cp": 236721,
    "il": 3228,
    "gear": [
     {
@@ -17985,10 +17985,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.8%"
+      "HP increase +1.9%"
      ],
      "type": "CON",
-     "value": 18
+     "value": 19
     },
     {
      "name": "Precision",
@@ -19710,14 +19710,14 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 187029,
+     "cp": 188770,
      "il": 2927
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 187029,
+   "cp": 188770,
    "il": 2927,
    "gear": [
     {
@@ -21925,7 +21925,7 @@
       "id": 15320000,
       "name": "Delayed Explosion",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -33791,14 +33791,14 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 161394,
+     "cp": 161607,
      "il": 2800
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 161394,
+   "cp": 161607,
    "il": 2800,
    "gear": [
     {
@@ -34680,7 +34680,7 @@
     }
    ],
    "title": {
-    "ownedCount": 217,
+    "ownedCount": 219,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -34723,8 +34723,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 73,
-      "ownedPercent": 72,
+      "ownedCount": 74,
+      "ownedPercent": 73,
       "statList": [
        {
         "desc": "MP +20"
@@ -34748,8 +34748,8 @@
       "grade": "Unique",
       "id": 23050017,
       "name": "Golden Glow",
-      "ownedCount": 75,
-      "ownedPercent": 69,
+      "ownedCount": 76,
+      "ownedPercent": 70,
       "statList": [
        {
         "desc": "Critical Attack +3"
@@ -44424,8 +44424,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 17:04 UTC",
+ "updated": "2026-12-17 17:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 17:33",
+   "n": "uTril",
+   "x": "2 new titles"
+  },
+  {
+   "t": "2026-12-17 17:32",
+   "n": "IBrook",
+   "x": "skills up: Delayed Explosion 17"
+  },
   {
    "t": "2026-12-17 16:33",
    "n": "uTril",
@@ -45915,16 +45925,6 @@
    "t": "2026-12-10 15:02",
    "n": "IBrook",
    "x": "Chalice of Vigor +0 → +4"
-  },
-  {
-   "t": "2026-12-10 15:02",
-   "n": "IBrook",
-   "x": "new Compass of Vigor +3"
-  },
-  {
-   "t": "2026-12-10 15:02",
-   "n": "IBrook",
-   "x": "2 new titles"
   }
  ]
 }

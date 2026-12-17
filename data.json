@@ -17224,14 +17224,14 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 236848,
+     "cp": 236855,
      "il": 3231
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 236848,
+   "cp": 236855,
    "il": 3231,
    "gear": [
     {
@@ -18103,7 +18103,7 @@
     }
    ],
    "title": {
-    "ownedCount": 261,
+    "ownedCount": 262,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -18171,8 +18171,8 @@
       "grade": "Unique",
       "id": 23051004,
       "name": "Journey's Path",
-      "ownedCount": 84,
-      "ownedPercent": 81,
+      "ownedCount": 85,
+      "ownedPercent": 82,
       "statList": [
        {
         "desc": "Accuracy Bonus +10"
@@ -19710,15 +19710,15 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 199661,
-     "il": 2969
+     "cp": 200089,
+     "il": 2975
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 199661,
-   "il": 2969,
+   "cp": 200089,
+   "il": 2975,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20123,7 +20123,7 @@
      "slotPosName": "Earring1",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
-     "enchantLevel": 14,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
      "max": 15,
      "slots": 4,
@@ -20488,9 +20488,12 @@
     },
     {
      "name": "Precision",
-     "statSecondList": null,
+     "statSecondList": [
+      "Accuracy increase +0.1%",
+      "Critical Hit increase +0.1%"
+     ],
      "type": "AGI",
-     "value": 0
+     "value": 1
     },
     {
      "name": "Willpower",
@@ -20592,7 +20595,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2969
+     "value": 2975
     }
    ],
    "title": {
@@ -22523,9 +22526,12 @@
     },
     {
      "name": "Precision",
-     "statSecondList": null,
+     "statSecondList": [
+      "Accuracy increase +0.1%",
+      "Critical Hit increase +0.1%"
+     ],
      "type": "AGI",
-     "value": 0
+     "value": 1
     },
     {
      "name": "Willpower",
@@ -30979,7 +30985,7 @@
     }
    ],
    "title": {
-    "ownedCount": 228,
+    "ownedCount": 229,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -30997,8 +31003,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 75,
-      "ownedPercent": 69,
+      "ownedCount": 76,
+      "ownedPercent": 70,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -33791,14 +33797,14 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 161617,
+     "cp": 162620,
      "il": 2800
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 161617,
+   "cp": 162620,
    "il": 2800,
    "gear": [
     {
@@ -44424,8 +44430,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 19:34 UTC",
+ "updated": "2026-12-17 20:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 20:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-17 20:02",
+   "n": "IBrook",
+   "x": "Enraged Kromede Earrings +14 → +15"
+  },
+  {
+   "t": "2026-12-17 20:02",
+   "n": "DeathRunner",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-17 19:32",
    "n": "IBrook",
@@ -45910,21 +45931,6 @@
    "t": "2026-12-10 22:32",
    "n": "IBrook",
    "x": "skills up: Divine Burst 10"
-  },
-  {
-   "t": "2026-12-10 22:32",
-   "n": "DeathRunner",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-10 22:02",
-   "n": "IBrook",
-   "x": "skills up: Cold Storm 16"
-  },
-  {
-   "t": "2026-12-10 21:32",
-   "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

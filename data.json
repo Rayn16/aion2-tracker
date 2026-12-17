@@ -19726,15 +19726,15 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 180492,
-     "il": 2904
+     "cp": 180575,
+     "il": 2907
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 180492,
-   "il": 2904,
+   "cp": 180575,
+   "il": 2907,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20608,7 +20608,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2904
+     "value": 2907
     }
    ],
    "title": {
@@ -20756,8 +20756,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 5,
-      "openPercent": 3,
+      "openNodeCount": 8,
+      "openPercent": 5,
       "totalNodeCount": 152
      }
     ]
@@ -21545,11 +21545,11 @@
      "6|9|Common|0|Accuracy",
      "8|1|Unique|0|Weapon Damage Tolerance",
      "7|15|Common|0|Accuracy",
-     "8|6|Common|0|Critical Hit",
+     "8|6|Common|1|Critical Hit",
      "8|4|Common|0|Defense",
      "7|8|Common|1|Attack",
      "7|9|Common|0|Block",
-     "7|6|Common|0|Max HP",
+     "7|6|Common|1|Max HP",
      "7|7|Rare|1|Accuracy, Critical Hit Resist",
      "7|12|Common|0|Block",
      "7|13|Legend|0|Restoration",
@@ -21559,7 +21559,7 @@
      "8|15|Unique|0|Weapon Damage Tolerance",
      "9|1|Common|0|Block",
      "9|6|Rare|0|Defense, Critical Hit",
-     "9|7|Common|0|Accuracy",
+     "9|7|Common|1|Accuracy",
      "9|4|Common|0|Accuracy",
      "9|5|Common|0|Max HP",
      "8|10|Common|0|Critical Hit Resist",
@@ -34431,7 +34431,16 @@
      "name": "Clash Rune",
      "grade": "Special",
      "enchantLevel": 4,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Quest"
+     ]
     },
     {
      "slotPosName": "Rune2",
@@ -44421,8 +44430,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 01:06 UTC",
+ "updated": "2026-12-17 01:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 01:31",
+   "n": "IBrook",
+   "x": "opened 3 Daevanion nodes"
+  },
   {
    "t": "2026-12-17 00:39",
    "n": "iLen",
@@ -45917,11 +45931,6 @@
    "t": "2026-12-10 02:04",
    "n": "CutieCatty",
    "x": "new Chalice of Vigor +4"
-  },
-  {
-   "t": "2026-12-10 02:04",
-   "n": "CutieCatty",
-   "x": "Parchment of Vigor +4 → +5"
   }
  ]
 }

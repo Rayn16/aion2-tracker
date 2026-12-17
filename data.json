@@ -19710,15 +19710,15 @@
     },
     {
      "date": "2026-12-17",
-     "cp": 180627,
-     "il": 2910
+     "cp": 181546,
+     "il": 2925
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 180627,
-   "il": 2910,
+   "cp": 181546,
+   "il": 2925,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20235,31 +20235,31 @@
     },
     {
      "slotPosName": "Ring1",
-     "name": "Enraged Kromede Ring",
+     "name": "Afflicted Bakarma Ring",
      "grade": "Unique",
-     "enchantLevel": 13,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
+     "enchantLevel": 12,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
        "Block",
-       "+18",
+       "+15",
        "Legend"
       ],
       [
        "Accuracy Bonus",
-       "+6",
-       "Common"
+       "+15",
+       "Unique"
       ],
       [
        "HP",
-       "+80",
-       "Rare"
+       "+100",
+       "Legend"
       ],
       [
-       "Accuracy Bonus",
-       "+9",
+       "Evasion Bonus",
+       "+7",
        "Rare"
       ]
      ],
@@ -20592,7 +20592,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2910
+     "value": 2925
     }
    ],
    "title": {
@@ -21625,7 +21625,7 @@
       "id": 15090000,
       "name": "Ice Chain",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -21635,7 +21635,7 @@
       "id": 15040000,
       "name": "Firestorm",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -21715,7 +21715,7 @@
       "id": 15060000,
       "name": "Hellfire",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -21845,7 +21845,7 @@
       "id": 15160000,
       "name": "Steel Barrier",
       "needLevel": 1,
-      "skillLevel": 6
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -44424,8 +44424,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 14:34 UTC",
+ "updated": "2026-12-17 15:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-17 15:02",
+   "n": "IBrook",
+   "x": "new Afflicted Bakarma Ring +12"
+  },
+  {
+   "t": "2026-12-17 15:02",
+   "n": "IBrook",
+   "x": "skills up: Ice Chain 17, Hellfire 20, Steel Barrier 8"
+  },
   {
    "t": "2026-12-17 03:01",
    "n": "IBrook",
@@ -45915,16 +45925,6 @@
    "t": "2026-12-10 04:34",
    "n": "CutieCatty",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-10 04:32",
-   "n": "DeathRunner",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-10 04:32",
-   "n": "DeathRunner",
-   "x": "skills up: Rear Smite 23"
   }
  ]
 }

@@ -7431,15 +7431,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 202076,
-     "il": 3050
+     "cp": 202283,
+     "il": 3057
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 202076,
-   "il": 3050,
+   "cp": 202283,
+   "il": 3057,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8291,7 +8291,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3050
+     "value": 3057
     }
    ],
    "title": {
@@ -8439,8 +8439,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 6,
-      "openPercent": 4,
+      "openNodeCount": 11,
+      "openPercent": 7,
       "totalNodeCount": 152
      }
     ]
@@ -9177,20 +9177,20 @@
      "3|11|Legend|0|Endurance Penetration",
      "3|13|Rare|0|Block, Critical Hit",
      "3|12|Common|0|Defense",
-     "3|6|Common|0|Defense",
+     "3|6|Common|1|Defense",
      "3|9|Rare|0|Attack, Critical Hit Resist",
      "3|8|Common|0|Block",
      "3|2|Rare|0|Defense, Critical Hit",
-     "3|5|Common|0|Critical Hit",
-     "3|4|Rare|0|Defense, Accuracy",
+     "3|5|Common|1|Critical Hit",
+     "3|4|Rare|1|Defense, Accuracy",
      "5|2|Common|0|Defense",
      "4|12|Common|0|Critical Hit",
      "4|14|Common|0|Critical Hit Resist",
      "4|8|Common|1|Critical Hit Resist",
-     "4|7|Common|0|Max HP",
+     "4|7|Common|1|Max HP",
      "4|4|Common|0|Critical Hit Resist",
      "4|3|Common|0|Accuracy",
-     "4|6|Rare|0|Attack, Critical Hit Resist",
+     "4|6|Rare|1|Attack, Critical Hit Resist",
      "6|2|Common|0|Attack",
      "6|1|Legend|0|Restoration",
      "6|3|Common|0|Critical Hit Resist",
@@ -44680,8 +44680,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 07:30 UTC",
+ "updated": "2026-12-18 08:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 08:04",
+   "n": "CutieCatty",
+   "x": "opened 5 Daevanion nodes"
+  },
   {
    "t": "2026-12-18 07:28",
    "n": "DeathRunner",
@@ -46171,11 +46176,6 @@
    "t": "2026-12-13 00:42",
    "n": "uTril",
    "x": "Enraged Kromede Necklace +10 → +11"
-  },
-  {
-   "t": "2026-12-13 00:42",
-   "n": "uTril",
-   "x": "Enraged Kromede Earrings +10 → +11"
   },
   {
    "t": "2026-12-13 00:42",

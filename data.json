@@ -7431,15 +7431,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 200075,
-     "il": 3038
+     "cp": 202076,
+     "il": 3050
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 200075,
-   "il": 3038,
+   "cp": 202076,
+   "il": 3050,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8291,7 +8291,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3038
+     "value": 3050
     }
    ],
    "title": {
@@ -9524,7 +9524,7 @@
       "id": 18800000,
       "name": "Wind's Promise",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -44680,8 +44680,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 06:35 UTC",
+ "updated": "2026-12-18 07:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 07:03",
+   "n": "CutieCatty",
+   "x": "skills up: Wind's Promise 19"
+  },
   {
    "t": "2026-12-18 06:34",
    "n": "CutieCatty",
@@ -46171,11 +46176,6 @@
    "t": "2026-12-13 00:42",
    "n": "uTril",
    "x": "Enraged Kromede Earrings +10 → +11"
-  },
-  {
-   "t": "2026-12-13 00:42",
-   "n": "uTril",
-   "x": "Enraged Kromede Ring +10 → +11"
   },
   {
    "t": "2026-12-13 00:42",

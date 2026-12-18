@@ -17416,15 +17416,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 248434,
-     "il": 3318
+     "cp": 248601,
+     "il": 3325
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 248434,
-   "il": 3318,
+   "cp": 248601,
+   "il": 3325,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -18273,7 +18273,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3318
+     "value": 3325
     }
    ],
    "title": {
@@ -18403,8 +18403,8 @@
       "id": 45,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 86,
-      "openPercent": 57,
+      "openNodeCount": 91,
+      "openPercent": 60,
       "totalNodeCount": 152
      },
      {
@@ -18897,7 +18897,7 @@
      "11|3|Common|0|Boss Defense",
      "12|2|Common|1|PvE Evasion",
      "11|14|Common|1|Boss Defense",
-     "11|15|Rare|1|PvE Accuracy, PvE Evasion",
+     "11|15|Rare|0|PvE Accuracy, PvE Evasion",
      "11|12|Legend|1|Boss Damage Tolerance",
      "11|13|Common|1|Boss Attack",
      "12|9|Rare|1|PvE Accuracy, PvE Evasion",
@@ -18944,7 +18944,7 @@
      "1|2|Common|1|Boss Attack",
      "1|3|Rare|1|PvE Attack, PvE Defense",
      "1|1|Unique|1|PvE Damage Boost",
-     "1|14|Common|0|PvE Attack",
+     "1|14|Common|1|PvE Attack",
      "1|15|Unique|1|PvE Damage Tolerance",
      "1|12|Common|0|Boss Defense",
      "1|13|Common|0|PvE Evasion",
@@ -18959,21 +18959,21 @@
      "2|1|Common|1|PvE Accuracy",
      "2|15|Common|1|Boss Attack",
      "3|1|Common|1|PvE Defense",
-     "2|13|Legend|0|Critical Hit",
+     "2|13|Legend|1|Critical Hit",
      "2|11|Common|0|Boss Attack",
      "2|9|Rare|1|Boss Attack, Boss Defense",
      "3|8|Common|0|PvE Evasion",
      "3|9|Common|1|PvE Accuracy",
      "3|7|Common|1|Boss Attack",
-     "3|4|Rare|0|Boss Attack, Boss Defense",
+     "3|4|Rare|1|Boss Attack, Boss Defense",
      "3|2|Legend|1|Boss Damage Boost",
      "4|2|Common|1|PvE Attack",
      "3|14|Common|1|PvE Accuracy",
      "3|15|Rare|1|PvE Attack, PvE Defense",
-     "3|12|Common|0|PvE Evasion",
-     "3|13|Common|0|PvE Defense",
+     "3|12|Common|1|PvE Evasion",
+     "3|13|Common|1|PvE Defense",
      "3|10|Common|0|Boss Defense",
-     "3|11|Common|0|PvE Attack"
+     "3|11|Common|1|PvE Attack"
     ],
     "46": [
      "1|7|Common|1|PvP Accuracy",
@@ -44680,8 +44680,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 07:04 UTC",
+ "updated": "2026-12-18 07:30 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 07:28",
+   "n": "DeathRunner",
+   "x": "opened 5 Daevanion nodes"
+  },
   {
    "t": "2026-12-18 07:03",
    "n": "CutieCatty",
@@ -46176,11 +46181,6 @@
    "t": "2026-12-13 00:42",
    "n": "uTril",
    "x": "Enraged Kromede Earrings +10 → +11"
-  },
-  {
-   "t": "2026-12-13 00:42",
-   "n": "uTril",
-   "x": "Enraged Kromede Ring +10 → +11"
   }
  ]
 }

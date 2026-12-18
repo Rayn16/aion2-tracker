@@ -17416,14 +17416,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 248601,
+     "cp": 248438,
      "il": 3325
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 248601,
+   "cp": 248438,
    "il": 3325,
    "gear": [
     {
@@ -18280,6 +18280,31 @@
     "ownedCount": 263,
     "titleList": [
      {
+      "equipCategory": "Etc",
+      "equipStatList": [
+       {
+        "desc": "Cooldown Reduction +3%"
+       },
+       {
+        "desc": "HP +900"
+       },
+       {
+        "desc": "Stamina +225"
+       }
+      ],
+      "grade": "Unique",
+      "id": 22010061,
+      "name": "Through Hell and Back",
+      "ownedCount": 85,
+      "ownedPercent": 82,
+      "statList": [
+       {
+        "desc": "Block +10"
+       }
+      ],
+      "totalCount": 104
+     },
+     {
       "equipCategory": "Attack",
       "equipStatList": [
        {
@@ -18328,31 +18353,6 @@
        }
       ],
       "totalCount": 101
-     },
-     {
-      "equipCategory": "Etc",
-      "equipStatList": [
-       {
-        "desc": "Combat Speed +3%"
-       },
-       {
-        "desc": "Natural Stamina Regen +28"
-       },
-       {
-        "desc": "HP +900"
-       }
-      ],
-      "grade": "Unique",
-      "id": 23051004,
-      "name": "Journey's Path",
-      "ownedCount": 85,
-      "ownedPercent": 82,
-      "statList": [
-       {
-        "desc": "Accuracy Bonus +10"
-       }
-      ],
-      "totalCount": 104
      }
     ],
     "totalCount": 313
@@ -34029,14 +34029,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 183453,
+     "cp": 183534,
      "il": 2897
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 183453,
+   "cp": 183534,
    "il": 2897,
    "gear": [
     {
@@ -34839,11 +34839,11 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -4.6%",
-      "Endurance Penetration +4.6%"
+      "Cooldown -4.8%",
+      "Endurance Penetration +4.8%"
      ],
      "type": "Illusion",
-     "value": 46
+     "value": 48
     },
     {
      "name": "Life [Yustiel]",
@@ -34893,11 +34893,11 @@
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +5.3%",
-      "Endurance +5.3%"
+      "MP increase +5.5%",
+      "Endurance +5.5%"
      ],
      "type": "Destiny",
-     "value": 53
+     "value": 55
     },
     {
      "name": "Space [Israphel]",
@@ -34916,7 +34916,7 @@
     }
    ],
    "title": {
-    "ownedCount": 224,
+    "ownedCount": 226,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -34934,8 +34934,8 @@
       "grade": "Unique",
       "id": 22010061,
       "name": "Through Hell and Back",
-      "ownedCount": 71,
-      "ownedPercent": 68,
+      "ownedCount": 72,
+      "ownedPercent": 69,
       "statList": [
        {
         "desc": "Block +10"
@@ -34959,8 +34959,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 77,
-      "ownedPercent": 76,
+      "ownedCount": 78,
+      "ownedPercent": 77,
       "statList": [
        {
         "desc": "MP +20"
@@ -44680,8 +44680,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 17:04 UTC",
+ "updated": "2026-12-18 17:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 17:33",
+   "n": "uTril",
+   "x": "2 new titles"
+  },
   {
    "t": "2026-12-18 16:32",
    "n": "IBrook",
@@ -46176,11 +46181,6 @@
    "t": "2026-12-13 15:02",
    "n": "IBrook",
    "x": "Enraged Kromede Ring +12 → +13"
-  },
-  {
-   "t": "2026-12-13 15:02",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

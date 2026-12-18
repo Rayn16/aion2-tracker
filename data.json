@@ -19784,15 +19784,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 204376,
-     "il": 3104
+     "cp": 204755,
+     "il": 3109
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 204376,
-   "il": 3104,
+   "cp": 204755,
+   "il": 3109,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20682,7 +20682,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3104
+     "value": 3109
     }
    ],
    "title": {
@@ -20830,8 +20830,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 18,
-      "openPercent": 12,
+      "openNodeCount": 19,
+      "openPercent": 13,
       "totalNodeCount": 152
      }
     ]
@@ -21554,8 +21554,8 @@
      "15|14|Common|0|Attack",
      "15|15|Unique|0|Weapon Damage Boost",
      "1|11|Common|0|Critical Hit",
-     "1|8|Unique|0|Weapon Damage Boost",
-     "1|9|Common|0|Attack",
+     "1|8|Unique|1|Weapon Damage Boost",
+     "1|9|Common|1|Attack",
      "1|14|Common|0|Block",
      "1|15|Unique|0|Weapon Damage Tolerance",
      "1|12|Rare|0|Attack, Block",
@@ -21565,7 +21565,7 @@
      "1|1|Unique|0|Weapon Damage Boost",
      "1|7|Common|0|Critical Hit Resist",
      "2|11|Common|0|Max HP",
-     "2|9|Common|0|Defense",
+     "2|9|Common|1|Defense",
      "2|10|Common|0|Accuracy",
      "2|15|Common|0|Critical Hit",
      "3|1|Common|0|Max HP",
@@ -21575,7 +21575,7 @@
      "2|1|Common|0|Critical Hit",
      "2|7|Common|0|Attack",
      "2|6|Legend|0|Endurance Penetration",
-     "3|12|Common|1|Defense",
+     "3|12|Common|0|Defense",
      "3|13|Rare|0|Block, Critical Hit",
      "3|11|Legend|0|Endurance Penetration",
      "4|2|Common|0|Block",
@@ -21584,19 +21584,19 @@
      "3|4|Rare|0|Defense, Accuracy",
      "3|5|Common|0|Critical Hit",
      "3|2|Rare|0|Defense, Critical Hit",
-     "3|8|Common|0|Block",
-     "3|9|Rare|0|Attack, Critical Hit Resist",
+     "3|8|Common|1|Block",
+     "3|9|Rare|1|Attack, Critical Hit Resist",
      "3|6|Common|0|Defense",
      "4|14|Common|0|Critical Hit Resist",
-     "4|12|Common|1|Critical Hit",
+     "4|12|Common|0|Critical Hit",
      "5|2|Common|0|Defense",
      "4|6|Rare|0|Attack, Critical Hit Resist",
      "4|3|Common|0|Accuracy",
      "4|4|Common|0|Critical Hit Resist",
      "4|7|Common|0|Max HP",
-     "4|8|Common|0|Critical Hit Resist",
+     "4|8|Common|1|Critical Hit Resist",
      "5|14|Common|0|Block",
-     "5|12|Rare|1|Increases Max HP",
+     "5|12|Rare|0|Increases Max HP",
      "6|3|Common|0|Critical Hit Resist",
      "6|1|Legend|0|Restoration",
      "6|2|Common|0|Attack",
@@ -21604,9 +21604,9 @@
      "5|4|Rare|0|Increases Max HP",
      "5|5|Common|0|Accuracy",
      "5|10|Common|0|Max HP",
-     "5|11|Common|1|Attack",
-     "5|8|Common|0|Critical Hit",
-     "5|9|Legend|0|Endurance",
+     "5|11|Common|0|Attack",
+     "5|8|Common|1|Critical Hit",
+     "5|9|Legend|1|Endurance",
      "6|15|Rare|0|Defense, Critical Hit",
      "7|1|Common|0|Accuracy",
      "6|13|Common|0|Defense",
@@ -21615,28 +21615,28 @@
      "7|5|Legend|0|Restoration Penetration",
      "7|3|Rare|0|Attack, Block",
      "6|5|Common|0|Critical Hit",
-     "6|11|Common|1|Critical Hit Resist",
-     "6|9|Common|0|Accuracy",
+     "6|11|Common|0|Critical Hit Resist",
+     "6|9|Common|1|Accuracy",
      "8|1|Unique|0|Weapon Damage Tolerance",
      "7|15|Common|0|Accuracy",
      "8|6|Common|1|Critical Hit",
      "8|4|Common|0|Defense",
      "7|8|Common|1|Attack",
-     "7|9|Common|0|Block",
+     "7|9|Common|1|Block",
      "7|6|Common|1|Max HP",
      "7|7|Rare|1|Accuracy, Critical Hit Resist",
      "7|12|Common|0|Block",
      "7|13|Legend|0|Restoration",
-     "7|10|Rare|1|Defense, Accuracy",
-     "7|11|Common|1|Max HP",
+     "7|10|Rare|0|Defense, Accuracy",
+     "7|11|Common|0|Max HP",
      "9|3|Legend|0|Endurance",
      "8|15|Unique|0|Weapon Damage Tolerance",
      "9|1|Common|0|Block",
      "9|6|Rare|1|Defense, Critical Hit",
      "9|7|Common|1|Accuracy",
      "9|4|Common|0|Accuracy",
-     "9|5|Common|1|Max HP",
-     "8|10|Common|1|Critical Hit Resist",
+     "9|5|Common|0|Max HP",
+     "8|10|Common|0|Critical Hit Resist",
      "8|8|Start|1|Marchutan - Start",
      "8|12|Common|0|Accuracy",
      "10|3|Common|0|Attack",
@@ -33924,15 +33924,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 179346,
-     "il": 2877
+     "cp": 180346,
+     "il": 2879
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 179346,
-   "il": 2877,
+   "cp": 180346,
+   "il": 2879,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -34337,7 +34337,7 @@
      "slotPosName": "Earring2",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 12,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
      "max": 15,
      "slots": 4,
@@ -34449,7 +34449,7 @@
      "slotPosName": "Ring1",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 12,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
@@ -34807,7 +34807,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2877
+     "value": 2879
     }
    ],
    "title": {
@@ -44575,8 +44575,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 01:55 UTC",
+ "updated": "2026-12-18 02:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 02:03",
+   "n": "uTril",
+   "x": "Enraged Kromede Earrings +11 → +12"
+  },
+  {
+   "t": "2026-12-18 02:03",
+   "n": "uTril",
+   "x": "Enraged Kromede Ring +11 → +12"
+  },
+  {
+   "t": "2026-12-18 02:02",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-18 01:54",
    "n": "uTril",
@@ -46061,21 +46076,6 @@
    "t": "2026-12-12 17:33",
    "n": "iLen",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-12 13:33",
-   "n": "uTril",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-12 01:03",
-   "n": "iLen",
-   "x": "new Enraged Kromede Rod +10"
-  },
-  {
-   "t": "2026-12-12 01:02",
-   "n": "IBrook",
-   "x": "Nuakum Boots +12 → +13"
   }
  ]
 }

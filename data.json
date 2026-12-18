@@ -5797,12 +5797,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +1.7%",
-      "Block increase +1.7%",
-      "Critical Hit Resist increase +1.7%"
+      "Evasion increase +1.8%",
+      "Block increase +1.8%",
+      "Critical Hit Resist increase +1.8%"
      ],
      "type": "DEX",
-     "value": 17
+     "value": 18
     },
     {
      "name": "Intelligence",
@@ -7431,14 +7431,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 194965,
+     "cp": 197173,
      "il": 2951
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 194965,
+   "cp": 197173,
    "il": 2951,
    "gear": [
     {
@@ -8303,7 +8303,7 @@
     }
    ],
    "title": {
-    "ownedCount": 225,
+    "ownedCount": 226,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -8371,8 +8371,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 76,
-      "ownedPercent": 75,
+      "ownedCount": 77,
+      "ownedPercent": 76,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -12006,11 +12006,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.2%",
-      "Critical Hit increase +2.2%"
+      "Accuracy increase +2.3%",
+      "Critical Hit increase +2.3%"
      ],
      "type": "AGI",
-     "value": 22
+     "value": 23
     },
     {
      "name": "Willpower",
@@ -16140,11 +16140,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.2%",
-      "Critical Hit increase +2.2%"
+      "Accuracy increase +2.3%",
+      "Critical Hit increase +2.3%"
      ],
      "type": "AGI",
-     "value": 22
+     "value": 23
     },
     {
      "name": "Willpower",
@@ -17269,15 +17269,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 246974,
-     "il": 3306
+     "cp": 247194,
+     "il": 3311
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 246974,
-   "il": 3306,
+   "cp": 247194,
+   "il": 3311,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -18041,11 +18041,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.2%",
-      "Critical Hit increase +2.2%"
+      "Accuracy increase +2.3%",
+      "Critical Hit increase +2.3%"
      ],
      "type": "AGI",
-     "value": 22
+     "value": 23
     },
     {
      "name": "Willpower",
@@ -18147,7 +18147,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3306
+     "value": 3311
     }
    ],
    "title": {
@@ -18295,8 +18295,8 @@
       "id": 47,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 24,
-      "openPercent": 16,
+      "openNodeCount": 28,
+      "openPercent": 18,
       "totalNodeCount": 152
      }
     ]
@@ -19070,7 +19070,7 @@
      "8|4|Common|0|Defense",
      "8|1|Unique|0|Weapon Damage Tolerance",
      "7|15|Common|0|Accuracy",
-     "8|12|Common|0|Accuracy",
+     "8|12|Common|1|Accuracy",
      "8|10|Common|0|Critical Hit Resist",
      "8|8|Start|1|Marchutan - Start",
      "9|7|Common|0|Accuracy",
@@ -19081,8 +19081,8 @@
      "9|1|Common|0|Block",
      "8|15|Unique|0|Weapon Damage Tolerance",
      "9|15|Common|0|Block",
-     "9|13|Rare|0|Defense, Accuracy",
-     "9|12|Common|0|Attack",
+     "9|13|Rare|1|Defense, Accuracy",
+     "9|12|Common|1|Attack",
      "9|11|Legend|0|Endurance Penetration",
      "9|10|Common|0|Max HP",
      "9|9|Rare|0|Attack, Critical Hit Resist",
@@ -19094,7 +19094,7 @@
      "10|1|Rare|0|Attack, Critical Hit Resist",
      "10|15|Legend|0|Endurance",
      "10|14|Common|0|Defense",
-     "10|13|Common|0|Critical Hit",
+     "10|13|Common|1|Critical Hit",
      "10|11|Common|0|Critical Hit Resist",
      "11|8|Common|0|Critical Hit Resist",
      "11|7|Legend|0|Restoration",
@@ -44554,8 +44554,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 04:04 UTC",
+ "updated": "2026-12-18 04:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 04:33",
+   "n": "CutieCatty",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-18 04:32",
+   "n": "DeathRunner",
+   "x": "opened 4 Daevanion nodes"
+  },
   {
    "t": "2026-12-18 04:02",
    "n": "DeathRunner",
@@ -46045,16 +46055,6 @@
    "t": "2026-12-12 21:33",
    "n": "iLen",
    "x": "skills up: Dark Crush 18, Attack Preparation 16, Wind's Promise 17"
-  },
-  {
-   "t": "2026-12-12 21:32",
-   "n": "DeathRunner",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-12 21:03",
-   "n": "iLen",
-   "x": "skills up: Power of the Storm 20"
   }
  ]
 }

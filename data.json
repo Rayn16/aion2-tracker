@@ -271,6 +271,11 @@
      "date": "2026-12-17",
      "cp": 161650,
      "il": 2820
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 161650,
+     "il": 2820
     }
    ],
    "server": "Tassin",
@@ -2662,6 +2667,11 @@
      "date": "2026-12-17",
      "cp": 92431,
      "il": 2100
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 92431,
+     "il": 2100
     }
    ],
    "server": "Tassin",
@@ -3145,38 +3155,7 @@
      "name": "Aulamus Ring",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+30",
-       "Common"
-      ],
-      [
-       "MP",
-       "+15",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png"
     },
     {
      "slotPosName": "Ring1",
@@ -3375,13 +3354,7 @@
      "name": "Bell of Magic",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
-     "max": 3,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": []
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png"
     },
     {
      "slotPosName": "Arcana5",
@@ -44430,7 +44403,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-17 23:31 UTC",
+ "updated": "2026-12-18 00:02 UTC",
  "feed": [
   {
    "t": "2026-12-17 20:33",

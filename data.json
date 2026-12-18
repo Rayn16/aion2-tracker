@@ -28987,15 +28987,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 23106,
-     "il": 361
+     "cp": 23278,
+     "il": 366
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 22,
-   "cp": 23106,
-   "il": 361,
+   "cp": 23278,
+   "il": 366,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29014,10 +29014,10 @@
     },
     {
      "slotPosName": "SubHand",
-     "name": "Old Mercenary Commander Guard",
+     "name": "Outsider Guard",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_C_019.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_C_023.png",
      "max": 5,
      "slots": 2,
      "stones": [],
@@ -29254,12 +29254,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +1.5%",
-      "Block increase +1.5%",
-      "Critical Hit Resist increase +1.5%"
+      "Evasion increase +1.6%",
+      "Block increase +1.6%",
+      "Critical Hit Resist increase +1.6%"
      ],
      "type": "DEX",
-     "value": 15
+     "value": 16
     },
     {
      "name": "Intelligence",
@@ -29270,19 +29270,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.2%"
+      "HP increase +1.3%"
      ],
      "type": "CON",
-     "value": 12
+     "value": 13
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.6%",
-      "Critical Hit increase +3.6%"
+      "Accuracy increase +3.7%",
+      "Critical Hit increase +3.7%"
      ],
      "type": "AGI",
-     "value": 36
+     "value": 37
     },
     {
      "name": "Willpower",
@@ -29384,7 +29384,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 361
+     "value": 366
     }
    ],
    "title": {
@@ -30322,15 +30322,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 161245,
-     "il": 2694
+     "cp": 162285,
+     "il": 2696
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 161245,
-   "il": 2694,
+   "cp": 162285,
+   "il": 2696,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -31037,7 +31037,7 @@
      "slotPosName": "Arcana4",
      "name": "Bell of Magic",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 2,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
      "max": 5,
      "slots": 0,
@@ -31073,12 +31073,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.7%",
-      "Block increase +2.7%",
-      "Critical Hit Resist increase +2.7%"
+      "Evasion increase +2.8%",
+      "Block increase +2.8%",
+      "Critical Hit Resist increase +2.8%"
      ],
      "type": "DEX",
-     "value": 27
+     "value": 28
     },
     {
      "name": "Intelligence",
@@ -31089,19 +31089,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +4.7%"
+      "HP increase +4.8%"
      ],
      "type": "CON",
-     "value": 47
+     "value": 48
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.1%",
-      "Critical Hit increase +2.1%"
+      "Accuracy increase +2.2%",
+      "Critical Hit increase +2.2%"
      ],
      "type": "AGI",
-     "value": 21
+     "value": 22
     },
     {
      "name": "Willpower",
@@ -31157,11 +31157,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +7.1%",
-      "Perfect Resist +7.1%"
+      "Attack increase +7.3%",
+      "Perfect Resist +7.3%"
      ],
      "type": "Destruction",
-     "value": 71
+     "value": 73
     },
     {
      "name": "Death [Triniel]",
@@ -31203,7 +31203,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2694
+     "value": 2696
     }
    ],
    "title": {
@@ -32188,7 +32188,7 @@
       "id": 18710000,
       "name": "Blessing of Life",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -32248,7 +32248,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -32318,7 +32318,7 @@
       "id": 18160000,
       "name": "Tempest's Call",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 0,
@@ -32414,10 +32414,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Zaif_01_CV02.png",
-     "id": 1125,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Mole_01_V01.png",
+     "id": 1047,
      "level": 2,
-     "name": "Aberrant Zaif"
+     "name": "Aberrant Armadon"
     },
     "wing": {
      "enchantLevel": 0,
@@ -44680,8 +44680,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 11:04 UTC",
+ "updated": "2026-12-18 11:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 11:33",
+   "n": "iLen",
+   "x": "Bell of Magic +0 → +2"
+  },
+  {
+   "t": "2026-12-18 11:33",
+   "n": "iLen",
+   "x": "skills up: Blessing of Life 15, Raging Spell 18, Tempest's Call 20"
+  },
+  {
+   "t": "2026-12-18 11:33",
+   "n": "iAyame",
+   "x": "new Outsider Guard +0"
+  },
   {
    "t": "2026-12-18 09:03",
    "n": "iLen",
@@ -46166,21 +46181,6 @@
    "t": "2026-12-13 00:43",
    "n": "CutieCatty",
    "x": "opened 7 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-13 00:42",
-   "n": "uTril",
-   "x": "Nuakum Breastplate +11 → +12"
-  },
-  {
-   "t": "2026-12-13 00:42",
-   "n": "uTril",
-   "x": "Nuakum Cloak +10 → +13"
-  },
-  {
-   "t": "2026-12-13 00:42",
-   "n": "uTril",
-   "x": "Enraged Kromede Necklace +10 → +11"
   }
  ]
 }

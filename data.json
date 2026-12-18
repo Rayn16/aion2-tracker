@@ -5054,14 +5054,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 97062,
+     "cp": 97063,
      "il": 2294
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 97062,
+   "cp": 97063,
    "il": 2294,
    "gear": [
     {
@@ -5890,7 +5890,7 @@
     }
    ],
    "title": {
-    "ownedCount": 198,
+    "ownedCount": 199,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -5933,8 +5933,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 70,
-      "ownedPercent": 69,
+      "ownedCount": 71,
+      "ownedPercent": 70,
       "statList": [
        {
         "desc": "MP +20"
@@ -30290,14 +30290,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 164587,
+     "cp": 164653,
      "il": 2696
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 164587,
+   "cp": 164653,
    "il": 2696,
    "gear": [
     {
@@ -31175,7 +31175,7 @@
     }
    ],
    "title": {
-    "ownedCount": 230,
+    "ownedCount": 232,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -31240,8 +31240,8 @@
       "grade": "Legend",
       "id": 23020030,
       "name": "Executioner of High Commander Lagta",
-      "ownedCount": 78,
-      "ownedPercent": 75,
+      "ownedCount": 80,
+      "ownedPercent": 77,
       "statList": [
        {
         "desc": "Critical Hit +10"
@@ -32382,10 +32382,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Owltros_02.png",
-     "id": 1044,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Neuth_03.png",
+     "id": 1156,
      "level": 2,
-     "name": "Aultross's Doppelganger"
+     "name": "Elite Klaw"
     },
     "wing": {
      "enchantLevel": 0,
@@ -44648,8 +44648,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 22:04 UTC",
+ "updated": "2026-12-18 22:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 22:33",
+   "n": "CuteCatty",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-18 22:33",
+   "n": "iLen",
+   "x": "2 new titles"
+  },
   {
    "t": "2026-12-18 22:03",
    "n": "CuteCatty",
@@ -46139,16 +46149,6 @@
    "t": "2026-12-13 19:32",
    "n": "IBrook",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-13 19:32",
-   "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-13 19:32",
-   "n": "IBrook",
-   "x": "skills up: Flame Arrow 15, Delayed Explosion 15"
   }
  ]
 }

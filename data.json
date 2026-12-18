@@ -34029,15 +34029,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 181958,
-     "il": 2884
+     "cp": 183422,
+     "il": 2897
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 181958,
-   "il": 2884,
+   "cp": 183422,
+   "il": 2897,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -34774,20 +34774,20 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +5.5%"
+      "Attack increase +5.9%"
      ],
      "type": "STR",
-     "value": 55
+     "value": 59
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +1.7%",
-      "Block increase +1.7%",
-      "Critical Hit Resist increase +1.7%"
+      "Evasion increase +1.8%",
+      "Block increase +1.8%",
+      "Critical Hit Resist increase +1.8%"
      ],
      "type": "DEX",
-     "value": 17
+     "value": 18
     },
     {
      "name": "Intelligence",
@@ -34798,19 +34798,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +0.3%"
+      "HP increase +0.4%"
      ],
      "type": "CON",
-     "value": 3
+     "value": 4
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +1.4%",
-      "Critical Hit increase +1.4%"
+      "Accuracy increase +1.5%",
+      "Critical Hit increase +1.5%"
      ],
      "type": "AGI",
-     "value": 14
+     "value": 15
     },
     {
      "name": "Willpower",
@@ -34912,11 +34912,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2884
+     "value": 2897
     }
    ],
    "title": {
-    "ownedCount": 223,
+    "ownedCount": 224,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -34934,8 +34934,8 @@
       "grade": "Unique",
       "id": 22010061,
       "name": "Through Hell and Back",
-      "ownedCount": 70,
-      "ownedPercent": 67,
+      "ownedCount": 71,
+      "ownedPercent": 68,
       "statList": [
        {
         "desc": "Block +10"
@@ -35033,8 +35033,8 @@
       "id": 74,
       "name": "Triniel",
       "open": 1,
-      "openNodeCount": 37,
-      "openPercent": 32,
+      "openNodeCount": 41,
+      "openPercent": 35,
       "totalNodeCount": 116
      },
      {
@@ -35042,8 +35042,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 77,
-      "openPercent": 51,
+      "openNodeCount": 83,
+      "openPercent": 55,
       "totalNodeCount": 152
      },
      {
@@ -35381,7 +35381,7 @@
      "5|10|Legend|1|Skill Level Up - Healing Light",
      "5|9|Common|1|Defense",
      "6|13|Common|0|Critical Hit Resist",
-     "7|5|Common|0|Attack",
+     "7|5|Common|1|Attack",
      "7|4|Common|0|Max HP",
      "7|3|Common|0|Critical Hit",
      "7|2|Common|0|Critical Hit Resist",
@@ -35421,7 +35421,7 @@
      "11|5|Common|0|Critical Hit Resist",
      "11|4|Common|0|Max MP",
      "11|3|Common|0|Max HP",
-     "11|2|Rare|0|Skill Level Up - Empyrean Lords' Grace",
+     "11|2|Rare|1|Skill Level Up - Empyrean Lords' Grace",
      "11|9|Common|0|Defense",
      "11|7|Common|1|Attack",
      "11|6|Legend|1|Skill Level Up - Light of Regeneration",
@@ -35435,7 +35435,7 @@
      "11|12|Common|1|Max HP",
      "11|11|Rare|1|Skill Level Up - Warm Benediction",
      "11|10|Common|1|Critical Hit",
-     "12|2|Common|0|Critical Hit",
+     "12|2|Common|1|Critical Hit",
      "11|14|Legend|0|Skill Level Up - Defiance",
      "13|7|Rare|1|Skill Level Up - Earth's Grace",
      "13|6|Common|1|Max HP",
@@ -35446,7 +35446,7 @@
      "13|9|Rare|0|Skill Level Up - Survival Willpower",
      "12|14|Common|0|Critical Hit Resist",
      "12|12|Common|1|Max MP",
-     "13|2|Common|0|Critical Hit Resist",
+     "13|2|Common|1|Critical Hit Resist",
      "14|8|Unique|0|Multi-Hit Resist",
      "14|7|Common|0|Attack",
      "14|12|Common|1|Critical Hit Resist",
@@ -35538,7 +35538,7 @@
      "13|2|Common|1|PvE Accuracy",
      "13|1|Rare|1|Boss Attack, Boss Defense",
      "14|7|Rare|0|PvE Attack, PvE Defense",
-     "14|5|Common|0|Boss Attack",
+     "14|5|Common|1|Boss Attack",
      "14|12|Common|0|PvE Evasion",
      "14|11|Common|0|PvE Defense",
      "14|10|Legend|0|Critical Hit Resist",
@@ -35561,7 +35561,7 @@
      "15|2|Common|0|PvE Attack",
      "15|15|Unique|1|PvE Damage Boost",
      "15|14|Common|0|Boss Attack",
-     "1|11|Rare|0|PvE Accuracy, PvE Evasion",
+     "1|11|Rare|1|PvE Accuracy, PvE Evasion",
      "1|9|Common|0|Max HP",
      "1|8|Unique|1|PvE Damage Boost",
      "1|15|Unique|1|PvE Damage Tolerance",
@@ -35573,7 +35573,7 @@
      "1|1|Unique|1|PvE Damage Boost",
      "1|7|Common|1|PvE Accuracy",
      "2|11|Common|1|Boss Attack",
-     "2|9|Rare|0|Boss Attack, Boss Defense",
+     "2|9|Rare|1|Boss Attack, Boss Defense",
      "3|1|Common|1|PvE Defense",
      "2|15|Common|1|Boss Attack",
      "2|13|Legend|1|Critical Hit",
@@ -35586,14 +35586,14 @@
      "3|13|Common|1|PvE Defense",
      "3|12|Common|1|PvE Evasion",
      "3|11|Common|1|PvE Attack",
-     "3|10|Common|0|Boss Defense",
+     "3|10|Common|1|Boss Defense",
      "4|2|Common|1|PvE Attack",
      "3|15|Rare|1|PvE Attack, PvE Defense",
      "3|14|Common|1|PvE Accuracy",
      "3|4|Rare|0|Boss Attack, Boss Defense",
      "3|2|Legend|1|Boss Damage Boost",
-     "3|9|Common|0|PvE Accuracy",
-     "3|8|Common|0|PvE Evasion",
+     "3|9|Common|1|PvE Accuracy",
+     "3|8|Common|1|PvE Evasion",
      "3|7|Common|1|Boss Attack",
      "4|14|Common|1|PvE Evasion",
      "4|12|Rare|0|Boss Attack, Boss Defense",
@@ -35910,7 +35910,7 @@
       "id": 17720000,
       "name": "Empyrean Lords' Benediction",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -35920,7 +35920,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -35930,7 +35930,7 @@
       "id": 17740000,
       "name": "Healing Enhancement",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -35940,7 +35940,7 @@
       "id": 17750000,
       "name": "Immortal Veil",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -36000,7 +36000,7 @@
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -44680,8 +44680,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 15:04 UTC",
+ "updated": "2026-12-18 15:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 15:33",
+   "n": "uTril",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-18 15:33",
+   "n": "uTril",
+   "x": "opened 10 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-18 15:33",
+   "n": "uTril",
+   "x": "skills up: Empyrean Lords' Benediction 17, Empyrean Lord's Grace 17, Healing Enhancement 17, Power Burst 14"
+  },
   {
    "t": "2026-12-18 15:02",
    "n": "IBrook",
@@ -46166,21 +46181,6 @@
    "t": "2026-12-13 04:03",
    "n": "iLen",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-13 04:03",
-   "n": "iLen",
-   "x": "skills up: Onslaught 15, Tremor Crush 11, Guardian Blessing 11"
-  },
-  {
-   "t": "2026-12-13 02:03",
-   "n": "iLen",
-   "x": "new Enraged Kromede Earrings +10"
-  },
-  {
-   "t": "2026-12-13 02:03",
-   "n": "iLen",
-   "x": "skills up: Earth's Promise 15"
   }
  ]
 }

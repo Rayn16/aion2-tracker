@@ -17269,15 +17269,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 247194,
-     "il": 3311
+     "cp": 248185,
+     "il": 3314
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 247194,
-   "il": 3311,
+   "cp": 248185,
+   "il": 3314,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17660,34 +17660,13 @@
     },
     {
      "slotPosName": "Earring1",
-     "name": "Enraged Kromede Earrings",
+     "name": "Afflicted Bakarma Earrings",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+15",
-       "Unique"
-      ],
-      [
-       "Block",
-       "+15",
-       "Legend"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -18147,7 +18126,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3311
+     "value": 3314
     }
    ],
    "title": {
@@ -18295,8 +18274,8 @@
       "id": 47,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 28,
-      "openPercent": 18,
+      "openNodeCount": 29,
+      "openPercent": 19,
       "totalNodeCount": 152
      }
     ]
@@ -19059,8 +19038,8 @@
      "6|14|Common|0|Max HP",
      "6|13|Common|0|Defense",
      "7|13|Legend|0|Restoration",
-     "7|12|Common|1|Block",
-     "7|11|Common|1|Max HP",
+     "7|12|Common|0|Block",
+     "7|11|Common|0|Max HP",
      "7|10|Rare|1|Defense, Accuracy",
      "7|9|Common|1|Block",
      "7|8|Common|1|Attack",
@@ -19070,8 +19049,8 @@
      "8|4|Common|0|Defense",
      "8|1|Unique|0|Weapon Damage Tolerance",
      "7|15|Common|0|Accuracy",
-     "8|12|Common|1|Accuracy",
-     "8|10|Common|0|Critical Hit Resist",
+     "8|12|Common|0|Accuracy",
+     "8|10|Common|1|Critical Hit Resist",
      "8|8|Start|1|Marchutan - Start",
      "9|7|Common|0|Accuracy",
      "9|6|Rare|0|Defense, Critical Hit",
@@ -19081,10 +19060,10 @@
      "9|1|Common|0|Block",
      "8|15|Unique|0|Weapon Damage Tolerance",
      "9|15|Common|0|Block",
-     "9|13|Rare|1|Defense, Accuracy",
+     "9|13|Rare|0|Defense, Accuracy",
      "9|12|Common|1|Attack",
-     "9|11|Legend|0|Endurance Penetration",
-     "9|10|Common|0|Max HP",
+     "9|11|Legend|1|Endurance Penetration",
+     "9|10|Common|1|Max HP",
      "9|9|Rare|0|Attack, Critical Hit Resist",
      "9|8|Common|0|Defense",
      "10|7|Common|0|Block",
@@ -19094,8 +19073,8 @@
      "10|1|Rare|0|Attack, Critical Hit Resist",
      "10|15|Legend|0|Endurance",
      "10|14|Common|0|Defense",
-     "10|13|Common|1|Critical Hit",
-     "10|11|Common|0|Critical Hit Resist",
+     "10|13|Common|0|Critical Hit",
+     "10|11|Common|1|Critical Hit Resist",
      "11|8|Common|0|Critical Hit Resist",
      "11|7|Legend|0|Restoration",
      "11|6|Common|0|Max HP",
@@ -19105,8 +19084,8 @@
      "12|2|Common|0|Critical Hit",
      "11|14|Common|0|Attack",
      "11|12|Rare|0|Increases Max HP",
-     "11|11|Common|0|Accuracy",
-     "11|10|Common|0|Block",
+     "11|11|Common|1|Accuracy",
+     "11|10|Common|1|Block",
      "12|10|Rare|0|Accuracy, Critical Hit Resist",
      "12|9|Common|0|Max HP",
      "12|8|Common|0|Critical Hit",
@@ -29152,11 +29131,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.4%",
-      "Critical Hit increase +3.4%"
+      "Accuracy increase +3.6%",
+      "Critical Hit increase +3.6%"
      ],
      "type": "AGI",
-     "value": 34
+     "value": 36
     },
     {
      "name": "Willpower",
@@ -44554,8 +44533,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 04:34 UTC",
+ "updated": "2026-12-18 05:03 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 05:01",
+   "n": "DeathRunner",
+   "x": "new Afflicted Bakarma Earrings +15"
+  },
+  {
+   "t": "2026-12-18 05:01",
+   "n": "DeathRunner",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-18 04:33",
    "n": "CutieCatty",
@@ -46045,16 +46034,6 @@
    "t": "2026-12-12 22:32",
    "n": "DeathRunner",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-12 22:02",
-   "n": "DeathRunner",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-12-12 21:33",
-   "n": "iLen",
-   "x": "skills up: Dark Crush 18, Attack Preparation 16, Wind's Promise 17"
   }
  ]
 }

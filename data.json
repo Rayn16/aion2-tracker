@@ -7431,15 +7431,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 197419,
-     "il": 2960
+     "cp": 199870,
+     "il": 3037
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 197419,
-   "il": 2960,
+   "cp": 199870,
+   "il": 3037,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7841,44 +7841,6 @@
      ]
     },
     {
-     "slotPosName": "Earring1",
-     "name": "Enraged Kromede Earrings",
-     "grade": "Unique",
-     "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Critical Hit",
-       "+9",
-       "Rare"
-      ],
-      [
-       "MP",
-       "+23",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+6",
-       "Common"
-      ],
-      [
-       "Evasion Bonus",
-       "+6",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
      "slotPosName": "Earring2",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
@@ -7908,6 +7870,23 @@
        "Rare"
       ]
      ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Earring1",
+     "name": "Afflicted Bakarma Earrings",
+     "grade": "Unique",
+     "enchantLevel": 15,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -8155,6 +8134,19 @@
      "godSlots": 0,
      "god": [],
      "src": []
+    },
+    {
+     "slotPosName": "Arcana6",
+     "name": "Scales of Punishment",
+     "grade": "Legend",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png",
+     "max": 4,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     }
    ],
    "stats": [
@@ -8253,11 +8245,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +7.5%",
-      "Perfect Resist +7.5%"
+      "Attack increase +8.3%",
+      "Perfect Resist +8.3%"
      ],
      "type": "Destruction",
-     "value": 75
+     "value": 83
     },
     {
      "name": "Death [Triniel]",
@@ -8280,11 +8272,11 @@
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +2.4%",
-      "Endurance +2.4%"
+      "MP increase +3.2%",
+      "Endurance +3.2%"
      ],
      "type": "Destiny",
-     "value": 24
+     "value": 32
     },
     {
      "name": "Space [Israphel]",
@@ -8299,7 +8291,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2960
+     "value": 3037
     }
    ],
    "title": {
@@ -9332,7 +9324,7 @@
       "id": 18040000,
       "name": "Incandescent Blow",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -9342,7 +9334,7 @@
       "id": 18090000,
       "name": "Rushing Smash",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -9512,7 +9504,7 @@
       "id": 18780000,
       "name": "Earth's Promise",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -44688,8 +44680,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 05:34 UTC",
+ "updated": "2026-12-18 06:03 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 06:03",
+   "n": "CutieCatty",
+   "x": "new Afflicted Bakarma Earrings +15"
+  },
+  {
+   "t": "2026-12-18 06:03",
+   "n": "CutieCatty",
+   "x": "new Scales of Punishment +0"
+  },
+  {
+   "t": "2026-12-18 06:03",
+   "n": "CutieCatty",
+   "x": "skills up: Incandescent Blow 20, Rushing Smash 17, Earth's Promise 18"
+  },
   {
    "t": "2026-12-18 05:34",
    "n": "CutieCatty",
@@ -46174,21 +46181,6 @@
    "t": "2026-12-13 00:42",
    "n": "uTril",
    "x": "opened 5 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-12 23:34",
-   "n": "CutieCatty",
-   "x": "Nuakum Breastplate +11 → +12"
-  },
-  {
-   "t": "2026-12-12 23:34",
-   "n": "CutieCatty",
-   "x": "Nuakum Pauldrons +10 → +12"
-  },
-  {
-   "t": "2026-12-12 23:34",
-   "n": "CutieCatty",
-   "x": "Enraged Kromede Ring +11 → +12"
   }
  ]
 }

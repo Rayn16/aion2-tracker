@@ -17416,15 +17416,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 248438,
-     "il": 3325
+     "cp": 249354,
+     "il": 3330
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 248438,
-   "il": 3325,
+   "cp": 249354,
+   "il": 3330,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17861,44 +17861,6 @@
      ]
     },
     {
-     "slotPosName": "Ring2",
-     "name": "Enraged Kromede Ring",
-     "grade": "Unique",
-     "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Accuracy Bonus",
-       "+6",
-       "Common"
-      ],
-      [
-       "Accuracy Bonus",
-       "+9",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+13",
-       "Legend"
-      ],
-      [
-       "HP",
-       "+45",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
      "slotPosName": "Ring1",
      "name": "Afflicted Bakarma Ring",
      "grade": "Unique",
@@ -17928,6 +17890,23 @@
        "Unique"
       ]
      ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Ring2",
+     "name": "Afflicted Bakarma Ring",
+     "grade": "Unique",
+     "enchantLevel": 15,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -18200,11 +18179,11 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -5.6%",
-      "Endurance Penetration +5.6%"
+      "Cooldown -6.1%",
+      "Endurance Penetration +6.1%"
      ],
      "type": "Illusion",
-     "value": 56
+     "value": 61
     },
     {
      "name": "Life [Yustiel]",
@@ -18245,20 +18224,20 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -3.9%",
-      "Double Chance +3.9%"
+      "MP Cost -4.2%",
+      "Double Chance +4.2%"
      ],
      "type": "Wisdom",
-     "value": 39
+     "value": 42
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +2.7%",
-      "Endurance +2.7%"
+      "MP increase +3%",
+      "Endurance +3%"
      ],
      "type": "Destiny",
-     "value": 27
+     "value": 30
     },
     {
      "name": "Space [Israphel]",
@@ -18273,11 +18252,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3325
+     "value": 3330
     }
    ],
    "title": {
-    "ownedCount": 263,
+    "ownedCount": 264,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -18345,8 +18324,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 85,
-      "ownedPercent": 84,
+      "ownedCount": 86,
+      "ownedPercent": 85,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -19396,7 +19375,7 @@
       "id": 13130000,
       "name": "Insignia Explosion",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -19406,7 +19385,7 @@
       "id": 13260000,
       "name": "Defiance",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -34029,14 +34008,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 183534,
+     "cp": 184334,
      "il": 2897
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 183534,
+   "cp": 184334,
    "il": 2897,
    "gear": [
     {
@@ -44680,8 +44659,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 18:34 UTC",
+ "updated": "2026-12-18 19:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 19:02",
+   "n": "DeathRunner",
+   "x": "new Afflicted Bakarma Ring +15"
+  },
+  {
+   "t": "2026-12-18 19:02",
+   "n": "DeathRunner",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-18 19:02",
+   "n": "DeathRunner",
+   "x": "skills up: Insignia Explosion 18"
+  },
   {
    "t": "2026-12-18 17:33",
    "n": "uTril",
@@ -46166,21 +46160,6 @@
    "t": "2026-12-13 17:33",
    "n": "iLen",
    "x": "skills up: Onslaught 17, Dark Crush 20, Heat Wave Blow 12, Wave Blow 3 and 3 more"
-  },
-  {
-   "t": "2026-12-13 15:02",
-   "n": "IBrook",
-   "x": "Nuakum Greaves +12 → +13"
-  },
-  {
-   "t": "2026-12-13 15:02",
-   "n": "IBrook",
-   "x": "Nuakum Cloak +12 → +13"
-  },
-  {
-   "t": "2026-12-13 15:02",
-   "n": "IBrook",
-   "x": "Enraged Kromede Ring +12 → +13"
   }
  ]
 }

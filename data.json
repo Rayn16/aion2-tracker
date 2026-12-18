@@ -17416,14 +17416,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 249354,
+     "cp": 252924,
      "il": 3330
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 249354,
+   "cp": 252924,
    "il": 3330,
    "gear": [
     {
@@ -18138,10 +18138,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2%"
+      "HP increase +3.6%"
      ],
      "type": "CON",
-     "value": 20
+     "value": 36
     },
     {
      "name": "Precision",
@@ -19445,7 +19445,7 @@
       "id": 13760000,
       "name": "Impact Hit",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -30301,14 +30301,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 162285,
+     "cp": 164585,
      "il": 2696
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 162285,
+   "cp": 164585,
    "il": 2696,
    "gear": [
     {
@@ -44659,7 +44659,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 19:10 UTC",
+ "updated": "2026-12-18 19:35 UTC",
  "feed": [
   {
    "t": "2026-12-18 19:02",

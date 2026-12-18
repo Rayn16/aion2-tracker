@@ -7431,14 +7431,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 194890,
+     "cp": 194965,
      "il": 2951
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 194890,
+   "cp": 194965,
    "il": 2951,
    "gear": [
     {
@@ -8169,12 +8169,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +0.7%",
-      "Block increase +0.7%",
-      "Critical Hit Resist increase +0.7%"
+      "Evasion increase +0.8%",
+      "Block increase +0.8%",
+      "Critical Hit Resist increase +0.8%"
      ],
      "type": "DEX",
-     "value": 7
+     "value": 8
     },
     {
      "name": "Intelligence",
@@ -17269,15 +17269,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 243783,
-     "il": 3294
+     "cp": 246974,
+     "il": 3306
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 243783,
-   "il": 3294,
+   "cp": 246974,
+   "il": 3306,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -17643,34 +17643,13 @@
     },
     {
      "slotPosName": "Necklace",
-     "name": "Enraged Kromede Necklace",
+     "name": "Afflicted Bakarma Necklace",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Sun_09.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+130",
-       "Legend"
-      ],
-      [
-       "Critical Hit",
-       "+13",
-       "Legend"
-      ],
-      [
-       "Block",
-       "+13",
-       "Rare"
-      ],
-      [
-       "MP",
-       "+23",
-       "Common"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -18168,11 +18147,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3294
+     "value": 3306
     }
    ],
    "title": {
-    "ownedCount": 262,
+    "ownedCount": 263,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -18190,8 +18169,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 92,
-      "ownedPercent": 85,
+      "ownedCount": 93,
+      "ownedPercent": 86,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -18307,8 +18286,8 @@
       "id": 46,
       "name": "Azphel",
       "open": 1,
-      "openNodeCount": 42,
-      "openPercent": 28,
+      "openNodeCount": 46,
+      "openPercent": 30,
       "totalNodeCount": 152
      },
      {
@@ -18890,7 +18869,7 @@
      "2|4|Common|0|PvP Evasion",
      "2|1|Common|0|PvP Critical Hit",
      "3|1|Rare|0|PvP Accuracy, PvP Evasion",
-     "2|15|Common|0|PvP Accuracy",
+     "2|15|Common|1|PvP Accuracy",
      "2|13|Common|1|PvP Defense",
      "2|10|Common|0|PvP Accuracy",
      "3|9|Common|1|PvP Defense",
@@ -18958,7 +18937,7 @@
      "9|3|Rare|0|PvP Accuracy, PvP Evasion",
      "9|1|Common|0|PvP Evasion",
      "8|15|Unique|1|PvP Damage Boost",
-     "9|15|Common|0|PvP Critical Hit",
+     "9|15|Common|1|PvP Critical Hit",
      "9|11|Common|0|PvP Attack",
      "9|10|Common|0|PvP Evasion",
      "9|9|Rare|1|PvP Critical Hit, PvP Critical Hit Resist",
@@ -18967,7 +18946,7 @@
      "10|3|Common|0|PvP Critical Hit",
      "10|2|Common|0|PvP Accuracy",
      "10|1|Rare|0|PvP Critical Hit, PvP Critical Hit Resist",
-     "10|15|Common|0|PvP Critical Hit Resist",
+     "10|15|Common|1|PvP Critical Hit Resist",
      "10|13|Rare|0|PvP Attack, PvP Defense",
      "10|12|Common|0|PvP Accuracy",
      "10|11|Common|0|PvP Critical Hit",
@@ -18995,7 +18974,7 @@
      "13|10|Common|1|PvP Critical Hit Resist",
      "13|9|Rare|1|PvP Accuracy, PvP Evasion",
      "13|8|Common|1|Max HP",
-     "13|7|Common|0|PvP Defense",
+     "13|7|Common|1|PvP Defense",
      "13|6|Legend|0|Status Effect Chance",
      "13|5|Common|0|PvP Critical Hit",
      "13|4|Common|0|Max MP",
@@ -19552,9 +19531,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_020.png",
-     "id": 40202000,
-     "name": "Dead Ego Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_016.png",
+     "id": 40401600,
+     "name": "Ornate Golden Motif Wings"
     }
    },
    "pcId": 19,
@@ -44575,8 +44554,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 03:34 UTC",
+ "updated": "2026-12-18 04:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 04:02",
+   "n": "DeathRunner",
+   "x": "new Afflicted Bakarma Necklace +15"
+  },
+  {
+   "t": "2026-12-18 04:02",
+   "n": "DeathRunner",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-18 04:02",
+   "n": "DeathRunner",
+   "x": "opened 4 Daevanion nodes"
+  },
   {
    "t": "2026-12-18 03:03",
    "n": "uTril",
@@ -46061,21 +46055,6 @@
    "t": "2026-12-12 21:03",
    "n": "iLen",
    "x": "skills up: Power of the Storm 20"
-  },
-  {
-   "t": "2026-12-12 20:33",
-   "n": "iLen",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-12-12 20:32",
-   "n": "DeathRunner",
-   "x": "skills up: Revitalization Contract 17"
-  },
-  {
-   "t": "2026-12-12 20:03",
-   "n": "iLen",
-   "x": "new Nuakum Breastplate +10"
   }
  ]
 }

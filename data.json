@@ -19889,14 +19889,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 204833,
+     "cp": 205633,
      "il": 3113
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 204833,
+   "cp": 205633,
    "il": 3113,
    "gear": [
     {
@@ -20299,7 +20299,7 @@
      ]
     },
     {
-     "slotPosName": "Earring1",
+     "slotPosName": "Earring2",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
      "enchantLevel": 15,
@@ -20337,7 +20337,7 @@
      ]
     },
     {
-     "slotPosName": "Earring2",
+     "slotPosName": "Earring1",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
      "enchantLevel": 14,
@@ -22040,7 +22040,7 @@
       "id": 15160000,
       "name": "Steel Barrier",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -44680,8 +44680,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 14:34 UTC",
+ "updated": "2026-12-18 15:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 15:02",
+   "n": "IBrook",
+   "x": "Enraged Kromede Earrings +14 → +15"
+  },
+  {
+   "t": "2026-12-18 15:02",
+   "n": "IBrook",
+   "x": "Enraged Kromede Earrings +15 → +14"
+  },
+  {
+   "t": "2026-12-18 15:02",
+   "n": "IBrook",
+   "x": "skills up: Steel Barrier 18"
+  },
   {
    "t": "2026-12-18 11:33",
    "n": "iLen",
@@ -46166,21 +46181,6 @@
    "t": "2026-12-13 02:03",
    "n": "iLen",
    "x": "skills up: Earth's Promise 15"
-  },
-  {
-   "t": "2026-12-13 01:06",
-   "n": "DeathRunner",
-   "x": "skills up: Ambush Stance 18"
-  },
-  {
-   "t": "2026-12-13 00:43",
-   "n": "CutieCatty",
-   "x": "Nuakum Cloak +10 → +12"
-  },
-  {
-   "t": "2026-12-13 00:43",
-   "n": "CutieCatty",
-   "x": "opened 7 Daevanion nodes"
   }
  ]
 }

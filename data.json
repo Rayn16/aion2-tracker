@@ -5054,14 +5054,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 95344,
+     "cp": 95540,
      "il": 2261
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 95344,
+   "cp": 95540,
    "il": 2261,
    "gear": [
     {
@@ -19868,14 +19868,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 210385,
+     "cp": 212281,
      "il": 3158
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 210385,
+   "cp": 212281,
    "il": 3158,
    "gear": [
     {
@@ -28966,15 +28966,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 23403,
-     "il": 366
+     "cp": 24877,
+     "il": 446
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 22,
-   "cp": 23403,
-   "il": 366,
+   "cp": 24877,
+   "il": 446,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29205,6 +29205,38 @@
      ]
     },
     {
+     "slotPosName": "Rune1",
+     "name": "Clash Rune",
+     "grade": "Special",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Quest"
+     ]
+    },
+    {
+     "slotPosName": "Rune2",
+     "name": "Clash Rune",
+     "grade": "Special",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Quest"
+     ]
+    },
+    {
      "slotPosName": "Amulet",
      "name": "Revelation Amulet",
      "grade": "Legend",
@@ -29281,11 +29313,11 @@
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +0.6%",
-      "Evasion increase +0.6%"
+      "Accuracy increase +1.4%",
+      "Evasion increase +1.4%"
      ],
      "type": "Freedom",
-     "value": 6
+     "value": 14
     },
     {
      "name": "Illusion [Kaisinel]",
@@ -29326,11 +29358,11 @@
     {
      "name": "Death [Triniel]",
      "statSecondList": [
-      "Critical Hit increase +0.6%",
-      "Restoration Penetration +0.6%"
+      "Critical Hit increase +1.4%",
+      "Restoration Penetration +1.4%"
      ],
      "type": "Death",
-     "value": 6
+     "value": 14
     },
     {
      "name": "Wisdom [Lumiel]",
@@ -29363,11 +29395,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 366
+     "value": 446
     }
    ],
    "title": {
-    "ownedCount": 51,
+    "ownedCount": 111,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -29382,8 +29414,8 @@
       "grade": "Legend",
       "id": 23010019,
       "name": "Varian to the Bone",
-      "ownedCount": 16,
-      "ownedPercent": 15,
+      "ownedCount": 31,
+      "ownedPercent": 30,
       "statList": [
        {
         "desc": "Back Attack Critical Hit +10"
@@ -29407,8 +29439,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 17,
-      "ownedPercent": 16,
+      "ownedCount": 39,
+      "ownedPercent": 36,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -29432,8 +29464,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 18,
-      "ownedPercent": 18,
+      "ownedCount": 41,
+      "ownedPercent": 41,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -30301,14 +30333,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 164585,
+     "cp": 164587,
      "il": 2696
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 164585,
+   "cp": 164587,
    "il": 2696,
    "gear": [
     {
@@ -34008,14 +34040,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 184334,
+     "cp": 184358,
      "il": 2897
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 184334,
+   "cp": 184358,
    "il": 2897,
    "gear": [
     {
@@ -44659,8 +44691,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 21:04 UTC",
+ "updated": "2026-12-18 21:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 21:32",
+   "n": "iAyame",
+   "x": "new Clash Rune +0"
+  },
+  {
+   "t": "2026-12-18 21:32",
+   "n": "iAyame",
+   "x": "new Clash Rune +0"
+  },
+  {
+   "t": "2026-12-18 21:32",
+   "n": "iAyame",
+   "x": "60 new titles"
+  },
   {
    "t": "2026-12-18 20:32",
    "n": "IBrook",
@@ -46145,21 +46192,6 @@
    "t": "2026-12-13 17:33",
    "n": "iLen",
    "x": "Chalice of Vigor +0 → +4"
-  },
-  {
-   "t": "2026-12-13 17:33",
-   "n": "iLen",
-   "x": "Parchment of Vigor +0 → +4"
-  },
-  {
-   "t": "2026-12-13 17:33",
-   "n": "iLen",
-   "x": "new Bell of Magic +0"
-  },
-  {
-   "t": "2026-12-13 17:33",
-   "n": "iLen",
-   "x": "new Mirror of Magic +0"
   }
  ]
 }

@@ -3155,7 +3155,38 @@
      "name": "Aulamus Ring",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "HP",
+       "+30",
+       "Common"
+      ],
+      [
+       "MP",
+       "+15",
+       "Common"
+      ],
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ],
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
     },
     {
      "slotPosName": "Ring1",
@@ -3354,7 +3385,13 @@
      "name": "Bell of Magic",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
+     "max": 3,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     },
     {
      "slotPosName": "Arcana5",
@@ -5014,13 +5051,18 @@
      "date": "2026-12-17",
      "cp": 89598,
      "il": 2101
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 95344,
+     "il": 2261
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 89598,
-   "il": 2101,
+   "cp": 95344,
+   "il": 2261,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5141,38 +5183,7 @@
      "name": "Vakron Greaves",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Pants.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+30",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+1",
-       "Common"
-      ],
-      [
-       "Defense",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Pants.png"
     },
     {
      "slotPosName": "Helmet",
@@ -5491,38 +5502,7 @@
      "name": "Aulamus Ring",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "MP",
-       "+15",
-       "Common"
-      ],
-      [
-       "HP",
-       "+60",
-       "Rare"
-      ],
-      [
-       "Critical Hit Resist",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+7",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png"
     },
     {
      "slotPosName": "Ring2",
@@ -5680,10 +5660,10 @@
     {
      "slotPosName": "Arcana1",
      "name": "Chalice of Magic",
-     "grade": "Rare",
+     "grade": "Unique",
      "enchantLevel": 0,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_DefenceSet2.png",
-     "max": 3,
+     "max": 5,
      "slots": 0,
      "stones": [],
      "godSlots": 0,
@@ -5693,10 +5673,10 @@
     {
      "slotPosName": "Arcana2",
      "name": "Parchment of Magic",
-     "grade": "Rare",
+     "grade": "Unique",
      "enchantLevel": 0,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_DefenceSet2.png",
-     "max": 3,
+     "max": 5,
      "slots": 0,
      "stones": [],
      "godSlots": 0,
@@ -5705,11 +5685,11 @@
     },
     {
      "slotPosName": "Arcana3",
-     "name": "Compass of Vigor",
-     "grade": "Rare",
+     "name": "Compass of Magic",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
-     "max": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_DefenceSet2.png",
+     "max": 5,
      "slots": 0,
      "stones": [],
      "godSlots": 0,
@@ -5719,10 +5699,10 @@
     {
      "slotPosName": "Arcana4",
      "name": "Bell of Magic",
-     "grade": "Legend",
+     "grade": "Unique",
      "enchantLevel": 0,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
-     "max": 4,
+     "max": 5,
      "slots": 0,
      "stones": [],
      "godSlots": 0,
@@ -5732,10 +5712,10 @@
     {
      "slotPosName": "Arcana5",
      "name": "Mirror of Magic",
-     "grade": "Legend",
+     "grade": "Unique",
      "enchantLevel": 0,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_DefenceSet2.png",
-     "max": 4,
+     "max": 5,
      "slots": 0,
      "stones": [],
      "godSlots": 0,
@@ -5805,11 +5785,11 @@
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +4%",
-      "Evasion increase +4%"
+      "Accuracy increase +2.8%",
+      "Evasion increase +2.8%"
      ],
      "type": "Freedom",
-     "value": 40
+     "value": 28
     },
     {
      "name": "Illusion [Kaisinel]",
@@ -5841,53 +5821,53 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +2.2%",
-      "Perfect Resist +2.2%"
+      "Attack increase +2.6%",
+      "Perfect Resist +2.6%"
      ],
      "type": "Destruction",
-     "value": 22
+     "value": 26
     },
     {
      "name": "Death [Triniel]",
      "statSecondList": [
-      "Critical Hit increase +3.2%",
-      "Restoration Penetration +3.2%"
+      "Critical Hit increase +5.2%",
+      "Restoration Penetration +5.2%"
      ],
      "type": "Death",
-     "value": 32
+     "value": 52
     },
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -3.5%",
-      "Double Chance +3.5%"
+      "MP Cost -3.9%",
+      "Double Chance +3.9%"
      ],
      "type": "Wisdom",
-     "value": 35
+     "value": 39
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +3.5%",
-      "Endurance +3.5%"
+      "MP increase +4.3%",
+      "Endurance +4.3%"
      ],
      "type": "Destiny",
-     "value": 35
+     "value": 43
     },
     {
      "name": "Space [Israphel]",
      "statSecondList": [
-      "Move Speed +4.8%",
-      "Block increase +4.8%"
+      "Move Speed +5.6%",
+      "Block increase +5.6%"
      ],
      "type": "Space",
-     "value": 48
+     "value": 56
     },
     {
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2101
+     "value": 2261
     }
    ],
    "title": {
@@ -6755,7 +6735,7 @@
       "id": 17010000,
       "name": "Earth's Retribution",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -6765,7 +6745,7 @@
       "id": 17040000,
       "name": "Judgment Thunder",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -6775,7 +6755,7 @@
       "id": 17080000,
       "name": "Debilitating Mark",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -6805,7 +6785,7 @@
       "id": 17370000,
       "name": "Lightning Strike Scattershot",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -6845,7 +6825,7 @@
       "id": 17120000,
       "name": "Radiant Recovery",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -6865,7 +6845,7 @@
       "id": 17240000,
       "name": "Defiance",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 3
      },
      {
       "acquired": 1,
@@ -6875,7 +6855,7 @@
       "id": 17710000,
       "name": "Warm Benediction",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -6885,7 +6865,7 @@
       "id": 17720000,
       "name": "Empyrean Lords' Benediction",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 7
      },
      {
       "acquired": 1,
@@ -6905,7 +6885,7 @@
       "id": 17740000,
       "name": "Healing Enhancement",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -6915,7 +6895,7 @@
       "id": 17750000,
       "name": "Immortal Veil",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -6925,7 +6905,7 @@
       "id": 17760000,
       "name": "Heal Block",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -6965,7 +6945,7 @@
       "id": 17800000,
       "name": "Radiant Benediction",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -7386,13 +7366,18 @@
      "date": "2026-12-17",
      "cp": 194779,
      "il": 2947
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 194890,
+     "il": 2951
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 194779,
-   "il": 2947,
+   "cp": 194890,
+   "il": 2951,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8018,16 +8003,7 @@
      "name": "Clash Rune",
      "grade": "Special",
      "enchantLevel": 4,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
-     "max": 10,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
     },
     {
      "slotPosName": "Amulet",
@@ -8252,7 +8228,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2947
+     "value": 2951
     }
    ],
    "title": {
@@ -8382,8 +8358,8 @@
       "id": 85,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 77,
-      "openPercent": 51,
+      "openNodeCount": 80,
+      "openPercent": 53,
       "totalNodeCount": 152
      },
      {
@@ -8912,7 +8888,7 @@
      "12|10|Common|0|Boss Defense",
      "12|4|Rare|1|PvE Attack, PvE Defense",
      "12|6|Legend|0|Critical Hit Resist",
-     "11|14|Common|0|Boss Defense",
+     "11|14|Common|1|Boss Defense",
      "11|15|Rare|0|PvE Accuracy, PvE Evasion",
      "12|2|Common|1|PvE Evasion",
      "11|12|Legend|0|Boss Damage Tolerance",
@@ -8928,7 +8904,7 @@
      "13|3|Common|1|PvE Defense",
      "12|11|Common|0|PvE Attack",
      "12|12|Common|0|PvE Accuracy",
-     "12|14|Common|0|PvE Attack",
+     "12|14|Common|1|PvE Attack",
      "14|9|Common|1|PvE Attack",
      "14|10|Legend|1|Critical Hit Resist",
      "14|11|Common|1|PvE Defense",
@@ -8937,7 +8913,7 @@
      "14|7|Rare|0|PvE Attack, PvE Defense",
      "14|1|Common|1|Boss Attack",
      "14|3|Legend|1|Critical Hit",
-     "13|12|Rare|0|PvE Attack, PvE Defense",
+     "13|12|Rare|1|PvE Attack, PvE Defense",
      "13|14|Legend|1|Boss Damage Boost",
      "13|15|Common|1|PvE Defense",
      "15|13|Rare|1|Boss Attack, Boss Defense",
@@ -9711,6 +9687,11 @@
      "date": "2026-12-17",
      "cp": 48995,
      "il": 1114
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 48995,
+     "il": 1114
     }
    ],
    "server": "Tassin",
@@ -9851,15 +9832,7 @@
      "name": "Liberator Cloak",
      "grade": "Legend",
      "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Cape.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Cape.png"
     },
     {
      "slotPosName": "Belt",
@@ -13493,6 +13466,11 @@
      "date": "2026-12-17",
      "cp": 91449,
      "il": 1827
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 91449,
+     "il": 1827
     }
    ],
    "server": "Tassin",
@@ -13968,38 +13946,7 @@
      "name": "Aulamus Ring",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Evasion Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ],
-      [
-       "Defense",
-       "+10",
-       "Common"
-      ],
-      [
-       "HP",
-       "+30",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png"
     },
     {
      "slotPosName": "Ring1",
@@ -15754,6 +15701,11 @@
     },
     {
      "date": "2026-12-17",
+     "cp": 40128,
+     "il": 647
+    },
+    {
+     "date": "2026-12-18",
      "cp": 40128,
      "il": 647
     }
@@ -19685,13 +19637,18 @@
      "date": "2026-12-17",
      "cp": 200089,
      "il": 2975
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 203388,
+     "il": 3012
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 200089,
-   "il": 2975,
+   "cp": 203388,
+   "il": 3012,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19777,7 +19734,7 @@
      "slotPosName": "Torso",
      "name": "Nuakum Breastplate",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 14,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
      "max": 15,
      "slots": 4,
@@ -19815,7 +19772,7 @@
      "slotPosName": "Pants",
      "name": "Nuakum Greaves",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 14,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
      "max": 15,
      "slots": 4,
@@ -19853,7 +19810,7 @@
      "slotPosName": "Helmet",
      "name": "Nuakum Helm",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 14,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
      "max": 15,
      "slots": 4,
@@ -19930,44 +19887,13 @@
      "name": "Nuakum Gloves",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "HP",
-       "+100",
-       "Legend"
-      ],
-      [
-       "Critical Hit Resist",
-       "+10",
-       "Legend"
-      ],
-      [
-       "Critical Hit Resist",
-       "+7",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png"
     },
     {
      "slotPosName": "Boots",
      "name": "Nuakum Boots",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 14,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
@@ -20093,6 +20019,44 @@
      ]
     },
     {
+     "slotPosName": "Earring2",
+     "name": "Enraged Kromede Earrings",
+     "grade": "Unique",
+     "enchantLevel": 14,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "HP",
+       "+130",
+       "Legend"
+      ],
+      [
+       "Attack",
+       "+8",
+       "Legend"
+      ],
+      [
+       "Attack",
+       "+8",
+       "Legend"
+      ],
+      [
+       "Attack",
+       "+2",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
      "slotPosName": "Earring1",
      "name": "Enraged Kromede Earrings",
      "grade": "Unique",
@@ -20131,48 +20095,10 @@
      ]
     },
     {
-     "slotPosName": "Earring2",
-     "name": "Enraged Kromede Earrings",
-     "grade": "Unique",
-     "enchantLevel": 13,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+130",
-       "Legend"
-      ],
-      [
-       "Attack",
-       "+8",
-       "Legend"
-      ],
-      [
-       "Attack",
-       "+8",
-       "Legend"
-      ],
-      [
-       "Attack",
-       "+2",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
      "slotPosName": "Ring2",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 14,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
@@ -20400,10 +20326,10 @@
     },
     {
      "slotPosName": "Arcana4",
-     "name": "Bell of Magic",
+     "name": "Bell of Punishment",
      "grade": "Unique",
      "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png",
      "max": 5,
      "slots": 0,
      "stones": [],
@@ -20522,11 +20448,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +7.4%",
-      "Perfect Resist +7.4%"
+      "Attack increase +7.7%",
+      "Perfect Resist +7.7%"
      ],
      "type": "Destruction",
-     "value": 74
+     "value": 77
     },
     {
      "name": "Death [Triniel]",
@@ -20568,7 +20494,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2975
+     "value": 3012
     }
    ],
    "title": {
@@ -20698,8 +20624,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 84,
-      "openPercent": 55,
+      "openNodeCount": 91,
+      "openPercent": 60,
       "totalNodeCount": 152
      },
      {
@@ -20716,8 +20642,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 10,
-      "openPercent": 7,
+      "openNodeCount": 16,
+      "openPercent": 11,
       "totalNodeCount": 152
      }
     ]
@@ -21195,8 +21121,8 @@
      "8|15|Unique|1|PvE Damage Tolerance",
      "9|3|Common|1|PvE Defense",
      "9|2|Rare|1|PvE Accuracy, PvE Evasion",
-     "9|5|Legend|0|Boss Damage Tolerance",
-     "9|4|Common|0|PvE Evasion",
+     "9|5|Legend|1|Boss Damage Tolerance",
+     "9|4|Common|1|PvE Evasion",
      "9|6|Common|0|Boss Defense",
      "8|8|Start|1|Ariel - Start",
      "8|7|Common|0|PvE Defense",
@@ -21205,22 +21131,22 @@
      "8|13|Common|0|Max MP",
      "10|2|Common|1|Boss Attack",
      "10|4|Common|0|PvE Attack",
-     "10|6|Common|0|Boss Attack",
+     "10|6|Common|1|Boss Attack",
      "10|8|Common|1|Max MP",
-     "10|7|Rare|0|Boss Attack, Boss Defense",
+     "10|7|Rare|1|Boss Attack, Boss Defense",
      "9|8|Common|1|PvE Attack",
      "9|11|Common|0|Boss Defense",
      "9|10|Common|0|Boss Attack",
-     "9|13|Common|0|PvE Accuracy",
+     "9|13|Common|1|PvE Accuracy",
      "9|12|Rare|0|Boss Attack, Boss Defense",
      "9|15|Common|1|Max HP",
-     "9|14|Rare|0|PvE Attack, PvE Defense",
+     "9|14|Rare|1|PvE Attack, PvE Defense",
      "11|3|Common|0|Boss Defense",
      "11|2|Legend|1|Boss Damage Boost",
      "11|4|Common|0|PvE Accuracy",
      "11|6|Common|0|PvE Defense",
      "11|9|Common|1|PvE Defense",
-     "10|10|Legend|0|Critical Hit",
+     "10|10|Legend|1|Critical Hit",
      "10|9|Common|1|PvE Evasion",
      "10|12|Common|0|PvE Evasion",
      "10|15|Common|1|PvE Defense",
@@ -21482,7 +21408,7 @@
      "4|7|Common|0|Max HP",
      "4|8|Common|0|Critical Hit Resist",
      "5|14|Common|0|Block",
-     "5|12|Rare|0|Increases Max HP",
+     "5|12|Rare|1|Increases Max HP",
      "6|3|Common|0|Critical Hit Resist",
      "6|1|Legend|0|Restoration",
      "6|2|Common|0|Attack",
@@ -21490,7 +21416,7 @@
      "5|4|Rare|0|Increases Max HP",
      "5|5|Common|0|Accuracy",
      "5|10|Common|0|Max HP",
-     "5|11|Common|0|Attack",
+     "5|11|Common|1|Attack",
      "5|8|Common|0|Critical Hit",
      "5|9|Legend|0|Endurance",
      "6|15|Rare|0|Defense, Critical Hit",
@@ -21501,7 +21427,7 @@
      "7|5|Legend|0|Restoration Penetration",
      "7|3|Rare|0|Attack, Block",
      "6|5|Common|0|Critical Hit",
-     "6|11|Common|0|Critical Hit Resist",
+     "6|11|Common|1|Critical Hit Resist",
      "6|9|Common|0|Accuracy",
      "8|1|Unique|0|Weapon Damage Tolerance",
      "7|15|Common|0|Accuracy",
@@ -21513,15 +21439,15 @@
      "7|7|Rare|1|Accuracy, Critical Hit Resist",
      "7|12|Common|0|Block",
      "7|13|Legend|0|Restoration",
-     "7|10|Rare|0|Defense, Accuracy",
-     "7|11|Common|0|Max HP",
+     "7|10|Rare|1|Defense, Accuracy",
+     "7|11|Common|1|Max HP",
      "9|3|Legend|0|Endurance",
      "8|15|Unique|0|Weapon Damage Tolerance",
      "9|1|Common|0|Block",
      "9|6|Rare|1|Defense, Critical Hit",
      "9|7|Common|1|Accuracy",
      "9|4|Common|0|Accuracy",
-     "9|5|Common|0|Max HP",
+     "9|5|Common|1|Max HP",
      "8|10|Common|1|Critical Hit Resist",
      "8|8|Start|1|Marchutan - Start",
      "8|12|Common|0|Accuracy",
@@ -21731,7 +21657,7 @@
       "id": 15730000,
       "name": "Cold Snap",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -21761,7 +21687,7 @@
       "id": 15770000,
       "name": "Grace of Resistance",
       "needLevel": 1,
-      "skillLevel": 6
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -21821,7 +21747,7 @@
       "id": 15160000,
       "name": "Steel Barrier",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -21937,10 +21863,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Kalnif_02.png",
-     "id": 1098,
-     "level": 3,
-     "name": "Modified Karnif"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Tayga_01.png",
+     "id": 1106,
+     "level": 2,
+     "name": "Tayga"
     },
     "wing": {
      "enchantLevel": 0,
@@ -22181,6 +22107,11 @@
      "date": "2026-12-17",
      "cp": 23827,
      "il": 496
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 23827,
+     "il": 496
     }
    ],
    "server": "Tassin",
@@ -22269,15 +22200,7 @@
      "name": "Faith Pauldrons",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0152_T04_Shoulder.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Expedition"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0152_T04_Shoulder.png"
     },
     {
      "slotPosName": "Gloves",
@@ -22360,15 +22283,7 @@
      "name": "Old Mercenary Commander Earrings",
      "grade": "Common",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0014.png",
-     "max": 5,
-     "slots": 1,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0014.png"
     },
     {
      "slotPosName": "Earring1",
@@ -23605,6 +23520,11 @@
      "date": "2026-12-17",
      "cp": 91749,
      "il": 1861
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 91749,
+     "il": 1861
     }
    ],
    "server": "Tassin",
@@ -23855,15 +23775,7 @@
      "name": "Noble Belt",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png",
-     "max": 10,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Substance Morph"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png"
     },
     {
      "slotPosName": "Necklace",
@@ -25537,6 +25449,11 @@
      "date": "2026-12-17",
      "cp": 25540,
      "il": 450
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 25540,
+     "il": 450
     }
    ],
    "server": "Tassin",
@@ -26901,6 +26818,11 @@
     },
     {
      "date": "2026-12-17",
+     "cp": 43620,
+     "il": 799
+    },
+    {
+     "date": "2026-12-18",
      "cp": 43620,
      "il": 799
     }
@@ -28745,6 +28667,11 @@
      "date": "2026-12-17",
      "cp": 22254,
      "il": 361
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 22254,
+     "il": 361
     }
    ],
    "server": "Tassin",
@@ -28849,15 +28776,7 @@
      "name": "Outsider Gloves",
      "grade": "Common",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0038_T05_Gloves.png",
-     "max": 5,
-     "slots": 1,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0038_T05_Gloves.png"
     },
     {
      "slotPosName": "Boots",
@@ -32409,6 +32328,11 @@
      "date": "2026-12-17",
      "cp": 25763,
      "il": 472
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 25763,
+     "il": 472
     }
    ],
    "server": "Tassin",
@@ -32557,15 +32481,7 @@
      "name": "Noble Belt",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_018.png",
-     "max": 10,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_018.png"
     },
     {
      "slotPosName": "Necklace",
@@ -36113,6 +36029,11 @@
      "date": "2026-12-17",
      "cp": 76843,
      "il": 1493
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 76843,
+     "il": 1493
     }
    ],
    "server": "Tassin",
@@ -38305,6 +38226,11 @@
      "date": "2026-12-17",
      "cp": 70335,
      "il": 1268
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 70335,
+     "il": 1268
     }
    ],
    "server": "Tassin",
@@ -38514,33 +38440,7 @@
      "name": "Anguish Gloves",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0032_T05_Gloves.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [
-      [
-       "Accuracy Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ],
-      [
-       "Block",
-       "+10",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0032_T05_Gloves.png"
     },
     {
      "slotPosName": "Boots",
@@ -42301,6 +42201,11 @@
      "date": "2026-12-17",
      "cp": 88584,
      "il": 1985
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 88584,
+     "il": 1985
     }
    ],
    "server": "Tassin",
@@ -42976,13 +42881,7 @@
      "name": "Parchment of Magic",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_DefenceSet2.png",
-     "max": 3,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": []
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_DefenceSet2.png"
     },
     {
      "slotPosName": "Arcana3",
@@ -44403,8 +44302,68 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 00:02 UTC",
+ "updated": "2026-12-18 00:42 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 00:40",
+   "n": "CutieCatty",
+   "x": "opened 3 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-18 00:39",
+   "n": "CuteCatty",
+   "x": "new Compass of Magic +0"
+  },
+  {
+   "t": "2026-12-18 00:39",
+   "n": "CuteCatty",
+   "x": "skills up: Earth's Retribution 14, Judgment Thunder 14, Debilitating Mark 16, Lightning Strike Scattershot 12 and 6 more"
+  },
+  {
+   "t": "2026-12-18 00:34",
+   "n": "IBrook",
+   "x": "Nuakum Breastplate +13 → +14"
+  },
+  {
+   "t": "2026-12-18 00:34",
+   "n": "IBrook",
+   "x": "Nuakum Greaves +13 → +14"
+  },
+  {
+   "t": "2026-12-18 00:34",
+   "n": "IBrook",
+   "x": "Nuakum Helm +13 → +14"
+  },
+  {
+   "t": "2026-12-18 00:34",
+   "n": "IBrook",
+   "x": "Nuakum Boots +13 → +14"
+  },
+  {
+   "t": "2026-12-18 00:34",
+   "n": "IBrook",
+   "x": "Enraged Kromede Earrings +13 → +14"
+  },
+  {
+   "t": "2026-12-18 00:34",
+   "n": "IBrook",
+   "x": "Enraged Kromede Ring +13 → +14"
+  },
+  {
+   "t": "2026-12-18 00:34",
+   "n": "IBrook",
+   "x": "new Bell of Punishment +3"
+  },
+  {
+   "t": "2026-12-18 00:34",
+   "n": "IBrook",
+   "x": "opened 13 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-18 00:34",
+   "n": "IBrook",
+   "x": "skills up: Cold Snap 15, Steel Barrier 17"
+  },
   {
    "t": "2026-12-17 20:33",
    "n": "uTril",
@@ -45844,66 +45803,6 @@
    "t": "2026-12-12 00:35",
    "n": "IBrook",
    "x": "Nuakum Gloves +12 → +13"
-  },
-  {
-   "t": "2026-12-12 00:35",
-   "n": "IBrook",
-   "x": "Nuakum Boots +11 → +12"
-  },
-  {
-   "t": "2026-12-12 00:35",
-   "n": "IBrook",
-   "x": "Nuakum Cloak +11 → +12"
-  },
-  {
-   "t": "2026-12-12 00:35",
-   "n": "IBrook",
-   "x": "Enraged Kromede Necklace +12 → +13"
-  },
-  {
-   "t": "2026-12-12 00:35",
-   "n": "IBrook",
-   "x": "Enraged Kromede Earrings +11 → +13"
-  },
-  {
-   "t": "2026-12-12 00:35",
-   "n": "IBrook",
-   "x": "Enraged Kromede Ring +12 → +13"
-  },
-  {
-   "t": "2026-12-12 00:35",
-   "n": "IBrook",
-   "x": "Enraged Kromede Ring +11 → +12"
-  },
-  {
-   "t": "2026-12-12 00:35",
-   "n": "IBrook",
-   "x": "Ascension Bracelet +11 → +13"
-  },
-  {
-   "t": "2026-12-12 00:35",
-   "n": "IBrook",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-12 00:35",
-   "n": "IBrook",
-   "x": "opened 18 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-12 00:35",
-   "n": "IBrook",
-   "x": "skills up: Cold Storm 17"
-  },
-  {
-   "t": "2026-12-12 00:35",
-   "n": "DeathRunner",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-12 00:35",
-   "n": "DeathRunner",
-   "x": "skills up: Heart Gore 19, Exploit Weakness 22, Rear Smite 26, Ambush Stance 17"
   }
  ]
 }

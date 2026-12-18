@@ -7431,15 +7431,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 199870,
-     "il": 3037
+     "cp": 200075,
+     "il": 3038
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 199870,
-   "il": 3037,
+   "cp": 200075,
+   "il": 3038,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8291,7 +8291,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3037
+     "value": 3038
     }
    ],
    "title": {
@@ -8439,8 +8439,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 5,
-      "openPercent": 3,
+      "openNodeCount": 6,
+      "openPercent": 4,
       "totalNodeCount": 152
      }
     ]
@@ -9186,7 +9186,7 @@
      "5|2|Common|0|Defense",
      "4|12|Common|0|Critical Hit",
      "4|14|Common|0|Critical Hit Resist",
-     "4|8|Common|0|Critical Hit Resist",
+     "4|8|Common|1|Critical Hit Resist",
      "4|7|Common|0|Max HP",
      "4|4|Common|0|Critical Hit Resist",
      "4|3|Common|0|Accuracy",
@@ -30322,15 +30322,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 160759,
-     "il": 2688
+     "cp": 160965,
+     "il": 2689
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 160759,
-   "il": 2688,
+   "cp": 160965,
+   "il": 2689,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -31011,7 +31011,7 @@
      "slotPosName": "Arcana2",
      "name": "Parchment of Vigor",
      "grade": "Unique",
-     "enchantLevel": 4,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png",
      "max": 5,
      "slots": 0,
@@ -31139,11 +31139,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +3.9%",
-      "Restoration +3.9%"
+      "HP increase +4%",
+      "Restoration +4%"
      ],
      "type": "Life",
-     "value": 39
+     "value": 40
     },
     {
      "name": "Time [Siel]",
@@ -31203,7 +31203,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2688
+     "value": 2689
     }
    ],
    "title": {
@@ -32108,7 +32108,7 @@
       "id": 18100000,
       "name": "Dark Crush",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 21
      },
      {
       "acquired": 1,
@@ -32414,10 +32414,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Guardit_02.png",
-     "id": 1197,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Zaif_01_CV02.png",
+     "id": 1125,
      "level": 2,
-     "name": "Watcher Guardite"
+     "name": "Aberrant Zaif"
     },
     "wing": {
      "enchantLevel": 0,
@@ -44680,8 +44680,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 06:03 UTC",
+ "updated": "2026-12-18 06:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 06:34",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-18 06:33",
+   "n": "iLen",
+   "x": "Parchment of Vigor +4 → +5"
+  },
+  {
+   "t": "2026-12-18 06:33",
+   "n": "iLen",
+   "x": "skills up: Dark Crush 21"
+  },
   {
    "t": "2026-12-18 06:03",
    "n": "CutieCatty",
@@ -46166,21 +46181,6 @@
    "t": "2026-12-13 00:42",
    "n": "uTril",
    "x": "Enraged Kromede Ring +10 → +11"
-  },
-  {
-   "t": "2026-12-13 00:42",
-   "n": "uTril",
-   "x": "Ascension Bracelet +10 → +11"
-  },
-  {
-   "t": "2026-12-13 00:42",
-   "n": "uTril",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-13 00:42",
-   "n": "uTril",
-   "x": "opened 5 Daevanion nodes"
   }
  ]
 }

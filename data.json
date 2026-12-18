@@ -28987,14 +28987,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 22510,
+     "cp": 23106,
      "il": 361
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 22,
-   "cp": 22510,
+   "cp": 23106,
    "il": 361,
    "gear": [
     {
@@ -29270,10 +29270,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.1%"
+      "HP increase +1.2%"
      ],
      "type": "CON",
-     "value": 11
+     "value": 12
     },
     {
      "name": "Precision",
@@ -30082,10 +30082,10 @@
     },
     "wing": {
      "enchantLevel": 0,
-     "grade": "Common",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_006A.png",
-     "id": 40200601,
-     "name": "Lesser Daeva Wings"
+     "grade": "Unique",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_003.png",
+     "id": 40400300,
+     "name": "Radiant Love Wings"
     },
     "wingSkin": {
      "enchantLevel": null,
@@ -30322,14 +30322,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 160965,
+     "cp": 160974,
      "il": 2689
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 160965,
+   "cp": 160974,
    "il": 2689,
    "gear": [
     {
@@ -31089,10 +31089,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +4.6%"
+      "HP increase +4.7%"
      ],
      "type": "CON",
-     "value": 46
+     "value": 47
     },
     {
      "name": "Precision",
@@ -44680,7 +44680,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 08:04 UTC",
+ "updated": "2026-12-18 08:34 UTC",
  "feed": [
   {
    "t": "2026-12-18 08:04",

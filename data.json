@@ -5054,15 +5054,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 95540,
-     "il": 2261
+     "cp": 97062,
+     "il": 2294
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 95540,
-   "il": 2261,
+   "cp": 97062,
+   "il": 2294,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5423,41 +5423,29 @@
     },
     {
      "slotPosName": "Necklace",
-     "name": "Berk Necklace",
+     "name": "Leaping Daeva Necklace",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0066.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0072.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Critical Hit Resist",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "HP",
-       "+30",
-       "Common"
-      ],
-      [
-       "Block",
-       "+7",
-       "Common"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "src": []
+    },
+    {
+     "slotPosName": "Earring2",
+     "name": "Leaping Daeva Earrings",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0072.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     },
     {
      "slotPosName": "Earring1",
@@ -5495,37 +5483,6 @@
       "Reward Chest",
       "Expedition",
       "Sanctuary"
-     ]
-    },
-    {
-     "slotPosName": "Earring2",
-     "name": "Liberator Earrings",
-     "grade": "Legend",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0071.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [
-      [
-       "Evasion Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "Accuracy Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "Evasion Bonus",
-       "+7",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
      ]
     },
     {
@@ -5823,11 +5780,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +4.8%",
-      "Critical Hit increase +4.8%"
+      "Accuracy increase +5.7%",
+      "Critical Hit increase +5.7%"
      ],
      "type": "AGI",
-     "value": 48
+     "value": 57
     },
     {
      "name": "Willpower",
@@ -5929,11 +5886,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2261
+     "value": 2294
     }
    ],
    "title": {
-    "ownedCount": 196,
+    "ownedCount": 198,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -5976,8 +5933,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 69,
-      "ownedPercent": 68,
+      "ownedCount": 70,
+      "ownedPercent": 69,
       "statList": [
        {
         "desc": "MP +20"
@@ -6001,8 +5958,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 64,
-      "ownedPercent": 59,
+      "ownedCount": 65,
+      "ownedPercent": 60,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -19868,14 +19825,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 212281,
+     "cp": 212293,
      "il": 3158
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 212281,
+   "cp": 212293,
    "il": 3158,
    "gear": [
     {
@@ -32425,10 +32382,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_OdSpider_04.png",
-     "id": 1021,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Owltros_02.png",
+     "id": 1044,
      "level": 2,
-     "name": "Aberrant Odyle Spider"
+     "name": "Aultross's Doppelganger"
     },
     "wing": {
      "enchantLevel": 0,
@@ -44691,8 +44648,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 21:34 UTC",
+ "updated": "2026-12-18 22:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 22:03",
+   "n": "CuteCatty",
+   "x": "new Leaping Daeva Necklace +10"
+  },
+  {
+   "t": "2026-12-18 22:03",
+   "n": "CuteCatty",
+   "x": "new Leaping Daeva Earrings +10"
+  },
+  {
+   "t": "2026-12-18 22:03",
+   "n": "CuteCatty",
+   "x": "2 new titles"
+  },
   {
    "t": "2026-12-18 21:32",
    "n": "iAyame",
@@ -46177,21 +46149,6 @@
    "t": "2026-12-13 19:32",
    "n": "IBrook",
    "x": "skills up: Flame Arrow 15, Delayed Explosion 15"
-  },
-  {
-   "t": "2026-12-13 19:02",
-   "n": "IBrook",
-   "x": "opened 4 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-13 18:03",
-   "n": "iLen",
-   "x": "skills up: Guardian Blessing 12"
-  },
-  {
-   "t": "2026-12-13 17:33",
-   "n": "iLen",
-   "x": "Chalice of Vigor +0 → +4"
   }
  ]
 }

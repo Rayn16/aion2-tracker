@@ -11642,6 +11642,11 @@
      "date": "2026-12-17",
      "cp": 64650,
      "il": 1136
+    },
+    {
+     "date": "2026-12-18",
+     "cp": 64650,
+     "il": 1136
     }
    ],
    "server": "Tassin",
@@ -11969,20 +11974,20 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +4.9%"
+      "Attack increase +5%"
      ],
      "type": "STR",
-     "value": 49
+     "value": 50
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.9%",
-      "Block increase +2.9%",
-      "Critical Hit Resist increase +2.9%"
+      "Evasion increase +3.1%",
+      "Block increase +3.1%",
+      "Critical Hit Resist increase +3.1%"
      ],
      "type": "DEX",
-     "value": 29
+     "value": 31
     },
     {
      "name": "Intelligence",
@@ -12001,11 +12006,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.1%",
-      "Critical Hit increase +2.1%"
+      "Accuracy increase +2.2%",
+      "Critical Hit increase +2.2%"
      ],
      "type": "AGI",
-     "value": 21
+     "value": 22
     },
     {
      "name": "Willpower",
@@ -16111,12 +16116,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3%",
-      "Block increase +3%",
-      "Critical Hit Resist increase +3%"
+      "Evasion increase +3.1%",
+      "Block increase +3.1%",
+      "Critical Hit Resist increase +3.1%"
      ],
      "type": "DEX",
-     "value": 30
+     "value": 31
     },
     {
      "name": "Intelligence",
@@ -16135,11 +16140,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.1%",
-      "Critical Hit increase +2.1%"
+      "Accuracy increase +2.2%",
+      "Critical Hit increase +2.2%"
      ],
      "type": "AGI",
-     "value": 21
+     "value": 22
     },
     {
      "name": "Willpower",
@@ -17264,15 +17269,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 243017,
-     "il": 3284
+     "cp": 243783,
+     "il": 3294
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 243017,
-   "il": 3284,
+   "cp": 243783,
+   "il": 3294,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -18033,12 +18038,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3%",
-      "Block increase +3%",
-      "Critical Hit Resist increase +3%"
+      "Evasion increase +3.1%",
+      "Block increase +3.1%",
+      "Critical Hit Resist increase +3.1%"
      ],
      "type": "DEX",
-     "value": 30
+     "value": 31
     },
     {
      "name": "Intelligence",
@@ -18057,11 +18062,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.1%",
-      "Critical Hit increase +2.1%"
+      "Accuracy increase +2.2%",
+      "Critical Hit increase +2.2%"
      ],
      "type": "AGI",
-     "value": 21
+     "value": 22
     },
     {
      "name": "Willpower",
@@ -18163,7 +18168,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3284
+     "value": 3294
     }
    ],
    "title": {
@@ -18293,8 +18298,8 @@
       "id": 45,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 82,
-      "openPercent": 54,
+      "openNodeCount": 85,
+      "openPercent": 56,
       "totalNodeCount": 152
      },
      {
@@ -18787,7 +18792,7 @@
      "11|3|Common|0|Boss Defense",
      "12|2|Common|1|PvE Evasion",
      "11|14|Common|1|Boss Defense",
-     "11|15|Rare|0|PvE Accuracy, PvE Evasion",
+     "11|15|Rare|1|PvE Accuracy, PvE Evasion",
      "11|12|Legend|1|Boss Damage Tolerance",
      "11|13|Common|1|Boss Attack",
      "12|9|Rare|1|PvE Accuracy, PvE Evasion",
@@ -18847,7 +18852,7 @@
      "2|3|Common|0|Boss Defense",
      "2|4|Common|0|PvE Evasion",
      "2|1|Common|1|PvE Accuracy",
-     "2|15|Common|0|Boss Attack",
+     "2|15|Common|1|Boss Attack",
      "3|1|Common|1|PvE Defense",
      "2|13|Legend|0|Critical Hit",
      "2|11|Common|0|Boss Attack",
@@ -18859,7 +18864,7 @@
      "3|2|Legend|1|Boss Damage Boost",
      "4|2|Common|1|PvE Attack",
      "3|14|Common|1|PvE Accuracy",
-     "3|15|Rare|0|PvE Attack, PvE Defense",
+     "3|15|Rare|1|PvE Attack, PvE Defense",
      "3|12|Common|0|PvE Evasion",
      "3|13|Common|0|PvE Defense",
      "3|10|Common|0|Boss Defense",
@@ -32701,7 +32706,15 @@
      "name": "Noble Belt",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_018.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_018.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Quest"
+     ]
     },
     {
      "slotPosName": "Necklace",
@@ -33911,15 +33924,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 179641,
-     "il": 2871
+     "cp": 179346,
+     "il": 2877
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 179641,
-   "il": 2871,
+   "cp": 179346,
+   "il": 2877,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -34399,7 +34412,38 @@
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
      "enchantLevel": 11,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Accuracy Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "MP",
+       "+50",
+       "Legend"
+      ],
+      [
+       "MP",
+       "+50",
+       "Legend"
+      ],
+      [
+       "Defense",
+       "+50",
+       "Legend"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
     },
     {
      "slotPosName": "Ring1",
@@ -34611,7 +34655,13 @@
      "name": "Mirror of Vigor",
      "grade": "Unique",
      "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet2.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet2.png",
+     "max": 5,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     }
    ],
    "pic": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=2323&charKey=653866370898978000",
@@ -34651,11 +34701,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +1.4%",
-      "Critical Hit increase +1.4%"
+      "Accuracy increase +2.6%",
+      "Critical Hit increase +2.6%"
      ],
      "type": "AGI",
-     "value": 14
+     "value": 26
     },
     {
      "name": "Willpower",
@@ -34757,7 +34807,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2871
+     "value": 2877
     }
    ],
    "title": {
@@ -34887,8 +34937,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 73,
-      "openPercent": 48,
+      "openNodeCount": 77,
+      "openPercent": 51,
       "totalNodeCount": 152
      },
      {
@@ -35417,11 +35467,11 @@
      "1|2|Common|0|Boss Attack",
      "1|1|Unique|1|PvE Damage Boost",
      "1|7|Common|1|PvE Accuracy",
-     "2|11|Common|0|Boss Attack",
+     "2|11|Common|1|Boss Attack",
      "2|9|Rare|0|Boss Attack, Boss Defense",
      "3|1|Common|1|PvE Defense",
      "2|15|Common|1|Boss Attack",
-     "2|13|Legend|0|Critical Hit",
+     "2|13|Legend|1|Critical Hit",
      "2|4|Common|0|PvE Evasion",
      "2|3|Common|0|Boss Defense",
      "2|1|Common|1|PvE Accuracy",
@@ -35429,8 +35479,8 @@
      "2|6|Legend|0|Critical Hit Resist",
      "2|5|Common|0|PvE Defense",
      "3|13|Common|1|PvE Defense",
-     "3|12|Common|0|PvE Evasion",
-     "3|11|Common|0|PvE Attack",
+     "3|12|Common|1|PvE Evasion",
+     "3|11|Common|1|PvE Attack",
      "3|10|Common|0|Boss Defense",
      "4|2|Common|1|PvE Attack",
      "3|15|Rare|1|PvE Attack, PvE Defense",
@@ -35845,7 +35895,7 @@
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -44525,8 +44575,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 01:35 UTC",
+ "updated": "2026-12-18 01:55 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 01:54",
+   "n": "uTril",
+   "x": "opened 4 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-18 01:54",
+   "n": "uTril",
+   "x": "skills up: Power Burst 11"
+  },
+  {
+   "t": "2026-12-18 01:52",
+   "n": "DeathRunner",
+   "x": "opened 3 Daevanion nodes"
+  },
   {
    "t": "2026-12-18 01:34",
    "n": "uTril",
@@ -46011,21 +46076,6 @@
    "t": "2026-12-12 01:02",
    "n": "IBrook",
    "x": "Nuakum Boots +12 → +13"
-  },
-  {
-   "t": "2026-12-12 01:02",
-   "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-12 00:43",
-   "n": "CutieCatty",
-   "x": "Nuakum Breastplate +10 → +11"
-  },
-  {
-   "t": "2026-12-12 00:43",
-   "n": "CutieCatty",
-   "x": "Nuakum Greaves +11 → +15"
   }
  ]
 }

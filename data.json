@@ -19868,15 +19868,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 208759,
-     "il": 3156
+     "cp": 210377,
+     "il": 3158
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 208759,
-   "il": 3156,
+   "cp": 210377,
+   "il": 3158,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20766,7 +20766,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3156
+     "value": 3158
     }
    ],
    "title": {
@@ -21326,7 +21326,7 @@
      "1|2|Common|1|Boss Attack",
      "1|7|Common|1|PvE Accuracy",
      "2|9|Rare|1|Boss Attack, Boss Defense",
-     "2|11|Common|1|Boss Attack",
+     "2|11|Common|0|Boss Attack",
      "2|13|Legend|1|Critical Hit",
      "3|1|Common|1|PvE Defense",
      "2|15|Common|1|Boss Attack",
@@ -21385,7 +21385,7 @@
      "8|6|Common|0|PvE Accuracy",
      "7|6|Common|1|Boss Attack",
      "7|8|Common|1|PvE Attack",
-     "7|11|Legend|0|Boss Damage Tolerance",
+     "7|11|Legend|1|Boss Damage Tolerance",
      "7|10|Common|0|Boss Defense",
      "7|13|Common|1|PvE Defense",
      "7|12|Common|1|PvE Evasion",
@@ -22019,7 +22019,7 @@
       "id": 15160000,
       "name": "Steel Barrier",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -22150,9 +22150,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_014.png",
-     "id": 40201400,
-     "name": "Kromede Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_020.png",
+     "id": 40202000,
+     "name": "Dead Ego Wings"
     }
    },
    "pcId": 27,
@@ -44659,8 +44659,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 20:04 UTC",
+ "updated": "2026-12-18 20:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 20:32",
+   "n": "IBrook",
+   "x": "skills up: Steel Barrier 19"
+  },
   {
    "t": "2026-12-18 19:02",
    "n": "DeathRunner",
@@ -46155,11 +46160,6 @@
    "t": "2026-12-13 17:33",
    "n": "iLen",
    "x": "new Mirror of Magic +0"
-  },
-  {
-   "t": "2026-12-13 17:33",
-   "n": "iLen",
-   "x": "skills up: Onslaught 17, Dark Crush 20, Heat Wave Blow 12, Wave Blow 3 and 3 more"
   }
  ]
 }

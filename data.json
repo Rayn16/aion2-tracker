@@ -19784,15 +19784,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 204755,
-     "il": 3109
+     "cp": 204797,
+     "il": 3111
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 204755,
-   "il": 3109,
+   "cp": 204797,
+   "il": 3111,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20682,7 +20682,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3109
+     "value": 3111
     }
    ],
    "title": {
@@ -20830,7 +20830,7 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 19,
+      "openNodeCount": 20,
       "openPercent": 13,
       "totalNodeCount": 152
      }
@@ -21627,7 +21627,7 @@
      "7|7|Rare|1|Accuracy, Critical Hit Resist",
      "7|12|Common|0|Block",
      "7|13|Legend|0|Restoration",
-     "7|10|Rare|0|Defense, Accuracy",
+     "7|10|Rare|1|Defense, Accuracy",
      "7|11|Common|0|Max HP",
      "9|3|Legend|0|Endurance",
      "8|15|Unique|0|Weapon Damage Tolerance",
@@ -32309,10 +32309,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Papis_01.png",
-     "id": 1066,
-     "level": 3,
-     "name": "Papis"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Guardit_02.png",
+     "id": 1197,
+     "level": 2,
+     "name": "Watcher Guardite"
     },
     "wing": {
      "enchantLevel": 0,
@@ -33924,15 +33924,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 180346,
-     "il": 2879
+     "cp": 181174,
+     "il": 2884
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 180346,
-   "il": 2879,
+   "cp": 181174,
+   "il": 2884,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -34701,11 +34701,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.6%",
-      "Critical Hit increase +2.6%"
+      "Accuracy increase +1.4%",
+      "Critical Hit increase +1.4%"
      ],
      "type": "AGI",
-     "value": 26
+     "value": 14
     },
     {
      "name": "Willpower",
@@ -34807,7 +34807,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2879
+     "value": 2884
     }
    ],
    "title": {
@@ -34919,8 +34919,8 @@
       "id": 73,
       "name": "Vaizel",
       "open": 1,
-      "openNodeCount": 66,
-      "openPercent": 75,
+      "openNodeCount": 68,
+      "openPercent": 77,
       "totalNodeCount": 88
      },
      {
@@ -35154,7 +35154,7 @@
      "8|8|Start|1|Vaizel - Start",
      "8|13|Legend|1|Skill Level Up - Earth's Retribution",
      "10|4|Common|1|Critical Hit",
-     "10|7|Rare|0|Skill Level Up - Heal Block",
+     "10|7|Rare|1|Skill Level Up - Heal Block",
      "9|11|Common|1|Attack",
      "9|10|Rare|1|Skill Level Up - Radiant Benediction",
      "9|9|Common|1|Max MP",
@@ -35164,7 +35164,7 @@
      "11|5|Legend|1|Skill Level Up - Judgment Thunder",
      "11|4|Common|1|Defense",
      "11|3|Rare|1|Skill Level Up - Prayer of Concentration",
-     "11|9|Legend|0|Skill Level Up - Divine Aura",
+     "11|9|Legend|1|Skill Level Up - Divine Aura",
      "11|8|Common|0|Max MP",
      "11|7|Common|0|Max HP",
      "11|6|Common|0|Critical Hit Resist",
@@ -35705,7 +35705,7 @@
       "id": 17150000,
       "name": "Divine Aura",
       "needLevel": 1,
-      "skillLevel": 6
+      "skillLevel": 7
      },
      {
       "acquired": 1,
@@ -35845,7 +35845,7 @@
       "id": 17760000,
       "name": "Heal Block",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -44575,8 +44575,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 02:05 UTC",
+ "updated": "2026-12-18 02:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 02:33",
+   "n": "uTril",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-18 02:33",
+   "n": "uTril",
+   "x": "skills up: Divine Aura 7, Heal Block 15"
+  },
+  {
+   "t": "2026-12-18 02:32",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-18 02:03",
    "n": "uTril",
@@ -46061,21 +46076,6 @@
    "t": "2026-12-12 20:03",
    "n": "iLen",
    "x": "skills up: Blessing of Life 14, Raging Spell 17"
-  },
-  {
-   "t": "2026-12-12 19:33",
-   "n": "iLen",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-12 19:03",
-   "n": "iLen",
-   "x": "skills up: Power of the Storm 18"
-  },
-  {
-   "t": "2026-12-12 17:33",
-   "n": "iLen",
-   "x": "1 new title"
   }
  ]
 }

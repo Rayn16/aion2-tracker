@@ -19784,15 +19784,15 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 204797,
-     "il": 3111
+     "cp": 204833,
+     "il": 3113
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 204797,
-   "il": 3111,
+   "cp": 204833,
+   "il": 3113,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20682,7 +20682,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3111
+     "value": 3113
     }
    ],
    "title": {
@@ -20830,8 +20830,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 20,
-      "openPercent": 13,
+      "openNodeCount": 22,
+      "openPercent": 14,
       "totalNodeCount": 152
      }
     ]
@@ -21603,7 +21603,7 @@
      "5|6|Common|0|Block",
      "5|4|Rare|0|Increases Max HP",
      "5|5|Common|0|Accuracy",
-     "5|10|Common|0|Max HP",
+     "5|10|Common|1|Max HP",
      "5|11|Common|0|Attack",
      "5|8|Common|1|Critical Hit",
      "5|9|Legend|1|Endurance",
@@ -21628,7 +21628,7 @@
      "7|12|Common|0|Block",
      "7|13|Legend|0|Restoration",
      "7|10|Rare|1|Defense, Accuracy",
-     "7|11|Common|0|Max HP",
+     "7|11|Common|1|Max HP",
      "9|3|Legend|0|Endurance",
      "8|15|Unique|0|Weapon Damage Tolerance",
      "9|1|Common|0|Block",
@@ -28882,14 +28882,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 22284,
+     "cp": 22465,
      "il": 361
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 22,
-   "cp": 22284,
+   "cp": 22465,
    "il": 361,
    "gear": [
     {
@@ -29173,11 +29173,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.3%",
-      "Critical Hit increase +3.3%"
+      "Accuracy increase +3.4%",
+      "Critical Hit increase +3.4%"
      ],
      "type": "AGI",
-     "value": 33
+     "value": 34
     },
     {
      "name": "Willpower",
@@ -29188,92 +29188,92 @@
     {
      "name": "Justice [Nezekan]",
      "statSecondList": [
-      "Defense increase +0.4%",
-      "Perfect Chance +0.4%"
+      "Defense increase +0.6%",
+      "Perfect Chance +0.6%"
      ],
      "type": "Justice",
-     "value": 4
+     "value": 6
     },
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +0.4%",
-      "Evasion increase +0.4%"
+      "Accuracy increase +0.6%",
+      "Evasion increase +0.6%"
      ],
      "type": "Freedom",
-     "value": 4
+     "value": 6
     },
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -0.3%",
-      "Endurance Penetration +0.3%"
+      "Cooldown -0.5%",
+      "Endurance Penetration +0.5%"
      ],
      "type": "Illusion",
-     "value": 3
+     "value": 5
     },
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +0.5%",
-      "Restoration +0.5%"
+      "HP increase +0.6%",
+      "Restoration +0.6%"
      ],
      "type": "Life",
-     "value": 5
+     "value": 6
     },
     {
      "name": "Time [Siel]",
      "statSecondList": [
-      "Combat Speed +0.5%",
-      "Double Resist +0.5%"
+      "Combat Speed +0.6%",
+      "Double Resist +0.6%"
      ],
      "type": "Time",
-     "value": 5
+     "value": 6
     },
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +0.4%",
-      "Perfect Resist +0.4%"
+      "Attack increase +0.6%",
+      "Perfect Resist +0.6%"
      ],
      "type": "Destruction",
-     "value": 4
+     "value": 6
     },
     {
      "name": "Death [Triniel]",
      "statSecondList": [
-      "Critical Hit increase +0.4%",
-      "Restoration Penetration +0.4%"
+      "Critical Hit increase +0.6%",
+      "Restoration Penetration +0.6%"
      ],
      "type": "Death",
-     "value": 4
+     "value": 6
     },
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -0.3%",
-      "Double Chance +0.3%"
+      "MP Cost -0.5%",
+      "Double Chance +0.5%"
      ],
      "type": "Wisdom",
-     "value": 3
+     "value": 5
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +0.5%",
-      "Endurance +0.5%"
+      "MP increase +0.6%",
+      "Endurance +0.6%"
      ],
      "type": "Destiny",
-     "value": 5
+     "value": 6
     },
     {
      "name": "Space [Israphel]",
      "statSecondList": [
-      "Move Speed +0.5%",
-      "Block increase +0.5%"
+      "Move Speed +0.6%",
+      "Block increase +0.6%"
      ],
      "type": "Space",
-     "value": 5
+     "value": 6
     },
     {
      "name": "아이템레벨",
@@ -29283,7 +29283,7 @@
     }
    ],
    "title": {
-    "ownedCount": 50,
+    "ownedCount": 51,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -29348,8 +29348,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 17,
-      "ownedPercent": 17,
+      "ownedCount": 18,
+      "ownedPercent": 18,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -33924,14 +33924,14 @@
     },
     {
      "date": "2026-12-18",
-     "cp": 181174,
+     "cp": 181176,
      "il": 2884
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 181174,
+   "cp": 181176,
    "il": 2884,
    "gear": [
     {
@@ -34811,7 +34811,7 @@
     }
    ],
    "title": {
-    "ownedCount": 222,
+    "ownedCount": 223,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -34854,8 +34854,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 76,
-      "ownedPercent": 75,
+      "ownedCount": 77,
+      "ownedPercent": 76,
       "statList": [
        {
         "desc": "MP +20"
@@ -44575,8 +44575,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-18 02:34 UTC",
+ "updated": "2026-12-18 03:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-18 03:03",
+   "n": "uTril",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-18 03:03",
+   "n": "iAyame",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-18 03:02",
+   "n": "IBrook",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-18 02:33",
    "n": "uTril",
@@ -46061,21 +46076,6 @@
    "t": "2026-12-12 20:03",
    "n": "iLen",
    "x": "new Nuakum Breastplate +10"
-  },
-  {
-   "t": "2026-12-12 20:03",
-   "n": "iLen",
-   "x": "new Nuakum Pauldrons +10"
-  },
-  {
-   "t": "2026-12-12 20:03",
-   "n": "iLen",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-12 20:03",
-   "n": "iLen",
-   "x": "skills up: Blessing of Life 14, Raging Spell 17"
   }
  ]
 }

@@ -28902,24 +28902,24 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 48924,
-     "il": 831
+     "cp": 49796,
+     "il": 837
     }
    ],
    "server": "Tassin",
    "owner": "",
-   "level": 44,
-   "cp": 48924,
-   "il": 831,
+   "level": 45,
+   "cp": 49796,
+   "il": 837,
    "gear": [
     {
      "slotPosName": "MainHand",
-     "name": "Liberator Mace",
-     "grade": "Legend",
+     "name": "Spiritforged Mace",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0067_T05.png",
-     "max": 10,
-     "slots": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0078_T05.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 1,
      "god": [],
@@ -29224,10 +29224,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +3.6%"
+      "Attack increase +3.7%"
      ],
      "type": "STR",
-     "value": 36
+     "value": 37
     },
     {
      "name": "Dexterity",
@@ -29362,37 +29362,12 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 831
+     "value": 837
     }
    ],
    "title": {
-    "ownedCount": 125,
+    "ownedCount": 127,
     "titleList": [
-     {
-      "equipCategory": "Etc",
-      "equipStatList": [
-       {
-        "desc": "Cooldown Reduction +3%"
-       },
-       {
-        "desc": "HP +900"
-       },
-       {
-        "desc": "Stamina +225"
-       }
-      ],
-      "grade": "Unique",
-      "id": 22010061,
-      "name": "Through Hell and Back",
-      "ownedCount": 37,
-      "ownedPercent": 36,
-      "statList": [
-       {
-        "desc": "Block +10"
-       }
-      ],
-      "totalCount": 104
-     },
      {
       "equipCategory": "Attack",
       "equipStatList": [
@@ -29409,8 +29384,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 43,
-      "ownedPercent": 40,
+      "ownedCount": 44,
+      "ownedPercent": 41,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -29442,6 +29417,31 @@
        }
       ],
       "totalCount": 101
+     },
+     {
+      "equipCategory": "Etc",
+      "equipStatList": [
+       {
+        "desc": "Combat Speed +3.5%"
+       },
+       {
+        "desc": "Natural HP Regen +42"
+       },
+       {
+        "desc": "Cooldown Reduction +3.5%"
+       }
+      ],
+      "grade": "Unique",
+      "id": 23050009,
+      "name": "Empty Closet",
+      "ownedCount": 38,
+      "ownedPercent": 37,
+      "statList": [
+       {
+        "desc": "HP +120"
+       }
+      ],
+      "totalCount": 104
      }
     ],
     "totalCount": 313
@@ -30731,10 +30731,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Papis_01.png",
-     "id": 1066,
-     "level": 3,
-     "name": "Papis"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Gartua_01_V01.png",
+     "id": 1177,
+     "level": 2,
+     "name": "Ancient Spirit"
     },
     "wing": {
      "enchantLevel": 0,
@@ -45531,8 +45531,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 22:34 UTC",
+ "updated": "2026-12-19 23:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 23:03",
+   "n": "iAyame",
+   "x": "reached level 45"
+  },
+  {
+   "t": "2026-12-19 23:03",
+   "n": "iAyame",
+   "x": "new Spiritforged Mace +0"
+  },
+  {
+   "t": "2026-12-19 23:03",
+   "n": "iAyame",
+   "x": "2 new titles"
+  },
   {
    "t": "2026-12-19 22:03",
    "n": "iAyame",
@@ -47017,21 +47032,6 @@
    "t": "2026-12-16 04:04",
    "n": "CuteCatty",
    "x": "new Vakron Guard +11"
-  },
-  {
-   "t": "2026-12-16 04:04",
-   "n": "CuteCatty",
-   "x": "new Vakron Breastplate +10"
-  },
-  {
-   "t": "2026-12-16 04:04",
-   "n": "CuteCatty",
-   "x": "new Vakron Greaves +10"
-  },
-  {
-   "t": "2026-12-16 04:04",
-   "n": "CuteCatty",
-   "x": "new Vakron Helm +11"
   }
  ]
 }

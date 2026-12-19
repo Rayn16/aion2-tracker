@@ -28902,150 +28902,132 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 49796,
-     "il": 837
+     "cp": 64963,
+     "il": 1167
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 49796,
-   "il": 837,
+   "cp": 64963,
+   "il": 1167,
    "gear": [
     {
      "slotPosName": "MainHand",
-     "name": "Spiritforged Mace",
+     "name": "Leaping Daeva Mace",
      "grade": "Unique",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0078_T05.png",
+     "enchantLevel": 15,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0028_T05.png",
      "max": 15,
      "slots": 4,
      "stones": [],
      "godSlots": 1,
      "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
     },
     {
      "slotPosName": "SubHand",
-     "name": "Liberator Guard",
-     "grade": "Legend",
+     "name": "Spiritforged Guard",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_C_028.png",
-     "max": 10,
-     "slots": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_001.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 1,
      "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Torso",
-     "name": "Judicator Breastplate",
-     "grade": "Legend",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0029_T04_Torso.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Breastplate",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Torso.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Expedition"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Pants",
-     "name": "Judicator Greaves",
-     "grade": "Legend",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0029_T04_Pants.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Greaves",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Pants.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Expedition"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Helmet",
-     "name": "Liberator Helm",
-     "grade": "Legend",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Helmet.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Helm",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Shoulder",
-     "name": "Liberator Pauldrons",
-     "grade": "Legend",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Shoulder.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Pauldrons",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Shoulder.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Gloves",
-     "name": "Liberator Gloves",
-     "grade": "Legend",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Gloves.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Gloves",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Gloves.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Boots",
-     "name": "Liberator Boots",
-     "grade": "Legend",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Boots.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Boots",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Boots.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Cape",
-     "name": "Liberator Cloak",
-     "grade": "Legend",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Cape.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Cloak",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Cape.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Belt",
@@ -29224,10 +29206,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +3.7%"
+      "Attack increase +3.2%"
      ],
      "type": "STR",
-     "value": 37
+     "value": 32
     },
     {
      "name": "Dexterity",
@@ -29264,9 +29246,11 @@
     },
     {
      "name": "Willpower",
-     "statSecondList": null,
+     "statSecondList": [
+      "Status Effect Resist +1.9%"
+     ],
      "type": "WIS",
-     "value": 0
+     "value": 19
     },
     {
      "name": "Justice [Nezekan]",
@@ -29362,11 +29346,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 837
+     "value": 1167
     }
    ],
    "title": {
-    "ownedCount": 127,
+    "ownedCount": 130,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -29434,8 +29418,8 @@
       "grade": "Unique",
       "id": 23050009,
       "name": "Empty Closet",
-      "ownedCount": 38,
-      "ownedPercent": 37,
+      "ownedCount": 41,
+      "ownedPercent": 39,
       "statList": [
        {
         "desc": "HP +120"
@@ -30385,7 +30369,7 @@
       "id": 17010000,
       "name": "Earth's Retribution",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -30525,7 +30509,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -30685,7 +30669,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 7
+      "skillLevel": 10
      },
      {
       "acquired": 0,
@@ -45531,8 +45515,63 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 23:05 UTC",
+ "updated": "2026-12-19 23:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 23:33",
+   "n": "iAyame",
+   "x": "new Leaping Daeva Mace +15"
+  },
+  {
+   "t": "2026-12-19 23:33",
+   "n": "iAyame",
+   "x": "new Spiritforged Guard +0"
+  },
+  {
+   "t": "2026-12-19 23:33",
+   "n": "iAyame",
+   "x": "new Leaping Daeva Breastplate +10"
+  },
+  {
+   "t": "2026-12-19 23:33",
+   "n": "iAyame",
+   "x": "new Leaping Daeva Greaves +10"
+  },
+  {
+   "t": "2026-12-19 23:33",
+   "n": "iAyame",
+   "x": "new Leaping Daeva Helm +10"
+  },
+  {
+   "t": "2026-12-19 23:33",
+   "n": "iAyame",
+   "x": "new Leaping Daeva Pauldrons +10"
+  },
+  {
+   "t": "2026-12-19 23:33",
+   "n": "iAyame",
+   "x": "new Leaping Daeva Gloves +10"
+  },
+  {
+   "t": "2026-12-19 23:33",
+   "n": "iAyame",
+   "x": "new Leaping Daeva Boots +10"
+  },
+  {
+   "t": "2026-12-19 23:33",
+   "n": "iAyame",
+   "x": "new Leaping Daeva Cloak +10"
+  },
+  {
+   "t": "2026-12-19 23:33",
+   "n": "iAyame",
+   "x": "3 new titles"
+  },
+  {
+   "t": "2026-12-19 23:33",
+   "n": "iAyame",
+   "x": "skills up: Earth's Retribution 14, Empyrean Lord's Grace 14, Light of Protection 10"
+  },
   {
    "t": "2026-12-19 23:03",
    "n": "iAyame",
@@ -46977,61 +47016,6 @@
    "t": "2026-12-16 11:03",
    "n": "iLen",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-16 11:03",
-   "n": "iLen",
-   "x": "skills up: Tempest's Call 10"
-  },
-  {
-   "t": "2026-12-16 10:33",
-   "n": "iAyame",
-   "x": "skills up: Survival Willpower 2, Radiant Benediction 2"
-  },
-  {
-   "t": "2026-12-16 10:32",
-   "n": "Taila",
-   "x": "skills up: Murderous Burst 1"
-  },
-  {
-   "t": "2026-12-16 10:32",
-   "n": "DeathRunner",
-   "x": "skills up: Evasion Stance 19, Spiral Slice 1"
-  },
-  {
-   "t": "2026-12-16 10:31",
-   "n": "BlackLotus14",
-   "x": "skills up: Tempest's Call 6"
-  },
-  {
-   "t": "2026-12-16 06:34",
-   "n": "cupcakegx911",
-   "x": "new Vakron Greaves +10"
-  },
-  {
-   "t": "2026-12-16 06:04",
-   "n": "cupcakegx911",
-   "x": "new Vakron Breastplate +10"
-  },
-  {
-   "t": "2026-12-16 06:04",
-   "n": "cupcakegx911",
-   "x": "new Vakron Pauldrons +10"
-  },
-  {
-   "t": "2026-12-16 06:04",
-   "n": "cupcakegx911",
-   "x": "skills up: Jointstrike: Destructive Attack 8"
-  },
-  {
-   "t": "2026-12-16 04:04",
-   "n": "CuteCatty",
-   "x": "new Aulamus Mace +11"
-  },
-  {
-   "t": "2026-12-16 04:04",
-   "n": "CuteCatty",
-   "x": "new Vakron Guard +11"
   }
  ]
 }

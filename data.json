@@ -804,7 +804,38 @@
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "HP",
+       "+100",
+       "Legend"
+      ],
+      [
+       "MP",
+       "+50",
+       "Legend"
+      ],
+      [
+       "Evasion Bonus",
+       "+10",
+       "Legend"
+      ],
+      [
+       "Evasion Bonus",
+       "+10",
+       "Legend"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
     },
     {
      "slotPosName": "Bracelet1",
@@ -895,7 +926,16 @@
      "name": "Clash Rune",
      "grade": "Special",
      "enchantLevel": 4,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Quest"
+     ]
     },
     {
      "slotPosName": "Amulet",
@@ -44622,7 +44662,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 00:03 UTC",
+ "updated": "2026-12-19 00:32 UTC",
  "feed": [
   {
    "t": "2026-12-18 23:02",

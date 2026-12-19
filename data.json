@@ -29268,10 +29268,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +2%"
+      "Attack increase +2.1%"
      ],
      "type": "STR",
-     "value": 20
+     "value": 21
     },
     {
      "name": "Dexterity",
@@ -30349,14 +30349,14 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 164824,
+     "cp": 164873,
      "il": 2698
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 164824,
+   "cp": 164873,
    "il": 2698,
    "gear": [
     {
@@ -31092,10 +31092,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +3.1%"
+      "Attack increase +3.2%"
      ],
      "type": "STR",
-     "value": 31
+     "value": 32
     },
     {
      "name": "Dexterity",
@@ -32441,10 +32441,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Ferk_01.png",
-     "id": 1191,
-     "level": 2,
-     "name": "Furious Feruk"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Kailin_01.png",
+     "id": 1015,
+     "level": 3,
+     "name": "Kailin"
     },
     "wing": {
      "enchantLevel": 0,
@@ -44711,7 +44711,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 02:04 UTC",
+ "updated": "2026-12-19 02:34 UTC",
  "feed": [
   {
    "t": "2026-12-19 01:50",

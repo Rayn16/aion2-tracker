@@ -12115,11 +12115,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.3%",
-      "Critical Hit increase +2.3%"
+      "Accuracy increase +2.4%",
+      "Critical Hit increase +2.4%"
      ],
      "type": "AGI",
-     "value": 23
+     "value": 24
     },
     {
      "name": "Willpower",
@@ -16259,11 +16259,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.3%",
-      "Critical Hit increase +2.3%"
+      "Accuracy increase +2.4%",
+      "Critical Hit increase +2.4%"
      ],
      "type": "AGI",
-     "value": 23
+     "value": 24
     },
     {
      "name": "Willpower",
@@ -18123,11 +18123,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.3%",
-      "Critical Hit increase +2.3%"
+      "Accuracy increase +2.4%",
+      "Critical Hit increase +2.4%"
      ],
      "type": "AGI",
-     "value": 23
+     "value": 24
     },
     {
      "name": "Willpower",
@@ -34066,15 +34066,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 196044,
-     "il": 2979
+     "cp": 196449,
+     "il": 2995
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 196044,
-   "il": 2979,
+   "cp": 196449,
+   "il": 2995,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -34310,7 +34310,7 @@
     },
     {
      "slotPosName": "Gloves",
-     "name": "Nuakum Gloves",
+     "name": "Soaring Daeva Gloves",
      "grade": "Unique",
      "enchantLevel": 12,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
@@ -34318,32 +34318,30 @@
      "slots": 4,
      "stones": [
       [
-       "PvP Defense",
+       "HP",
        "+100",
        "Legend"
       ],
       [
-       "PvP Attack",
-       "+2",
-       "Common"
-      ],
-      [
-       "PvP Defense",
-       "+20",
-       "Common"
-      ],
-      [
-       "Block",
-       "+10",
+       "MP",
+       "+30",
        "Rare"
+      ],
+      [
+       "MP",
+       "+80",
+       "Unique"
+      ],
+      [
+       "HP",
+       "+100",
+       "Legend"
       ]
      ],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
+      "Reward Chest"
      ]
     },
     {
@@ -34824,11 +34822,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +1.7%",
-      "Critical Hit increase +1.7%"
+      "Accuracy increase +1.8%",
+      "Critical Hit increase +1.8%"
      ],
      "type": "AGI",
-     "value": 17
+     "value": 18
     },
     {
      "name": "Willpower",
@@ -34930,7 +34928,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2979
+     "value": 2995
     }
    ],
    "title": {
@@ -35918,7 +35916,7 @@
       "id": 17710000,
       "name": "Warm Benediction",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -35958,7 +35956,7 @@
       "id": 17750000,
       "name": "Immortal Veil",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -35998,7 +35996,7 @@
       "id": 17790000,
       "name": "Survival Willpower",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -36018,7 +36016,7 @@
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -44718,8 +44716,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 04:34 UTC",
+ "updated": "2026-12-19 05:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 05:03",
+   "n": "uTril",
+   "x": "new Soaring Daeva Gloves +12"
+  },
+  {
+   "t": "2026-12-19 05:03",
+   "n": "uTril",
+   "x": "skills up: Immortal Veil 14, Survival Willpower 17, Power Burst 18"
+  },
   {
    "t": "2026-12-19 04:03",
    "n": "uTril",
@@ -46209,16 +46217,6 @@
    "t": "2026-12-14 17:03",
    "n": "iLen",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-14 16:33",
-   "n": "iLen",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-14 15:03",
-   "n": "iLen",
-   "x": "skills up: Guardian Blessing 14"
   }
  ]
 }

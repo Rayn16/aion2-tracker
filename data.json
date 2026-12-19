@@ -19785,15 +19785,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 216163,
-     "il": 3193
+     "cp": 216179,
+     "il": 3194
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 216163,
-   "il": 3193,
+   "cp": 216179,
+   "il": 3194,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20107,7 +20107,7 @@
      "slotPosName": "Cape",
      "name": "Nuakum Cloak",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 14,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
      "max": 15,
      "slots": 4,
@@ -20687,7 +20687,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3193
+     "value": 3194
     }
    ],
    "title": {
@@ -22071,9 +22071,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_020.png",
-     "id": 40202000,
-     "name": "Dead Ego Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_016.png",
+     "id": 40401600,
+     "name": "Ornate Golden Motif Wings"
     }
    },
    "pcId": 27,
@@ -44789,8 +44789,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 15:34 UTC",
+ "updated": "2026-12-19 16:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 16:02",
+   "n": "IBrook",
+   "x": "Nuakum Cloak +13 → +14"
+  },
   {
    "t": "2026-12-19 15:33",
    "n": "iAyame",
@@ -46285,11 +46290,6 @@
    "t": "2026-12-15 18:03",
    "n": "iLen",
    "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 18:02",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

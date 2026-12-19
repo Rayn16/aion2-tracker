@@ -17328,14 +17328,14 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 252971,
+     "cp": 253148,
      "il": 3332
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 252971,
+   "cp": 253148,
    "il": 3332,
    "gear": [
     {
@@ -19387,7 +19387,7 @@
       "id": 13790000,
       "name": "Revitalization Contract",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -28927,15 +28927,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 46631,
-     "il": 778
+     "cp": 46775,
+     "il": 786
     }
    ],
    "server": "Tassin",
    "owner": "",
-   "level": 35,
-   "cp": 46631,
-   "il": 778,
+   "level": 38,
+   "cp": 46775,
+   "il": 786,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -28970,34 +28970,32 @@
     },
     {
      "slotPosName": "Torso",
-     "name": "Fantasy Breastplate",
-     "grade": "Unique",
+     "name": "Judicator Breastplate",
+     "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0010_T05_Torso.png",
-     "max": 15,
-     "slots": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0029_T04_Torso.png",
+     "max": 10,
+     "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Shugo Festival",
-      "Quest"
+      "Expedition"
      ]
     },
     {
      "slotPosName": "Pants",
-     "name": "Fantasy Greaves",
-     "grade": "Unique",
+     "name": "Judicator Greaves",
+     "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0010_T05_Pants.png",
-     "max": 15,
-     "slots": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0029_T04_Pants.png",
+     "max": 10,
+     "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Shugo Festival",
-      "Quest"
+      "Expedition"
      ]
     },
     {
@@ -29018,34 +29016,32 @@
     },
     {
      "slotPosName": "Shoulder",
-     "name": "Fantasy Pauldrons",
-     "grade": "Unique",
+     "name": "Judicator Pauldrons",
+     "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0010_T05_Shoulder.png",
-     "max": 15,
-     "slots": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0029_T04_Shoulder.png",
+     "max": 10,
+     "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Shugo Festival",
-      "Quest"
+      "Expedition"
      ]
     },
     {
      "slotPosName": "Gloves",
-     "name": "Fantasy Gloves",
-     "grade": "Unique",
+     "name": "Judicator Gloves",
+     "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0010_T05_Gloves.png",
-     "max": 15,
-     "slots": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0029_T04_Gloves.png",
+     "max": 10,
+     "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Shugo Festival",
-      "Quest"
+      "Expedition"
      ]
     },
     {
@@ -29279,10 +29275,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.6%"
+      "HP increase +2.7%"
      ],
      "type": "CON",
-     "value": 26
+     "value": 27
     },
     {
      "name": "Precision",
@@ -29296,10 +29292,10 @@
     {
      "name": "Willpower",
      "statSecondList": [
-      "Status Effect Resist +2.3%"
+      "Status Effect Resist +1%"
      ],
      "type": "WIS",
-     "value": 23
+     "value": 10
     },
     {
      "name": "Justice [Nezekan]",
@@ -29395,11 +29391,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 778
+     "value": 786
     }
    ],
    "title": {
-    "ownedCount": 119,
+    "ownedCount": 121,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -29467,8 +29463,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 42,
-      "ownedPercent": 42,
+      "ownedCount": 44,
+      "ownedPercent": 44,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -29954,7 +29950,7 @@
       "id": 17710000,
       "name": "Warm Benediction",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 7
      },
      {
       "acquired": 1,
@@ -30024,7 +30020,7 @@
       "id": 17780000,
       "name": "Earth's Grace",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -30034,7 +30030,7 @@
       "id": 17790000,
       "name": "Survival Willpower",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 3
      },
      {
       "acquired": 1,
@@ -30104,7 +30100,7 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 6
      },
      {
       "acquired": 0,
@@ -30134,7 +30130,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 4
+      "skillLevel": 5
      },
      {
       "acquired": 0,
@@ -31212,10 +31208,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +4.9%"
+      "HP increase +5%"
      ],
      "type": "CON",
-     "value": 49
+     "value": 50
     },
     {
      "name": "Precision",
@@ -44980,8 +44976,48 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 19:04 UTC",
+ "updated": "2026-12-19 19:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 19:33",
+   "n": "iAyame",
+   "x": "reached level 38"
+  },
+  {
+   "t": "2026-12-19 19:33",
+   "n": "iAyame",
+   "x": "new Judicator Breastplate +0"
+  },
+  {
+   "t": "2026-12-19 19:33",
+   "n": "iAyame",
+   "x": "new Judicator Greaves +0"
+  },
+  {
+   "t": "2026-12-19 19:33",
+   "n": "iAyame",
+   "x": "new Judicator Pauldrons +0"
+  },
+  {
+   "t": "2026-12-19 19:33",
+   "n": "iAyame",
+   "x": "new Judicator Gloves +0"
+  },
+  {
+   "t": "2026-12-19 19:33",
+   "n": "iAyame",
+   "x": "2 new titles"
+  },
+  {
+   "t": "2026-12-19 19:33",
+   "n": "iAyame",
+   "x": "skills up: Earth's Grace 14, Survival Willpower 3, Earth Punishment 6, Light of Protection 5"
+  },
+  {
+   "t": "2026-12-19 19:32",
+   "n": "DeathRunner",
+   "x": "skills up: Revitalization Contract 16"
+  },
   {
    "t": "2026-12-19 19:03",
    "n": "CuteCatty",
@@ -46441,46 +46477,6 @@
    "t": "2026-12-16 03:34",
    "n": "CuteCatty",
    "x": "new None +10"
-  },
-  {
-   "t": "2026-12-16 03:34",
-   "n": "CuteCatty",
-   "x": "new None +11"
-  },
-  {
-   "t": "2026-12-16 03:34",
-   "n": "CuteCatty",
-   "x": "new None +10"
-  },
-  {
-   "t": "2026-12-16 03:34",
-   "n": "CuteCatty",
-   "x": "new None +10"
-  },
-  {
-   "t": "2026-12-16 03:34",
-   "n": "CuteCatty",
-   "x": "new None +10"
-  },
-  {
-   "t": "2026-12-16 03:34",
-   "n": "CuteCatty",
-   "x": "new None +0"
-  },
-  {
-   "t": "2026-12-16 03:34",
-   "n": "CuteCatty",
-   "x": "new None +2"
-  },
-  {
-   "t": "2026-12-16 03:34",
-   "n": "CuteCatty",
-   "x": "new None +10"
-  },
-  {
-   "t": "2026-12-16 03:34",
-   "n": "CuteCatty",
-   "x": "new None +11"
   }
  ]
 }

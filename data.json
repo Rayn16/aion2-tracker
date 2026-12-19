@@ -34162,15 +34162,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 200609,
-     "il": 3008
+     "cp": 201850,
+     "il": 3098
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 200609,
-   "il": 3008,
+   "cp": 201850,
+   "il": 3098,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -34568,42 +34568,6 @@
      ]
     },
     {
-     "slotPosName": "Earring2",
-     "name": "Splendent Ebony Dragon Lord Earrings",
-     "grade": "Unique",
-     "enchantLevel": 14,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0047.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+15",
-       "Unique"
-      ],
-      [
-       "MP",
-       "+50",
-       "Legend"
-      ],
-      [
-       "Block",
-       "+20",
-       "Unique"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Crafting"
-     ]
-    },
-    {
      "slotPosName": "Earring1",
      "name": "Splendent Ebony Dragon Lord Earrings",
      "grade": "Unique",
@@ -34631,6 +34595,42 @@
        "Accuracy Bonus",
        "+10",
        "Legend"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Crafting"
+     ]
+    },
+    {
+     "slotPosName": "Earring2",
+     "name": "Splendent Ebony Dragon Lord Earrings",
+     "grade": "Unique",
+     "enchantLevel": 14,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0047.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+15",
+       "Unique"
+      ],
+      [
+       "MP",
+       "+50",
+       "Legend"
+      ],
+      [
+       "Block",
+       "+20",
+       "Unique"
       ]
      ],
      "godSlots": 0,
@@ -34877,6 +34877,19 @@
      "godSlots": 0,
      "god": [],
      "src": []
+    },
+    {
+     "slotPosName": "Arcana6",
+     "name": "Scales of Indomitability",
+     "grade": "Unique",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PvpSet1.png",
+     "max": 5,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     }
    ],
    "pic": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=2323&charKey=653866370898978000",
@@ -34960,11 +34973,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +2.9%",
-      "Restoration +2.9%"
+      "HP increase +3.9%",
+      "Restoration +3.9%"
      ],
      "type": "Life",
-     "value": 29
+     "value": 39
     },
     {
      "name": "Time [Siel]",
@@ -34978,11 +34991,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +5.1%",
-      "Perfect Resist +5.1%"
+      "Attack increase +6.1%",
+      "Perfect Resist +6.1%"
      ],
      "type": "Destruction",
-     "value": 51
+     "value": 61
     },
     {
      "name": "Death [Triniel]",
@@ -35024,7 +35037,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3008
+     "value": 3098
     }
    ],
    "title": {
@@ -36087,7 +36100,7 @@
       "id": 17070000,
       "name": "Chain of Torment",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -36097,7 +36110,7 @@
       "id": 17370000,
       "name": "Lightning Strike Scattershot",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -36217,7 +36230,7 @@
       "id": 17760000,
       "name": "Heal Block",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -36237,7 +36250,7 @@
       "id": 17780000,
       "name": "Earth's Grace",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -44967,8 +44980,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 17:48 UTC",
+ "updated": "2026-12-19 18:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 18:03",
+   "n": "uTril",
+   "x": "new Scales of Indomitability +0"
+  },
+  {
+   "t": "2026-12-19 18:03",
+   "n": "uTril",
+   "x": "skills up: Chain of Torment 18, Lightning Strike Scattershot 14, Heal Block 15, Earth's Grace 18"
+  },
   {
    "t": "2026-12-19 17:33",
    "n": "uTril",
@@ -46458,16 +46481,6 @@
    "t": "2026-12-16 03:34",
    "n": "CuteCatty",
    "x": "new None +10"
-  },
-  {
-   "t": "2026-12-16 03:34",
-   "n": "CuteCatty",
-   "x": "new None +10"
-  },
-  {
-   "t": "2026-12-16 03:34",
-   "n": "CuteCatty",
-   "x": "new None +0"
   }
  ]
 }

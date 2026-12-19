@@ -5069,15 +5069,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 111235,
-     "il": 2332
+     "cp": 112789,
+     "il": 2359
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 111235,
-   "il": 2332,
+   "cp": 112789,
+   "il": 2359,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5263,34 +5263,13 @@
     },
     {
      "slotPosName": "Gloves",
-     "name": "Vakron Gloves",
+     "name": "Nuakum Gloves",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Gloves.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+30",
-       "Common"
-      ],
-      [
-       "Defense",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ],
-      [
-       "HP",
-       "+60",
-       "Rare"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -5855,7 +5834,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2332
+     "value": 2359
     }
    ],
    "title": {
@@ -5976,8 +5955,8 @@
       "id": 74,
       "name": "Triniel",
       "open": 1,
-      "openNodeCount": 39,
-      "openPercent": 34,
+      "openNodeCount": 41,
+      "openPercent": 35,
       "totalNodeCount": 116
      },
      {
@@ -5985,8 +5964,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 10,
-      "openPercent": 7,
+      "openNodeCount": 20,
+      "openPercent": 13,
       "totalNodeCount": 152
      },
      {
@@ -6324,7 +6303,7 @@
      "5|10|Legend|1|Skill Level Up - Healing Light",
      "5|9|Common|1|Defense",
      "6|13|Common|0|Critical Hit Resist",
-     "7|5|Common|0|Attack",
+     "7|5|Common|1|Attack",
      "7|4|Common|0|Max HP",
      "7|3|Common|0|Critical Hit",
      "7|2|Common|0|Critical Hit Resist",
@@ -6364,7 +6343,7 @@
      "11|5|Common|0|Critical Hit Resist",
      "11|4|Common|0|Max MP",
      "11|3|Common|0|Max HP",
-     "11|2|Rare|0|Skill Level Up - Empyrean Lords' Grace",
+     "11|2|Rare|1|Skill Level Up - Empyrean Lords' Grace",
      "11|9|Common|0|Defense",
      "11|7|Common|1|Attack",
      "11|6|Legend|1|Skill Level Up - Light of Regeneration",
@@ -6409,8 +6388,8 @@
      "7|4|Rare|0|PvE Attack, PvE Defense",
      "7|3|Common|0|PvE Accuracy",
      "7|2|Rare|0|Boss Attack, Boss Defense",
-     "6|8|Common|0|Max HP",
-     "6|7|Common|0|PvE Evasion",
+     "6|8|Common|1|Max HP",
+     "6|7|Common|1|PvE Evasion",
      "6|6|Legend|0|Critical Hit",
      "6|12|Common|0|PvE Attack",
      "6|10|Common|0|Boss Attack",
@@ -6420,7 +6399,7 @@
      "7|14|Rare|0|PvE Accuracy, PvE Evasion",
      "8|6|Common|0|PvE Accuracy",
      "8|3|Common|0|Max HP",
-     "7|8|Common|0|PvE Attack",
+     "7|8|Common|1|PvE Attack",
      "7|6|Common|0|Boss Attack",
      "7|13|Common|0|PvE Defense",
      "7|12|Common|0|PvE Evasion",
@@ -6482,8 +6461,8 @@
      "13|1|Rare|0|Boss Attack, Boss Defense",
      "14|7|Rare|0|PvE Attack, PvE Defense",
      "14|5|Common|0|Boss Attack",
-     "14|12|Common|0|PvE Evasion",
-     "14|11|Common|0|PvE Defense",
+     "14|12|Common|1|PvE Evasion",
+     "14|11|Common|1|PvE Defense",
      "14|10|Legend|1|Critical Hit Resist",
      "14|9|Common|1|PvE Attack",
      "13|15|Common|0|PvE Defense",
@@ -6494,16 +6473,16 @@
      "15|9|Common|1|PvE Accuracy",
      "15|8|Unique|1|PvE Damage Boost",
      "15|7|Common|0|Max MP",
-     "15|13|Rare|0|Boss Attack, Boss Defense",
+     "15|13|Rare|1|Boss Attack, Boss Defense",
      "15|1|Unique|0|PvE Damage Tolerance",
      "14|15|Common|0|PvE Accuracy",
-     "14|13|Common|0|Boss Defense",
+     "14|13|Common|1|Boss Defense",
      "15|5|Rare|0|PvE Accuracy, PvE Evasion",
      "15|4|Common|0|Boss Defense",
      "15|3|Common|0|PvE Evasion",
      "15|2|Common|0|PvE Attack",
-     "15|15|Unique|0|PvE Damage Boost",
-     "15|14|Common|0|Boss Attack",
+     "15|15|Unique|1|PvE Damage Boost",
+     "15|14|Common|1|Boss Attack",
      "1|11|Rare|0|PvE Accuracy, PvE Evasion",
      "1|9|Common|0|Max HP",
      "1|8|Unique|0|PvE Damage Boost",
@@ -6553,7 +6532,7 @@
      "5|12|Common|0|PvE Accuracy",
      "6|4|Common|0|PvE Evasion",
      "6|1|Common|0|PvE Defense",
-     "5|7|Common|0|PvE Defense",
+     "5|7|Common|1|PvE Defense",
      "5|4|Legend|0|Boss Damage Tolerance",
      "5|10|Common|0|PvE Defense"
     ],
@@ -6863,7 +6842,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -7003,7 +6982,7 @@
       "id": 17270000,
       "name": "Salvation",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 12
      },
      {
       "acquired": 0,
@@ -7023,7 +7002,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 7
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -44716,8 +44695,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 06:34 UTC",
+ "updated": "2026-12-19 07:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 07:03",
+   "n": "CuteCatty",
+   "x": "new Nuakum Gloves +10"
+  },
+  {
+   "t": "2026-12-19 07:03",
+   "n": "CuteCatty",
+   "x": "opened 12 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-19 07:03",
+   "n": "CuteCatty",
+   "x": "skills up: Empyrean Lord's Grace 15, Salvation 12, Light of Protection 8"
+  },
   {
    "t": "2026-12-19 06:33",
    "n": "CuteCatty",
@@ -46202,21 +46196,6 @@
    "t": "2026-12-14 21:02",
    "n": "IBrook",
    "x": "skills up: Divine Burst 11"
-  },
-  {
-   "t": "2026-12-14 20:02",
-   "n": "IBrook",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-14 18:32",
-   "n": "IBrook",
-   "x": "opened 4 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-14 18:32",
-   "n": "IBrook",
-   "x": "skills up: Glacial Smite 11"
   }
  ]
 }

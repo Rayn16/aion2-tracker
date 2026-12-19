@@ -28902,14 +28902,14 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 47480,
+     "cp": 47483,
      "il": 821
     }
    ],
    "server": "Tassin",
    "owner": "",
-   "level": 42,
-   "cp": 47480,
+   "level": 43,
+   "cp": 47483,
    "il": 821,
    "gear": [
     {
@@ -29370,7 +29370,7 @@
     }
    ],
    "title": {
-    "ownedCount": 123,
+    "ownedCount": 124,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -29388,8 +29388,8 @@
       "grade": "Unique",
       "id": 22010061,
       "name": "Through Hell and Back",
-      "ownedCount": 35,
-      "ownedPercent": 34,
+      "ownedCount": 36,
+      "ownedPercent": 35,
       "statList": [
        {
         "desc": "Block +10"
@@ -30522,14 +30522,14 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 175511,
+     "cp": 175517,
      "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 175511,
+   "cp": 175517,
    "il": 2791,
    "gear": [
     {
@@ -45070,8 +45070,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 21:04 UTC",
+ "updated": "2026-12-19 21:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 21:33",
+   "n": "iAyame",
+   "x": "reached level 43"
+  },
+  {
+   "t": "2026-12-19 21:33",
+   "n": "iAyame",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-19 21:02",
    "n": "iAyame",
@@ -46561,16 +46571,6 @@
    "t": "2026-12-16 04:04",
    "n": "CuteCatty",
    "x": "new Berk Necklace +10"
-  },
-  {
-   "t": "2026-12-16 04:04",
-   "n": "CuteCatty",
-   "x": "new Aulamus Earrings +10"
-  },
-  {
-   "t": "2026-12-16 04:04",
-   "n": "CuteCatty",
-   "x": "new Liberator Earrings +10"
   }
  ]
 }

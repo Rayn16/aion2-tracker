@@ -34066,15 +34066,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 194877,
-     "il": 2962
+     "cp": 196044,
+     "il": 2979
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 194877,
-   "il": 2962,
+   "cp": 196044,
+   "il": 2979,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -34930,7 +34930,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2962
+     "value": 2979
     }
    ],
    "title": {
@@ -35060,8 +35060,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 94,
-      "openPercent": 62,
+      "openNodeCount": 103,
+      "openPercent": 68,
       "totalNodeCount": 152
      },
      {
@@ -35482,8 +35482,8 @@
      "6|14|Common|1|Boss Attack",
      "7|5|Common|1|Boss Defense",
      "7|4|Rare|1|PvE Attack, PvE Defense",
-     "7|3|Common|0|PvE Accuracy",
-     "7|2|Rare|0|Boss Attack, Boss Defense",
+     "7|3|Common|1|PvE Accuracy",
+     "7|2|Rare|1|Boss Attack, Boss Defense",
      "6|8|Common|1|Max HP",
      "6|7|Common|1|PvE Evasion",
      "6|6|Legend|1|Critical Hit",
@@ -35516,7 +35516,7 @@
      "10|4|Common|0|PvE Attack",
      "10|2|Common|1|Boss Attack",
      "10|8|Common|1|Max MP",
-     "10|7|Rare|0|Boss Attack, Boss Defense",
+     "10|7|Rare|1|Boss Attack, Boss Defense",
      "10|6|Common|0|Boss Attack",
      "9|11|Common|0|Boss Defense",
      "9|10|Common|0|Boss Attack",
@@ -35555,7 +35555,7 @@
      "13|3|Common|1|PvE Defense",
      "13|2|Common|1|PvE Accuracy",
      "13|1|Rare|1|Boss Attack, Boss Defense",
-     "14|7|Rare|0|PvE Attack, PvE Defense",
+     "14|7|Rare|1|PvE Attack, PvE Defense",
      "14|5|Common|1|Boss Attack",
      "14|12|Common|0|PvE Evasion",
      "14|11|Common|0|PvE Defense",
@@ -35564,7 +35564,7 @@
      "13|15|Common|1|PvE Defense",
      "13|14|Legend|1|Boss Damage Boost",
      "13|12|Rare|1|PvE Attack, PvE Defense",
-     "14|3|Legend|0|Critical Hit",
+     "14|3|Legend|1|Critical Hit",
      "14|1|Common|1|Boss Attack",
      "15|9|Common|1|PvE Accuracy",
      "15|8|Unique|1|PvE Damage Boost",
@@ -35573,7 +35573,7 @@
      "15|1|Unique|1|PvE Damage Tolerance",
      "14|15|Common|1|PvE Accuracy",
      "14|13|Common|0|Boss Defense",
-     "15|5|Rare|0|PvE Accuracy, PvE Evasion",
+     "15|5|Rare|1|PvE Accuracy, PvE Evasion",
      "15|4|Common|0|Boss Defense",
      "15|3|Common|0|PvE Evasion",
      "15|2|Common|0|PvE Attack",
@@ -35586,7 +35586,7 @@
      "1|14|Common|1|PvE Attack",
      "1|13|Common|0|PvE Evasion",
      "1|12|Common|0|Boss Defense",
-     "1|3|Rare|0|PvE Attack, PvE Defense",
+     "1|3|Rare|1|PvE Attack, PvE Defense",
      "1|2|Common|1|Boss Attack",
      "1|1|Unique|1|PvE Damage Boost",
      "1|7|Common|1|PvE Accuracy",
@@ -35608,7 +35608,7 @@
      "4|2|Common|1|PvE Attack",
      "3|15|Rare|1|PvE Attack, PvE Defense",
      "3|14|Common|1|PvE Accuracy",
-     "3|4|Rare|0|Boss Attack, Boss Defense",
+     "3|4|Rare|1|Boss Attack, Boss Defense",
      "3|2|Legend|1|Boss Damage Boost",
      "3|9|Common|1|PvE Accuracy",
      "3|8|Common|1|PvE Evasion",
@@ -35620,7 +35620,7 @@
      "5|1|Rare|1|PvE Accuracy, PvE Evasion",
      "4|6|Common|0|Boss Defense",
      "4|5|Common|0|PvE Attack",
-     "4|4|Common|0|PvE Accuracy",
+     "4|4|Common|1|PvE Accuracy",
      "4|10|Legend|0|Critical Hit Resist",
      "4|7|Rare|1|PvE Accuracy, PvE Evasion",
      "5|14|Legend|1|Boss Damage Boost",
@@ -36018,7 +36018,7 @@
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -44718,8 +44718,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 03:34 UTC",
+ "updated": "2026-12-19 04:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 04:03",
+   "n": "uTril",
+   "x": "opened 9 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-19 04:03",
+   "n": "uTril",
+   "x": "skills up: Power Burst 17"
+  },
   {
    "t": "2026-12-19 03:33",
    "n": "uTril",
@@ -46209,16 +46219,6 @@
    "t": "2026-12-14 15:03",
    "n": "iLen",
    "x": "skills up: Guardian Blessing 14"
-  },
-  {
-   "t": "2026-12-14 14:33",
-   "n": "iLen",
-   "x": "opened 5 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-14 14:32",
-   "n": "IBrook",
-   "x": "skills up: Glacial Smite 11"
   }
  ]
 }

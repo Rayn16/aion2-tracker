@@ -28912,15 +28912,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 24948,
-     "il": 446
+     "cp": 26451,
+     "il": 458
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 22,
-   "cp": 24948,
-   "il": 446,
+   "cp": 26451,
+   "il": 458,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29151,10 +29151,10 @@
      ]
     },
     {
-     "slotPosName": "Rune1",
+     "slotPosName": "Rune2",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 0,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -29167,10 +29167,10 @@
      ]
     },
     {
-     "slotPosName": "Rune2",
+     "slotPosName": "Rune1",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 0,
+     "enchantLevel": 6,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -29235,11 +29235,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.8%",
-      "Critical Hit increase +3.8%"
+      "Accuracy increase +3.9%",
+      "Critical Hit increase +3.9%"
      ],
      "type": "AGI",
-     "value": 38
+     "value": 39
     },
     {
      "name": "Willpower",
@@ -29259,11 +29259,11 @@
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +1.4%",
-      "Evasion increase +1.4%"
+      "Accuracy increase +2.2%",
+      "Evasion increase +2.2%"
      ],
      "type": "Freedom",
-     "value": 14
+     "value": 22
     },
     {
      "name": "Illusion [Kaisinel]",
@@ -29331,17 +29331,17 @@
     {
      "name": "Space [Israphel]",
      "statSecondList": [
-      "Move Speed +0.6%",
-      "Block increase +0.6%"
+      "Move Speed +1.4%",
+      "Block increase +1.4%"
      ],
      "type": "Space",
-     "value": 6
+     "value": 14
     },
     {
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 446
+     "value": 458
     }
    ],
    "title": {
@@ -29441,8 +29441,8 @@
       "id": 72,
       "name": "Zikel",
       "open": 1,
-      "openNodeCount": 28,
-      "openPercent": 32,
+      "openNodeCount": 29,
+      "openPercent": 33,
       "totalNodeCount": 88
      },
      {
@@ -29605,7 +29605,7 @@
      "5|12|Rare|0|Skill Level Up - Survival Willpower",
      "5|13|Common|0|Attack",
      "6|3|Common|1|Critical Hit",
-     "5|7|Common|0|Attack",
+     "5|7|Common|1|Attack",
      "5|4|Common|0|Max HP",
      "5|5|Common|0|Defense",
      "5|10|Common|0|Critical Hit Resist",
@@ -29826,7 +29826,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -29899,7 +29899,7 @@
       "skillLevel": 2
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
       "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_027.png",
@@ -29949,14 +29949,14 @@
       "skillLevel": 0
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_040.png",
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 1
      },
      {
       "acquired": 0,
@@ -34297,7 +34297,36 @@
      "name": "Soaring Daeva Boots",
      "grade": "Unique",
      "enchantLevel": 12,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Critical Hit",
+       "+10",
+       "Legend"
+      ],
+      [
+       "Attack",
+       "+10",
+       "Unique"
+      ],
+      [
+       "MP",
+       "+80",
+       "Unique"
+      ],
+      [
+       "MP",
+       "+30",
+       "Rare"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest"
+     ]
     },
     {
      "slotPosName": "Cape",
@@ -44635,8 +44664,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 14:04 UTC",
+ "updated": "2026-12-19 14:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 14:33",
+   "n": "iAyame",
+   "x": "Clash Rune +0 → +5"
+  },
+  {
+   "t": "2026-12-19 14:33",
+   "n": "iAyame",
+   "x": "Clash Rune +0 → +6"
+  },
+  {
+   "t": "2026-12-19 14:33",
+   "n": "iAyame",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-19 14:33",
+   "n": "iAyame",
+   "x": "skills up: Empyrean Lord's Grace 6, Earth Punishment 1"
+  },
   {
    "t": "2026-12-19 14:03",
    "n": "CuteCatty",
@@ -46116,26 +46165,6 @@
    "t": "2026-12-15 11:04",
    "n": "CutieCatty",
    "x": "Enraged Kromede Ring +12 → +13"
-  },
-  {
-   "t": "2026-12-15 11:04",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-14 22:34",
-   "n": "uTril",
-   "x": "Nuakum Boots +11 → +12"
-  },
-  {
-   "t": "2026-12-14 22:34",
-   "n": "uTril",
-   "x": "Enraged Kromede Necklace +11 → +12"
-  },
-  {
-   "t": "2026-12-14 22:31",
-   "n": "YasuoMain",
-   "x": "Nuakum Breastplate +12 → +13"
   }
  ]
 }

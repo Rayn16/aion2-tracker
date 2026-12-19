@@ -5069,15 +5069,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 113908,
-     "il": 2381
+     "cp": 114787,
+     "il": 2386
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 113908,
-   "il": 2381,
+   "cp": 114787,
+   "il": 2386,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5535,7 +5535,7 @@
      "slotPosName": "Rune2",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 3,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -5551,7 +5551,7 @@
      "slotPosName": "Rune1",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 2,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -5790,7 +5790,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2381
+     "value": 2386
     }
    ],
    "title": {
@@ -44651,8 +44651,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 11:34 UTC",
+ "updated": "2026-12-19 12:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 12:04",
+   "n": "CuteCatty",
+   "x": "Clash Rune +3 → +5"
+  },
+  {
+   "t": "2026-12-19 12:04",
+   "n": "CuteCatty",
+   "x": "Clash Rune +2 → +5"
+  },
   {
    "t": "2026-12-19 11:03",
    "n": "CuteCatty",
@@ -46142,16 +46152,6 @@
    "t": "2026-12-14 21:50",
    "n": "DeathRunner",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-14 21:49",
-   "n": "YasuoMain",
-   "x": "opened 6 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-14 21:32",
-   "n": "IBrook",
-   "x": "opened 4 Daevanion nodes"
   }
  ]
 }

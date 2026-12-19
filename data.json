@@ -5069,15 +5069,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 98168,
-     "il": 2329
+     "cp": 111235,
+     "il": 2332
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 98168,
-   "il": 2329,
+   "cp": 111235,
+   "il": 2332,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5602,7 +5602,7 @@
      "slotPosName": "Rune2",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 2,
+     "enchantLevel": 3,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -5855,7 +5855,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2329
+     "value": 2332
     }
    ],
    "title": {
@@ -5976,8 +5976,8 @@
       "id": 74,
       "name": "Triniel",
       "open": 1,
-      "openNodeCount": 37,
-      "openPercent": 32,
+      "openNodeCount": 39,
+      "openPercent": 34,
       "totalNodeCount": 116
      },
      {
@@ -6378,7 +6378,7 @@
      "11|12|Common|1|Max HP",
      "11|11|Rare|1|Skill Level Up - Warm Benediction",
      "11|10|Common|1|Critical Hit",
-     "12|2|Common|0|Critical Hit",
+     "12|2|Common|1|Critical Hit",
      "11|14|Legend|0|Skill Level Up - Defiance",
      "13|7|Rare|1|Skill Level Up - Earth's Grace",
      "13|6|Common|1|Max HP",
@@ -6389,7 +6389,7 @@
      "13|9|Rare|0|Skill Level Up - Survival Willpower",
      "12|14|Common|0|Critical Hit Resist",
      "12|12|Common|1|Max MP",
-     "13|2|Common|0|Critical Hit Resist",
+     "13|2|Common|1|Critical Hit Resist",
      "14|8|Unique|0|Multi-Hit Resist",
      "14|7|Common|0|Attack",
      "14|12|Common|1|Critical Hit Resist",
@@ -6956,14 +6956,14 @@
       "skillLevel": 0
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_047.png",
       "id": 17160000,
       "name": "Benevolence",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -7003,7 +7003,7 @@
       "id": 17270000,
       "name": "Salvation",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 10
      },
      {
       "acquired": 0,
@@ -7023,7 +7023,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 7
      },
      {
       "acquired": 1,
@@ -7033,7 +7033,7 @@
       "id": 17420000,
       "name": "Yustiel's Power",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -44716,8 +44716,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 06:04 UTC",
+ "updated": "2026-12-19 06:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 06:33",
+   "n": "CuteCatty",
+   "x": "Clash Rune +2 → +3"
+  },
+  {
+   "t": "2026-12-19 06:33",
+   "n": "CuteCatty",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-19 06:33",
+   "n": "CuteCatty",
+   "x": "skills up: Benevolence 5, Salvation 10, Light of Protection 7, Yustiel's Power 20"
+  },
   {
    "t": "2026-12-19 05:03",
    "n": "uTril",
@@ -46202,21 +46217,6 @@
    "t": "2026-12-14 18:32",
    "n": "IBrook",
    "x": "skills up: Glacial Smite 11"
-  },
-  {
-   "t": "2026-12-14 18:31",
-   "n": "Carmella",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-14 18:02",
-   "n": "IBrook",
-   "x": "skills up: Divine Burst 11"
-  },
-  {
-   "t": "2026-12-14 17:03",
-   "n": "iLen",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

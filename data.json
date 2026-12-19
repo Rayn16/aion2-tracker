@@ -34066,15 +34066,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 191903,
-     "il": 2940
+     "cp": 194877,
+     "il": 2962
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 191903,
-   "il": 2940,
+   "cp": 194877,
+   "il": 2962,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -34477,40 +34477,38 @@
     },
     {
      "slotPosName": "Earring2",
-     "name": "Enraged Kromede Earrings",
+     "name": "Splendent Ebony Dragon Lord Earrings",
      "grade": "Unique",
-     "enchantLevel": 12,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
+     "enchantLevel": 14,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0047.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Accuracy Bonus",
-       "+9",
+       "Critical Hit",
+       "+7",
        "Rare"
       ],
       [
-       "Block",
-       "+18",
+       "Critical Hit",
+       "+15",
+       "Unique"
+      ],
+      [
+       "MP",
+       "+50",
        "Legend"
       ],
       [
-       "HP",
-       "+80",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+9",
-       "Rare"
+       "Block",
+       "+20",
+       "Unique"
       ]
      ],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
+      "Crafting"
      ]
     },
     {
@@ -34932,7 +34930,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2940
+     "value": 2962
     }
    ],
    "title": {
@@ -35940,7 +35938,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -44720,8 +44718,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 03:04 UTC",
+ "updated": "2026-12-19 03:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 03:33",
+   "n": "uTril",
+   "x": "new Splendent Ebony Dragon Lord Earrings +14"
+  },
   {
    "t": "2026-12-19 01:50",
    "n": "IBrook",
@@ -46216,11 +46219,6 @@
    "t": "2026-12-14 14:32",
    "n": "IBrook",
    "x": "skills up: Glacial Smite 11"
-  },
-  {
-   "t": "2026-12-14 14:02",
-   "n": "IBrook",
-   "x": "opened 3 Daevanion nodes"
   }
  ]
 }

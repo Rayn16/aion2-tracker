@@ -5342,7 +5342,38 @@
      "name": "Vakron Cloak",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Cape.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Cape.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "MP",
+       "+15",
+       "Common"
+      ],
+      [
+       "Attack",
+       "+1",
+       "Common"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
     },
     {
      "slotPosName": "Belt",
@@ -9829,6 +9860,11 @@
     },
     {
      "date": "2026-12-18",
+     "cp": 48995,
+     "il": 1114
+    },
+    {
+     "date": "2026-12-19",
      "cp": 48995,
      "il": 1114
     }
@@ -16124,21 +16160,46 @@
      "name": "Chaser Ring",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0030.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0030.png",
+     "max": 5,
+     "slots": 2,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Quest"
+     ]
     },
     {
      "slotPosName": "Bracelet2",
      "name": "Outsider Bracelet",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0011.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0011.png",
+     "max": 5,
+     "slots": 2,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Quest"
+     ]
     },
     {
      "slotPosName": "Bracelet1",
      "name": "Chaser Bracelet",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0030.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0030.png",
+     "max": 5,
+     "slots": 2,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Crafting",
+      "Quest"
+     ]
     },
     {
      "slotPosName": "Amulet",
@@ -17324,54 +17385,25 @@
      "date": "2026-12-18",
      "cp": 252930,
      "il": 3330
+    },
+    {
+     "date": "2026-12-19",
+     "cp": 252940,
+     "il": 3332
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 252930,
-   "il": 3330,
+   "cp": 252940,
+   "il": 3332,
    "gear": [
     {
      "slotPosName": "MainHand",
      "name": "Ancient Spirit Dagger",
      "grade": "Epic",
      "enchantLevel": 20,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_DA_0137_T06.png",
-     "max": 20,
-     "slots": 5,
-     "stones": [
-      [
-       "Defense",
-       "+50",
-       "Legend"
-      ],
-      [
-       "Critical Hit",
-       "+10",
-       "Legend"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+10",
-       "Legend"
-      ],
-      [
-       "Critical Hit Resist",
-       "+7",
-       "Rare"
-      ]
-     ],
-     "godSlots": 1,
-     "god": [
-      "Theostone: Charna's Acumen"
-     ],
-     "src": []
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_DA_0137_T06.png"
     },
     {
      "slotPosName": "SubHand",
@@ -17826,36 +17858,7 @@
      "name": "Ascension Bracelet",
      "grade": "Unique",
      "enchantLevel": 12,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Evasion Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+15",
-       "Unique"
-      ],
-      [
-       "Critical Hit",
-       "+10",
-       "Legend"
-      ],
-      [
-       "MP",
-       "+80",
-       "Unique"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Ascension"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png"
     },
     {
      "slotPosName": "Bracelet2",
@@ -17980,13 +17983,7 @@
      "name": "Bell of Magic",
      "grade": "Unique",
      "enchantLevel": 5,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
-     "max": 5,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": []
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png"
     },
     {
      "slotPosName": "Arcana5",
@@ -18044,10 +18041,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.6%"
+      "HP increase +2%"
      ],
      "type": "CON",
-     "value": 36
+     "value": 20
     },
     {
      "name": "Precision",
@@ -18158,7 +18155,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3330
+     "value": 3332
     }
    ],
    "title": {
@@ -18288,8 +18285,8 @@
       "id": 45,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 91,
-      "openPercent": 60,
+      "openNodeCount": 92,
+      "openPercent": 61,
       "totalNodeCount": 152
      },
      {
@@ -18732,7 +18729,7 @@
      "6|6|Legend|0|Critical Hit",
      "7|4|Rare|0|PvE Attack, PvE Defense",
      "7|5|Common|0|Boss Defense",
-     "7|2|Rare|0|Boss Attack, Boss Defense",
+     "7|2|Rare|1|Boss Attack, Boss Defense",
      "7|3|Common|0|PvE Accuracy",
      "7|1|Common|1|Max MP",
      "6|14|Common|1|Boss Attack",
@@ -23727,6 +23724,11 @@
      "date": "2026-12-18",
      "cp": 91749,
      "il": 1861
+    },
+    {
+     "date": "2026-12-19",
+     "cp": 91749,
+     "il": 1861
     }
    ],
    "server": "Tassin",
@@ -23939,38 +23941,7 @@
      "name": "Vakron Cloak",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Cape.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "HP",
-       "+30",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Cape.png"
     },
     {
      "slotPosName": "Belt",
@@ -25747,7 +25718,16 @@
      "name": "Red Agate Greaves",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_Nania_01_Pants.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_Nania_01_Pants.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition"
+     ]
     },
     {
      "slotPosName": "Helmet",
@@ -25939,7 +25919,16 @@
      "name": "Old Mercenary Commander Bracelet",
      "grade": "Common",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0014.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0014.png",
+     "max": 5,
+     "slots": 1,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Crafting",
+      "Quest"
+     ]
     },
     {
      "slotPosName": "Amulet",
@@ -29088,7 +29077,16 @@
      "name": "Old Mercenary Commander Bracelet",
      "grade": "Common",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0014.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0014.png",
+     "max": 5,
+     "slots": 1,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Crafting",
+      "Quest"
+     ]
     },
     {
      "slotPosName": "Bracelet2",
@@ -30240,14 +30238,14 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 164814,
+     "cp": 164824,
      "il": 2698
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 164814,
+   "cp": 164824,
    "il": 2698,
    "gear": [
     {
@@ -33957,15 +33955,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 191806,
-     "il": 2937
+     "cp": 189403,
+     "il": 2940
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 191806,
-   "il": 2937,
+   "cp": 189403,
+   "il": 2940,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -34557,7 +34555,15 @@
      "name": "Soaring Daeva's Bracelet",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_n_02.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_n_02.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest"
+     ]
     },
     {
      "slotPosName": "Rune1",
@@ -34596,7 +34602,15 @@
      "name": "Revelation Amulet",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Substance Morph"
+     ]
     },
     {
      "slotPosName": "Arcana1",
@@ -34693,10 +34707,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +0.4%"
+      "HP increase +0.5%"
      ],
      "type": "CON",
-     "value": 4
+     "value": 5
     },
     {
      "name": "Precision",
@@ -34807,7 +34821,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2937
+     "value": 2940
     }
    ],
    "title": {
@@ -34937,8 +34951,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 92,
-      "openPercent": 61,
+      "openNodeCount": 94,
+      "openPercent": 62,
       "totalNodeCount": 152
      },
      {
@@ -35401,7 +35415,7 @@
      "9|15|Common|1|Max HP",
      "9|14|Rare|1|PvE Attack, PvE Defense",
      "9|13|Common|1|PvE Accuracy",
-     "9|12|Rare|0|Boss Attack, Boss Defense",
+     "9|12|Rare|1|Boss Attack, Boss Defense",
      "11|4|Common|0|PvE Accuracy",
      "11|3|Common|0|Boss Defense",
      "11|2|Legend|1|Boss Damage Boost",
@@ -35464,7 +35478,7 @@
      "1|13|Common|0|PvE Evasion",
      "1|12|Common|0|Boss Defense",
      "1|3|Rare|0|PvE Attack, PvE Defense",
-     "1|2|Common|0|Boss Attack",
+     "1|2|Common|1|Boss Attack",
      "1|1|Unique|1|PvE Damage Boost",
      "1|7|Common|1|PvE Accuracy",
      "2|11|Common|1|Boss Attack",
@@ -42471,6 +42485,11 @@
      "date": "2026-12-18",
      "cp": 88584,
      "il": 1985
+    },
+    {
+     "date": "2026-12-19",
+     "cp": 88584,
+     "il": 1985
     }
    ],
    "server": "Tassin",
@@ -42813,15 +42832,7 @@
      "name": "Noble Belt",
      "grade": "Unique",
      "enchantLevel": 2,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png",
-     "max": 10,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Substance Morph"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png"
     },
     {
      "slotPosName": "Necklace",
@@ -44573,8 +44584,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 01:12 UTC",
+ "updated": "2026-12-19 01:38 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 01:35",
+   "n": "uTril",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-19 01:33",
+   "n": "DeathRunner",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-19 01:09",
    "n": "CuteCatty",
@@ -46064,16 +46085,6 @@
    "t": "2026-12-14 01:33",
    "n": "iLen",
    "x": "opened 4 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-14 01:33",
-   "n": "iLen",
-   "x": "skills up: Guardian Blessing 13"
-  },
-  {
-   "t": "2026-12-13 22:03",
-   "n": "iLen",
-   "x": "1 new title"
   }
  ]
 }

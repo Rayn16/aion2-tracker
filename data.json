@@ -7297,14 +7297,14 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 202308,
+     "cp": 203508,
      "il": 3057
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 202308,
+   "cp": 203508,
    "il": 3057,
    "gear": [
     {
@@ -19785,14 +19785,14 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 216113,
+     "cp": 216163,
      "il": 3193
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 216113,
+   "cp": 216163,
    "il": 3193,
    "gear": [
     {
@@ -21810,7 +21810,7 @@
       "id": 15060000,
       "name": "Hellfire",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 21
      },
      {
       "acquired": 1,
@@ -30284,15 +30284,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 170949,
-     "il": 2701
+     "cp": 172171,
+     "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 170949,
-   "il": 2701,
+   "cp": 172171,
+   "il": 2791,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -31020,6 +31020,19 @@
      "godSlots": 0,
      "god": [],
      "src": []
+    },
+    {
+     "slotPosName": "Arcana6",
+     "name": "Scales of Punishment",
+     "grade": "Unique",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png",
+     "max": 5,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     }
    ],
    "pic": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=2323&charKey=653866370898960190",
@@ -31119,11 +31132,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +7.3%",
-      "Perfect Resist +7.3%"
+      "Attack increase +8.3%",
+      "Perfect Resist +8.3%"
      ],
      "type": "Destruction",
-     "value": 73
+     "value": 83
     },
     {
      "name": "Death [Triniel]",
@@ -31146,11 +31159,11 @@
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +1.5%",
-      "Endurance +1.5%"
+      "MP increase +2.5%",
+      "Endurance +2.5%"
      ],
      "type": "Destiny",
-     "value": 15
+     "value": 25
     },
     {
      "name": "Space [Israphel]",
@@ -31165,7 +31178,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2701
+     "value": 2791
     }
    ],
    "title": {
@@ -32030,7 +32043,7 @@
       "id": 18010000,
       "name": "Onslaught",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -32120,7 +32133,7 @@
       "id": 18080000,
       "name": "Wave Blow",
       "needLevel": 1,
-      "skillLevel": 3
+      "skillLevel": 4
      },
      {
       "acquired": 1,
@@ -32150,7 +32163,7 @@
       "id": 18710000,
       "name": "Blessing of Life",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -32180,7 +32193,7 @@
       "id": 18740000,
       "name": "Inspiring Spell",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -32220,7 +32233,7 @@
       "id": 18780000,
       "name": "Earth's Promise",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -32240,7 +32253,7 @@
       "id": 18800000,
       "name": "Wind's Promise",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -44651,8 +44664,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 13:29 UTC",
+ "updated": "2026-12-19 13:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 13:33",
+   "n": "iLen",
+   "x": "new Scales of Punishment +0"
+  },
+  {
+   "t": "2026-12-19 13:33",
+   "n": "iLen",
+   "x": "skills up: Onslaught 18, Wave Blow 4, Blessing of Life 16, Earth's Promise 18"
+  },
+  {
+   "t": "2026-12-19 13:32",
+   "n": "IBrook",
+   "x": "skills up: Hellfire 21"
+  },
   {
    "t": "2026-12-19 13:03",
    "n": "iLen",
@@ -46137,21 +46165,6 @@
    "t": "2026-12-14 22:31",
    "n": "YasuoMain",
    "x": "Enraged Kromede Necklace +12 → +13"
-  },
-  {
-   "t": "2026-12-14 22:31",
-   "n": "YasuoMain",
-   "x": "Enraged Kromede Earrings +10 → +11"
-  },
-  {
-   "t": "2026-12-14 22:31",
-   "n": "YasuoMain",
-   "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-14 21:50",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

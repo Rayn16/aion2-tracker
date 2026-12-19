@@ -5069,15 +5069,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 112789,
-     "il": 2359
+     "cp": 113908,
+     "il": 2381
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 112789,
-   "il": 2359,
+   "cp": 113908,
+   "il": 2381,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5157,78 +5157,32 @@
     },
     {
      "slotPosName": "Torso",
-     "name": "Vakron Breastplate",
+     "name": "Soaring Daeva Breastplate",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Torso.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Critical Hit Resist",
-       "+5",
-       "Common"
-      ],
-      [
-       "Defense",
-       "+10",
-       "Common"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Evasion Bonus",
-       "+7",
-       "Rare"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
+      "Reward Chest"
      ]
     },
     {
      "slotPosName": "Pants",
-     "name": "Vakron Greaves",
+     "name": "Soaring Daeva Greaves",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Pants.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+30",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+1",
-       "Common"
-      ],
-      [
-       "Defense",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
+      "Reward Chest"
      ]
     },
     {
@@ -5736,9 +5690,11 @@
     },
     {
      "name": "Willpower",
-     "statSecondList": null,
+     "statSecondList": [
+      "Status Effect Resist +1.2%"
+     ],
      "type": "WIS",
-     "value": 0
+     "value": 12
     },
     {
      "name": "Justice [Nezekan]",
@@ -5834,7 +5790,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2359
+     "value": 2381
     }
    ],
    "title": {
@@ -5964,8 +5920,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 20,
-      "openPercent": 13,
+      "openNodeCount": 21,
+      "openPercent": 14,
       "totalNodeCount": 152
      },
      {
@@ -6526,7 +6482,7 @@
      "4|5|Common|0|PvE Attack",
      "4|4|Common|0|PvE Accuracy",
      "4|10|Legend|0|Critical Hit Resist",
-     "4|7|Rare|0|PvE Accuracy, PvE Evasion",
+     "4|7|Rare|1|PvE Accuracy, PvE Evasion",
      "5|14|Legend|0|Boss Damage Boost",
      "5|13|Common|0|Boss Defense",
      "5|12|Common|0|PvE Accuracy",
@@ -6902,7 +6858,7 @@
       "id": 17790000,
       "name": "Survival Willpower",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -44695,8 +44651,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 10:35 UTC",
+ "updated": "2026-12-19 11:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 11:03",
+   "n": "CuteCatty",
+   "x": "new Soaring Daeva Breastplate +10"
+  },
+  {
+   "t": "2026-12-19 11:03",
+   "n": "CuteCatty",
+   "x": "new Soaring Daeva Greaves +10"
+  },
+  {
+   "t": "2026-12-19 11:03",
+   "n": "CuteCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-19 07:03",
    "n": "CuteCatty",
@@ -46181,21 +46152,6 @@
    "t": "2026-12-14 21:32",
    "n": "IBrook",
    "x": "opened 4 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-14 21:03",
-   "n": "iLen",
-   "x": "skills up: Guardian Blessing 15"
-  },
-  {
-   "t": "2026-12-14 21:02",
-   "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-14 21:02",
-   "n": "IBrook",
-   "x": "skills up: Divine Burst 11"
   }
  ]
 }

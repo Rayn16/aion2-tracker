@@ -28912,22 +28912,22 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 30811,
-     "il": 569
+     "cp": 33437,
+     "il": 606
     }
    ],
    "server": "Tassin",
    "owner": "",
-   "level": 23,
-   "cp": 30811,
-   "il": 569,
+   "level": 29,
+   "cp": 33437,
+   "il": 606,
    "gear": [
     {
      "slotPosName": "MainHand",
-     "name": "Faded Agate Mace",
+     "name": "Chaser Mace",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0055_T04.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0010_T04.png",
      "max": 5,
      "slots": 2,
      "stones": [],
@@ -28939,10 +28939,10 @@
     },
     {
      "slotPosName": "SubHand",
-     "name": "Outsider Guard",
+     "name": "Chaser Guard",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_C_023.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_C_017.png",
      "max": 5,
      "slots": 2,
      "stones": [],
@@ -28985,28 +28985,27 @@
     },
     {
      "slotPosName": "Helmet",
-     "name": "Chaos Helm",
+     "name": "Chaser Helm",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0066_T03_Helmet.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0033_T04_Helmet.png",
      "max": 5,
      "slots": 2,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Shugo Festival",
       "Quest"
      ]
     },
     {
      "slotPosName": "Shoulder",
-     "name": "Outsider Pauldrons",
-     "grade": "Common",
+     "name": "Chaser Pauldrons",
+     "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0038_T05_Shoulder.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0033_T04_Shoulder.png",
      "max": 5,
-     "slots": 1,
+     "slots": 2,
      "stones": [],
      "godSlots": 0,
      "god": [],
@@ -29019,7 +29018,16 @@
      "name": "Red Agate Gloves",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_Nania_01_Gloves.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_Nania_01_Gloves.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition"
+     ]
     },
     {
      "slotPosName": "Boots",
@@ -29038,24 +29046,24 @@
     },
     {
      "slotPosName": "Cape",
-     "name": "Phantasm Cloak",
-     "grade": "Common",
+     "name": "Chaser Cloak",
+     "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0024_T04_Cape.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0033_T04_Cape.png",
      "max": 5,
-     "slots": 1,
+     "slots": 2,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Looted from monsters"
+      "Quest"
      ]
     },
     {
      "slotPosName": "Belt",
      "name": "Noble Belt",
      "grade": "Rare",
-     "enchantLevel": 6,
+     "enchantLevel": 8,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_018.png",
      "max": 10,
      "slots": 0,
@@ -29131,7 +29139,15 @@
      "name": "Incomplete Test Subject Ring",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_PartyDungeon_001.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_PartyDungeon_001.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Expedition"
+     ]
     },
     {
      "slotPosName": "Bracelet1",
@@ -29201,7 +29217,7 @@
      "slotPosName": "Amulet",
      "name": "Revelation Amulet",
      "grade": "Legend",
-     "enchantLevel": 4,
+     "enchantLevel": 9,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv4_01.png",
      "max": 10,
      "slots": 0,
@@ -29218,10 +29234,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +2.1%"
+      "Attack increase +3.1%"
      ],
      "type": "STR",
-     "value": 21
+     "value": 31
     },
     {
      "name": "Dexterity",
@@ -29250,11 +29266,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.9%",
-      "Critical Hit increase +3.9%"
+      "Accuracy increase +2.4%",
+      "Critical Hit increase +2.4%"
      ],
      "type": "AGI",
-     "value": 39
+     "value": 24
     },
     {
      "name": "Willpower",
@@ -29292,11 +29308,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +0.6%",
-      "Restoration +0.6%"
+      "HP increase +1%",
+      "Restoration +1%"
      ],
      "type": "Life",
-     "value": 6
+     "value": 10
     },
     {
      "name": "Time [Siel]",
@@ -29319,67 +29335,70 @@
     {
      "name": "Death [Triniel]",
      "statSecondList": [
-      "Critical Hit increase +1.4%",
-      "Restoration Penetration +1.4%"
+      "Critical Hit increase +2.2%",
+      "Restoration Penetration +2.2%"
      ],
      "type": "Death",
-     "value": 14
+     "value": 22
     },
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -0.5%",
-      "Double Chance +0.5%"
+      "MP Cost -0.9%",
+      "Double Chance +0.9%"
      ],
      "type": "Wisdom",
-     "value": 5
+     "value": 9
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +0.6%",
-      "Endurance +0.6%"
+      "MP increase +1%",
+      "Endurance +1%"
      ],
      "type": "Destiny",
-     "value": 6
+     "value": 10
     },
     {
      "name": "Space [Israphel]",
      "statSecondList": [
-      "Move Speed +1.4%",
-      "Block increase +1.4%"
+      "Move Speed +2.2%",
+      "Block increase +2.2%"
      ],
      "type": "Space",
-     "value": 14
+     "value": 22
     },
     {
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 569
+     "value": 606
     }
    ],
    "title": {
-    "ownedCount": 113,
+    "ownedCount": 114,
     "titleList": [
      {
       "equipCategory": "Etc",
       "equipStatList": [
        {
-        "desc": "MP +260"
+        "desc": "Cooldown Reduction +3%"
        },
        {
-        "desc": "Natural MP Regen +17"
+        "desc": "HP +900"
+       },
+       {
+        "desc": "Stamina +225"
        }
       ],
-      "grade": "Legend",
-      "id": 23010019,
-      "name": "Varian to the Bone",
-      "ownedCount": 31,
-      "ownedPercent": 30,
+      "grade": "Unique",
+      "id": 22010061,
+      "name": "Through Hell and Back",
+      "ownedCount": 32,
+      "ownedPercent": 31,
       "statList": [
        {
-        "desc": "Back Attack Critical Hit +10"
+        "desc": "Block +10"
        }
       ],
       "totalCount": 104
@@ -29464,7 +29483,7 @@
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
       "id": 73,
       "name": "Vaizel",
-      "open": 0,
+      "open": 1,
       "openNodeCount": 0,
       "openPercent": 0,
       "totalNodeCount": 88
@@ -29689,6 +29708,97 @@
      "13|3|Unique|0|Damage Boost",
      "13|12|Common|0|Critical Hit Resist",
      "13|13|Unique|0|Damage Tolerance"
+    ],
+    "73": [
+     "9|3|Common|0|Critical Hit Resist",
+     "9|7|Common|0|Critical Hit",
+     "9|6|Common|0|Attack",
+     "9|5|Legend|0|Skill Level Up - Bolt",
+     "9|4|Common|0|Max MP",
+     "8|10|Common|0|Max HP",
+     "8|8|Start|1|Vaizel - Start",
+     "8|13|Legend|0|Skill Level Up - Earth's Retribution",
+     "10|4|Common|0|Critical Hit",
+     "10|7|Rare|0|Skill Level Up - Heal Block",
+     "9|11|Common|0|Attack",
+     "9|10|Rare|0|Skill Level Up - Radiant Benediction",
+     "9|9|Common|0|Max MP",
+     "9|8|Common|0|Defense",
+     "9|13|Common|0|Defense",
+     "9|12|Common|0|Max HP",
+     "11|5|Legend|0|Skill Level Up - Judgment Thunder",
+     "11|4|Common|0|Defense",
+     "11|3|Rare|0|Skill Level Up - Prayer of Concentration",
+     "11|9|Legend|0|Skill Level Up - Divine Aura",
+     "11|8|Common|0|Max MP",
+     "11|7|Common|0|Max HP",
+     "11|6|Common|0|Critical Hit Resist",
+     "10|12|Common|0|Critical Hit",
+     "10|9|Common|0|Critical Hit Resist",
+     "12|5|Common|0|Attack",
+     "12|3|Common|0|Max HP",
+     "12|10|Common|0|Critical Hit Resist",
+     "12|9|Common|0|Max HP",
+     "12|7|Common|0|Attack",
+     "11|13|Common|0|Attack",
+     "11|12|Legend|0|Skill Level Up - Healing Light",
+     "11|11|Common|0|Max MP",
+     "13|7|Common|0|Defense",
+     "13|6|Rare|0|Skill Level Up - Healing Enhancement",
+     "13|5|Common|0|Critical Hit",
+     "13|4|Common|0|Max MP",
+     "13|11|Rare|0|Skill Level Up - Empyrean Lords' Benediction",
+     "13|9|Common|0|Critical Hit",
+     "13|8|Legend|0|Skill Level Up - Defiance",
+     "12|13|Common|0|Critical Hit Resist",
+     "12|11|Common|0|Defense",
+     "13|3|Unique|0|Critical Damage Tolerance",
+     "13|13|Unique|0|Critical Damage Boost",
+     "13|12|Common|0|Critical Hit",
+     "3|13|Unique|0|Critical Damage Tolerance",
+     "3|12|Common|0|Max HP",
+     "3|11|Common|0|Critical Hit Resist",
+     "3|10|Rare|0|Skill Level Up - Empyrean Lords' Grace",
+     "3|5|Rare|0|Skill Level Up - Warm Benediction",
+     "3|4|Common|0|Critical Hit Resist",
+     "3|3|Unique|0|Critical Damage Boost",
+     "3|9|Common|0|Attack",
+     "3|8|Legend|0|Skill Level Up - Lightning Strike Scattershot",
+     "3|7|Common|0|Critical Hit Resist",
+     "4|13|Common|0|Max MP",
+     "4|11|Common|0|Defense",
+     "5|3|Common|0|Defense",
+     "4|6|Common|0|Critical Hit",
+     "4|5|Common|0|Attack",
+     "4|3|Common|0|Critical Hit",
+     "4|9|Common|0|Defense",
+     "4|7|Common|0|Max MP",
+     "5|13|Rare|0|Skill Level Up - Immortal Veil",
+     "5|12|Common|0|Attack",
+     "6|4|Common|0|Critical Hit Resist",
+     "5|7|Legend|0|Skill Level Up - Radiant Recovery",
+     "5|5|Common|0|Max HP",
+     "5|4|Legend|0|Skill Level Up - Debilitating Mark",
+     "5|11|Legend|0|Skill Level Up - Condemnation",
+     "5|10|Common|0|Max HP",
+     "5|9|Common|0|Max MP",
+     "5|8|Common|0|Critical Hit",
+     "7|5|Common|0|Defense",
+     "7|4|Common|0|Max MP",
+     "7|3|Common|0|Attack",
+     "6|7|Common|0|Critical Hit",
+     "6|12|Common|0|Critical Hit Resist",
+     "6|9|Rare|0|Skill Level Up - Earth's Grace",
+     "8|6|Common|0|Max MP",
+     "8|3|Legend|0|Skill Level Up - Light of Regeneration",
+     "7|9|Common|0|Critical Hit Resist",
+     "7|8|Common|0|Attack",
+     "7|7|Common|0|Max HP",
+     "7|6|Rare|0|Skill Level Up - Survival Willpower",
+     "7|13|Common|0|Critical Hit",
+     "7|12|Common|0|Max HP",
+     "7|11|Legend|0|Skill Level Up - Chain of Torment",
+     "7|10|Common|0|Defense"
     ]
    },
    "skill": {
@@ -29861,7 +29971,7 @@
       "id": 17750000,
       "name": "Immortal Veil",
       "needLevel": 1,
-      "skillLevel": 3
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -30047,10 +30157,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Guardit_02.png",
-     "id": 1197,
-     "level": 2,
-     "name": "Watcher Guardite"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Papis_01.png",
+     "id": 1066,
+     "level": 3,
+     "name": "Papis"
     },
     "wing": {
      "enchantLevel": 0,
@@ -44679,8 +44789,53 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 15:05 UTC",
+ "updated": "2026-12-19 15:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 15:33",
+   "n": "iAyame",
+   "x": "reached level 29"
+  },
+  {
+   "t": "2026-12-19 15:33",
+   "n": "iAyame",
+   "x": "new Chaser Mace +0"
+  },
+  {
+   "t": "2026-12-19 15:33",
+   "n": "iAyame",
+   "x": "new Chaser Guard +0"
+  },
+  {
+   "t": "2026-12-19 15:33",
+   "n": "iAyame",
+   "x": "new Chaser Helm +0"
+  },
+  {
+   "t": "2026-12-19 15:33",
+   "n": "iAyame",
+   "x": "new Chaser Pauldrons +0"
+  },
+  {
+   "t": "2026-12-19 15:33",
+   "n": "iAyame",
+   "x": "new Chaser Cloak +0"
+  },
+  {
+   "t": "2026-12-19 15:33",
+   "n": "iAyame",
+   "x": "Noble Belt +6 → +8"
+  },
+  {
+   "t": "2026-12-19 15:33",
+   "n": "iAyame",
+   "x": "Revelation Amulet +4 → +9"
+  },
+  {
+   "t": "2026-12-19 15:33",
+   "n": "iAyame",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-19 15:03",
    "n": "iAyame",
@@ -46135,51 +46290,6 @@
    "t": "2026-12-15 18:02",
    "n": "IBrook",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 17:32",
-   "n": "IBrook",
-   "x": "Parchment of Vigor +4 → +5"
-  },
-  {
-   "t": "2026-12-15 17:32",
-   "n": "IBrook",
-   "x": "skills up: Wish of Concentration 16"
-  },
-  {
-   "t": "2026-12-15 16:02",
-   "n": "IBrook",
-   "x": "skills up: Glacial Smite 15"
-  },
-  {
-   "t": "2026-12-15 15:34",
-   "n": "CutieCatty",
-   "x": "skills up: Attack Preparation 20, Impact Hit 18"
-  },
-  {
-   "t": "2026-12-15 15:32",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 15:03",
-   "n": "uTril",
-   "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 15:03",
-   "n": "uTril",
-   "x": "skills up: Noble Aura 10"
-  },
-  {
-   "t": "2026-12-15 15:02",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 14:33",
-   "n": "uTril",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

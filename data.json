@@ -13664,6 +13664,11 @@
      "date": "2026-12-18",
      "cp": 91449,
      "il": 1827
+    },
+    {
+     "date": "2026-12-19",
+     "cp": 91449,
+     "il": 1827
     }
    ],
    "server": "Tassin",
@@ -17403,7 +17408,41 @@
      "name": "Ancient Spirit Dagger",
      "grade": "Epic",
      "enchantLevel": 20,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_DA_0137_T06.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_DA_0137_T06.png",
+     "max": 20,
+     "slots": 5,
+     "stones": [
+      [
+       "Defense",
+       "+50",
+       "Legend"
+      ],
+      [
+       "Critical Hit",
+       "+10",
+       "Legend"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Critical Hit",
+       "+10",
+       "Legend"
+      ],
+      [
+       "Critical Hit Resist",
+       "+7",
+       "Rare"
+      ]
+     ],
+     "godSlots": 1,
+     "god": [
+      "Theostone: Sigyn's Brilliance"
+     ],
+     "src": []
     },
     {
      "slotPosName": "SubHand",
@@ -17858,7 +17897,36 @@
      "name": "Ascension Bracelet",
      "grade": "Unique",
      "enchantLevel": 12,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Evasion Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
+       "+15",
+       "Unique"
+      ],
+      [
+       "Critical Hit",
+       "+10",
+       "Legend"
+      ],
+      [
+       "MP",
+       "+80",
+       "Unique"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Ascension"
+     ]
     },
     {
      "slotPosName": "Bracelet2",
@@ -17983,7 +18051,13 @@
      "name": "Bell of Magic",
      "grade": "Unique",
      "enchantLevel": 5,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
+     "max": 5,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     },
     {
      "slotPosName": "Arcana5",
@@ -19776,15 +19850,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 215242,
-     "il": 3191
+     "cp": 216113,
+     "il": 3193
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 215242,
-   "il": 3191,
+   "cp": 216113,
+   "il": 3193,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20500,7 +20574,13 @@
      "name": "Bell of Punishment",
      "grade": "Unique",
      "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png",
+     "max": 5,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     },
     {
      "slotPosName": "Arcana5",
@@ -20542,12 +20622,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +0.1%",
-      "Block increase +0.1%",
-      "Critical Hit Resist increase +0.1%"
+      "Evasion increase +1.7%",
+      "Block increase +1.7%",
+      "Critical Hit Resist increase +1.7%"
      ],
      "type": "DEX",
-     "value": 1
+     "value": 17
     },
     {
      "name": "Intelligence",
@@ -20672,7 +20752,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3191
+     "value": 3193
     }
    ],
    "title": {
@@ -20802,7 +20882,7 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 100,
+      "openNodeCount": 101,
       "openPercent": 66,
       "totalNodeCount": 152
      },
@@ -20820,7 +20900,7 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 21,
+      "openNodeCount": 22,
       "openPercent": 14,
       "totalNodeCount": 152
      }
@@ -21271,7 +21351,7 @@
      "6|4|Common|1|PvE Evasion",
      "5|4|Legend|1|Boss Damage Tolerance",
      "5|7|Common|1|PvE Defense",
-     "5|10|Common|0|PvE Defense",
+     "5|10|Common|1|PvE Defense",
      "6|14|Common|1|Boss Attack",
      "7|1|Common|0|Max MP",
      "7|3|Common|1|PvE Accuracy",
@@ -21618,7 +21698,7 @@
      "7|12|Common|0|Block",
      "7|13|Legend|0|Restoration",
      "7|10|Rare|1|Defense, Accuracy",
-     "7|11|Common|0|Max HP",
+     "7|11|Common|1|Max HP",
      "9|3|Legend|0|Endurance",
      "8|15|Unique|0|Weapon Damage Tolerance",
      "9|1|Common|0|Block",
@@ -21845,7 +21925,7 @@
       "id": 15740000,
       "name": "Robe of Flame",
       "needLevel": 1,
-      "skillLevel": 21
+      "skillLevel": 22
      },
      {
       "acquired": 1,
@@ -23941,7 +24021,38 @@
      "name": "Vakron Cloak",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Cape.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Cape.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "MP",
+       "+30",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
+       "+5",
+       "Common"
+      ],
+      [
+       "HP",
+       "+30",
+       "Common"
+      ],
+      [
+       "Critical Hit",
+       "+5",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
     },
     {
      "slotPosName": "Belt",
@@ -32330,10 +32441,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_FireGuard_01.png",
-     "id": 1091,
-     "level": 3,
-     "name": "Red Spark Ignus"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Ferk_01.png",
+     "id": 1191,
+     "level": 2,
+     "name": "Furious Feruk"
     },
     "wing": {
      "enchantLevel": 0,
@@ -36633,7 +36744,15 @@
      "name": "Noble Belt",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_021.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_021.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Substance Morph"
+     ]
     },
     {
      "slotPosName": "Necklace",
@@ -42832,7 +42951,15 @@
      "name": "Noble Belt",
      "grade": "Unique",
      "enchantLevel": 2,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Substance Morph"
+     ]
     },
     {
      "slotPosName": "Necklace",
@@ -44584,8 +44711,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 01:38 UTC",
+ "updated": "2026-12-19 01:52 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 01:50",
+   "n": "IBrook",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-19 01:50",
+   "n": "IBrook",
+   "x": "skills up: Robe of Flame 22"
+  },
   {
    "t": "2026-12-19 01:35",
    "n": "uTril",
@@ -46075,16 +46212,6 @@
    "t": "2026-12-14 14:02",
    "n": "IBrook",
    "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-14 14:02",
-   "n": "IBrook",
-   "x": "skills up: Glacial Smite 10"
-  },
-  {
-   "t": "2026-12-14 01:33",
-   "n": "iLen",
-   "x": "opened 4 Daevanion nodes"
   }
  ]
 }

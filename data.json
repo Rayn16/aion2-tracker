@@ -28912,28 +28912,29 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 33437,
-     "il": 606
+     "cp": 39349,
+     "il": 748
     }
    ],
    "server": "Tassin",
    "owner": "",
-   "level": 29,
-   "cp": 33437,
-   "il": 606,
+   "level": 31,
+   "cp": 39349,
+   "il": 748,
    "gear": [
     {
      "slotPosName": "MainHand",
-     "name": "Chaser Mace",
-     "grade": "Rare",
+     "name": "Fantasy Mace",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0010_T04.png",
-     "max": 5,
-     "slots": 2,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0020_T05.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
-     "godSlots": 0,
+     "godSlots": 1,
      "god": [],
      "src": [
+      "Shugo Festival",
       "Quest"
      ]
     },
@@ -28954,108 +28955,113 @@
     },
     {
      "slotPosName": "Torso",
-     "name": "Chaser Breastplate",
-     "grade": "Rare",
+     "name": "Fantasy Breastplate",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0033_T04_Torso.png",
-     "max": 5,
-     "slots": 2,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0010_T05_Torso.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
+      "Shugo Festival",
       "Quest"
      ]
     },
     {
      "slotPosName": "Pants",
-     "name": "Red Agate Greaves",
-     "grade": "Legend",
+     "name": "Fantasy Greaves",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_Nania_01_Pants.png",
-     "max": 10,
-     "slots": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0010_T05_Pants.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition"
+      "Shugo Festival",
+      "Quest"
      ]
     },
     {
      "slotPosName": "Helmet",
-     "name": "Chaser Helm",
-     "grade": "Rare",
+     "name": "Fantasy Helm",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0033_T04_Helmet.png",
-     "max": 5,
-     "slots": 2,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0010_T05_Helmet.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
+      "Shugo Festival",
       "Quest"
      ]
     },
     {
      "slotPosName": "Shoulder",
-     "name": "Chaser Pauldrons",
-     "grade": "Rare",
+     "name": "Fantasy Pauldrons",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0033_T04_Shoulder.png",
-     "max": 5,
-     "slots": 2,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0010_T05_Shoulder.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
+      "Shugo Festival",
       "Quest"
      ]
     },
     {
      "slotPosName": "Gloves",
-     "name": "Red Agate Gloves",
-     "grade": "Legend",
+     "name": "Fantasy Gloves",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_Nania_01_Gloves.png",
-     "max": 10,
-     "slots": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0010_T05_Gloves.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition"
+      "Shugo Festival",
+      "Quest"
      ]
     },
     {
      "slotPosName": "Boots",
-     "name": "Chaser Boots",
-     "grade": "Rare",
+     "name": "Fantasy Boots",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0033_T04_Boots.png",
-     "max": 5,
-     "slots": 2,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0010_T05_Boots.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
+      "Shugo Festival",
       "Quest"
      ]
     },
     {
      "slotPosName": "Cape",
-     "name": "Chaser Cloak",
-     "grade": "Rare",
+     "name": "Fantasy Cloak",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0033_T04_Cape.png",
-     "max": 5,
-     "slots": 2,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0010_T05_Cape.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
+      "Shugo Festival",
       "Quest"
      ]
     },
@@ -29234,10 +29240,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +3.1%"
+      "Attack increase +3.7%"
      ],
      "type": "STR",
-     "value": 31
+     "value": 37
     },
     {
      "name": "Dexterity",
@@ -29258,25 +29264,27 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.4%"
+      "HP increase +2.6%"
      ],
      "type": "CON",
-     "value": 14
+     "value": 26
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.4%",
-      "Critical Hit increase +2.4%"
+      "Accuracy increase +3.9%",
+      "Critical Hit increase +3.9%"
      ],
      "type": "AGI",
-     "value": 24
+     "value": 39
     },
     {
      "name": "Willpower",
-     "statSecondList": null,
+     "statSecondList": [
+      "Status Effect Resist +2.3%"
+     ],
      "type": "WIS",
-     "value": 0
+     "value": 23
     },
     {
      "name": "Justice [Nezekan]",
@@ -29372,11 +29380,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 606
+     "value": 748
     }
    ],
    "title": {
-    "ownedCount": 114,
+    "ownedCount": 116,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -29419,8 +29427,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 40,
-      "ownedPercent": 37,
+      "ownedCount": 42,
+      "ownedPercent": 39,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -29466,8 +29474,8 @@
       "id": 71,
       "name": "Nezekan",
       "open": 1,
-      "openNodeCount": 28,
-      "openPercent": 32,
+      "openNodeCount": 30,
+      "openPercent": 34,
       "totalNodeCount": 88
      },
      {
@@ -29484,8 +29492,8 @@
       "id": 73,
       "name": "Vaizel",
       "open": 1,
-      "openNodeCount": 0,
-      "openPercent": 0,
+      "openNodeCount": 26,
+      "openPercent": 30,
       "totalNodeCount": 88
      },
      {
@@ -29539,13 +29547,13 @@
      "12|5|Common|0|Critical Hit",
      "12|6|Common|0|Attack",
      "12|3|Common|0|Max HP",
-     "12|9|Common|0|Attack",
+     "12|9|Common|1|Attack",
      "12|10|Common|0|Max HP",
      "12|7|Common|1|Max HP",
      "11|12|Common|0|Attack",
      "11|13|Rare|0|Skill Level Up - Empyrean Lords' Benediction",
      "11|11|Common|0|Max MP",
-     "13|7|Legend|0|Skill Level Up - Bolt",
+     "13|7|Legend|1|Skill Level Up - Bolt",
      "13|4|Common|0|Critical Hit Resist",
      "13|5|Rare|0|Skill Level Up - Empyrean Lords' Grace",
      "13|11|Common|0|Critical Hit",
@@ -29711,28 +29719,28 @@
     ],
     "73": [
      "9|3|Common|0|Critical Hit Resist",
-     "9|7|Common|0|Critical Hit",
-     "9|6|Common|0|Attack",
-     "9|5|Legend|0|Skill Level Up - Bolt",
+     "9|7|Common|1|Critical Hit",
+     "9|6|Common|1|Attack",
+     "9|5|Legend|1|Skill Level Up - Bolt",
      "9|4|Common|0|Max MP",
-     "8|10|Common|0|Max HP",
+     "8|10|Common|1|Max HP",
      "8|8|Start|1|Vaizel - Start",
-     "8|13|Legend|0|Skill Level Up - Earth's Retribution",
+     "8|13|Legend|1|Skill Level Up - Earth's Retribution",
      "10|4|Common|0|Critical Hit",
-     "10|7|Rare|0|Skill Level Up - Heal Block",
+     "10|7|Rare|1|Skill Level Up - Heal Block",
      "9|11|Common|0|Attack",
-     "9|10|Rare|0|Skill Level Up - Radiant Benediction",
+     "9|10|Rare|1|Skill Level Up - Radiant Benediction",
      "9|9|Common|0|Max MP",
-     "9|8|Common|0|Defense",
+     "9|8|Common|1|Defense",
      "9|13|Common|0|Defense",
      "9|12|Common|0|Max HP",
-     "11|5|Legend|0|Skill Level Up - Judgment Thunder",
+     "11|5|Legend|1|Skill Level Up - Judgment Thunder",
      "11|4|Common|0|Defense",
      "11|3|Rare|0|Skill Level Up - Prayer of Concentration",
-     "11|9|Legend|0|Skill Level Up - Divine Aura",
-     "11|8|Common|0|Max MP",
-     "11|7|Common|0|Max HP",
-     "11|6|Common|0|Critical Hit Resist",
+     "11|9|Legend|1|Skill Level Up - Divine Aura",
+     "11|8|Common|1|Max MP",
+     "11|7|Common|1|Max HP",
+     "11|6|Common|1|Critical Hit Resist",
      "10|12|Common|0|Critical Hit",
      "10|9|Common|0|Critical Hit Resist",
      "12|5|Common|0|Attack",
@@ -29757,8 +29765,8 @@
      "13|12|Common|0|Critical Hit",
      "3|13|Unique|0|Critical Damage Tolerance",
      "3|12|Common|0|Max HP",
-     "3|11|Common|0|Critical Hit Resist",
-     "3|10|Rare|0|Skill Level Up - Empyrean Lords' Grace",
+     "3|11|Common|1|Critical Hit Resist",
+     "3|10|Rare|1|Skill Level Up - Empyrean Lords' Grace",
      "3|5|Rare|0|Skill Level Up - Warm Benediction",
      "3|4|Common|0|Critical Hit Resist",
      "3|3|Unique|0|Critical Damage Boost",
@@ -29766,7 +29774,7 @@
      "3|8|Legend|0|Skill Level Up - Lightning Strike Scattershot",
      "3|7|Common|0|Critical Hit Resist",
      "4|13|Common|0|Max MP",
-     "4|11|Common|0|Defense",
+     "4|11|Common|1|Defense",
      "5|3|Common|0|Defense",
      "4|6|Common|0|Critical Hit",
      "4|5|Common|0|Attack",
@@ -29774,12 +29782,12 @@
      "4|9|Common|0|Defense",
      "4|7|Common|0|Max MP",
      "5|13|Rare|0|Skill Level Up - Immortal Veil",
-     "5|12|Common|0|Attack",
+     "5|12|Common|1|Attack",
      "6|4|Common|0|Critical Hit Resist",
      "5|7|Legend|0|Skill Level Up - Radiant Recovery",
      "5|5|Common|0|Max HP",
      "5|4|Legend|0|Skill Level Up - Debilitating Mark",
-     "5|11|Legend|0|Skill Level Up - Condemnation",
+     "5|11|Legend|1|Skill Level Up - Condemnation",
      "5|10|Common|0|Max HP",
      "5|9|Common|0|Max MP",
      "5|8|Common|0|Critical Hit",
@@ -29787,18 +29795,18 @@
      "7|4|Common|0|Max MP",
      "7|3|Common|0|Attack",
      "6|7|Common|0|Critical Hit",
-     "6|12|Common|0|Critical Hit Resist",
-     "6|9|Rare|0|Skill Level Up - Earth's Grace",
+     "6|12|Common|1|Critical Hit Resist",
+     "6|9|Rare|1|Skill Level Up - Earth's Grace",
      "8|6|Common|0|Max MP",
      "8|3|Legend|0|Skill Level Up - Light of Regeneration",
-     "7|9|Common|0|Critical Hit Resist",
-     "7|8|Common|0|Attack",
+     "7|9|Common|1|Critical Hit Resist",
+     "7|8|Common|1|Attack",
      "7|7|Common|0|Max HP",
      "7|6|Rare|0|Skill Level Up - Survival Willpower",
-     "7|13|Common|0|Critical Hit",
-     "7|12|Common|0|Max HP",
-     "7|11|Legend|0|Skill Level Up - Chain of Torment",
-     "7|10|Common|0|Defense"
+     "7|13|Common|1|Critical Hit",
+     "7|12|Common|1|Max HP",
+     "7|11|Legend|1|Skill Level Up - Chain of Torment",
+     "7|10|Common|1|Defense"
     ]
    },
    "skill": {
@@ -29811,7 +29819,7 @@
       "id": 17010000,
       "name": "Earth's Retribution",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -29821,7 +29829,7 @@
       "id": 17040000,
       "name": "Judgment Thunder",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -29841,7 +29849,7 @@
       "id": 17150000,
       "name": "Divine Aura",
       "needLevel": 1,
-      "skillLevel": 6
+      "skillLevel": 7
      },
      {
       "acquired": 1,
@@ -29851,7 +29859,7 @@
       "id": 17070000,
       "name": "Chain of Torment",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -29881,7 +29889,7 @@
       "id": 17350000,
       "name": "Condemnation",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -29911,7 +29919,7 @@
       "id": 17060000,
       "name": "Bolt",
       "needLevel": 1,
-      "skillLevel": 4
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -29931,7 +29939,7 @@
       "id": 17710000,
       "name": "Warm Benediction",
       "needLevel": 1,
-      "skillLevel": 4
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -29941,7 +29949,7 @@
       "id": 17720000,
       "name": "Empyrean Lords' Benediction",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -29951,7 +29959,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 6
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -29961,7 +29969,7 @@
       "id": 17740000,
       "name": "Healing Enhancement",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -29981,7 +29989,7 @@
       "id": 17760000,
       "name": "Heal Block",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -30001,7 +30009,7 @@
       "id": 17780000,
       "name": "Earth's Grace",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -30021,7 +30029,7 @@
       "id": 17800000,
       "name": "Radiant Benediction",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -30151,7 +30159,7 @@
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 5
      }
     ]
    },
@@ -30409,14 +30417,14 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 175455,
+     "cp": 175502,
      "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 175455,
+   "cp": 175502,
    "il": 2791,
    "gear": [
     {
@@ -31165,10 +31173,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +5.7%"
+      "Attack increase +5.8%"
      ],
      "type": "STR",
-     "value": 57
+     "value": 58
     },
     {
      "name": "Dexterity",
@@ -34139,15 +34147,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 201603,
-     "il": 2996
+     "cp": 199161,
+     "il": 2998
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 201603,
-   "il": 2996,
+   "cp": 199161,
+   "il": 2998,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -35001,7 +35009,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2996
+     "value": 2998
     }
    ],
    "title": {
@@ -35131,7 +35139,7 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 103,
+      "openNodeCount": 104,
       "openPercent": 68,
       "totalNodeCount": 152
      },
@@ -35606,7 +35614,7 @@
      "10|9|Common|1|PvE Evasion",
      "10|15|Common|1|PvE Defense",
      "12|6|Legend|0|Critical Hit Resist",
-     "12|4|Rare|0|PvE Attack, PvE Defense",
+     "12|4|Rare|1|PvE Attack, PvE Defense",
      "12|10|Common|1|Boss Defense",
      "12|9|Rare|1|PvE Accuracy, PvE Evasion",
      "11|13|Common|1|Boss Attack",
@@ -44789,8 +44797,73 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 16:04 UTC",
+ "updated": "2026-12-19 16:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 16:33",
+   "n": "uTril",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-19 16:33",
+   "n": "iAyame",
+   "x": "reached level 31"
+  },
+  {
+   "t": "2026-12-19 16:33",
+   "n": "iAyame",
+   "x": "new Fantasy Mace +0"
+  },
+  {
+   "t": "2026-12-19 16:33",
+   "n": "iAyame",
+   "x": "new Fantasy Breastplate +0"
+  },
+  {
+   "t": "2026-12-19 16:33",
+   "n": "iAyame",
+   "x": "new Fantasy Greaves +0"
+  },
+  {
+   "t": "2026-12-19 16:33",
+   "n": "iAyame",
+   "x": "new Fantasy Helm +0"
+  },
+  {
+   "t": "2026-12-19 16:33",
+   "n": "iAyame",
+   "x": "new Fantasy Pauldrons +0"
+  },
+  {
+   "t": "2026-12-19 16:33",
+   "n": "iAyame",
+   "x": "new Fantasy Gloves +0"
+  },
+  {
+   "t": "2026-12-19 16:33",
+   "n": "iAyame",
+   "x": "new Fantasy Boots +0"
+  },
+  {
+   "t": "2026-12-19 16:33",
+   "n": "iAyame",
+   "x": "new Fantasy Cloak +0"
+  },
+  {
+   "t": "2026-12-19 16:33",
+   "n": "iAyame",
+   "x": "2 new titles"
+  },
+  {
+   "t": "2026-12-19 16:33",
+   "n": "iAyame",
+   "x": "opened 28 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-19 16:33",
+   "n": "iAyame",
+   "x": "skills up: Earth's Retribution 10, Judgment Thunder 11, Divine Aura 7, Chain of Torment 10 and 10 more"
+  },
   {
    "t": "2026-12-19 16:02",
    "n": "IBrook",
@@ -46225,71 +46298,6 @@
    "t": "2026-12-16 01:02",
    "n": "IBrook",
    "x": "skills up: Absorb Essence 10, Vitality Evaporation 13, Steel Barrier 15"
-  },
-  {
-   "t": "2026-12-16 00:40",
-   "n": "uTril",
-   "x": "new Parchment of Magic +3"
-  },
-  {
-   "t": "2026-12-16 00:40",
-   "n": "uTril",
-   "x": "Bell of Vigor +0 → +1"
-  },
-  {
-   "t": "2026-12-16 00:40",
-   "n": "uTril",
-   "x": "Mirror of Vigor +0 → +3"
-  },
-  {
-   "t": "2026-12-16 00:40",
-   "n": "uTril",
-   "x": "skills up: Debilitating Mark 13, Chain of Torment 17, Condemnation 19, Bolt 14 and 4 more"
-  },
-  {
-   "t": "2026-12-16 00:35",
-   "n": "IBrook",
-   "x": "Mirror of Vigor +0 → +3"
-  },
-  {
-   "t": "2026-12-16 00:35",
-   "n": "IBrook",
-   "x": "skills up: Robe of Flame 21, Absorb Essence 9, Vitality Evaporation 12"
-  },
-  {
-   "t": "2026-12-15 21:32",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 21:02",
-   "n": "IBrook",
-   "x": "Mirror of Vigor +3 → +0"
-  },
-  {
-   "t": "2026-12-15 21:02",
-   "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 21:02",
-   "n": "IBrook",
-   "x": "skills up: Grace of Enhancement 15"
-  },
-  {
-   "t": "2026-12-15 20:32",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 19:33",
-   "n": "iLen",
-   "x": "skills up: Marchutan's Wrath 11"
-  },
-  {
-   "t": "2026-12-15 18:03",
-   "n": "iLen",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

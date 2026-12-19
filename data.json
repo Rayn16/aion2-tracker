@@ -28912,22 +28912,22 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 26451,
-     "il": 458
+     "cp": 30811,
+     "il": 569
     }
    ],
    "server": "Tassin",
    "owner": "",
-   "level": 22,
-   "cp": 26451,
-   "il": 458,
+   "level": 23,
+   "cp": 30811,
+   "il": 569,
    "gear": [
     {
      "slotPosName": "MainHand",
-     "name": "Old Mercenary Commander Mace",
+     "name": "Faded Agate Mace",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0016_T04.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0055_T04.png",
      "max": 5,
      "slots": 2,
      "stones": [],
@@ -28954,12 +28954,12 @@
     },
     {
      "slotPosName": "Torso",
-     "name": "Outsider Breastplate",
-     "grade": "Common",
+     "name": "Chaser Breastplate",
+     "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0038_T05_Torso.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0033_T04_Torso.png",
      "max": 5,
-     "slots": 1,
+     "slots": 2,
      "stones": [],
      "godSlots": 0,
      "god": [],
@@ -28969,17 +28969,18 @@
     },
     {
      "slotPosName": "Pants",
-     "name": "Outsider Greaves",
-     "grade": "Common",
+     "name": "Red Agate Greaves",
+     "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0038_T05_Pants.png",
-     "max": 5,
-     "slots": 1,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_Nania_01_Pants.png",
+     "max": 10,
+     "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Quest"
+      "Reward Chest",
+      "Expedition"
      ]
     },
     {
@@ -29015,27 +29016,19 @@
     },
     {
      "slotPosName": "Gloves",
-     "name": "Outsider Gloves",
-     "grade": "Common",
+     "name": "Red Agate Gloves",
+     "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0038_T05_Gloves.png",
-     "max": 5,
-     "slots": 1,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_Nania_01_Gloves.png"
     },
     {
      "slotPosName": "Boots",
-     "name": "Outsider Boots",
-     "grade": "Common",
+     "name": "Chaser Boots",
+     "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0038_T05_Boots.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0033_T04_Boots.png",
      "max": 5,
-     "slots": 1,
+     "slots": 2,
      "stones": [],
      "godSlots": 0,
      "god": [],
@@ -29045,17 +29038,17 @@
     },
     {
      "slotPosName": "Cape",
-     "name": "Outsider Cloak",
+     "name": "Phantasm Cloak",
      "grade": "Common",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0038_T05_Cape.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0024_T04_Cape.png",
      "max": 5,
      "slots": 1,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Quest"
+      "Looted from monsters"
      ]
     },
     {
@@ -29075,12 +29068,12 @@
     },
     {
      "slotPosName": "Necklace",
-     "name": "Old Mercenary Commander Necklace",
-     "grade": "Common",
+     "name": "Ritual Ruby Necklace",
+     "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0014.png",
-     "max": 5,
-     "slots": 1,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0016.png",
+     "max": 10,
+     "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
@@ -29090,12 +29083,27 @@
     },
     {
      "slotPosName": "Earring1",
-     "name": "Old Mercenary Commander Earrings",
-     "grade": "Common",
+     "name": "Ritual Diamond Earrings",
+     "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0014.png",
-     "max": 5,
-     "slots": 1,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0016.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Quest"
+     ]
+    },
+    {
+     "slotPosName": "Earring2",
+     "name": "Ritual Diamond Earrings",
+     "grade": "Legend",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0016.png",
+     "max": 10,
+     "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
@@ -29105,18 +29113,25 @@
     },
     {
      "slotPosName": "Ring1",
-     "name": "Old Mercenary Commander Ring",
-     "grade": "Common",
+     "name": "Incomplete Test Subject Ring",
+     "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0014.png",
-     "max": 5,
-     "slots": 1,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_PartyDungeon_001.png",
+     "max": 10,
+     "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Quest"
+      "Expedition"
      ]
+    },
+    {
+     "slotPosName": "Ring2",
+     "name": "Incomplete Test Subject Ring",
+     "grade": "Legend",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_PartyDungeon_001.png"
     },
     {
      "slotPosName": "Bracelet1",
@@ -29341,11 +29356,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 458
+     "value": 569
     }
    ],
    "title": {
-    "ownedCount": 111,
+    "ownedCount": 113,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -29385,8 +29400,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 39,
-      "ownedPercent": 36,
+      "ownedCount": 40,
+      "ownedPercent": 37,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -29410,8 +29425,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 41,
-      "ownedPercent": 41,
+      "ownedCount": 42,
+      "ownedPercent": 42,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -29756,7 +29771,7 @@
       "id": 17350000,
       "name": "Condemnation",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -29836,7 +29851,7 @@
       "id": 17740000,
       "name": "Healing Enhancement",
       "needLevel": 1,
-      "skillLevel": 4
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -29866,7 +29881,7 @@
       "id": 17770000,
       "name": "Prayer of Concentration",
       "needLevel": 1,
-      "skillLevel": 4
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -29956,7 +29971,7 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 5
      },
      {
       "acquired": 0,
@@ -30019,14 +30034,14 @@
       "skillLevel": 0
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
       "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_046.png",
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 2
      }
     ]
    },
@@ -44664,8 +44679,78 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 14:34 UTC",
+ "updated": "2026-12-19 15:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "reached level 23"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "new Faded Agate Mace +0"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "new Chaser Breastplate +0"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "new Red Agate Greaves +0"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "new Red Agate Gloves +0"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "new Chaser Boots +0"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "new Phantasm Cloak +0"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "new Ritual Ruby Necklace +0"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "new Ritual Diamond Earrings +0"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "new Ritual Diamond Earrings +0"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "new Incomplete Test Subject Ring +0"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "new Incomplete Test Subject Ring +0"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "2 new titles"
+  },
+  {
+   "t": "2026-12-19 15:03",
+   "n": "iAyame",
+   "x": "skills up: Condemnation 9, Healing Enhancement 5, Prayer of Concentration 6, Earth Punishment 5 and 1 more"
+  },
   {
    "t": "2026-12-19 14:33",
    "n": "iAyame",
@@ -46095,76 +46180,6 @@
    "t": "2026-12-15 14:33",
    "n": "uTril",
    "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 14:32",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 14:32",
-   "n": "IBrook",
-   "x": "skills up: Glacial Smite 13"
-  },
-  {
-   "t": "2026-12-15 14:02",
-   "n": "IBrook",
-   "x": "Enraged Kromede Necklace +13 → +15"
-  },
-  {
-   "t": "2026-12-15 14:02",
-   "n": "IBrook",
-   "x": "Enraged Kromede Earrings +13 → +14"
-  },
-  {
-   "t": "2026-12-15 14:02",
-   "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 13:33",
-   "n": "iLen",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-15 13:32",
-   "n": "IBrook",
-   "x": "skills up: Flame Arrow 15"
-  },
-  {
-   "t": "2026-12-15 13:02",
-   "n": "IBrook",
-   "x": "opened 6 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 12:32",
-   "n": "IBrook",
-   "x": "Clash Rune +3 → +4"
-  },
-  {
-   "t": "2026-12-15 12:32",
-   "n": "IBrook",
-   "x": "Clash Rune +3 → +4"
-  },
-  {
-   "t": "2026-12-15 12:32",
-   "n": "IBrook",
-   "x": "skills up: Glacial Smite 12"
-  },
-  {
-   "t": "2026-12-15 12:04",
-   "n": "CutieCatty",
-   "x": "Enraged Kromede Ring +13 → +14"
-  },
-  {
-   "t": "2026-12-15 11:34",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-15 11:04",
-   "n": "CutieCatty",
-   "x": "Enraged Kromede Ring +12 → +13"
   }
  ]
 }

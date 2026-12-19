@@ -5069,15 +5069,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 114787,
-     "il": 2386
+     "cp": 117471,
+     "il": 2435
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 114787,
-   "il": 2386,
+   "cp": 117471,
+   "il": 2435,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5119,40 +5119,40 @@
     },
     {
      "slotPosName": "SubHand",
-     "name": "Vakron Guard",
+     "name": "Soaring Daeva Guard",
      "grade": "Unique",
-     "enchantLevel": 11,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_U_003.png",
+     "enchantLevel": 15,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
      "max": 15,
      "slots": 4,
      "stones": [
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ],
       [
        "Attack",
        "+3",
        "Rare"
       ],
       [
-       "Evasion Bonus",
-       "+5",
+       "Defense",
+       "+10",
        "Common"
       ],
       [
-       "Critical Hit Resist",
-       "+5",
+       "Attack",
+       "+1",
        "Common"
+      ],
+      [
+       "Critical Hit",
+       "+7",
+       "Rare"
       ]
      ],
      "godSlots": 1,
-     "god": [],
+     "god": [
+      "Theostone: Zikel's Vestige"
+     ],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
+      "Reward Chest"
      ]
     },
     {
@@ -5682,11 +5682,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +5.7%",
-      "Critical Hit increase +5.7%"
+      "Accuracy increase +4.1%",
+      "Critical Hit increase +4.1%"
      ],
      "type": "AGI",
-     "value": 57
+     "value": 41
     },
     {
      "name": "Willpower",
@@ -5790,7 +5790,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2386
+     "value": 2435
     }
    ],
    "title": {
@@ -5920,8 +5920,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 21,
-      "openPercent": 14,
+      "openNodeCount": 31,
+      "openPercent": 20,
       "totalNodeCount": 152
      },
      {
@@ -6441,26 +6441,26 @@
      "15|14|Common|1|Boss Attack",
      "1|11|Rare|0|PvE Accuracy, PvE Evasion",
      "1|9|Common|0|Max HP",
-     "1|8|Unique|0|PvE Damage Boost",
+     "1|8|Unique|1|PvE Damage Boost",
      "1|15|Unique|0|PvE Damage Tolerance",
      "1|14|Common|0|PvE Attack",
      "1|13|Common|0|PvE Evasion",
      "1|12|Common|0|Boss Defense",
-     "1|3|Rare|0|PvE Attack, PvE Defense",
-     "1|2|Common|0|Boss Attack",
+     "1|3|Rare|1|PvE Attack, PvE Defense",
+     "1|2|Common|1|Boss Attack",
      "1|1|Unique|0|PvE Damage Boost",
-     "1|7|Common|0|PvE Accuracy",
+     "1|7|Common|1|PvE Accuracy",
      "2|11|Common|0|Boss Attack",
      "2|9|Rare|0|Boss Attack, Boss Defense",
      "3|1|Common|0|PvE Defense",
      "2|15|Common|0|Boss Attack",
      "2|13|Legend|0|Critical Hit",
-     "2|4|Common|0|PvE Evasion",
-     "2|3|Common|0|Boss Defense",
+     "2|4|Common|1|PvE Evasion",
+     "2|3|Common|1|Boss Defense",
      "2|1|Common|0|PvE Accuracy",
-     "2|7|Common|0|PvE Attack",
-     "2|6|Legend|0|Critical Hit Resist",
-     "2|5|Common|0|PvE Defense",
+     "2|7|Common|1|PvE Attack",
+     "2|6|Legend|1|Critical Hit Resist",
+     "2|5|Common|1|PvE Defense",
      "3|13|Common|0|PvE Defense",
      "3|12|Common|0|PvE Evasion",
      "3|11|Common|0|PvE Attack",
@@ -6472,7 +6472,7 @@
      "3|2|Legend|0|Boss Damage Boost",
      "3|9|Common|0|PvE Accuracy",
      "3|8|Common|0|PvE Evasion",
-     "3|7|Common|0|Boss Attack",
+     "3|7|Common|1|Boss Attack",
      "4|14|Common|0|PvE Evasion",
      "4|12|Rare|0|Boss Attack, Boss Defense",
      "5|3|Common|0|Boss Attack",
@@ -6678,7 +6678,7 @@
       "id": 17080000,
       "name": "Debilitating Mark",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -7297,14 +7297,14 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 203508,
+     "cp": 203836,
      "il": 3057
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 203508,
+   "cp": 203836,
    "il": 3057,
    "gear": [
     {
@@ -9562,9 +9562,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_003.png",
-     "id": 40400300,
-     "name": "Radiant Love Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_014.png",
+     "id": 40201400,
+     "name": "Kromede Wings"
     }
    },
    "pcId": 36,
@@ -30284,14 +30284,14 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 172171,
+     "cp": 175455,
      "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 172171,
+   "cp": 175455,
    "il": 2791,
    "gear": [
     {
@@ -31040,10 +31040,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +4.8%"
+      "Attack increase +5.7%"
      ],
      "type": "STR",
-     "value": 48
+     "value": 57
     },
     {
      "name": "Dexterity",
@@ -31072,11 +31072,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.3%",
-      "Critical Hit increase +2.3%"
+      "Accuracy increase +2.4%",
+      "Critical Hit increase +2.4%"
      ],
      "type": "AGI",
-     "value": 23
+     "value": 24
     },
     {
      "name": "Willpower",
@@ -34014,15 +34014,15 @@
     },
     {
      "date": "2026-12-19",
-     "cp": 196449,
-     "il": 2995
+     "cp": 201603,
+     "il": 2996
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 196449,
-   "il": 2995,
+   "cp": 201603,
+   "il": 2996,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -34294,41 +34294,10 @@
     },
     {
      "slotPosName": "Boots",
-     "name": "Nuakum Boots",
+     "name": "Soaring Daeva Boots",
      "grade": "Unique",
      "enchantLevel": 12,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Critical Hit Resist",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+10",
-       "Legend"
-      ],
-      [
-       "MP",
-       "+50",
-       "Legend"
-      ],
-      [
-       "Attack",
-       "+10",
-       "Unique"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png"
     },
     {
      "slotPosName": "Cape",
@@ -34746,12 +34715,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +1.9%",
-      "Block increase +1.9%",
-      "Critical Hit Resist increase +1.9%"
+      "Evasion increase +4%",
+      "Block increase +4%",
+      "Critical Hit Resist increase +4%"
      ],
      "type": "DEX",
-     "value": 19
+     "value": 40
     },
     {
      "name": "Intelligence",
@@ -34762,10 +34731,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +0.5%"
+      "HP increase +2%"
      ],
      "type": "CON",
-     "value": 5
+     "value": 20
     },
     {
      "name": "Precision",
@@ -34778,9 +34747,11 @@
     },
     {
      "name": "Willpower",
-     "statSecondList": null,
+     "statSecondList": [
+      "Status Effect Resist +1.5%"
+     ],
      "type": "WIS",
-     "value": 0
+     "value": 15
     },
     {
      "name": "Justice [Nezekan]",
@@ -34876,7 +34847,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2995
+     "value": 2996
     }
    ],
    "title": {
@@ -35914,7 +35885,7 @@
       "id": 17760000,
       "name": "Heal Block",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -44664,8 +44635,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 13:34 UTC",
+ "updated": "2026-12-19 14:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-19 14:03",
+   "n": "CuteCatty",
+   "x": "new Soaring Daeva Guard +15"
+  },
+  {
+   "t": "2026-12-19 14:03",
+   "n": "CuteCatty",
+   "x": "opened 10 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-19 14:03",
+   "n": "uTril",
+   "x": "new Soaring Daeva Boots +12"
+  },
   {
    "t": "2026-12-19 13:33",
    "n": "iLen",
@@ -46150,21 +46136,6 @@
    "t": "2026-12-14 22:31",
    "n": "YasuoMain",
    "x": "Nuakum Breastplate +12 → +13"
-  },
-  {
-   "t": "2026-12-14 22:31",
-   "n": "YasuoMain",
-   "x": "Nuakum Helm +12 → +15"
-  },
-  {
-   "t": "2026-12-14 22:31",
-   "n": "YasuoMain",
-   "x": "Nuakum Boots +12 → +15"
-  },
-  {
-   "t": "2026-12-14 22:31",
-   "n": "YasuoMain",
-   "x": "Enraged Kromede Necklace +12 → +13"
   }
  ]
 }

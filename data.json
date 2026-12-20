@@ -7248,15 +7248,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 208109,
-     "il": 3068
+     "cp": 209138,
+     "il": 3077
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 208109,
-   "il": 3068,
+   "cp": 209138,
+   "il": 3077,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7773,34 +7773,13 @@
     },
     {
      "slotPosName": "Ring1",
-     "name": "Enraged Kromede Ring",
+     "name": "Afflicted Bakarma Ring",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Critical Hit",
-       "+9",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+6",
-       "Common"
-      ],
-      [
-       "HP",
-       "+130",
-       "Legend"
-      ],
-      [
-       "MP",
-       "+40",
-       "Rare"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -8129,7 +8108,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3068
+     "value": 3077
     }
    ],
    "title": {
@@ -45657,8 +45636,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 07:04 UTC",
+ "updated": "2026-12-20 07:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 07:33",
+   "n": "CutieCatty",
+   "x": "new Afflicted Bakarma Ring +15"
+  },
   {
    "t": "2026-12-20 07:03",
    "n": "uTril",
@@ -47153,11 +47137,6 @@
    "t": "2026-12-17 18:32",
    "n": "DeathRunner",
    "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-17 17:33",
-   "n": "uTril",
-   "x": "2 new titles"
   }
  ]
 }

@@ -5084,15 +5084,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 122459,
-     "il": 2476
+     "cp": 123725,
+     "il": 2494
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 122459,
-   "il": 2476,
+   "cp": 123725,
+   "il": 2494,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5380,79 +5380,33 @@
      ]
     },
     {
-     "slotPosName": "Ring1",
-     "name": "Aulamus Ring",
+     "slotPosName": "Ring2",
+     "name": "Soaring Daeva Ring",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "MP",
-       "+15",
-       "Common"
-      ],
-      [
-       "HP",
-       "+60",
-       "Rare"
-      ],
-      [
-       "Critical Hit Resist",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+7",
-       "Rare"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
+      "Reward Chest"
      ]
     },
     {
-     "slotPosName": "Ring2",
-     "name": "Aulamus Ring",
+     "slotPosName": "Ring1",
+     "name": "Soaring Daeva Ring",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Accuracy Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
+      "Reward Chest"
      ]
     },
     {
@@ -5674,11 +5628,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +4.1%",
-      "Critical Hit increase +4.1%"
+      "Accuracy increase +3.4%",
+      "Critical Hit increase +3.4%"
      ],
      "type": "AGI",
-     "value": 41
+     "value": 34
     },
     {
      "name": "Willpower",
@@ -5700,11 +5654,11 @@
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +2.8%",
-      "Evasion increase +2.8%"
+      "Accuracy increase +3.8%",
+      "Evasion increase +3.8%"
      ],
      "type": "Freedom",
-     "value": 28
+     "value": 38
     },
     {
      "name": "Illusion [Kaisinel]",
@@ -5745,11 +5699,11 @@
     {
      "name": "Death [Triniel]",
      "statSecondList": [
-      "Critical Hit increase +5.2%",
-      "Restoration Penetration +5.2%"
+      "Critical Hit increase +5.8%",
+      "Restoration Penetration +5.8%"
      ],
      "type": "Death",
-     "value": 52
+     "value": 58
     },
     {
      "name": "Wisdom [Lumiel]",
@@ -5772,17 +5726,17 @@
     {
      "name": "Space [Israphel]",
      "statSecondList": [
-      "Move Speed +5.6%",
-      "Block increase +5.6%"
+      "Move Speed +5.8%",
+      "Block increase +5.8%"
      ],
      "type": "Space",
-     "value": 56
+     "value": 58
     },
     {
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2476
+     "value": 2494
     }
    ],
    "title": {
@@ -6680,7 +6634,7 @@
       "id": 17150000,
       "name": "Divine Aura",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -6730,7 +6684,7 @@
       "id": 17100000,
       "name": "Healing Light",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -6760,7 +6714,7 @@
       "id": 17240000,
       "name": "Defiance",
       "needLevel": 1,
-      "skillLevel": 3
+      "skillLevel": 4
      },
      {
       "acquired": 1,
@@ -6770,7 +6724,7 @@
       "id": 17710000,
       "name": "Warm Benediction",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -6780,7 +6734,7 @@
       "id": 17720000,
       "name": "Empyrean Lords' Benediction",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -6830,7 +6784,7 @@
       "id": 17770000,
       "name": "Prayer of Concentration",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -6860,7 +6814,7 @@
       "id": 17800000,
       "name": "Radiant Benediction",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -6900,7 +6854,7 @@
       "id": 17430000,
       "name": "Prayer of Amplification",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -6920,7 +6874,7 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -45703,8 +45657,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 02:34 UTC",
+ "updated": "2026-12-20 02:46 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 02:45",
+   "n": "CuteCatty",
+   "x": "new Soaring Daeva Ring +10"
+  },
+  {
+   "t": "2026-12-20 02:45",
+   "n": "CuteCatty",
+   "x": "new Soaring Daeva Ring +10"
+  },
+  {
+   "t": "2026-12-20 02:45",
+   "n": "CuteCatty",
+   "x": "skills up: Defiance 4, Warm Benediction 16, Empyrean Lords' Benediction 11, Prayer of Amplification 16 and 1 more"
+  },
   {
    "t": "2026-12-20 02:03",
    "n": "CuteCatty",
@@ -47189,21 +47158,6 @@
    "t": "2026-12-17 00:36",
    "n": "IBrook",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-17 00:36",
-   "n": "IBrook",
-   "x": "skills up: Cold Storm 20"
-  },
-  {
-   "t": "2026-12-17 00:35",
-   "n": "DeathRunner",
-   "x": "new Scales of Indomitability +3"
-  },
-  {
-   "t": "2026-12-17 00:35",
-   "n": "DeathRunner",
-   "x": "opened 7 Daevanion nodes"
   }
  ]
 }

@@ -7248,15 +7248,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 207946,
-     "il": 3062
+     "cp": 208109,
+     "il": 3068
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 207946,
-   "il": 3062,
+   "cp": 208109,
+   "il": 3068,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8129,7 +8129,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3062
+     "value": 3068
     }
    ],
    "title": {
@@ -8277,8 +8277,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 11,
-      "openPercent": 7,
+      "openNodeCount": 15,
+      "openPercent": 10,
       "totalNodeCount": 152
      }
     ]
@@ -8996,8 +8996,8 @@
      "1|11|Common|0|Critical Hit",
      "1|7|Common|0|Critical Hit Resist",
      "1|1|Unique|0|Weapon Damage Boost",
-     "1|3|Legend|0|Endurance",
-     "1|2|Common|0|Defense",
+     "1|3|Legend|1|Endurance",
+     "1|2|Common|1|Defense",
      "2|13|Common|0|Attack",
      "3|1|Common|0|Max HP",
      "2|15|Common|0|Critical Hit",
@@ -9007,8 +9007,8 @@
      "2|6|Legend|0|Endurance Penetration",
      "2|7|Common|0|Attack",
      "2|1|Common|0|Critical Hit",
-     "2|4|Common|0|Attack",
-     "2|3|Common|0|Accuracy",
+     "2|4|Common|1|Attack",
+     "2|3|Common|1|Accuracy",
      "3|15|Legend|0|Restoration Penetration",
      "3|14|Common|0|Max HP",
      "4|2|Common|0|Block",
@@ -45657,8 +45657,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 05:34 UTC",
+ "updated": "2026-12-20 06:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 06:03",
+   "n": "CutieCatty",
+   "x": "opened 4 Daevanion nodes"
+  },
   {
    "t": "2026-12-20 05:33",
    "n": "uTril",
@@ -47153,11 +47158,6 @@
    "t": "2026-12-17 17:32",
    "n": "IBrook",
    "x": "skills up: Delayed Explosion 17"
-  },
-  {
-   "t": "2026-12-17 16:33",
-   "n": "uTril",
-   "x": "skills up: Noble Aura 15"
   }
  ]
 }

@@ -5084,14 +5084,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 132279,
+     "cp": 132682,
      "il": 2533
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 132279,
+   "cp": 132682,
    "il": 2533,
    "gear": [
     {
@@ -6874,7 +6874,7 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -7248,14 +7248,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 204071,
+     "cp": 204309,
      "il": 3061
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 204071,
+   "cp": 204309,
    "il": 3061,
    "gear": [
     {
@@ -8056,20 +8056,20 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -4.1%",
-      "Endurance Penetration +4.1%"
+      "Cooldown -4.3%",
+      "Endurance Penetration +4.3%"
      ],
      "type": "Illusion",
-     "value": 41
+     "value": 43
     },
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +5%",
-      "Restoration +5%"
+      "HP increase +5.2%",
+      "Restoration +5.2%"
      ],
      "type": "Life",
-     "value": 50
+     "value": 52
     },
     {
      "name": "Time [Siel]",
@@ -8101,20 +8101,20 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -2.5%",
-      "Double Chance +2.5%"
+      "MP Cost -2.7%",
+      "Double Chance +2.7%"
      ],
      "type": "Wisdom",
-     "value": 25
+     "value": 27
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +3.2%",
-      "Endurance +3.2%"
+      "MP increase +3.4%",
+      "Endurance +3.4%"
      ],
      "type": "Destiny",
-     "value": 32
+     "value": 34
     },
     {
      "name": "Space [Israphel]",
@@ -8133,7 +8133,7 @@
     }
    ],
    "title": {
-    "ownedCount": 226,
+    "ownedCount": 229,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -8176,8 +8176,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 74,
-      "ownedPercent": 69,
+      "ownedCount": 77,
+      "ownedPercent": 71,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -33163,10 +33163,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_FireGuard_01.png",
-     "id": 1091,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Ursuss_01_CV01.png",
+     "id": 1143,
      "level": 3,
-     "name": "Red Spark Ignus"
+     "name": "Mutated Ursus"
     },
     "wing": {
      "enchantLevel": 0,
@@ -34798,14 +34798,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 201975,
+     "cp": 204309,
      "il": 3102
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 201975,
+   "cp": 204309,
    "il": 3102,
    "gear": [
     {
@@ -35698,7 +35698,7 @@
     }
    ],
    "title": {
-    "ownedCount": 226,
+    "ownedCount": 228,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -35766,8 +35766,8 @@
       "grade": "Unique",
       "id": 23050017,
       "name": "Golden Glow",
-      "ownedCount": 76,
-      "ownedPercent": 70,
+      "ownedCount": 78,
+      "ownedPercent": 72,
       "statList": [
        {
         "desc": "Critical Attack +3"
@@ -45657,8 +45657,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 03:34 UTC",
+ "updated": "2026-12-20 04:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 04:04",
+   "n": "CutieCatty",
+   "x": "3 new titles"
+  },
+  {
+   "t": "2026-12-20 04:04",
+   "n": "CuteCatty",
+   "x": "skills up: Earth Punishment 11"
+  },
+  {
+   "t": "2026-12-20 04:03",
+   "n": "uTril",
+   "x": "2 new titles"
+  },
   {
    "t": "2026-12-20 03:33",
    "n": "CuteCatty",
@@ -47143,21 +47158,6 @@
    "t": "2026-12-17 15:02",
    "n": "IBrook",
    "x": "skills up: Ice Chain 17, Hellfire 20, Steel Barrier 8"
-  },
-  {
-   "t": "2026-12-17 03:01",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-17 02:32",
-   "n": "DeathRunner",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-17 02:02",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

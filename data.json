@@ -28912,14 +28912,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 109899,
+     "cp": 112949,
      "il": 2184
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 109899,
+   "cp": 112949,
    "il": 2184,
    "gear": [
     {
@@ -29268,10 +29268,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +3.2%"
+      "Attack increase +3.3%"
      ],
      "type": "STR",
-     "value": 32
+     "value": 33
     },
     {
      "name": "Dexterity",
@@ -30451,7 +30451,7 @@
       "id": 17080000,
       "name": "Debilitating Mark",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -30731,7 +30731,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 15
      },
      {
       "acquired": 0,
@@ -31790,10 +31790,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +5.8%"
+      "Attack increase +5.9%"
      ],
      "type": "STR",
-     "value": 58
+     "value": 59
     },
     {
      "name": "Dexterity",
@@ -45636,8 +45636,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 16:04 UTC",
+ "updated": "2026-12-20 16:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 16:32",
+   "n": "iAyame",
+   "x": "skills up: Debilitating Mark 15, Light of Protection 15"
+  },
   {
    "t": "2026-12-20 16:02",
    "n": "iAyame",
@@ -47132,11 +47137,6 @@
    "t": "2026-12-17 19:03",
    "n": "uTril",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-17 18:46",
-   "n": "IBrook",
-   "x": "skills up: Grace of Resistance 7"
   }
  ]
 }

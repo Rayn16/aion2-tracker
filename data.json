@@ -2856,7 +2856,38 @@
      "name": "Vakron Helm",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Attack",
+       "+3",
+       "Rare"
+      ],
+      [
+       "Evasion Bonus",
+       "+5",
+       "Common"
+      ],
+      [
+       "MP",
+       "+30",
+       "Rare"
+      ],
+      [
+       "HP",
+       "+60",
+       "Rare"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
     },
     {
      "slotPosName": "Shoulder",
@@ -5596,7 +5627,13 @@
      "name": "Mirror of Magic",
      "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_DefenceSet2.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_DefenceSet2.png",
+     "max": 5,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     }
    ],
    "stats": [
@@ -17302,6 +17339,11 @@
      "date": "2026-12-19",
      "cp": 253148,
      "il": 3332
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 253148,
+     "il": 3332
     }
    ],
    "server": "Tassin",
@@ -17347,7 +17389,7 @@
      ],
      "godSlots": 1,
      "god": [
-      "Theostone: Sigyn's Brilliance"
+      "Theostone: Traufnir's Courage"
      ],
      "src": []
     },
@@ -17932,13 +17974,7 @@
      "name": "Parchment of Vigor",
      "grade": "Unique",
      "enchantLevel": 5,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png",
-     "max": 5,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": []
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png"
     },
     {
      "slotPosName": "Arcana3",
@@ -20214,7 +20250,38 @@
      "name": "Afflicted Bakarma Earrings",
      "grade": "Unique",
      "enchantLevel": 14,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "MP",
+       "+23",
+       "Common"
+      ],
+      [
+       "Attack",
+       "+4",
+       "Rare"
+      ],
+      [
+       "Evasion Bonus",
+       "+9",
+       "Rare"
+      ],
+      [
+       "Attack",
+       "+2",
+       "Common"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
     },
     {
      "slotPosName": "Ring1",
@@ -22274,7 +22341,15 @@
      "name": "Chaser Bow",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_BW_0010_T04.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_BW_0010_T04.png",
+     "max": 5,
+     "slots": 2,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Quest"
+     ]
     },
     {
      "slotPosName": "SubHand",
@@ -28890,14 +28965,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 88941,
+     "cp": 83263,
      "il": 1782
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 88941,
+   "cp": 83263,
    "il": 1782,
    "gear": [
     {
@@ -28970,7 +29045,13 @@
      "name": "Leaping Daeva Pauldrons",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Shoulder.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Shoulder.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     },
     {
      "slotPosName": "Gloves",
@@ -31003,12 +31084,17 @@
      "date": "2026-12-19",
      "cp": 175517,
      "il": 2791
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 176952,
+     "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 175517,
+   "cp": 176952,
    "il": 2791,
    "gear": [
     {
@@ -31899,7 +31985,7 @@
     }
    ],
    "title": {
-    "ownedCount": 233,
+    "ownedCount": 234,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -31955,20 +32041,23 @@
       "equipCategory": "Etc",
       "equipStatList": [
        {
-        "desc": "Combat Speed +2.5%"
+        "desc": "Combat Speed +3.5%"
        },
        {
-        "desc": "Move Speed +2.5%"
+        "desc": "Natural HP Regen +42"
+       },
+       {
+        "desc": "Cooldown Reduction +3.5%"
        }
       ],
-      "grade": "Legend",
-      "id": 23020030,
-      "name": "Executioner of High Commander Lagta",
-      "ownedCount": 80,
-      "ownedPercent": 77,
+      "grade": "Unique",
+      "id": 23050009,
+      "name": "Empty Closet",
+      "ownedCount": 81,
+      "ownedPercent": 78,
       "statList": [
        {
-        "desc": "Critical Hit +10"
+        "desc": "HP +120"
        }
       ],
       "totalCount": 104
@@ -33080,7 +33169,7 @@
       "id": 18420000,
       "name": "Guardian Blessing",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 0,
@@ -39467,6 +39556,11 @@
      "date": "2026-12-19",
      "cp": 70335,
      "il": 1268
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 70335,
+     "il": 1268
     }
    ],
    "server": "Tassin",
@@ -45595,8 +45689,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 00:38 UTC",
+ "updated": "2026-12-20 01:06 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 01:04",
+   "n": "iLen",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-20 01:04",
+   "n": "iLen",
+   "x": "skills up: Guardian Blessing 16"
+  },
   {
    "t": "2026-12-20 00:34",
    "n": "iAyame",
@@ -47086,16 +47190,6 @@
    "t": "2026-12-16 15:03",
    "n": "iAyame",
    "x": "7 new titles"
-  },
-  {
-   "t": "2026-12-16 15:02",
-   "n": "IBrook",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-16 15:02",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

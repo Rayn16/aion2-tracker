@@ -7248,15 +7248,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 204312,
-     "il": 3061
+     "cp": 207635,
+     "il": 3062
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 204312,
-   "il": 3061,
+   "cp": 207635,
+   "il": 3062,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7342,7 +7342,7 @@
      "slotPosName": "Torso",
      "name": "Nuakum Breastplate",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 14,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
      "max": 15,
      "slots": 4,
@@ -8129,7 +8129,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3061
+     "value": 3062
     }
    ],
    "title": {
@@ -9332,7 +9332,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -9362,7 +9362,7 @@
       "id": 18800000,
       "name": "Wind's Promise",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -17304,14 +17304,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 253184,
+     "cp": 253084,
      "il": 3332
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 253184,
+   "cp": 253084,
    "il": 3332,
    "gear": [
     {
@@ -19303,7 +19303,7 @@
       "id": 13730000,
       "name": "Apply Poison",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -19363,7 +19363,7 @@
       "id": 13790000,
       "name": "Revitalization Contract",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -45657,8 +45657,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 04:34 UTC",
+ "updated": "2026-12-20 05:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 05:03",
+   "n": "CutieCatty",
+   "x": "Nuakum Breastplate +13 → +14"
+  },
+  {
+   "t": "2026-12-20 05:03",
+   "n": "CutieCatty",
+   "x": "skills up: Wind's Promise 20"
+  },
+  {
+   "t": "2026-12-20 05:01",
+   "n": "DeathRunner",
+   "x": "skills up: Apply Poison 13"
+  },
   {
    "t": "2026-12-20 04:33",
    "n": "CutieCatty",
@@ -47143,21 +47158,6 @@
    "t": "2026-12-17 16:02",
    "n": "IBrook",
    "x": "Clash Rune +4 → +5"
-  },
-  {
-   "t": "2026-12-17 16:02",
-   "n": "IBrook",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-12-17 16:02",
-   "n": "IBrook",
-   "x": "skills up: Steel Barrier 15"
-  },
-  {
-   "t": "2026-12-17 15:32",
-   "n": "DeathRunner",
-   "x": "skills up: Defiance 14"
   }
  ]
 }

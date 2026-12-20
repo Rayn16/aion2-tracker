@@ -30777,10 +30777,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_ToxFungus_01.png",
-     "id": 1190,
-     "level": 2,
-     "name": "Elite Poisonous Spore Fungen"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_DranaVar_06.png",
+     "id": 1217,
+     "level": 3,
+     "name": "Congealed Drana"
     },
     "wing": {
      "enchantLevel": 0,
@@ -45636,7 +45636,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 19:34 UTC",
+ "updated": "2026-12-20 20:04 UTC",
  "feed": [
   {
    "t": "2026-12-20 17:02",

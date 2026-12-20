@@ -19745,14 +19745,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 220049,
+     "cp": 220055,
      "il": 3208
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 220049,
+   "cp": 220055,
    "il": 3208,
    "gear": [
     {
@@ -22016,10 +22016,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Keneir_01.png",
-     "id": 1009,
-     "level": 2,
-     "name": "Kernon"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_ShugoBeast_01.png",
+     "id": 1111,
+     "level": 3,
+     "name": "Swift Lugi"
     },
     "wing": {
      "enchantLevel": 0,
@@ -45650,7 +45650,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 22:34 UTC",
+ "updated": "2026-12-20 23:04 UTC",
  "feed": [
   {
    "t": "2026-12-20 22:33",

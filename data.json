@@ -28912,15 +28912,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 100017,
-     "il": 1930
+     "cp": 103335,
+     "il": 2029
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 100017,
-   "il": 1930,
+   "cp": 103335,
+   "il": 2029,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29422,7 +29422,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 1930
+     "value": 2029
     }
    ],
    "title": {
@@ -29516,8 +29516,8 @@
       "id": 71,
       "name": "Nezekan",
       "open": 1,
-      "openNodeCount": 0,
-      "openPercent": 0,
+      "openNodeCount": 60,
+      "openPercent": 68,
       "totalNodeCount": 88
      },
      {
@@ -29579,92 +29579,92 @@
    "boards": {
     "71": [
      "11|4|Common|0|Max MP",
-     "11|5|Legend|0|Skill Level Up - Healing Light",
-     "11|3|Rare|0|Skill Level Up - Immortal Veil",
-     "11|8|Legend|0|Skill Level Up - Divine Aura",
-     "11|9|Common|0|Critical Hit Resist",
-     "11|7|Common|0|Max MP",
+     "11|5|Legend|1|Skill Level Up - Healing Light",
+     "11|3|Rare|1|Skill Level Up - Immortal Veil",
+     "11|8|Legend|1|Skill Level Up - Divine Aura",
+     "11|9|Common|1|Critical Hit Resist",
+     "11|7|Common|1|Max MP",
      "10|12|Common|0|Max MP",
-     "10|9|Common|0|Critical Hit",
-     "12|5|Common|0|Critical Hit",
-     "12|6|Common|0|Attack",
-     "12|3|Common|0|Max HP",
-     "12|9|Common|0|Attack",
-     "12|10|Common|0|Max HP",
-     "12|7|Common|0|Max HP",
+     "10|9|Common|1|Critical Hit",
+     "12|5|Common|1|Critical Hit",
+     "12|6|Common|1|Attack",
+     "12|3|Common|1|Max HP",
+     "12|9|Common|1|Attack",
+     "12|10|Common|1|Max HP",
+     "12|7|Common|1|Max HP",
      "11|12|Common|0|Attack",
      "11|13|Rare|0|Skill Level Up - Empyrean Lords' Benediction",
      "11|11|Common|0|Max MP",
-     "13|7|Legend|0|Skill Level Up - Bolt",
-     "13|4|Common|0|Critical Hit Resist",
-     "13|5|Rare|0|Skill Level Up - Empyrean Lords' Grace",
+     "13|7|Legend|1|Skill Level Up - Bolt",
+     "13|4|Common|1|Critical Hit Resist",
+     "13|5|Rare|1|Skill Level Up - Empyrean Lords' Grace",
      "13|11|Common|0|Critical Hit",
-     "13|8|Common|0|Critical Hit",
-     "13|9|Rare|0|Skill Level Up - Warm Benediction",
+     "13|8|Common|1|Critical Hit",
+     "13|9|Rare|1|Skill Level Up - Warm Benediction",
      "12|13|Common|0|Critical Hit Resist",
-     "12|11|Legend|0|Skill Level Up - Light of Regeneration",
-     "13|3|Unique|0|Cooldown Reduction",
+     "12|11|Legend|1|Skill Level Up - Light of Regeneration",
+     "13|3|Unique|1|Cooldown Reduction",
      "13|12|Common|0|Defense",
      "13|13|Unique|0|Combat Speed",
-     "3|12|Common|0|Critical Hit",
-     "3|13|Unique|0|Cooldown Reduction",
-     "3|11|Rare|0|Skill Level Up - Empyrean Lords' Grace",
+     "3|12|Common|1|Critical Hit",
+     "3|13|Unique|1|Cooldown Reduction",
+     "3|11|Rare|1|Skill Level Up - Empyrean Lords' Grace",
      "3|4|Common|0|Attack",
      "3|5|Common|0|Critical Hit Resist",
-     "3|3|Unique|0|Combat Speed",
+     "3|3|Unique|1|Combat Speed",
      "3|8|Common|0|Critical Hit Resist",
-     "3|9|Legend|0|Skill Level Up - Radiant Recovery",
+     "3|9|Legend|1|Skill Level Up - Radiant Recovery",
      "3|7|Rare|0|Skill Level Up - Empyrean Lords' Benediction",
      "4|13|Common|0|Max MP",
-     "4|11|Common|0|Critical Hit Resist",
-     "5|3|Rare|0|Skill Level Up - Warm Benediction",
-     "4|5|Legend|0|Skill Level Up - Chain of Torment",
+     "4|11|Common|1|Critical Hit Resist",
+     "5|3|Rare|1|Skill Level Up - Warm Benediction",
+     "4|5|Legend|1|Skill Level Up - Chain of Torment",
      "4|6|Common|0|Max MP",
-     "4|3|Common|0|Critical Hit",
-     "4|9|Common|0|Max MP",
+     "4|3|Common|1|Critical Hit",
+     "4|9|Common|1|Max MP",
      "4|10|Common|0|Defense",
      "4|7|Common|0|Defense",
-     "5|12|Common|0|Max HP",
-     "5|13|Rare|0|Skill Level Up - Healing Enhancement",
-     "6|4|Common|0|Max HP",
-     "5|7|Common|0|Critical Hit",
-     "5|4|Common|0|Defense",
-     "5|5|Common|0|Max HP",
-     "5|11|Legend|0|Skill Level Up - Condemnation",
-     "5|8|Legend|0|Skill Level Up - Debilitating Mark",
-     "5|9|Common|0|Max HP",
+     "5|12|Common|1|Max HP",
+     "5|13|Rare|1|Skill Level Up - Healing Enhancement",
+     "6|4|Common|1|Max HP",
+     "5|7|Common|1|Critical Hit",
+     "5|4|Common|1|Defense",
+     "5|5|Common|1|Max HP",
+     "5|11|Legend|1|Skill Level Up - Condemnation",
+     "5|8|Legend|1|Skill Level Up - Debilitating Mark",
+     "5|9|Common|1|Max HP",
      "6|13|Common|0|Defense",
-     "7|4|Common|0|Attack",
-     "7|5|Legend|0|Skill Level Up - Judgment Thunder",
+     "7|4|Common|1|Attack",
+     "7|5|Legend|1|Skill Level Up - Judgment Thunder",
      "7|3|Common|0|Max MP",
      "6|7|Common|0|Critical Hit Resist",
-     "6|11|Common|0|Attack",
-     "6|9|Common|0|Defense",
-     "8|6|Common|0|Defense",
-     "8|3|Legend|0|Skill Level Up - Defiance",
-     "7|8|Common|0|Attack",
-     "7|9|Common|0|Critical Hit Resist",
-     "7|6|Common|0|Max HP",
-     "7|7|Common|0|Max MP",
-     "7|12|Common|0|Critical Hit",
+     "6|11|Common|1|Attack",
+     "6|9|Common|1|Defense",
+     "8|6|Common|1|Defense",
+     "8|3|Legend|1|Skill Level Up - Defiance",
+     "7|8|Common|1|Attack",
+     "7|9|Common|1|Critical Hit Resist",
+     "7|6|Common|1|Max HP",
+     "7|7|Common|1|Max MP",
+     "7|12|Common|1|Critical Hit",
      "7|13|Common|0|Critical Hit Resist",
-     "7|10|Rare|0|Skill Level Up - Immortal Veil",
-     "7|11|Common|0|Max MP",
-     "9|3|Common|0|Critical Hit",
-     "9|6|Rare|0|Skill Level Up - Healing Enhancement",
-     "9|7|Common|0|Critical Hit",
+     "7|10|Rare|1|Skill Level Up - Immortal Veil",
+     "7|11|Common|1|Max MP",
+     "9|3|Common|1|Critical Hit",
+     "9|6|Rare|1|Skill Level Up - Healing Enhancement",
+     "9|7|Common|1|Critical Hit",
      "9|4|Common|0|Critical Hit Resist",
      "9|5|Common|0|Max HP",
-     "8|10|Common|0|Attack",
+     "8|10|Common|1|Attack",
      "8|8|Start|1|Nezekan - Start",
      "8|13|Legend|0|Skill Level Up - Lightning Strike Scattershot",
-     "10|3|Common|0|Attack",
-     "10|7|Common|0|Attack",
+     "10|3|Common|1|Attack",
+     "10|7|Common|1|Attack",
      "10|5|Common|0|Defense",
-     "9|10|Common|0|Max MP",
-     "9|11|Legend|0|Skill Level Up - Earth's Retribution",
+     "9|10|Common|1|Max MP",
+     "9|11|Legend|1|Skill Level Up - Earth's Retribution",
      "9|8|Common|0|Defense",
-     "9|9|Common|0|Max HP",
+     "9|9|Common|1|Max HP",
      "9|12|Common|0|Defense",
      "9|13|Common|0|Max HP"
     ],
@@ -30445,7 +30445,7 @@
       "id": 17010000,
       "name": "Earth's Retribution",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -30455,7 +30455,7 @@
       "id": 17040000,
       "name": "Judgment Thunder",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -30465,7 +30465,7 @@
       "id": 17080000,
       "name": "Debilitating Mark",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -30475,7 +30475,7 @@
       "id": 17150000,
       "name": "Divine Aura",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -30485,7 +30485,7 @@
       "id": 17070000,
       "name": "Chain of Torment",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -30505,7 +30505,7 @@
       "id": 17090000,
       "name": "Light of Regeneration",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -30515,7 +30515,7 @@
       "id": 17350000,
       "name": "Condemnation",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -30525,7 +30525,7 @@
       "id": 17100000,
       "name": "Healing Light",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -30535,7 +30535,7 @@
       "id": 17120000,
       "name": "Radiant Recovery",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -30545,7 +30545,7 @@
       "id": 17060000,
       "name": "Bolt",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -30555,7 +30555,7 @@
       "id": 17240000,
       "name": "Defiance",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -30565,7 +30565,7 @@
       "id": 17710000,
       "name": "Warm Benediction",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -30585,7 +30585,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -30595,7 +30595,7 @@
       "id": 17740000,
       "name": "Healing Enhancement",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -30605,7 +30605,7 @@
       "id": 17750000,
       "name": "Immortal Veil",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -45650,8 +45650,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 22:04 UTC",
+ "updated": "2026-12-20 22:11 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 22:09",
+   "n": "iAyame",
+   "x": "opened 60 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-20 22:09",
+   "n": "iAyame",
+   "x": "skills up: Earth's Retribution 13, Judgment Thunder 13, Debilitating Mark 13, Divine Aura 12 and 11 more"
+  },
   {
    "t": "2026-12-20 22:03",
    "n": "iAyame",
@@ -47141,16 +47151,6 @@
    "t": "2026-12-18 00:34",
    "n": "IBrook",
    "x": "new Bell of Punishment +3"
-  },
-  {
-   "t": "2026-12-18 00:34",
-   "n": "IBrook",
-   "x": "opened 13 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 00:34",
-   "n": "IBrook",
-   "x": "skills up: Cold Snap 15, Steel Barrier 17"
   }
  ]
 }

@@ -28912,15 +28912,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 104248,
-     "il": 2176
+     "cp": 109899,
+     "il": 2184
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 104248,
-   "il": 2176,
+   "cp": 109899,
+   "il": 2184,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29123,7 +29123,7 @@
      "slotPosName": "Bracelet2",
      "name": "Ascension Bracelet",
      "grade": "Unique",
-     "enchantLevel": 2,
+     "enchantLevel": 10,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
      "max": 15,
      "slots": 4,
@@ -29408,7 +29408,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2176
+     "value": 2184
     }
    ],
    "title": {
@@ -30476,7 +30476,7 @@
      {
       "acquired": 1,
       "category": "Active",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_037.png",
       "id": 17370000,
       "name": "Lightning Strike Scattershot",
@@ -30491,7 +30491,7 @@
       "id": 17090000,
       "name": "Light of Regeneration",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -30531,7 +30531,7 @@
       "id": 17060000,
       "name": "Bolt",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -30686,12 +30686,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_039.png",
       "id": 17390000,
       "name": "Summon Resurrection",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -30701,7 +30701,7 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 10
      },
      {
       "acquired": 0,
@@ -30731,7 +30731,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 12
      },
      {
       "acquired": 0,
@@ -30744,14 +30744,14 @@
       "skillLevel": 0
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_029.png",
       "id": 17300000,
       "name": "Voice of Doom",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 10
      },
      {
       "acquired": 0,
@@ -30766,12 +30766,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_046.png",
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 10
      }
     ]
    },
@@ -45636,8 +45636,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 15:34 UTC",
+ "updated": "2026-12-20 16:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 16:02",
+   "n": "iAyame",
+   "x": "Ascension Bracelet +2 → +10"
+  },
+  {
+   "t": "2026-12-20 16:02",
+   "n": "iAyame",
+   "x": "skills up: Light of Regeneration 15, Bolt 14, Light of Protection 12, Voice of Doom 10 and 1 more"
+  },
   {
    "t": "2026-12-20 15:32",
    "n": "iAyame",
@@ -47127,16 +47137,6 @@
    "t": "2026-12-17 18:46",
    "n": "IBrook",
    "x": "skills up: Grace of Resistance 7"
-  },
-  {
-   "t": "2026-12-17 18:32",
-   "n": "IBrook",
-   "x": "opened 14 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-17 18:32",
-   "n": "IBrook",
-   "x": "skills up: Delayed Explosion 20"
   }
  ]
 }

@@ -28912,14 +28912,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 120531,
+     "cp": 120561,
      "il": 2345
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 120531,
+   "cp": 120561,
    "il": 2345,
    "gear": [
     {
@@ -29426,7 +29426,7 @@
     }
    ],
    "title": {
-    "ownedCount": 188,
+    "ownedCount": 189,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -29494,8 +29494,8 @@
       "grade": "Unique",
       "id": 23050009,
       "name": "Empty Closet",
-      "ownedCount": 62,
-      "ownedPercent": 60,
+      "ownedCount": 63,
+      "ownedPercent": 61,
       "statList": [
        {
         "desc": "HP +120"
@@ -45650,8 +45650,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 23:04 UTC",
+ "updated": "2026-12-20 23:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 23:33",
+   "n": "iAyame",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-20 22:33",
    "n": "iAyame",
@@ -47146,11 +47151,6 @@
    "t": "2026-12-18 00:34",
    "n": "IBrook",
    "x": "Nuakum Helm +13 → +14"
-  },
-  {
-   "t": "2026-12-18 00:34",
-   "n": "IBrook",
-   "x": "Nuakum Boots +13 → +14"
   }
  ]
 }

@@ -7248,14 +7248,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 204309,
+     "cp": 204312,
      "il": 3061
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 204309,
+   "cp": 204312,
    "il": 3061,
    "gear": [
     {
@@ -8133,7 +8133,7 @@
     }
    ],
    "title": {
-    "ownedCount": 229,
+    "ownedCount": 230,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -8151,8 +8151,8 @@
       "grade": "Unique",
       "id": 22010061,
       "name": "Through Hell and Back",
-      "ownedCount": 75,
-      "ownedPercent": 72,
+      "ownedCount": 76,
+      "ownedPercent": 73,
       "statList": [
        {
         "desc": "Block +10"
@@ -17304,14 +17304,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 253148,
+     "cp": 253184,
      "il": 3332
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 253148,
+   "cp": 253184,
    "il": 3332,
    "gear": [
     {
@@ -34798,14 +34798,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 204309,
+     "cp": 205569,
      "il": 3102
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 204309,
+   "cp": 205569,
    "il": 3102,
    "gear": [
     {
@@ -35698,7 +35698,7 @@
     }
    ],
    "title": {
-    "ownedCount": 228,
+    "ownedCount": 229,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -35754,23 +35754,23 @@
       "equipCategory": "Attack",
       "equipStatList": [
        {
-        "desc": "Critical Attack +45"
+        "desc": "PvE Damage Boost +4.5%"
        },
        {
-        "desc": "Critical Damage Boost +3%"
+        "desc": "Attack Bonus +34"
        },
        {
-        "desc": "Accuracy Bonus +60"
+        "desc": "Critical Hit +68"
        }
       ],
       "grade": "Unique",
-      "id": 23050017,
-      "name": "Golden Glow",
-      "ownedCount": 78,
-      "ownedPercent": 72,
+      "id": 23010021,
+      "name": "Unbound by Genus",
+      "ownedCount": 79,
+      "ownedPercent": 73,
       "statList": [
        {
-        "desc": "Critical Attack +3"
+        "desc": "PvE Damage Boost +1%"
        }
       ],
       "totalCount": 108
@@ -45657,8 +45657,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 04:05 UTC",
+ "updated": "2026-12-20 04:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 04:33",
+   "n": "CutieCatty",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-20 04:33",
+   "n": "uTril",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-20 04:04",
    "n": "CutieCatty",
@@ -47148,16 +47158,6 @@
    "t": "2026-12-17 15:32",
    "n": "DeathRunner",
    "x": "skills up: Defiance 14"
-  },
-  {
-   "t": "2026-12-17 15:02",
-   "n": "IBrook",
-   "x": "new Afflicted Bakarma Ring +12"
-  },
-  {
-   "t": "2026-12-17 15:02",
-   "n": "IBrook",
-   "x": "skills up: Ice Chain 17, Hellfire 20, Steel Barrier 8"
   }
  ]
 }

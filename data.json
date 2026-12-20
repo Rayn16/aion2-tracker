@@ -281,6 +281,11 @@
      "date": "2026-12-19",
      "cp": 161650,
      "il": 2820
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 161650,
+     "il": 2820
     }
    ],
    "server": "Tassin",
@@ -523,38 +528,7 @@
      "name": "Nuakum Gloves",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "MP",
-       "+15",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ],
-      [
-       "Defense",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Block",
-       "+7",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png"
     },
     {
      "slotPosName": "Boots",
@@ -983,13 +957,7 @@
      "name": "Compass of Vigor",
      "grade": "Unique",
      "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
-     "max": 5,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": []
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png"
     },
     {
      "slotPosName": "Arcana4",
@@ -2682,6 +2650,11 @@
      "date": "2026-12-19",
      "cp": 92431,
      "il": 2100
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 92431,
+     "il": 2100
     }
    ],
    "server": "Tassin",
@@ -2846,38 +2819,7 @@
      "name": "Vakron Helm",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ],
-      [
-       "Evasion Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "HP",
-       "+60",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png"
     },
     {
      "slotPosName": "Shoulder",
@@ -7274,6 +7216,11 @@
      "date": "2026-12-19",
      "cp": 203836,
      "il": 3057
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 203836,
+     "il": 3057
     }
    ],
    "server": "Tassin",
@@ -9775,6 +9722,11 @@
     },
     {
      "date": "2026-12-19",
+     "cp": 48995,
+     "il": 1114
+    },
+    {
+     "date": "2026-12-20",
      "cp": 48995,
      "il": 1114
     }
@@ -13579,6 +13531,11 @@
      "date": "2026-12-19",
      "cp": 91449,
      "il": 1827
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 91449,
+     "il": 1827
     }
    ],
    "server": "Tassin",
@@ -14230,15 +14187,7 @@
      "name": "Revelation Amulet",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
-     "max": 10,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Substance Morph"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png"
     }
    ],
    "pic": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=2323&charKey=653866370898961402",
@@ -15852,6 +15801,11 @@
      "date": "2026-12-19",
      "cp": 40128,
      "il": 647
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 40128,
+     "il": 647
     }
    ],
    "server": "Tassin",
@@ -16045,15 +15999,7 @@
      "name": "Chaser Earrings",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0030.png",
-     "max": 5,
-     "slots": 2,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0030.png"
     },
     {
      "slotPosName": "Ring1",
@@ -19762,12 +19708,17 @@
      "date": "2026-12-19",
      "cp": 216507,
      "il": 3197
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 216759,
+     "il": 3197
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 216507,
+   "cp": 216759,
    "il": 3197,
    "gear": [
     {
@@ -20212,38 +20163,7 @@
      "name": "Afflicted Bakarma Earrings",
      "grade": "Unique",
      "enchantLevel": 14,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "MP",
-       "+23",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+4",
-       "Rare"
-      ],
-      [
-       "Evasion Bonus",
-       "+9",
-       "Rare"
-      ],
-      [
-       "Attack",
-       "+2",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png"
     },
     {
      "slotPosName": "Ring1",
@@ -20598,11 +20518,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +5.9%",
-      "Restoration +5.9%"
+      "HP increase +6.3%",
+      "Restoration +6.3%"
      ],
      "type": "Life",
-     "value": 59
+     "value": 63
     },
     {
      "name": "Time [Siel]",
@@ -20634,20 +20554,20 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -2.6%",
-      "Double Chance +2.6%"
+      "MP Cost -3%",
+      "Double Chance +3%"
      ],
      "type": "Wisdom",
-     "value": 26
+     "value": 30
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +1.6%",
-      "Endurance +1.6%"
+      "MP increase +2%",
+      "Endurance +2%"
      ],
      "type": "Destiny",
-     "value": 16
+     "value": 20
     },
     {
      "name": "Space [Israphel]",
@@ -23734,6 +23654,11 @@
      "date": "2026-12-19",
      "cp": 91749,
      "il": 1861
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 91749,
+     "il": 1861
     }
    ],
    "server": "Tassin",
@@ -23870,38 +23795,7 @@
      "name": "Vakron Gloves",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Gloves.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Block",
-       "+7",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Gloves.png"
     },
     {
      "slotPosName": "Boots",
@@ -25676,6 +25570,11 @@
      "date": "2026-12-19",
      "cp": 25540,
      "il": 450
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 25540,
+     "il": 450
     }
    ],
    "server": "Tassin",
@@ -27050,6 +26949,11 @@
     },
     {
      "date": "2026-12-19",
+     "cp": 43620,
+     "il": 799
+    },
+    {
+     "date": "2026-12-20",
      "cp": 43620,
      "il": 799
     }
@@ -33326,6 +33230,11 @@
      "date": "2026-12-19",
      "cp": 25763,
      "il": 472
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 25763,
+     "il": 472
     }
    ],
    "server": "Tassin",
@@ -34699,6 +34608,11 @@
      "date": "2026-12-19",
      "cp": 201853,
      "il": 3098
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 201853,
+     "il": 3098
     }
    ],
    "server": "Tassin",
@@ -35217,38 +35131,7 @@
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
      "enchantLevel": 12,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Accuracy Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ],
-      [
-       "Critical Hit Resist",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Block",
-       "+7",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png"
     },
     {
      "slotPosName": "Bracelet1",
@@ -35294,7 +35177,28 @@
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_n_02.png",
      "max": 15,
      "slots": 4,
-     "stones": [],
+     "stones": [
+      [
+       "MP",
+       "+80",
+       "Unique"
+      ],
+      [
+       "Defense",
+       "+30",
+       "Rare"
+      ],
+      [
+       "Critical Hit Resist",
+       "+10",
+       "Legend"
+      ],
+      [
+       "Block",
+       "+10",
+       "Rare"
+      ]
+     ],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -37195,6 +37099,11 @@
      "date": "2026-12-19",
      "cp": 76843,
      "il": 1493
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 76843,
+     "il": 1493
     }
    ],
    "server": "Tassin",
@@ -37208,38 +37117,7 @@
      "name": "Rupture Claymore",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_WP_L_GS_0031_T06.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ],
-      [
-       "Block",
-       "+7",
-       "Common"
-      ],
-      [
-       "Accuracy Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ]
-     ],
-     "godSlots": 1,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_WP_L_GS_0031_T06.png"
     },
     {
      "slotPosName": "SubHand",
@@ -41543,6 +41421,11 @@
      "date": "2026-12-19",
      "cp": 70980,
      "il": 1351
+    },
+    {
+     "date": "2026-12-20",
+     "cp": 70980,
+     "il": 1351
     }
    ],
    "server": "Tassin",
@@ -45515,7 +45398,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-19 23:40 UTC",
+ "updated": "2026-12-20 00:12 UTC",
  "feed": [
   {
    "t": "2026-12-19 23:33",

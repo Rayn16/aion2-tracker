@@ -5084,15 +5084,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 121541,
-     "il": 2457
+     "cp": 113959,
+     "il": 2476
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 121541,
-   "il": 2457,
+   "cp": 113959,
+   "il": 2476,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5640,10 +5640,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +1.1%"
+      "Attack increase +1.2%"
      ],
      "type": "STR",
-     "value": 11
+     "value": 12
     },
     {
      "name": "Dexterity",
@@ -5782,11 +5782,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2457
+     "value": 2476
     }
    ],
    "title": {
-    "ownedCount": 200,
+    "ownedCount": 201,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -5829,8 +5829,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 71,
-      "ownedPercent": 70,
+      "ownedCount": 72,
+      "ownedPercent": 71,
       "statList": [
        {
         "desc": "MP +20"
@@ -5912,8 +5912,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 41,
-      "openPercent": 27,
+      "openNodeCount": 53,
+      "openPercent": 35,
       "totalNodeCount": 152
      },
      {
@@ -6379,7 +6379,7 @@
      "9|12|Rare|0|Boss Attack, Boss Defense",
      "11|4|Common|0|PvE Accuracy",
      "11|3|Common|0|Boss Defense",
-     "11|2|Legend|0|Boss Damage Boost",
+     "11|2|Legend|1|Boss Damage Boost",
      "11|9|Common|1|PvE Defense",
      "11|6|Common|0|PvE Defense",
      "10|12|Common|0|PvE Evasion",
@@ -6392,20 +6392,20 @@
      "12|9|Rare|1|PvE Accuracy, PvE Evasion",
      "11|13|Common|0|Boss Attack",
      "11|12|Legend|0|Boss Damage Tolerance",
-     "12|2|Common|0|PvE Evasion",
+     "12|2|Common|1|PvE Evasion",
      "11|15|Rare|0|PvE Accuracy, PvE Evasion",
      "11|14|Common|0|Boss Defense",
      "13|7|Common|1|PvE Accuracy",
      "13|6|Common|1|Boss Defense",
-     "13|5|Common|0|PvE Attack",
-     "13|4|Common|0|PvE Evasion",
+     "13|5|Common|1|PvE Attack",
+     "13|4|Common|1|PvE Evasion",
      "13|9|Common|1|Boss Attack",
      "13|8|Common|1|PvE Evasion",
      "12|14|Common|0|PvE Attack",
      "12|12|Common|0|PvE Accuracy",
      "12|11|Common|0|PvE Attack",
-     "13|3|Common|0|PvE Defense",
-     "13|2|Common|0|PvE Accuracy",
+     "13|3|Common|1|PvE Defense",
+     "13|2|Common|1|PvE Accuracy",
      "13|1|Rare|0|Boss Attack, Boss Defense",
      "14|7|Rare|0|PvE Attack, PvE Defense",
      "14|5|Common|0|Boss Attack",
@@ -6453,17 +6453,17 @@
      "2|7|Common|1|PvE Attack",
      "2|6|Legend|1|Critical Hit Resist",
      "2|5|Common|1|PvE Defense",
-     "3|13|Common|0|PvE Defense",
-     "3|12|Common|0|PvE Evasion",
-     "3|11|Common|0|PvE Attack",
-     "3|10|Common|0|Boss Defense",
+     "3|13|Common|1|PvE Defense",
+     "3|12|Common|1|PvE Evasion",
+     "3|11|Common|1|PvE Attack",
+     "3|10|Common|1|Boss Defense",
      "4|2|Common|0|PvE Attack",
      "3|15|Rare|0|PvE Attack, PvE Defense",
      "3|14|Common|0|PvE Accuracy",
      "3|4|Rare|0|Boss Attack, Boss Defense",
      "3|2|Legend|1|Boss Damage Boost",
-     "3|9|Common|0|PvE Accuracy",
-     "3|8|Common|0|PvE Evasion",
+     "3|9|Common|1|PvE Accuracy",
+     "3|8|Common|1|PvE Evasion",
      "3|7|Common|1|Boss Attack",
      "4|14|Common|0|PvE Evasion",
      "4|12|Rare|0|Boss Attack, Boss Defense",
@@ -6780,7 +6780,7 @@
       "id": 17720000,
       "name": "Empyrean Lords' Benediction",
       "needLevel": 1,
-      "skillLevel": 6
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -6820,7 +6820,7 @@
       "id": 17760000,
       "name": "Heal Block",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -6870,7 +6870,7 @@
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 5
      },
      {
       "acquired": 0,
@@ -6885,12 +6885,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_047.png",
       "id": 17160000,
       "name": "Benevolence",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -6900,7 +6900,7 @@
       "id": 17430000,
       "name": "Prayer of Amplification",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -6910,7 +6910,7 @@
       "id": 17390000,
       "name": "Summon Resurrection",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -6920,17 +6920,17 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 8
      },
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_026.png",
       "id": 17270000,
       "name": "Salvation",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 0
      },
      {
       "acquired": 0,
@@ -6950,17 +6950,17 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 20
      },
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_042.png",
       "id": 17420000,
       "name": "Yustiel's Power",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -6983,14 +6983,14 @@
       "skillLevel": 0
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
       "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_046.png",
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 5
      }
     ]
    },
@@ -8037,10 +8037,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +7.4%"
+      "Attack increase +7.5%"
      ],
      "type": "STR",
-     "value": 74
+     "value": 75
     },
     {
      "name": "Dexterity",
@@ -28979,14 +28979,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 83263,
+     "cp": 86263,
      "il": 1782
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 83263,
+   "cp": 86263,
    "il": 1782,
    "gear": [
     {
@@ -30743,7 +30743,7 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_044.png",
       "id": 17430000,
       "name": "Prayer of Amplification",
@@ -45703,8 +45703,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 01:35 UTC",
+ "updated": "2026-12-20 02:06 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 02:03",
+   "n": "CuteCatty",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-20 02:03",
+   "n": "CuteCatty",
+   "x": "opened 12 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-20 02:03",
+   "n": "CuteCatty",
+   "x": "skills up: Empyrean Lords' Benediction 8, Power Burst 5, Prayer of Amplification 15, Earth Punishment 8 and 2 more"
+  },
   {
    "t": "2026-12-20 01:34",
    "n": "CutieCatty",
@@ -47189,21 +47204,6 @@
    "t": "2026-12-17 00:35",
    "n": "DeathRunner",
    "x": "opened 7 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-17 00:35",
-   "n": "DeathRunner",
-   "x": "skills up: Ambush 15, Heart Gore 22, Infiltrate 13, Heightened Sixth Sense 18 and 1 more"
-  },
-  {
-   "t": "2026-12-16 16:02",
-   "n": "IBrook",
-   "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-16 16:02",
-   "n": "DeathRunner",
-   "x": "new Afflicted Bakarma Kukri +15"
   }
  ]
 }

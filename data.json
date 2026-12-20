@@ -5084,15 +5084,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 123725,
-     "il": 2494
+     "cp": 132279,
+     "il": 2533
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 123725,
-   "il": 2494,
+   "cp": 132279,
+   "il": 2533,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5620,10 +5620,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.5%"
+      "HP increase +2.6%"
      ],
      "type": "CON",
-     "value": 25
+     "value": 26
     },
     {
      "name": "Precision",
@@ -5736,11 +5736,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2494
+     "value": 2533
     }
    ],
    "title": {
-    "ownedCount": 201,
+    "ownedCount": 202,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -5758,8 +5758,8 @@
       "grade": "Unique",
       "id": 22010061,
       "name": "Through Hell and Back",
-      "ownedCount": 63,
-      "ownedPercent": 61,
+      "ownedCount": 64,
+      "ownedPercent": 62,
       "statList": [
        {
         "desc": "Block +10"
@@ -5857,8 +5857,8 @@
       "id": 74,
       "name": "Triniel",
       "open": 1,
-      "openNodeCount": 41,
-      "openPercent": 35,
+      "openNodeCount": 58,
+      "openPercent": 50,
       "totalNodeCount": 116
      },
      {
@@ -5866,8 +5866,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 53,
-      "openPercent": 35,
+      "openNodeCount": 59,
+      "openPercent": 39,
       "totalNodeCount": 152
      },
      {
@@ -6169,27 +6169,27 @@
      "2|9|Common|1|Defense",
      "2|14|Unique|0|Multi-Hit Resist",
      "2|13|Common|0|Max HP",
-     "2|4|Common|0|Critical Hit",
-     "2|3|Common|0|Attack",
+     "2|4|Common|1|Critical Hit",
+     "2|3|Common|1|Attack",
      "2|2|Unique|0|Multi-Hit Resist",
      "2|8|Unique|1|Multi-Hit Chance",
-     "2|7|Common|0|Attack",
+     "2|7|Common|1|Attack",
      "3|12|Legend|0|Skill Level Up - Judgment Thunder",
      "3|11|Common|0|Critical Hit",
      "3|10|Common|0|Max MP",
      "4|2|Common|0|Critical Hit",
      "3|14|Common|0|Critical Hit",
-     "3|5|Common|0|Max MP",
-     "3|4|Legend|0|Skill Level Up - Divine Aura",
+     "3|5|Common|1|Max MP",
+     "3|4|Legend|1|Skill Level Up - Divine Aura",
      "3|2|Common|0|Max MP",
      "3|9|Rare|1|Skill Level Up - Heal Block",
-     "3|7|Rare|0|Skill Level Up - Radiant Benediction",
-     "3|6|Common|0|Max HP",
+     "3|7|Rare|1|Skill Level Up - Radiant Benediction",
+     "3|6|Common|1|Max HP",
      "4|14|Common|0|Critical Hit Resist",
      "4|12|Common|0|Attack",
      "5|3|Common|0|Critical Hit Resist",
      "5|2|Legend|0|Skill Level Up - Lightning Strike Scattershot",
-     "4|4|Common|0|Max HP",
+     "4|4|Common|1|Max HP",
      "4|9|Common|1|Critical Hit Resist",
      "4|8|Common|0|Max HP",
      "4|7|Common|0|Defense",
@@ -6206,22 +6206,22 @@
      "5|9|Common|1|Defense",
      "6|13|Common|0|Critical Hit Resist",
      "7|5|Common|1|Attack",
-     "7|4|Common|0|Max HP",
-     "7|3|Common|0|Critical Hit",
-     "7|2|Common|0|Critical Hit Resist",
+     "7|4|Common|1|Max HP",
+     "7|3|Common|1|Critical Hit",
+     "7|2|Common|1|Critical Hit Resist",
      "6|6|Common|0|Critical Hit",
      "6|10|Common|1|Max HP",
-     "8|2|Legend|0|Skill Level Up - Radiant Recovery",
-     "7|14|Common|0|Max MP",
+     "8|2|Legend|1|Skill Level Up - Radiant Recovery",
+     "7|14|Common|1|Max MP",
      "8|6|Common|0|Defense",
      "8|4|Common|0|Defense",
      "7|9|Common|1|Critical Hit Resist",
      "7|8|Common|1|Defense",
      "7|7|Common|1|Max MP",
      "7|6|Legend|1|Skill Level Up - Condemnation",
-     "7|13|Common|0|Defense",
-     "7|12|Rare|0|Skill Level Up - Prayer of Concentration",
-     "7|11|Common|0|Critical Hit",
+     "7|13|Common|1|Defense",
+     "7|12|Rare|1|Skill Level Up - Prayer of Concentration",
+     "7|11|Common|1|Critical Hit",
      "7|10|Common|1|Max MP",
      "9|3|Common|0|Attack",
      "9|2|Common|0|Max HP",
@@ -6231,7 +6231,7 @@
      "9|4|Rare|0|Skill Level Up - Immortal Veil",
      "8|10|Common|0|Attack",
      "8|8|Start|1|Triniel - Start",
-     "8|14|Legend|0|Skill Level Up - Bolt",
+     "8|14|Legend|1|Skill Level Up - Bolt",
      "8|12|Common|0|Attack",
      "10|3|Common|0|Critical Hit",
      "10|6|Common|1|Max MP",
@@ -6292,7 +6292,7 @@
      "7|2|Rare|0|Boss Attack, Boss Defense",
      "6|8|Common|1|Max HP",
      "6|7|Common|1|PvE Evasion",
-     "6|6|Legend|0|Critical Hit",
+     "6|6|Legend|1|Critical Hit",
      "6|12|Common|0|PvE Attack",
      "6|10|Common|0|Boss Attack",
      "6|9|Rare|0|PvE Attack, PvE Defense",
@@ -6337,7 +6337,7 @@
      "11|9|Common|1|PvE Defense",
      "11|6|Common|0|PvE Defense",
      "10|12|Common|0|PvE Evasion",
-     "10|10|Legend|0|Critical Hit",
+     "10|10|Legend|1|Critical Hit",
      "10|9|Common|1|PvE Evasion",
      "10|15|Common|0|PvE Defense",
      "12|6|Legend|0|Critical Hit Resist",
@@ -6370,7 +6370,7 @@
      "13|15|Common|1|PvE Defense",
      "13|14|Legend|1|Boss Damage Boost",
      "13|12|Rare|0|PvE Attack, PvE Defense",
-     "14|3|Legend|0|Critical Hit",
+     "14|3|Legend|1|Critical Hit",
      "14|1|Common|0|Boss Attack",
      "15|9|Common|1|PvE Accuracy",
      "15|8|Unique|1|PvE Damage Boost",
@@ -6413,13 +6413,13 @@
      "3|10|Common|1|Boss Defense",
      "4|2|Common|0|PvE Attack",
      "3|15|Rare|0|PvE Attack, PvE Defense",
-     "3|14|Common|0|PvE Accuracy",
+     "3|14|Common|1|PvE Accuracy",
      "3|4|Rare|0|Boss Attack, Boss Defense",
      "3|2|Legend|1|Boss Damage Boost",
      "3|9|Common|1|PvE Accuracy",
      "3|8|Common|1|PvE Evasion",
      "3|7|Common|1|Boss Attack",
-     "4|14|Common|0|PvE Evasion",
+     "4|14|Common|1|PvE Evasion",
      "4|12|Rare|0|Boss Attack, Boss Defense",
      "5|3|Common|0|Boss Attack",
      "5|2|Common|0|Boss Defense",
@@ -6429,7 +6429,7 @@
      "4|4|Common|0|PvE Accuracy",
      "4|10|Legend|0|Critical Hit Resist",
      "4|7|Rare|1|PvE Accuracy, PvE Evasion",
-     "5|14|Legend|0|Boss Damage Boost",
+     "5|14|Legend|1|Boss Damage Boost",
      "5|13|Common|0|Boss Defense",
      "5|12|Common|0|PvE Accuracy",
      "6|4|Common|0|PvE Evasion",
@@ -6634,7 +6634,7 @@
       "id": 17150000,
       "name": "Divine Aura",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -6694,7 +6694,7 @@
       "id": 17120000,
       "name": "Radiant Recovery",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -6704,7 +6704,7 @@
       "id": 17060000,
       "name": "Bolt",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -6784,7 +6784,7 @@
       "id": 17770000,
       "name": "Prayer of Concentration",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -6814,7 +6814,7 @@
       "id": 17800000,
       "name": "Radiant Benediction",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -6854,7 +6854,7 @@
       "id": 17430000,
       "name": "Prayer of Amplification",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -6874,7 +6874,7 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -6944,7 +6944,7 @@
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 6
      }
     ]
    },
@@ -7248,14 +7248,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 204005,
+     "cp": 204071,
      "il": 3061
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 204005,
+   "cp": 204071,
    "il": 3061,
    "gear": [
     {
@@ -8015,10 +8015,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +0.5%"
+      "HP increase +0.6%"
      ],
      "type": "CON",
-     "value": 5
+     "value": 6
     },
     {
      "name": "Precision",
@@ -34798,15 +34798,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 201853,
-     "il": 3098
+     "cp": 201975,
+     "il": 3102
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 201853,
-   "il": 3098,
+   "cp": 201975,
+   "il": 3102,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -35694,7 +35694,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3098
+     "value": 3102
     }
    ],
    "title": {
@@ -35815,8 +35815,8 @@
       "id": 74,
       "name": "Triniel",
       "open": 1,
-      "openNodeCount": 48,
-      "openPercent": 41,
+      "openNodeCount": 50,
+      "openPercent": 43,
       "totalNodeCount": 116
      },
      {
@@ -36170,7 +36170,7 @@
      "6|6|Common|0|Critical Hit",
      "6|10|Common|1|Max HP",
      "8|2|Legend|1|Skill Level Up - Radiant Recovery",
-     "7|14|Common|0|Max MP",
+     "7|14|Common|1|Max MP",
      "8|6|Common|0|Defense",
      "8|4|Common|0|Defense",
      "7|9|Common|1|Critical Hit Resist",
@@ -36189,7 +36189,7 @@
      "9|4|Rare|0|Skill Level Up - Immortal Veil",
      "8|10|Common|0|Attack",
      "8|8|Start|1|Triniel - Start",
-     "8|14|Legend|0|Skill Level Up - Bolt",
+     "8|14|Legend|1|Skill Level Up - Bolt",
      "8|12|Common|0|Attack",
      "10|3|Common|0|Critical Hit",
      "10|6|Common|1|Max MP",
@@ -36817,7 +36817,7 @@
       "id": 17060000,
       "name": "Bolt",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -45657,8 +45657,33 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 03:04 UTC",
+ "updated": "2026-12-20 03:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 03:33",
+   "n": "CuteCatty",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-20 03:33",
+   "n": "CuteCatty",
+   "x": "opened 23 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-20 03:33",
+   "n": "CuteCatty",
+   "x": "skills up: Divine Aura 13, Radiant Recovery 14, Bolt 16, Prayer of Concentration 6 and 4 more"
+  },
+  {
+   "t": "2026-12-20 03:33",
+   "n": "uTril",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-20 03:33",
+   "n": "uTril",
+   "x": "skills up: Bolt 15"
+  },
   {
    "t": "2026-12-20 03:03",
    "n": "iAyame",
@@ -47133,31 +47158,6 @@
    "t": "2026-12-17 02:02",
    "n": "IBrook",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-17 02:01",
-   "n": "DeathRunner",
-   "x": "new Afflicted Bakarma Ring +15"
-  },
-  {
-   "t": "2026-12-17 02:01",
-   "n": "DeathRunner",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-17 01:31",
-   "n": "IBrook",
-   "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-17 00:39",
-   "n": "iLen",
-   "x": "4 new titles"
-  },
-  {
-   "t": "2026-12-17 00:39",
-   "n": "iLen",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

@@ -7248,14 +7248,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 207635,
+     "cp": 207946,
      "il": 3062
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 207635,
+   "cp": 207946,
    "il": 3062,
    "gear": [
     {
@@ -7734,44 +7734,6 @@
      ]
     },
     {
-     "slotPosName": "Ring1",
-     "name": "Enraged Kromede Ring",
-     "grade": "Unique",
-     "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Critical Hit",
-       "+9",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+6",
-       "Common"
-      ],
-      [
-       "HP",
-       "+130",
-       "Legend"
-      ],
-      [
-       "MP",
-       "+40",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
      "slotPosName": "Ring2",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
@@ -7798,6 +7760,44 @@
       [
        "Evasion Bonus",
        "+7",
+       "Rare"
+      ]
+     ],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Ring1",
+     "name": "Enraged Kromede Ring",
+     "grade": "Unique",
+     "enchantLevel": 15,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [
+      [
+       "Critical Hit",
+       "+9",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
+       "+6",
+       "Common"
+      ],
+      [
+       "HP",
+       "+130",
+       "Legend"
+      ],
+      [
+       "MP",
+       "+40",
        "Rare"
       ]
      ],
@@ -8065,11 +8065,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +5.2%",
-      "Restoration +5.2%"
+      "HP increase +5.6%",
+      "Restoration +5.6%"
      ],
      "type": "Life",
-     "value": 52
+     "value": 56
     },
     {
      "name": "Time [Siel]",
@@ -8101,20 +8101,20 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -2.7%",
-      "Double Chance +2.7%"
+      "MP Cost -3.1%",
+      "Double Chance +3.1%"
      ],
      "type": "Wisdom",
-     "value": 27
+     "value": 31
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +3.4%",
-      "Endurance +3.4%"
+      "MP increase +3.8%",
+      "Endurance +3.8%"
      ],
      "type": "Destiny",
-     "value": 34
+     "value": 38
     },
     {
      "name": "Space [Israphel]",
@@ -11650,14 +11650,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 64650,
+     "cp": 65076,
      "il": 1136
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 64650,
+   "cp": 65076,
    "il": 1136,
    "gear": [
     {
@@ -34798,15 +34798,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 205569,
-     "il": 3102
+     "cp": 206227,
+     "il": 3113
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 205569,
-   "il": 3102,
+   "cp": 206227,
+   "il": 3113,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -35694,7 +35694,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3102
+     "value": 3113
     }
    ],
    "title": {
@@ -35824,8 +35824,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 104,
-      "openPercent": 68,
+      "openNodeCount": 112,
+      "openPercent": 74,
       "totalNodeCount": 152
      },
      {
@@ -35842,8 +35842,8 @@
       "id": 77,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 3,
-      "openPercent": 2,
+      "openNodeCount": 4,
+      "openPercent": 3,
       "totalNodeCount": 152
      }
     ]
@@ -36242,7 +36242,7 @@
      "14|13|Common|1|Defense"
     ],
     "75": [
-     "7|1|Common|0|Max MP",
+     "7|1|Common|1|Max MP",
      "6|14|Common|1|Boss Attack",
      "7|5|Common|1|Boss Defense",
      "7|4|Rare|1|PvE Attack, PvE Defense",
@@ -36251,8 +36251,8 @@
      "6|8|Common|1|Max HP",
      "6|7|Common|1|PvE Evasion",
      "6|6|Legend|1|Critical Hit",
-     "6|12|Common|0|PvE Attack",
-     "6|10|Common|0|Boss Attack",
+     "6|12|Common|1|PvE Attack",
+     "6|10|Common|1|Boss Attack",
      "6|9|Rare|1|PvE Attack, PvE Defense",
      "8|1|Unique|1|PvE Damage Tolerance",
      "7|15|Common|1|PvE Attack",
@@ -36283,7 +36283,7 @@
      "10|7|Rare|1|Boss Attack, Boss Defense",
      "10|6|Common|0|Boss Attack",
      "9|11|Common|0|Boss Defense",
-     "9|10|Common|0|Boss Attack",
+     "9|10|Common|1|Boss Attack",
      "9|8|Common|1|PvE Attack",
      "9|15|Common|1|Max HP",
      "9|14|Rare|1|PvE Attack, PvE Defense",
@@ -36340,7 +36340,7 @@
      "15|5|Rare|1|PvE Accuracy, PvE Evasion",
      "15|4|Common|0|Boss Defense",
      "15|3|Common|0|PvE Evasion",
-     "15|2|Common|0|PvE Attack",
+     "15|2|Common|1|PvE Attack",
      "15|15|Unique|1|PvE Damage Boost",
      "15|14|Common|1|Boss Attack",
      "1|11|Rare|1|PvE Accuracy, PvE Evasion",
@@ -36382,14 +36382,14 @@
      "5|3|Common|1|Boss Attack",
      "5|2|Common|1|Boss Defense",
      "5|1|Rare|1|PvE Accuracy, PvE Evasion",
-     "4|6|Common|0|Boss Defense",
-     "4|5|Common|0|PvE Attack",
+     "4|6|Common|1|Boss Defense",
+     "4|5|Common|1|PvE Attack",
      "4|4|Common|1|PvE Accuracy",
      "4|10|Legend|0|Critical Hit Resist",
      "4|7|Rare|1|PvE Accuracy, PvE Evasion",
      "5|14|Legend|1|Boss Damage Boost",
      "5|13|Common|0|Boss Defense",
-     "5|12|Common|0|PvE Accuracy",
+     "5|12|Common|1|PvE Accuracy",
      "6|4|Common|1|PvE Evasion",
      "6|1|Common|0|PvE Defense",
      "5|7|Common|1|PvE Defense",
@@ -36570,7 +36570,7 @@
      "5|4|Rare|0|Increases Max HP",
      "5|11|Common|0|Attack",
      "5|10|Common|0|Max HP",
-     "5|9|Legend|0|Endurance",
+     "5|9|Legend|1|Endurance",
      "5|8|Common|0|Critical Hit",
      "7|1|Common|0|Accuracy",
      "6|15|Rare|0|Defense, Critical Hit",
@@ -36737,7 +36737,7 @@
       "id": 17080000,
       "name": "Debilitating Mark",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -36747,7 +36747,7 @@
       "id": 17150000,
       "name": "Divine Aura",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -36797,7 +36797,7 @@
       "id": 17100000,
       "name": "Healing Light",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -36807,7 +36807,7 @@
       "id": 17120000,
       "name": "Radiant Recovery",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -36827,7 +36827,7 @@
       "id": 17240000,
       "name": "Defiance",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 4
      },
      {
       "acquired": 1,
@@ -36887,7 +36887,7 @@
       "id": 17760000,
       "name": "Heal Block",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -36897,7 +36897,7 @@
       "id": 17770000,
       "name": "Prayer of Concentration",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -36917,7 +36917,7 @@
       "id": 17790000,
       "name": "Survival Willpower",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -45657,8 +45657,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 05:04 UTC",
+ "updated": "2026-12-20 05:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 05:33",
+   "n": "uTril",
+   "x": "opened 9 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-20 05:33",
+   "n": "uTril",
+   "x": "skills up: Debilitating Mark 16, Divine Aura 17, Healing Light 17, Radiant Recovery 15"
+  },
   {
    "t": "2026-12-20 05:03",
    "n": "CutieCatty",
@@ -47148,16 +47158,6 @@
    "t": "2026-12-17 16:33",
    "n": "uTril",
    "x": "skills up: Noble Aura 15"
-  },
-  {
-   "t": "2026-12-17 16:02",
-   "n": "IBrook",
-   "x": "Clash Rune +4 → +5"
-  },
-  {
-   "t": "2026-12-17 16:02",
-   "n": "IBrook",
-   "x": "Clash Rune +4 → +5"
   }
  ]
 }

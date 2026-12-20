@@ -19745,14 +19745,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 216759,
+     "cp": 219559,
      "il": 3197
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 216759,
+   "cp": 219559,
    "il": 3197,
    "gear": [
     {
@@ -21900,7 +21900,7 @@
       "id": 15160000,
       "name": "Steel Barrier",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -28912,15 +28912,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 115651,
-     "il": 2184
+     "cp": 112881,
+     "il": 2190
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 115651,
-   "il": 2184,
+   "cp": 112881,
+   "il": 2190,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29014,19 +29014,6 @@
      "src": []
     },
     {
-     "slotPosName": "Boots",
-     "name": "Leaping Daeva Boots",
-     "grade": "Unique",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Boots.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": []
-    },
-    {
      "slotPosName": "Cape",
      "name": "Leaping Daeva Cloak",
      "grade": "Unique",
@@ -29038,6 +29025,23 @@
      "godSlots": 0,
      "god": [],
      "src": []
+    },
+    {
+     "slotPosName": "Boots",
+     "name": "Nuakum Boots",
+     "grade": "Unique",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
+     ]
     },
     {
      "slotPosName": "Belt",
@@ -29292,10 +29296,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.5%"
+      "HP increase +3.1%"
      ],
      "type": "CON",
-     "value": 15
+     "value": 31
     },
     {
      "name": "Precision",
@@ -29308,11 +29312,9 @@
     },
     {
      "name": "Willpower",
-     "statSecondList": [
-      "Status Effect Resist +1.9%"
-     ],
+     "statSecondList": null,
      "type": "WIS",
-     "value": 19
+     "value": 0
     },
     {
      "name": "Justice [Nezekan]",
@@ -29408,89 +29410,13 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2184
+     "value": 2190
     }
    ],
    "title": {
-    "ownedCount": 185,
-    "titleList": [
-     {
-      "equipCategory": "Attack",
-      "equipStatList": [
-       {
-        "desc": "PvE Damage Boost +4.5%"
-       },
-       {
-        "desc": "Attack Bonus +34"
-       },
-       {
-        "desc": "Critical Hit +68"
-       }
-      ],
-      "grade": "Unique",
-      "id": 23010021,
-      "name": "Unbound by Genus",
-      "ownedCount": 62,
-      "ownedPercent": 57,
-      "statList": [
-       {
-        "desc": "PvE Damage Boost +1%"
-       }
-      ],
-      "totalCount": 108
-     },
-     {
-      "equipCategory": "Defense",
-      "equipStatList": [
-       {
-        "desc": "Defense Bonus +320"
-       },
-       {
-        "desc": "Back Attack Damage Tolerance +3%"
-       },
-       {
-        "desc": "Boss Damage Tolerance +4%"
-       }
-      ],
-      "grade": "Unique",
-      "id": 23010025,
-      "name": "Rule All Creation",
-      "ownedCount": 62,
-      "ownedPercent": 61,
-      "statList": [
-       {
-        "desc": "Move Speed +1%"
-       }
-      ],
-      "totalCount": 101
-     },
-     {
-      "equipCategory": "Etc",
-      "equipStatList": [
-       {
-        "desc": "Combat Speed +3.5%"
-       },
-       {
-        "desc": "Natural HP Regen +42"
-       },
-       {
-        "desc": "Cooldown Reduction +3.5%"
-       }
-      ],
-      "grade": "Unique",
-      "id": 23050009,
-      "name": "Empty Closet",
-      "ownedCount": 61,
-      "ownedPercent": 59,
-      "statList": [
-       {
-        "desc": "HP +120"
-       }
-      ],
-      "totalCount": 104
-     }
-    ],
-    "totalCount": 313
+    "ownedCount": null,
+    "titleList": null,
+    "totalCount": null
    },
    "ranking": {
     "rankingList": null
@@ -30571,7 +30497,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -30777,10 +30703,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_DranaVar_06.png",
-     "id": 1217,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Papis_01.png",
+     "id": 1066,
      "level": 3,
-     "name": "Congealed Drana"
+     "name": "Papis"
     },
     "wing": {
      "enchantLevel": 0,
@@ -36696,7 +36622,7 @@
       "id": 17010000,
       "name": "Earth's Retribution",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -36706,7 +36632,7 @@
       "id": 17040000,
       "name": "Judgment Thunder",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -36716,7 +36642,7 @@
       "id": 17080000,
       "name": "Debilitating Mark",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -36726,7 +36652,7 @@
       "id": 17150000,
       "name": "Divine Aura",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -36736,7 +36662,7 @@
       "id": 17070000,
       "name": "Chain of Torment",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -36746,7 +36672,7 @@
       "id": 17370000,
       "name": "Lightning Strike Scattershot",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -36756,7 +36682,7 @@
       "id": 17090000,
       "name": "Light of Regeneration",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -36766,7 +36692,7 @@
       "id": 17350000,
       "name": "Condemnation",
       "needLevel": 1,
-      "skillLevel": 21
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -36776,7 +36702,7 @@
       "id": 17100000,
       "name": "Healing Light",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -36786,7 +36712,7 @@
       "id": 17120000,
       "name": "Radiant Recovery",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -36796,7 +36722,7 @@
       "id": 17060000,
       "name": "Bolt",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -36806,7 +36732,7 @@
       "id": 17240000,
       "name": "Defiance",
       "needLevel": 1,
-      "skillLevel": 4
+      "skillLevel": 1
      },
      {
       "acquired": 1,
@@ -36816,7 +36742,7 @@
       "id": 17710000,
       "name": "Warm Benediction",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -36826,7 +36752,7 @@
       "id": 17720000,
       "name": "Empyrean Lords' Benediction",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -36836,7 +36762,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -36846,7 +36772,7 @@
       "id": 17740000,
       "name": "Healing Enhancement",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -36856,7 +36782,7 @@
       "id": 17750000,
       "name": "Immortal Veil",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -36866,7 +36792,7 @@
       "id": 17760000,
       "name": "Heal Block",
       "needLevel": 1,
-      "skillLevel": 6
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -36876,7 +36802,7 @@
       "id": 17770000,
       "name": "Prayer of Concentration",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -36886,7 +36812,7 @@
       "id": 17780000,
       "name": "Earth's Grace",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -36896,7 +36822,7 @@
       "id": 17790000,
       "name": "Survival Willpower",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -36906,7 +36832,7 @@
       "id": 17800000,
       "name": "Radiant Benediction",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -45636,8 +45562,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 20:04 UTC",
+ "updated": "2026-12-20 20:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 20:32",
+   "n": "iAyame",
+   "x": "new Nuakum Boots +0"
+  },
+  {
+   "t": "2026-12-20 20:32",
+   "n": "IBrook",
+   "x": "skills up: Steel Barrier 20"
+  },
   {
    "t": "2026-12-20 17:02",
    "n": "iAyame",
@@ -47127,16 +47063,6 @@
    "t": "2026-12-17 20:02",
    "n": "DeathRunner",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-17 19:32",
-   "n": "IBrook",
-   "x": "Afflicted Bakarma Ring +12 → +15"
-  },
-  {
-   "t": "2026-12-17 19:32",
-   "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

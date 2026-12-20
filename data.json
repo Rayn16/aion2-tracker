@@ -7294,15 +7294,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 203836,
-     "il": 3057
+     "cp": 204005,
+     "il": 3061
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 203836,
-   "il": 3057,
+   "cp": 204005,
+   "il": 3061,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7388,7 +7388,7 @@
      "slotPosName": "Torso",
      "name": "Nuakum Breastplate",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
      "max": 15,
      "slots": 4,
@@ -7502,7 +7502,7 @@
      "slotPosName": "Shoulder",
      "name": "Nuakum Pauldrons",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
      "max": 15,
      "slots": 4,
@@ -7616,7 +7616,7 @@
      "slotPosName": "Cape",
      "name": "Nuakum Cloak",
      "grade": "Unique",
-     "enchantLevel": 12,
+     "enchantLevel": 13,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
      "max": 15,
      "slots": 4,
@@ -7821,7 +7821,7 @@
      "slotPosName": "Ring2",
      "name": "Enraged Kromede Ring",
      "grade": "Unique",
-     "enchantLevel": 14,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
@@ -8175,7 +8175,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3057
+     "value": 3061
     }
    ],
    "title": {
@@ -11786,7 +11786,15 @@
      "name": "Liberator Pauldrons",
      "grade": "Legend",
      "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Shoulder.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Shoulder.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Quest"
+     ]
     },
     {
      "slotPosName": "Gloves",
@@ -17974,7 +17982,13 @@
      "name": "Parchment of Vigor",
      "grade": "Unique",
      "enchantLevel": 5,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png",
+     "max": 5,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     },
     {
      "slotPosName": "Arcana3",
@@ -31087,14 +31101,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 176952,
+     "cp": 176954,
      "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 176952,
+   "cp": 176954,
    "il": 2791,
    "gear": [
     {
@@ -45689,8 +45703,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 01:06 UTC",
+ "updated": "2026-12-20 01:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 01:34",
+   "n": "CutieCatty",
+   "x": "Nuakum Breastplate +12 → +13"
+  },
+  {
+   "t": "2026-12-20 01:34",
+   "n": "CutieCatty",
+   "x": "Nuakum Pauldrons +12 → +13"
+  },
+  {
+   "t": "2026-12-20 01:34",
+   "n": "CutieCatty",
+   "x": "Nuakum Cloak +12 → +13"
+  },
+  {
+   "t": "2026-12-20 01:34",
+   "n": "CutieCatty",
+   "x": "Enraged Kromede Ring +14 → +15"
+  },
   {
    "t": "2026-12-20 01:04",
    "n": "iLen",
@@ -47170,26 +47204,6 @@
    "t": "2026-12-16 16:02",
    "n": "DeathRunner",
    "x": "new Afflicted Bakarma Kukri +15"
-  },
-  {
-   "t": "2026-12-16 16:02",
-   "n": "DeathRunner",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-16 15:32",
-   "n": "DeathRunner",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-16 15:03",
-   "n": "uTril",
-   "x": "skills up: Noble Aura 14"
-  },
-  {
-   "t": "2026-12-16 15:03",
-   "n": "iAyame",
-   "x": "7 new titles"
   }
  ]
 }

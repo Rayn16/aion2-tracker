@@ -19745,14 +19745,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 219559,
+     "cp": 219569,
      "il": 3197
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 219559,
+   "cp": 219569,
    "il": 3197,
    "gear": [
     {
@@ -20541,11 +20541,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.1%",
-      "Critical Hit increase +0.1%"
+      "Accuracy increase +0.2%",
+      "Critical Hit increase +0.2%"
      ],
      "type": "AGI",
-     "value": 1
+     "value": 2
     },
     {
      "name": "Willpower",
@@ -22016,10 +22016,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_FireEle_01.png",
-     "id": 1213,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Keneir_01.png",
+     "id": 1009,
      "level": 2,
-     "name": "Lesser Fire Spirit"
+     "name": "Kernon"
     },
     "wing": {
      "enchantLevel": 0,
@@ -22594,11 +22594,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.1%",
-      "Critical Hit increase +0.1%"
+      "Accuracy increase +0.2%",
+      "Critical Hit increase +0.2%"
      ],
      "type": "AGI",
-     "value": 1
+     "value": 2
     },
     {
      "name": "Willpower",
@@ -28912,15 +28912,15 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 112881,
-     "il": 2190
+     "cp": 114679,
+     "il": 2222
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 112881,
-   "il": 2190,
+   "cp": 114679,
+   "il": 2222,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -28975,32 +28975,6 @@
      "src": []
     },
     {
-     "slotPosName": "Helmet",
-     "name": "Leaping Daeva Helm",
-     "grade": "Unique",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": []
-    },
-    {
-     "slotPosName": "Shoulder",
-     "name": "Leaping Daeva Pauldrons",
-     "grade": "Unique",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Shoulder.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": []
-    },
-    {
      "slotPosName": "Gloves",
      "name": "Leaping Daeva Gloves",
      "grade": "Unique",
@@ -29025,6 +28999,36 @@
      "godSlots": 0,
      "god": [],
      "src": []
+    },
+    {
+     "slotPosName": "Helmet",
+     "name": "Soaring Daeva Helm",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest"
+     ]
+    },
+    {
+     "slotPosName": "Shoulder",
+     "name": "Soaring Daeva Pauldrons",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest"
+     ]
     },
     {
      "slotPosName": "Boots",
@@ -29410,13 +29414,89 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2190
+     "value": 2222
     }
    ],
    "title": {
-    "ownedCount": null,
-    "titleList": null,
-    "totalCount": null
+    "ownedCount": 187,
+    "titleList": [
+     {
+      "equipCategory": "Attack",
+      "equipStatList": [
+       {
+        "desc": "PvE Damage Boost +4.5%"
+       },
+       {
+        "desc": "Attack Bonus +34"
+       },
+       {
+        "desc": "Critical Hit +68"
+       }
+      ],
+      "grade": "Unique",
+      "id": 23010021,
+      "name": "Unbound by Genus",
+      "ownedCount": 62,
+      "ownedPercent": 57,
+      "statList": [
+       {
+        "desc": "PvE Damage Boost +1%"
+       }
+      ],
+      "totalCount": 108
+     },
+     {
+      "equipCategory": "Defense",
+      "equipStatList": [
+       {
+        "desc": "Defense Bonus +320"
+       },
+       {
+        "desc": "Back Attack Damage Tolerance +3%"
+       },
+       {
+        "desc": "Boss Damage Tolerance +4%"
+       }
+      ],
+      "grade": "Unique",
+      "id": 23010025,
+      "name": "Rule All Creation",
+      "ownedCount": 64,
+      "ownedPercent": 63,
+      "statList": [
+       {
+        "desc": "Move Speed +1%"
+       }
+      ],
+      "totalCount": 101
+     },
+     {
+      "equipCategory": "Etc",
+      "equipStatList": [
+       {
+        "desc": "Combat Speed +3.5%"
+       },
+       {
+        "desc": "Natural HP Regen +42"
+       },
+       {
+        "desc": "Cooldown Reduction +3.5%"
+       }
+      ],
+      "grade": "Unique",
+      "id": 23050009,
+      "name": "Empty Closet",
+      "ownedCount": 61,
+      "ownedPercent": 59,
+      "statList": [
+       {
+        "desc": "HP +120"
+       }
+      ],
+      "totalCount": 104
+     }
+    ],
+    "totalCount": 313
    },
    "ranking": {
     "rankingList": null
@@ -30497,7 +30577,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -30517,7 +30597,7 @@
       "id": 17750000,
       "name": "Immortal Veil",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -30547,7 +30627,7 @@
       "id": 17780000,
       "name": "Earth's Grace",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -30607,7 +30687,7 @@
       "id": 17430000,
       "name": "Prayer of Amplification",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -30657,7 +30737,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 17
      },
      {
       "acquired": 0,
@@ -45562,8 +45642,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 20:34 UTC",
+ "updated": "2026-12-20 21:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 21:03",
+   "n": "iAyame",
+   "x": "new Soaring Daeva Helm +10"
+  },
+  {
+   "t": "2026-12-20 21:03",
+   "n": "iAyame",
+   "x": "new Soaring Daeva Pauldrons +10"
+  },
+  {
+   "t": "2026-12-20 21:03",
+   "n": "iAyame",
+   "x": "187 new titles"
+  },
+  {
+   "t": "2026-12-20 21:03",
+   "n": "iAyame",
+   "x": "skills up: Immortal Veil 12, Earth's Grace 16, Prayer of Amplification 12, Light of Protection 17"
+  },
   {
    "t": "2026-12-20 20:32",
    "n": "iAyame",
@@ -47043,26 +47143,6 @@
    "t": "2026-12-17 20:33",
    "n": "iLen",
    "x": "skills up: Tempest's Call 16"
-  },
-  {
-   "t": "2026-12-17 20:32",
-   "n": "DeathRunner",
-   "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-17 20:03",
-   "n": "iLen",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-17 20:02",
-   "n": "IBrook",
-   "x": "Enraged Kromede Earrings +14 → +15"
-  },
-  {
-   "t": "2026-12-17 20:02",
-   "n": "DeathRunner",
-   "x": "1 new title"
   }
  ]
 }

@@ -28912,14 +28912,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 115459,
+     "cp": 115651,
      "il": 2184
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 115459,
+   "cp": 115651,
    "il": 2184,
    "gear": [
     {
@@ -29326,11 +29326,11 @@
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +4.6%",
-      "Evasion increase +4.6%"
+      "Accuracy increase +5.8%",
+      "Evasion increase +5.8%"
      ],
      "type": "Freedom",
-     "value": 46
+     "value": 58
     },
     {
      "name": "Illusion [Kaisinel]",
@@ -29371,11 +29371,11 @@
     {
      "name": "Death [Triniel]",
      "statSecondList": [
-      "Critical Hit increase +3.4%",
-      "Restoration Penetration +3.4%"
+      "Critical Hit increase +3.8%",
+      "Restoration Penetration +3.8%"
      ],
      "type": "Death",
-     "value": 34
+     "value": 38
     },
     {
      "name": "Wisdom [Lumiel]",
@@ -29398,11 +29398,11 @@
     {
      "name": "Space [Israphel]",
      "statSecondList": [
-      "Move Speed +3.4%",
-      "Block increase +3.4%"
+      "Move Speed +3.8%",
+      "Block increase +3.8%"
      ],
      "type": "Space",
-     "value": 34
+     "value": 38
     },
     {
      "name": "아이템레벨",
@@ -30777,10 +30777,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Slime_02_CV01.png",
-     "id": 1128,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_ToxFungus_01.png",
+     "id": 1190,
      "level": 2,
-     "name": "Drana Slime"
+     "name": "Elite Poisonous Spore Fungen"
     },
     "wing": {
      "enchantLevel": 0,
@@ -45636,7 +45636,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 19:01 UTC",
+ "updated": "2026-12-20 19:34 UTC",
  "feed": [
   {
    "t": "2026-12-20 17:02",

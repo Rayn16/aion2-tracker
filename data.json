@@ -34798,14 +34798,14 @@
     },
     {
      "date": "2026-12-20",
-     "cp": 206227,
+     "cp": 209616,
      "il": 3113
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 206227,
+   "cp": 209616,
    "il": 3113,
    "gear": [
     {
@@ -36937,7 +36937,7 @@
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -45657,8 +45657,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 06:34 UTC",
+ "updated": "2026-12-20 07:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-20 07:03",
+   "n": "uTril",
+   "x": "skills up: Power Burst 20"
+  },
   {
    "t": "2026-12-20 06:03",
    "n": "CutieCatty",
@@ -47153,11 +47158,6 @@
    "t": "2026-12-17 17:33",
    "n": "uTril",
    "x": "2 new titles"
-  },
-  {
-   "t": "2026-12-17 17:32",
-   "n": "IBrook",
-   "x": "skills up: Delayed Explosion 17"
   }
  ]
 }

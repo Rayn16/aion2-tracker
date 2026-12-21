@@ -28982,15 +28982,15 @@
     },
     {
      "date": "2026-12-21",
-     "cp": 120681,
-     "il": 2345
+     "cp": 125442,
+     "il": 2360
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 120681,
-   "il": 2345,
+   "cp": 125442,
+   "il": 2360,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29007,9 +29007,9 @@
     },
     {
      "slotPosName": "SubHand",
-     "name": "Nuakum Guard",
+     "name": "Soaring Daeva Guard",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
      "max": 15,
      "slots": 4,
@@ -29017,9 +29017,7 @@
      "godSlots": 1,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
+      "Reward Chest"
      ]
     },
     {
@@ -29492,7 +29490,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2345
+     "value": 2360
     }
    ],
    "title": {
@@ -30525,7 +30523,7 @@
       "id": 17040000,
       "name": "Judgment Thunder",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -30555,7 +30553,7 @@
       "id": 17070000,
       "name": "Chain of Torment",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -45755,8 +45753,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-21 03:34 UTC",
+ "updated": "2026-12-21 04:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-21 04:02",
+   "n": "iAyame",
+   "x": "new Soaring Daeva Guard +15"
+  },
+  {
+   "t": "2026-12-21 04:02",
+   "n": "iAyame",
+   "x": "skills up: Judgment Thunder 17, Chain of Torment 16"
+  },
   {
    "t": "2026-12-21 03:02",
    "n": "iAyame",
@@ -47246,16 +47254,6 @@
    "t": "2026-12-18 00:40",
    "n": "CutieCatty",
    "x": "opened 3 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 00:39",
-   "n": "CuteCatty",
-   "x": "new Compass of Magic +0"
-  },
-  {
-   "t": "2026-12-18 00:39",
-   "n": "CuteCatty",
-   "x": "skills up: Earth's Retribution 14, Judgment Thunder 14, Debilitating Mark 16, Lightning Strike Scattershot 12 and 6 more"
   }
  ]
 }

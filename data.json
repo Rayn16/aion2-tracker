@@ -286,6 +286,11 @@
      "date": "2026-12-20",
      "cp": 161650,
      "il": 2820
+    },
+    {
+     "date": "2026-12-21",
+     "cp": 161650,
+     "il": 2820
     }
    ],
    "server": "Tassin",
@@ -2692,6 +2697,11 @@
      "date": "2026-12-20",
      "cp": 92431,
      "il": 2100
+    },
+    {
+     "date": "2026-12-21",
+     "cp": 92431,
+     "il": 2100
     }
    ],
    "server": "Tassin",
@@ -5086,6 +5096,11 @@
      "date": "2026-12-20",
      "cp": 132682,
      "il": 2533
+    },
+    {
+     "date": "2026-12-21",
+     "cp": 132682,
+     "il": 2533
     }
    ],
    "server": "Tassin",
@@ -7250,6 +7265,11 @@
      "date": "2026-12-20",
      "cp": 209138,
      "il": 3077
+    },
+    {
+     "date": "2026-12-21",
+     "cp": 209138,
+     "il": 3077
     }
    ],
    "server": "Tassin",
@@ -7343,38 +7363,7 @@
      "name": "Nuakum Breastplate",
      "grade": "Unique",
      "enchantLevel": 14,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ],
-      [
-       "MP",
-       "+15",
-       "Common"
-      ],
-      [
-       "Block",
-       "+10",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png"
     },
     {
      "slotPosName": "Pants",
@@ -7743,23 +7732,23 @@
      "slots": 4,
      "stones": [
       [
-       "Defense",
-       "+30",
-       "Rare"
-      ],
-      [
-       "HP",
-       "+60",
+       "Critical Hit",
+       "+9",
        "Rare"
       ],
       [
        "Accuracy Bonus",
-       "+7",
-       "Rare"
+       "+6",
+       "Common"
       ],
       [
-       "Evasion Bonus",
-       "+7",
+       "HP",
+       "+130",
+       "Legend"
+      ],
+      [
+       "MP",
+       "+40",
        "Rare"
       ]
      ],
@@ -9737,6 +9726,11 @@
      "date": "2026-12-20",
      "cp": 48995,
      "il": 1114
+    },
+    {
+     "date": "2026-12-21",
+     "cp": 48995,
+     "il": 1114
     }
    ],
    "server": "Tassin",
@@ -11629,6 +11623,11 @@
     },
     {
      "date": "2026-12-20",
+     "cp": 65076,
+     "il": 1136
+    },
+    {
+     "date": "2026-12-21",
      "cp": 65076,
      "il": 1136
     }
@@ -13547,6 +13546,11 @@
     },
     {
      "date": "2026-12-20",
+     "cp": 91449,
+     "il": 1827
+    },
+    {
+     "date": "2026-12-21",
      "cp": 91449,
      "il": 1827
     }
@@ -15827,6 +15831,11 @@
      "date": "2026-12-20",
      "cp": 40128,
      "il": 647
+    },
+    {
+     "date": "2026-12-21",
+     "cp": 40128,
+     "il": 647
     }
    ],
    "server": "Tassin",
@@ -15975,15 +15984,7 @@
      "name": "Noble Belt",
      "grade": "Rare",
      "enchantLevel": 6,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_018.png",
-     "max": 10,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_018.png"
     },
     {
      "slotPosName": "Necklace",
@@ -16005,15 +16006,7 @@
      "name": "Avenger Earrings",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0017.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0017.png"
     },
     {
      "slotPosName": "Earring1",
@@ -16080,16 +16073,7 @@
      "name": "Chaser Bracelet",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0030.png",
-     "max": 5,
-     "slots": 2,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Crafting",
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0030.png"
     },
     {
      "slotPosName": "Amulet",
@@ -19747,13 +19731,18 @@
      "date": "2026-12-20",
      "cp": 220055,
      "il": 3208
+    },
+    {
+     "date": "2026-12-21",
+     "cp": 220074,
+     "il": 3209
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 220055,
-   "il": 3208,
+   "cp": 220074,
+   "il": 3209,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20311,72 +20300,14 @@
      "name": "Ascension Bracelet",
      "grade": "Unique",
      "enchantLevel": 13,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Accuracy Bonus",
-       "+6",
-       "Common"
-      ],
-      [
-       "Accuracy Bonus",
-       "+9",
-       "Rare"
-      ],
-      [
-       "Attack",
-       "+8",
-       "Legend"
-      ],
-      [
-       "Evasion Bonus",
-       "+9",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Ascension"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png"
     },
     {
      "slotPosName": "Bracelet1",
      "name": "Soaring Daeva's Bracelet",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_n_02.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Evasion Bonus",
-       "+15",
-       "Unique"
-      ],
-      [
-       "Critical Hit",
-       "+10",
-       "Legend"
-      ],
-      [
-       "Block",
-       "+10",
-       "Rare"
-      ],
-      [
-       "MP",
-       "+80",
-       "Unique"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_n_02.png"
     },
     {
      "slotPosName": "Rune1",
@@ -20647,7 +20578,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3208
+     "value": 3209
     }
    ],
    "title": {
@@ -20795,8 +20726,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 32,
-      "openPercent": 21,
+      "openNodeCount": 33,
+      "openPercent": 22,
       "totalNodeCount": 152
      }
     ]
@@ -21609,7 +21540,7 @@
      "10|2|Common|0|Max HP",
      "10|7|Common|0|Block",
      "10|5|Common|0|Critical Hit",
-     "9|10|Common|0|Max HP",
+     "9|10|Common|1|Max HP",
      "9|11|Legend|0|Endurance Penetration",
      "9|8|Common|1|Defense",
      "9|9|Rare|1|Attack, Critical Hit Resist",
@@ -22273,6 +22204,11 @@
     },
     {
      "date": "2026-12-20",
+     "cp": 28870,
+     "il": 498
+    },
+    {
+     "date": "2026-12-21",
      "cp": 28870,
      "il": 498
     }
@@ -23727,6 +23663,11 @@
     },
     {
      "date": "2026-12-20",
+     "cp": 91749,
+     "il": 1861
+    },
+    {
+     "date": "2026-12-21",
      "cp": 91749,
      "il": 1861
     }
@@ -25676,6 +25617,11 @@
      "date": "2026-12-20",
      "cp": 25540,
      "il": 450
+    },
+    {
+     "date": "2026-12-21",
+     "cp": 25540,
+     "il": 450
     }
    ],
    "server": "Tassin",
@@ -25720,18 +25666,7 @@
      "name": "Earth Guard",
      "grade": "Common",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_C_020.png",
-     "max": 5,
-     "slots": 1,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary",
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_C_020.png"
     },
     {
      "slotPosName": "Torso",
@@ -25971,15 +25906,7 @@
      "name": "Revelation Amulet",
      "grade": "Rare",
      "enchantLevel": 5,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv3_01.png",
-     "max": 10,
-     "slots": 0,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv3_01.png"
     }
    ],
    "pic": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=2323&charKey=653866370898968918",
@@ -27055,6 +26982,11 @@
     },
     {
      "date": "2026-12-20",
+     "cp": 43620,
+     "il": 799
+    },
+    {
+     "date": "2026-12-21",
      "cp": 43620,
      "il": 799
     }
@@ -28914,6 +28846,11 @@
      "date": "2026-12-20",
      "cp": 120561,
      "il": 2345
+    },
+    {
+     "date": "2026-12-21",
+     "cp": 120561,
+     "il": 2345
     }
    ],
    "server": "Tassin",
@@ -29043,17 +28980,7 @@
      "name": "Nuakum Boots",
      "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png"
     },
     {
      "slotPosName": "Belt",
@@ -33415,6 +33342,11 @@
      "date": "2026-12-20",
      "cp": 25763,
      "il": 472
+    },
+    {
+     "date": "2026-12-21",
+     "cp": 25763,
+     "il": 472
     }
    ],
    "server": "Tassin",
@@ -33443,15 +33375,7 @@
      "name": "Chaser Guard",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_C_017.png",
-     "max": 5,
-     "slots": 2,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_C_017.png"
     },
     {
      "slotPosName": "Torso",
@@ -33593,15 +33517,7 @@
      "name": "Outsider Earrings",
      "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0011.png",
-     "max": 5,
-     "slots": 2,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0011.png"
     },
     {
      "slotPosName": "Earring2",
@@ -37313,6 +37229,11 @@
     },
     {
      "date": "2026-12-20",
+     "cp": 76843,
+     "il": 1493
+    },
+    {
+     "date": "2026-12-21",
      "cp": 76843,
      "il": 1493
     }
@@ -43548,6 +43469,11 @@
      "date": "2026-12-20",
      "cp": 88584,
      "il": 1985
+    },
+    {
+     "date": "2026-12-21",
+     "cp": 88584,
+     "il": 1985
     }
    ],
    "server": "Tassin",
@@ -45650,8 +45576,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-20 23:34 UTC",
+ "updated": "2026-12-21 00:15 UTC",
  "feed": [
+  {
+   "t": "2026-12-21 00:06",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-20 23:33",
    "n": "iAyame",
@@ -47146,11 +47077,6 @@
    "t": "2026-12-18 00:34",
    "n": "IBrook",
    "x": "Nuakum Greaves +13 → +14"
-  },
-  {
-   "t": "2026-12-18 00:34",
-   "n": "IBrook",
-   "x": "Nuakum Helm +13 → +14"
   }
  ]
 }

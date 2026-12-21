@@ -43653,15 +43653,15 @@
     },
     {
      "date": "2026-12-21",
-     "cp": 106967,
-     "il": 2359
+     "cp": 108156,
+     "il": 2385
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 106967,
-   "il": 2359,
+   "cp": 108156,
+   "il": 2385,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -43923,19 +43923,6 @@
      ]
     },
     {
-     "slotPosName": "Ring1",
-     "name": "Leaping Daeva Ring",
-     "grade": "Unique",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": []
-    },
-    {
      "slotPosName": "Necklace",
      "name": "Aulamus Necklace",
      "grade": "Unique",
@@ -44050,41 +44037,33 @@
      ]
     },
     {
-     "slotPosName": "Ring2",
-     "name": "Aulamus Ring",
+     "slotPosName": "Ring1",
+     "name": "Soaring Daeva Ring",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Evasion Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+1",
-       "Common"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
+      "Reward Chest"
+     ]
+    },
+    {
+     "slotPosName": "Ring2",
+     "name": "Soaring Daeva Ring",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest"
      ]
     },
     {
@@ -44302,12 +44281,9 @@
     },
     {
      "name": "Precision",
-     "statSecondList": [
-      "Accuracy increase +0.7%",
-      "Critical Hit increase +0.7%"
-     ],
+     "statSecondList": null,
      "type": "AGI",
-     "value": 7
+     "value": 0
     },
     {
      "name": "Willpower",
@@ -44411,7 +44387,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2359
+     "value": 2385
     }
    ],
    "title": {
@@ -45289,7 +45265,7 @@
       "id": 16040000,
       "name": "Combustion",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -45349,7 +45325,7 @@
       "id": 16330000,
       "name": "Dimensional Control",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -45649,8 +45625,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-21 09:03 UTC",
+ "updated": "2026-12-21 09:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-21 09:34",
+   "n": "cupcakegx911",
+   "x": "new Soaring Daeva Ring +10"
+  },
+  {
+   "t": "2026-12-21 09:34",
+   "n": "cupcakegx911",
+   "x": "new Soaring Daeva Ring +10"
+  },
+  {
+   "t": "2026-12-21 09:34",
+   "n": "cupcakegx911",
+   "x": "skills up: Dimensional Control 16"
+  },
   {
    "t": "2026-12-21 06:04",
    "n": "cupcakegx911",
@@ -47135,21 +47126,6 @@
    "t": "2026-12-18 01:34",
    "n": "uTril",
    "x": "Nuakum Helm +12 → +15"
-  },
-  {
-   "t": "2026-12-18 01:34",
-   "n": "uTril",
-   "x": "Nuakum Pauldrons +12 → +15"
-  },
-  {
-   "t": "2026-12-18 01:34",
-   "n": "uTril",
-   "x": "new Splendent Ebony Dragon Lord Earrings +15"
-  },
-  {
-   "t": "2026-12-18 01:34",
-   "n": "uTril",
-   "x": "Parchment of Magic +3 → +4"
   }
  ]
 }

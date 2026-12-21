@@ -28982,14 +28982,14 @@
     },
     {
      "date": "2026-12-21",
-     "cp": 120638,
+     "cp": 120681,
      "il": 2345
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 120638,
+   "cp": 120681,
    "il": 2345,
    "gear": [
     {
@@ -29496,7 +29496,7 @@
     }
    ],
    "title": {
-    "ownedCount": 189,
+    "ownedCount": 190,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -29564,8 +29564,8 @@
       "grade": "Unique",
       "id": 23050009,
       "name": "Empty Closet",
-      "ownedCount": 63,
-      "ownedPercent": 61,
+      "ownedCount": 64,
+      "ownedPercent": 62,
       "statList": [
        {
         "desc": "HP +120"
@@ -45755,8 +45755,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-21 02:35 UTC",
+ "updated": "2026-12-21 03:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-21 03:02",
+   "n": "iAyame",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-21 01:27",
    "n": "uTril",
@@ -47251,11 +47256,6 @@
    "t": "2026-12-18 00:39",
    "n": "CuteCatty",
    "x": "skills up: Earth's Retribution 14, Judgment Thunder 14, Debilitating Mark 16, Lightning Strike Scattershot 12 and 6 more"
-  },
-  {
-   "t": "2026-12-18 00:34",
-   "n": "IBrook",
-   "x": "Nuakum Breastplate +13 → +14"
   }
  ]
 }

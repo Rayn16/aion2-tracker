@@ -19790,15 +19790,15 @@
     },
     {
      "date": "2026-12-21",
-     "cp": 220048,
-     "il": 3209
+     "cp": 220310,
+     "il": 3211
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 220048,
-   "il": 3209,
+   "cp": 220310,
+   "il": 3211,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20694,7 +20694,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3209
+     "value": 3211
     }
    ],
    "title": {
@@ -21564,7 +21564,7 @@
      "15|2|Common|0|Accuracy",
      "15|3|Common|0|Critical Hit",
      "15|14|Common|0|Attack",
-     "15|15|Unique|0|Weapon Damage Boost",
+     "15|15|Unique|1|Weapon Damage Boost",
      "1|11|Common|0|Critical Hit",
      "1|8|Unique|0|Weapon Damage Boost",
      "1|9|Common|0|Attack",
@@ -21655,11 +21655,11 @@
      "10|1|Rare|0|Attack, Critical Hit Resist",
      "10|2|Common|0|Max HP",
      "10|7|Common|0|Block",
-     "10|5|Common|0|Critical Hit",
-     "9|10|Common|1|Max HP",
+     "10|5|Common|1|Critical Hit",
+     "9|10|Common|0|Max HP",
      "9|11|Legend|0|Endurance Penetration",
      "9|8|Common|1|Defense",
-     "9|9|Rare|1|Attack, Critical Hit Resist",
+     "9|9|Rare|0|Attack, Critical Hit Resist",
      "9|15|Common|0|Block",
      "9|12|Common|1|Attack",
      "9|13|Rare|1|Defense, Accuracy",
@@ -45627,7 +45627,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-21 16:04 UTC",
+ "updated": "2026-12-21 16:34 UTC",
  "feed": [
   {
    "t": "2026-12-21 09:34",

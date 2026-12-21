@@ -28982,15 +28982,15 @@
     },
     {
      "date": "2026-12-21",
-     "cp": 125442,
-     "il": 2360
+     "cp": 125449,
+     "il": 2392
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 125442,
-   "il": 2360,
+   "cp": 125449,
+   "il": 2392,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29019,32 +29019,6 @@
      "src": [
       "Reward Chest"
      ]
-    },
-    {
-     "slotPosName": "Gloves",
-     "name": "Leaping Daeva Gloves",
-     "grade": "Unique",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Gloves.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": []
-    },
-    {
-     "slotPosName": "Cape",
-     "name": "Leaping Daeva Cloak",
-     "grade": "Unique",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Cape.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": []
     },
     {
      "slotPosName": "Torso",
@@ -29107,6 +29081,21 @@
      ]
     },
     {
+     "slotPosName": "Gloves",
+     "name": "Soaring Daeva Gloves",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest"
+     ]
+    },
+    {
      "slotPosName": "Boots",
      "name": "Nuakum Boots",
      "grade": "Unique",
@@ -29121,6 +29110,21 @@
       "Reward Chest",
       "Expedition",
       "Sanctuary"
+     ]
+    },
+    {
+     "slotPosName": "Cape",
+     "name": "Soaring Daeva Cloak",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest"
      ]
     },
     {
@@ -29490,7 +29494,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2360
+     "value": 2392
     }
    ],
    "title": {
@@ -45753,8 +45757,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-21 04:34 UTC",
+ "updated": "2026-12-21 05:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-21 05:02",
+   "n": "iAyame",
+   "x": "new Soaring Daeva Gloves +10"
+  },
+  {
+   "t": "2026-12-21 05:02",
+   "n": "iAyame",
+   "x": "new Soaring Daeva Cloak +10"
+  },
   {
    "t": "2026-12-21 04:02",
    "n": "iAyame",
@@ -47244,16 +47258,6 @@
    "t": "2026-12-18 01:02",
    "n": "DeathRunner",
    "x": "opened 6 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 01:02",
-   "n": "DeathRunner",
-   "x": "skills up: Exploit Weakness 24"
-  },
-  {
-   "t": "2026-12-18 00:40",
-   "n": "CutieCatty",
-   "x": "opened 3 Daevanion nodes"
   }
  ]
 }

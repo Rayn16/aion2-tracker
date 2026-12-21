@@ -28982,14 +28982,14 @@
     },
     {
      "date": "2026-12-21",
-     "cp": 120561,
+     "cp": 120638,
      "il": 2345
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 120561,
+   "cp": 120638,
    "il": 2345,
    "gear": [
     {
@@ -29464,20 +29464,20 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -0.9%",
-      "Double Chance +0.9%"
+      "MP Cost -1.1%",
+      "Double Chance +1.1%"
      ],
      "type": "Wisdom",
-     "value": 9
+     "value": 11
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +3.3%",
-      "Endurance +3.3%"
+      "MP increase +3.5%",
+      "Endurance +3.5%"
      ],
      "type": "Destiny",
-     "value": 33
+     "value": 35
     },
     {
      "name": "Space [Israphel]",
@@ -45755,7 +45755,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-21 02:04 UTC",
+ "updated": "2026-12-21 02:35 UTC",
  "feed": [
   {
    "t": "2026-12-21 01:27",

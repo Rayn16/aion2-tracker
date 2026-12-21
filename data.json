@@ -34873,13 +34873,18 @@
      "date": "2026-12-20",
      "cp": 209616,
      "il": 3113
+    },
+    {
+     "date": "2026-12-21",
+     "cp": 209661,
+     "il": 3114
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 209616,
-   "il": 3113,
+   "cp": 209661,
+   "il": 3114,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -35651,10 +35656,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.1%"
+      "HP increase +2.2%"
      ],
      "type": "CON",
-     "value": 21
+     "value": 22
     },
     {
      "name": "Precision",
@@ -35767,7 +35772,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3113
+     "value": 3114
     }
    ],
    "title": {
@@ -35915,7 +35920,7 @@
       "id": 77,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 4,
+      "openNodeCount": 5,
       "openPercent": 3,
       "totalNodeCount": 152
      }
@@ -36644,7 +36649,7 @@
      "5|11|Common|0|Attack",
      "5|10|Common|0|Max HP",
      "5|9|Legend|1|Endurance",
-     "5|8|Common|0|Critical Hit",
+     "5|8|Common|1|Critical Hit",
      "7|1|Common|0|Accuracy",
      "6|15|Rare|0|Defense, Critical Hit",
      "6|14|Common|0|Max HP",
@@ -37045,7 +37050,7 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_039.png",
       "id": 17390000,
       "name": "Summon Resurrection",
@@ -42067,7 +42072,15 @@
      "name": "Liberator Necklace",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0071.png"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0071.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Quest"
+     ]
     },
     {
      "slotPosName": "Earring2",
@@ -45742,8 +45755,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-21 01:04 UTC",
+ "updated": "2026-12-21 01:28 UTC",
  "feed": [
+  {
+   "t": "2026-12-21 01:27",
+   "n": "uTril",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-21 00:06",
    "n": "IBrook",
@@ -47238,11 +47256,6 @@
    "t": "2026-12-18 00:34",
    "n": "IBrook",
    "x": "Nuakum Breastplate +13 → +14"
-  },
-  {
-   "t": "2026-12-18 00:34",
-   "n": "IBrook",
-   "x": "Nuakum Greaves +13 → +14"
   }
  ]
 }

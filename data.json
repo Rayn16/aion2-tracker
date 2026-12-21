@@ -22063,10 +22063,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_ShugoBeast_01.png",
-     "id": 1111,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Kalnif_02.png",
+     "id": 1098,
      "level": 3,
-     "name": "Swift Lugi"
+     "name": "Modified Karnif"
     },
     "wing": {
      "enchantLevel": 0,
@@ -45627,7 +45627,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-21 15:34 UTC",
+ "updated": "2026-12-21 16:04 UTC",
  "feed": [
   {
    "t": "2026-12-21 09:34",

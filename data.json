@@ -43653,15 +43653,15 @@
     },
     {
      "date": "2026-12-21",
-     "cp": 88584,
-     "il": 1985
+     "cp": 106195,
+     "il": 2346
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 88584,
-   "il": 1985,
+   "cp": 106195,
+   "il": 2346,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -43742,6 +43742,58 @@
      ]
     },
     {
+     "slotPosName": "Helmet",
+     "name": "Leaping Daeva Helm",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
+    },
+    {
+     "slotPosName": "Gloves",
+     "name": "Leaping Daeva Gloves",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Gloves.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
+    },
+    {
+     "slotPosName": "Boots",
+     "name": "Leaping Daeva Boots",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Boots.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
+    },
+    {
+     "slotPosName": "Cape",
+     "name": "Leaping Daeva Cloak",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Cape.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
+    },
+    {
      "slotPosName": "Torso",
      "name": "Vakron Breastplate",
      "grade": "Unique",
@@ -43818,39 +43870,6 @@
      ]
     },
     {
-     "slotPosName": "Helmet",
-     "name": "Divine Canyon Helm",
-     "grade": "Legend",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0072_T05_Helmet.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [
-      [
-       "Critical Hit Resist",
-       "+5",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ],
-      [
-       "HP",
-       "+30",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
      "slotPosName": "Shoulder",
      "name": "Vakron Pauldrons",
      "grade": "Unique",
@@ -43889,114 +43908,10 @@
      ]
     },
     {
-     "slotPosName": "Gloves",
-     "name": "Divine Canyon Gloves",
-     "grade": "Legend",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0072_T05_Gloves.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+5",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
-     "slotPosName": "Boots",
-     "name": "Divine Canyon Boots",
-     "grade": "Legend",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0072_T05_Boots.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [
-      [
-       "Evasion Bonus",
-       "+5",
-       "Common"
-      ],
-      [
-       "Block",
-       "+7",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+3",
-       "Rare"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
-     "slotPosName": "Cape",
-     "name": "Bakarma Cloak",
-     "grade": "Unique",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Cape.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Block",
-       "+7",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "Attack",
-       "+1",
-       "Common"
-      ],
-      [
-       "Critical Hit Resist",
-       "+5",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
      "slotPosName": "Belt",
      "name": "Noble Belt",
      "grade": "Unique",
-     "enchantLevel": 2,
+     "enchantLevel": 7,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png",
      "max": 10,
      "slots": 0,
@@ -44006,6 +43921,19 @@
      "src": [
       "Substance Morph"
      ]
+    },
+    {
+     "slotPosName": "Ring1",
+     "name": "Leaping Daeva Ring",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     },
     {
      "slotPosName": "Necklace",
@@ -44110,44 +44038,6 @@
       [
        "Evasion Bonus",
        "+5",
-       "Common"
-      ]
-     ],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
-     "slotPosName": "Ring1",
-     "name": "Berk Ring",
-     "grade": "Unique",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0066.png",
-     "max": 15,
-     "slots": 4,
-     "stones": [
-      [
-       "Evasion Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "MP",
-       "+15",
-       "Common"
-      ],
-      [
-       "Block",
-       "+7",
-       "Common"
-      ],
-      [
-       "HP",
-       "+30",
        "Common"
       ]
      ],
@@ -44266,7 +44156,7 @@
      ]
     },
     {
-     "slotPosName": "Rune2",
+     "slotPosName": "Rune1",
      "name": "Clash Rune",
      "grade": "Special",
      "enchantLevel": 4,
@@ -44282,10 +44172,10 @@
      ]
     },
     {
-     "slotPosName": "Rune1",
+     "slotPosName": "Rune2",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 4,
+     "enchantLevel": 5,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -44314,11 +44204,11 @@
     },
     {
      "slotPosName": "Arcana1",
-     "name": "Chalice of Vigor",
-     "grade": "Common",
+     "name": "Chalice of Magic",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
-     "max": 2,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_DefenceSet2.png",
+     "max": 5,
      "slots": 0,
      "stones": [],
      "godSlots": 0,
@@ -44328,7 +44218,7 @@
     {
      "slotPosName": "Arcana2",
      "name": "Parchment of Magic",
-     "grade": "Rare",
+     "grade": "Unique",
      "enchantLevel": 0,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_DefenceSet2.png",
      "max": 3,
@@ -44340,11 +44230,11 @@
     },
     {
      "slotPosName": "Arcana3",
-     "name": "Compass of Vigor",
-     "grade": "Rare",
+     "name": "Compass of Magic",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
-     "max": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_DefenceSet2.png",
+     "max": 5,
      "slots": 0,
      "stones": [],
      "godSlots": 0,
@@ -44354,7 +44244,7 @@
     {
      "slotPosName": "Arcana4",
      "name": "Bell of Magic",
-     "grade": "Common",
+     "grade": "Unique",
      "enchantLevel": 0,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
      "max": 2,
@@ -44367,7 +44257,7 @@
     {
      "slotPosName": "Arcana5",
      "name": "Mirror of Magic",
-     "grade": "Common",
+     "grade": "Unique",
      "enchantLevel": 0,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_DefenceSet2.png",
      "max": 2,
@@ -44390,9 +44280,13 @@
     },
     {
      "name": "Dexterity",
-     "statSecondList": null,
+     "statSecondList": [
+      "Evasion increase +1.1%",
+      "Block increase +1.1%",
+      "Critical Hit Resist increase +1.1%"
+     ],
      "type": "DEX",
-     "value": 0
+     "value": 11
     },
     {
      "name": "Intelligence",
@@ -44402,11 +44296,9 @@
     },
     {
      "name": "Constitution",
-     "statSecondList": [
-      "HP increase +1.4%"
-     ],
+     "statSecondList": null,
      "type": "CON",
-     "value": 14
+     "value": 0
     },
     {
      "name": "Precision",
@@ -44437,11 +44329,11 @@
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +4%",
-      "Evasion increase +4%"
+      "Accuracy increase +2.8%",
+      "Evasion increase +2.8%"
      ],
      "type": "Freedom",
-     "value": 40
+     "value": 28
     },
     {
      "name": "Illusion [Kaisinel]",
@@ -44464,66 +44356,66 @@
     {
      "name": "Time [Siel]",
      "statSecondList": [
-      "Combat Speed +4.9%",
-      "Double Resist +4.9%"
+      "Combat Speed +4.1%",
+      "Double Resist +4.1%"
      ],
      "type": "Time",
-     "value": 49
+     "value": 41
     },
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +1.4%",
-      "Perfect Resist +1.4%"
+      "Attack increase +2.6%",
+      "Perfect Resist +2.6%"
      ],
      "type": "Destruction",
-     "value": 14
+     "value": 26
     },
     {
      "name": "Death [Triniel]",
      "statSecondList": [
-      "Critical Hit increase +4.6%",
-      "Restoration Penetration +4.6%"
+      "Critical Hit increase +6.6%",
+      "Restoration Penetration +6.6%"
      ],
      "type": "Death",
-     "value": 46
+     "value": 66
     },
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -1.9%",
-      "Double Chance +1.9%"
+      "MP Cost -3.1%",
+      "Double Chance +3.1%"
      ],
      "type": "Wisdom",
-     "value": 19
+     "value": 31
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +2.7%",
-      "Endurance +2.7%"
+      "MP increase +3.5%",
+      "Endurance +3.5%"
      ],
      "type": "Destiny",
-     "value": 27
+     "value": 35
     },
     {
      "name": "Space [Israphel]",
      "statSecondList": [
-      "Move Speed +3.6%",
-      "Block increase +3.6%"
+      "Move Speed +5.6%",
+      "Block increase +5.6%"
      ],
      "type": "Space",
-     "value": 36
+     "value": 56
     },
     {
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 1985
+     "value": 2346
     }
    ],
    "title": {
-    "ownedCount": 176,
+    "ownedCount": 184,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -44566,8 +44458,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 56,
-      "ownedPercent": 55,
+      "ownedCount": 61,
+      "ownedPercent": 60,
       "statList": [
        {
         "desc": "MP +20"
@@ -44591,8 +44483,8 @@
       "grade": "Unique",
       "id": 23050017,
       "name": "Golden Glow",
-      "ownedCount": 61,
-      "ownedPercent": 56,
+      "ownedCount": 64,
+      "ownedPercent": 59,
       "statList": [
        {
         "desc": "Critical Attack +3"
@@ -45397,7 +45289,7 @@
       "id": 16040000,
       "name": "Combustion",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -45407,7 +45299,7 @@
       "id": 16100000,
       "name": "Summon: Fire Spirit",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -45467,7 +45359,7 @@
       "id": 16120000,
       "name": "Summon: Wind Spirit",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -45477,7 +45369,7 @@
       "id": 16070000,
       "name": "Soul's Cry",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -45527,7 +45419,7 @@
       "id": 16730000,
       "name": "Spirit's Descent",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -45537,7 +45429,7 @@
       "id": 16740000,
       "name": "Corrode",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -45547,7 +45439,7 @@
       "id": 16750000,
       "name": "Spirit Revitalization",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -45557,7 +45449,7 @@
       "id": 16760000,
       "name": "Mental Focus",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -45567,7 +45459,7 @@
       "id": 16800000,
       "name": "Consecutive Countercurrent",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -45577,7 +45469,7 @@
       "id": 16770000,
       "name": "Spirit Communion",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -45587,7 +45479,7 @@
       "id": 16790000,
       "name": "Revitalization Contract",
       "needLevel": 1,
-      "skillLevel": 7
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -45597,7 +45489,7 @@
       "id": 16780000,
       "name": "Element Unification",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -45607,7 +45499,7 @@
       "id": 16240000,
       "name": "Jointstrike: Destructive Attack",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -45637,7 +45529,7 @@
       "id": 16250000,
       "name": "Summon: Ancient Spirit",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 19
      },
      {
       "acquired": 1,
@@ -45757,8 +45649,63 @@
    "race": 2
   }
  },
- "updated": "2026-12-21 05:04 UTC",
+ "updated": "2026-12-21 05:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-21 05:34",
+   "n": "cupcakegx911",
+   "x": "new Leaping Daeva Helm +10"
+  },
+  {
+   "t": "2026-12-21 05:34",
+   "n": "cupcakegx911",
+   "x": "new Leaping Daeva Gloves +10"
+  },
+  {
+   "t": "2026-12-21 05:34",
+   "n": "cupcakegx911",
+   "x": "new Leaping Daeva Boots +10"
+  },
+  {
+   "t": "2026-12-21 05:34",
+   "n": "cupcakegx911",
+   "x": "new Leaping Daeva Cloak +10"
+  },
+  {
+   "t": "2026-12-21 05:34",
+   "n": "cupcakegx911",
+   "x": "Noble Belt +2 → +7"
+  },
+  {
+   "t": "2026-12-21 05:34",
+   "n": "cupcakegx911",
+   "x": "new Leaping Daeva Ring +10"
+  },
+  {
+   "t": "2026-12-21 05:34",
+   "n": "cupcakegx911",
+   "x": "Clash Rune +4 → +5"
+  },
+  {
+   "t": "2026-12-21 05:34",
+   "n": "cupcakegx911",
+   "x": "new Chalice of Magic +0"
+  },
+  {
+   "t": "2026-12-21 05:34",
+   "n": "cupcakegx911",
+   "x": "new Compass of Magic +0"
+  },
+  {
+   "t": "2026-12-21 05:34",
+   "n": "cupcakegx911",
+   "x": "8 new titles"
+  },
+  {
+   "t": "2026-12-21 05:34",
+   "n": "cupcakegx911",
+   "x": "skills up: Combustion 16, Summon: Fire Spirit 16, Summon: Wind Spirit 10, Soul's Cry 11 and 7 more"
+  },
   {
    "t": "2026-12-21 05:02",
    "n": "iAyame",
@@ -47203,61 +47150,6 @@
    "t": "2026-12-18 01:34",
    "n": "uTril",
    "x": "skills up: Earth's Retribution 14, Condemnation 21, Immortal Veil 15, Power Burst 10 and 1 more"
-  },
-  {
-   "t": "2026-12-18 01:32",
-   "n": "DeathRunner",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 01:04",
-   "n": "iLen",
-   "x": "Chalice of Vigor +4 → +5"
-  },
-  {
-   "t": "2026-12-18 01:04",
-   "n": "iLen",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-18 01:04",
-   "n": "iLen",
-   "x": "opened 7 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 01:04",
-   "n": "iLen",
-   "x": "skills up: Heat Wave Blow 13, Tempest's Call 19"
-  },
-  {
-   "t": "2026-12-18 01:02",
-   "n": "IBrook",
-   "x": "new Scales of Protection +0"
-  },
-  {
-   "t": "2026-12-18 01:02",
-   "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 01:02",
-   "n": "IBrook",
-   "x": "skills up: Blaze 17, Robe of Earth 16, Grace of Enhancement 16, Revitalization Contract 3"
-  },
-  {
-   "t": "2026-12-18 01:02",
-   "n": "DeathRunner",
-   "x": "new Ancient Spirit Dagger +20"
-  },
-  {
-   "t": "2026-12-18 01:02",
-   "n": "DeathRunner",
-   "x": "new Afflicted Bakarma Earrings +15"
-  },
-  {
-   "t": "2026-12-18 01:02",
-   "n": "DeathRunner",
-   "x": "opened 6 Daevanion nodes"
   }
  ]
 }

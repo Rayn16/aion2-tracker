@@ -37080,7 +37080,7 @@
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -37090,17 +37090,17 @@
       "id": 17290000,
       "name": "Absolution",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_047.png",
       "id": 17160000,
       "name": "Benevolence",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -37200,7 +37200,7 @@
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      }
     ]
    },
@@ -45708,8 +45708,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-22 16:35 UTC",
+ "updated": "2026-12-22 17:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-22 17:04",
+   "n": "uTril",
+   "x": "skills up: Absolution 20, Benevolence 20"
+  },
   {
    "t": "2026-12-22 16:04",
    "n": "CutieCatty",
@@ -47204,11 +47209,6 @@
    "t": "2026-12-18 05:32",
    "n": "DeathRunner",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 05:01",
-   "n": "DeathRunner",
-   "x": "new Afflicted Bakarma Earrings +15"
   }
  ]
 }

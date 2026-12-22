@@ -19811,14 +19811,14 @@
     },
     {
      "date": "2026-12-22",
-     "cp": 223775,
+     "cp": 223784,
      "il": 3234
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 223775,
+   "cp": 223784,
    "il": 3234,
    "gear": [
     {
@@ -20719,7 +20719,7 @@
     }
    ],
    "title": {
-    "ownedCount": 217,
+    "ownedCount": 218,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -20787,8 +20787,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 76,
-      "ownedPercent": 75,
+      "ownedCount": 77,
+      "ownedPercent": 76,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -45708,8 +45708,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-22 01:15 UTC",
+ "updated": "2026-12-22 01:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-22 01:32",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-22 01:12",
    "n": "CutieCatty",
@@ -47203,11 +47208,6 @@
   {
    "t": "2026-12-18 03:03",
    "n": "uTril",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-18 03:03",
-   "n": "iAyame",
    "x": "1 new title"
   }
  ]

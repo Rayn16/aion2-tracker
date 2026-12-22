@@ -34941,14 +34941,14 @@
     },
     {
      "date": "2026-12-22",
-     "cp": 211595,
+     "cp": 211610,
      "il": 3128
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 211595,
+   "cp": 211610,
    "il": 3128,
    "gear": [
     {
@@ -35841,7 +35841,7 @@
     }
    ],
    "title": {
-    "ownedCount": 229,
+    "ownedCount": 230,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -35884,8 +35884,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 78,
-      "ownedPercent": 77,
+      "ownedCount": 79,
+      "ownedPercent": 78,
       "statList": [
        {
         "desc": "MP +20"
@@ -37080,7 +37080,7 @@
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -37090,7 +37090,7 @@
       "id": 17290000,
       "name": "Absolution",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 0,
@@ -45708,8 +45708,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-22 03:05 UTC",
+ "updated": "2026-12-22 03:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-22 03:33",
+   "n": "uTril",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-22 03:33",
+   "n": "uTril",
+   "x": "skills up: Power Burst 20"
+  },
   {
    "t": "2026-12-22 03:03",
    "n": "uTril",
@@ -47199,16 +47209,6 @@
    "t": "2026-12-18 04:32",
    "n": "DeathRunner",
    "x": "opened 4 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 04:02",
-   "n": "DeathRunner",
-   "x": "new Afflicted Bakarma Necklace +15"
-  },
-  {
-   "t": "2026-12-18 04:02",
-   "n": "DeathRunner",
-   "x": "1 new title"
   }
  ]
 }

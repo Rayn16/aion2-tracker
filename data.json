@@ -5650,19 +5650,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3%"
+      "HP increase +3.1%"
      ],
      "type": "CON",
-     "value": 30
+     "value": 31
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.5%",
-      "Critical Hit increase +3.5%"
+      "Accuracy increase +3.6%",
+      "Critical Hit increase +3.6%"
      ],
      "type": "AGI",
-     "value": 35
+     "value": 36
     },
     {
      "name": "Willpower",
@@ -7288,14 +7288,14 @@
     },
     {
      "date": "2026-12-22",
-     "cp": 212872,
+     "cp": 214859,
      "il": 3120
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 212872,
+   "cp": 214859,
    "il": 3120,
    "gear": [
     {
@@ -8010,19 +8010,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1%"
+      "HP increase +1.1%"
      ],
      "type": "CON",
-     "value": 10
+     "value": 11
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.4%",
-      "Critical Hit increase +3.4%"
+      "Accuracy increase +3.5%",
+      "Critical Hit increase +3.5%"
      ],
      "type": "AGI",
-     "value": 34
+     "value": 35
     },
     {
      "name": "Willpower",
@@ -45708,7 +45708,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-22 13:34 UTC",
+ "updated": "2026-12-22 14:04 UTC",
  "feed": [
   {
    "t": "2026-12-22 10:33",

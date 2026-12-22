@@ -19811,14 +19811,14 @@
     },
     {
      "date": "2026-12-22",
-     "cp": 223784,
+     "cp": 223809,
      "il": 3234
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 223784,
+   "cp": 223809,
    "il": 3234,
    "gear": [
     {
@@ -20651,11 +20651,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +2.8%",
-      "Restoration +2.8%"
+      "HP increase +3%",
+      "Restoration +3%"
      ],
      "type": "Life",
-     "value": 28
+     "value": 30
     },
     {
      "name": "Time [Siel]",
@@ -20696,11 +20696,11 @@
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +6.2%",
-      "Endurance +6.2%"
+      "MP increase +6.4%",
+      "Endurance +6.4%"
      ],
      "type": "Destiny",
-     "value": 62
+     "value": 64
     },
     {
      "name": "Space [Israphel]",
@@ -45708,7 +45708,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-22 01:35 UTC",
+ "updated": "2026-12-22 02:04 UTC",
  "feed": [
   {
    "t": "2026-12-22 01:32",

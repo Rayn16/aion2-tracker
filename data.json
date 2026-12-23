@@ -19856,14 +19856,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 237386,
+     "cp": 237607,
      "il": 3300
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 237386,
+   "cp": 237607,
    "il": 3300,
    "gear": [
     {
@@ -31254,14 +31254,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 177988,
+     "cp": 177999,
      "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 177988,
+   "cp": 177999,
    "il": 2791,
    "gear": [
     {
@@ -32152,7 +32152,7 @@
     }
    ],
    "title": {
-    "ownedCount": 235,
+    "ownedCount": 236,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -32195,8 +32195,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 76,
-      "ownedPercent": 75,
+      "ownedCount": 77,
+      "ownedPercent": 76,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -37241,22 +37241,22 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_041.png",
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_042.png",
       "id": 17420000,
       "name": "Yustiel's Power",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -45814,8 +45814,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 22:34 UTC",
+ "updated": "2026-12-23 23:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 23:03",
+   "n": "uTril",
+   "x": "skills up: Light of Protection 20"
+  },
+  {
+   "t": "2026-12-23 23:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-23 22:33",
    "n": "uTril",
@@ -47305,16 +47315,6 @@
    "t": "2026-12-18 22:03",
    "n": "CuteCatty",
    "x": "2 new titles"
-  },
-  {
-   "t": "2026-12-18 21:32",
-   "n": "iAyame",
-   "x": "new Clash Rune +0"
-  },
-  {
-   "t": "2026-12-18 21:32",
-   "n": "iAyame",
-   "x": "new Clash Rune +0"
   }
  ]
 }

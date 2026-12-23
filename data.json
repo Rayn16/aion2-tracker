@@ -12032,12 +12032,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.2%",
-      "Block increase +3.2%",
-      "Critical Hit Resist increase +3.2%"
+      "Evasion increase +3.3%",
+      "Block increase +3.3%",
+      "Critical Hit Resist increase +3.3%"
      ],
      "type": "DEX",
-     "value": 32
+     "value": 33
     },
     {
      "name": "Intelligence",
@@ -16216,12 +16216,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.2%",
-      "Block increase +3.2%",
-      "Critical Hit Resist increase +3.2%"
+      "Evasion increase +3.3%",
+      "Block increase +3.3%",
+      "Critical Hit Resist increase +3.3%"
      ],
      "type": "DEX",
-     "value": 32
+     "value": 33
     },
     {
      "name": "Intelligence",
@@ -19856,14 +19856,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 231219,
+     "cp": 231525,
      "il": 3263
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 231219,
+   "cp": 231525,
    "il": 3263,
    "gear": [
     {
@@ -20694,11 +20694,11 @@
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +3%",
-      "Restoration +3%"
+      "HP increase +3.5%",
+      "Restoration +3.5%"
      ],
      "type": "Life",
-     "value": 30
+     "value": 35
     },
     {
      "name": "Time [Siel]",
@@ -20730,20 +20730,20 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -3.6%",
-      "Double Chance +3.6%"
+      "MP Cost -4.1%",
+      "Double Chance +4.1%"
      ],
      "type": "Wisdom",
-     "value": 36
+     "value": 41
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +6.4%",
-      "Endurance +6.4%"
+      "MP increase +6.9%",
+      "Endurance +6.9%"
      ],
      "type": "Destiny",
-     "value": 64
+     "value": 69
     },
     {
      "name": "Space [Israphel]",
@@ -45809,7 +45809,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 15:04 UTC",
+ "updated": "2026-12-23 15:34 UTC",
  "feed": [
   {
    "t": "2026-12-23 15:02",

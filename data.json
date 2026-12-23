@@ -35027,14 +35027,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 211922,
+     "cp": 211968,
      "il": 3133
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 211922,
+   "cp": 211968,
    "il": 3133,
    "gear": [
     {
@@ -35783,10 +35783,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +6.5%"
+      "Attack increase +6.6%"
      ],
      "type": "STR",
-     "value": 65
+     "value": 66
     },
     {
      "name": "Dexterity",
@@ -45814,7 +45814,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 20:05 UTC",
+ "updated": "2026-12-23 20:34 UTC",
  "feed": [
   {
    "t": "2026-12-23 20:03",

@@ -19856,15 +19856,15 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 234411,
-     "il": 3297
+     "cp": 234425,
+     "il": 3298
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 234411,
-   "il": 3297,
+   "cp": 234425,
+   "il": 3298,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20763,7 +20763,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3297
+     "value": 3298
     }
    ],
    "title": {
@@ -20911,8 +20911,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 35,
-      "openPercent": 23,
+      "openNodeCount": 36,
+      "openPercent": 24,
       "totalNodeCount": 152
      }
     ]
@@ -21735,7 +21735,7 @@
      "11|4|Rare|0|Attack, Block",
      "11|5|Common|0|Defense",
      "11|2|Common|0|Accuracy",
-     "11|8|Common|0|Critical Hit Resist",
+     "11|8|Common|1|Critical Hit Resist",
      "11|6|Common|0|Max HP",
      "11|7|Legend|1|Restoration",
      "10|11|Common|0|Critical Hit Resist",
@@ -45814,8 +45814,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 19:05 UTC",
+ "updated": "2026-12-23 19:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 19:32",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-23 19:03",
    "n": "uTril",
@@ -47310,11 +47315,6 @@
    "t": "2026-12-18 16:02",
    "n": "IBrook",
    "x": "new Afflicted Bakarma Earrings +14"
-  },
-  {
-   "t": "2026-12-18 16:02",
-   "n": "IBrook",
-   "x": "new Afflicted Bakarma Ring +15"
   }
  ]
 }

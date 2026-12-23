@@ -19856,15 +19856,15 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 231530,
-     "il": 3263
+     "cp": 233307,
+     "il": 3292
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 231530,
-   "il": 3263,
+   "cp": 233307,
+   "il": 3292,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20024,32 +20024,37 @@
     },
     {
      "slotPosName": "Helmet",
-     "name": "Nuakum Helm",
-     "grade": "Unique",
+     "name": "Ancient Spirit Helm",
+     "grade": "Epic",
      "enchantLevel": 14,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
-     "max": 15,
-     "slots": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0050_T05_Helmet.png",
+     "max": 20,
+     "slots": 5,
      "stones": [
       [
-       "Block",
-       "+13",
+       "MP",
+       "+30",
        "Rare"
       ],
       [
-       "Critical Hit Resist",
-       "+9",
-       "Rare"
-      ],
-      [
-       "Evasion Bonus",
-       "+13",
+       "HP",
+       "+100",
        "Legend"
       ],
       [
-       "Block",
-       "+13",
-       "Rare"
+       "Evasion Bonus",
+       "+10",
+       "Legend"
+      ],
+      [
+       "HP",
+       "+100",
+       "Legend"
+      ],
+      [
+       "Accuracy Bonus",
+       "+10",
+       "Legend"
       ]
      ],
      "godSlots": 0,
@@ -20758,7 +20763,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3263
+     "value": 3292
     }
    ],
    "title": {
@@ -29098,14 +29103,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 130794,
+     "cp": 130820,
      "il": 2402
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 130794,
+   "cp": 130820,
    "il": 2402,
    "gear": [
     {
@@ -29612,7 +29617,7 @@
     }
    ],
    "title": {
-    "ownedCount": 192,
+    "ownedCount": 193,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -29680,7 +29685,7 @@
       "grade": "Unique",
       "id": 23050009,
       "name": "Empty Closet",
-      "ownedCount": 65,
+      "ownedCount": 66,
       "ownedPercent": 63,
       "statList": [
        {
@@ -35778,10 +35783,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +6.4%"
+      "Attack increase +6.5%"
      ],
      "type": "STR",
-     "value": 64
+     "value": 65
     },
     {
      "name": "Dexterity",
@@ -35922,7 +35927,7 @@
     }
    ],
    "title": {
-    "ownedCount": 233,
+    "ownedCount": 234,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -35965,8 +35970,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 80,
-      "ownedPercent": 79,
+      "ownedCount": 81,
+      "ownedPercent": 80,
       "statList": [
        {
         "desc": "MP +20"
@@ -45809,8 +45814,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 18:04 UTC",
+ "updated": "2026-12-23 18:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 18:33",
+   "n": "uTril",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-23 18:33",
+   "n": "iAyame",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-23 18:32",
+   "n": "IBrook",
+   "x": "new Ancient Spirit Helm +14"
+  },
   {
    "t": "2026-12-23 18:02",
    "n": "iLen",
@@ -47295,21 +47315,6 @@
    "t": "2026-12-18 15:33",
    "n": "uTril",
    "x": "skills up: Empyrean Lords' Benediction 17, Empyrean Lord's Grace 17, Healing Enhancement 17, Power Burst 14"
-  },
-  {
-   "t": "2026-12-18 15:02",
-   "n": "IBrook",
-   "x": "Enraged Kromede Earrings +14 → +15"
-  },
-  {
-   "t": "2026-12-18 15:02",
-   "n": "IBrook",
-   "x": "Enraged Kromede Earrings +15 → +14"
-  },
-  {
-   "t": "2026-12-18 15:02",
-   "n": "IBrook",
-   "x": "skills up: Steel Barrier 18"
   }
  ]
 }

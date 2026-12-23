@@ -19856,14 +19856,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 224350,
+     "cp": 225550,
      "il": 3249
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 224350,
+   "cp": 225550,
    "il": 3249,
    "gear": [
     {
@@ -22098,12 +22098,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -45811,8 +45811,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 12:34 UTC",
+ "updated": "2026-12-23 13:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 13:02",
+   "n": "IBrook",
+   "x": "skills up: Glacial Smite 6"
+  },
   {
    "t": "2026-12-23 05:03",
    "n": "uTril",
@@ -47307,11 +47312,6 @@
    "t": "2026-12-18 07:03",
    "n": "CutieCatty",
    "x": "skills up: Wind's Promise 19"
-  },
-  {
-   "t": "2026-12-18 06:34",
-   "n": "CutieCatty",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

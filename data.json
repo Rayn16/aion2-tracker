@@ -19856,15 +19856,15 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 225550,
-     "il": 3249
+     "cp": 225978,
+     "il": 3250
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 225550,
-   "il": 3249,
+   "cp": 225978,
+   "il": 3250,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20644,10 +20644,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +0.4%"
+      "HP increase +0.5%"
      ],
      "type": "CON",
-     "value": 4
+     "value": 5
     },
     {
      "name": "Precision",
@@ -20760,7 +20760,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3249
+     "value": 3250
     }
    ],
    "title": {
@@ -20890,8 +20890,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 101,
-      "openPercent": 66,
+      "openNodeCount": 102,
+      "openPercent": 67,
       "totalNodeCount": 152
      },
      {
@@ -21435,7 +21435,7 @@
      "12|11|Common|1|PvE Attack",
      "12|14|Common|1|PvE Attack",
      "13|1|Rare|1|Boss Attack, Boss Defense",
-     "13|3|Common|0|PvE Defense",
+     "13|3|Common|1|PvE Defense",
      "13|2|Common|1|PvE Accuracy",
      "14|5|Common|0|Boss Attack",
      "14|7|Rare|0|PvE Attack, PvE Defense",
@@ -22103,7 +22103,7 @@
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 1,
-      "skillLevel": 6
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -22714,10 +22714,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1%"
+      "HP increase +1.1%"
      ],
      "type": "CON",
-     "value": 10
+     "value": 11
     },
     {
      "name": "Precision",
@@ -45811,8 +45811,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 13:05 UTC",
+ "updated": "2026-12-23 13:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 13:32",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-23 13:32",
+   "n": "IBrook",
+   "x": "skills up: Glacial Smite 8"
+  },
   {
    "t": "2026-12-23 13:02",
    "n": "IBrook",
@@ -47302,16 +47312,6 @@
    "t": "2026-12-18 08:04",
    "n": "CutieCatty",
    "x": "opened 5 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 07:28",
-   "n": "DeathRunner",
-   "x": "opened 5 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 07:03",
-   "n": "CutieCatty",
-   "x": "skills up: Wind's Promise 19"
   }
  ]
 }

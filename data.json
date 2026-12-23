@@ -19856,15 +19856,15 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 234686,
-     "il": 3299
+     "cp": 234642,
+     "il": 3300
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 234686,
-   "il": 3299,
+   "cp": 234642,
+   "il": 3300,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20610,7 +20610,7 @@
      "slotPosName": "Arcana6",
      "name": "Scales of Punishment",
      "grade": "Unique",
-     "enchantLevel": 3,
+     "enchantLevel": 4,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png",
      "max": 5,
      "slots": 0,
@@ -20717,11 +20717,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +9.6%",
-      "Perfect Resist +9.6%"
+      "Attack increase +9.7%",
+      "Perfect Resist +9.7%"
      ],
      "type": "Destruction",
-     "value": 96
+     "value": 97
     },
     {
      "name": "Death [Triniel]",
@@ -20744,11 +20744,11 @@
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +7%",
-      "Endurance +7%"
+      "MP increase +7.1%",
+      "Endurance +7.1%"
      ],
      "type": "Destiny",
-     "value": 70
+     "value": 71
     },
     {
      "name": "Space [Israphel]",
@@ -20763,7 +20763,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3299
+     "value": 3300
     }
    ],
    "title": {
@@ -21826,7 +21826,7 @@
       "id": 15050000,
       "name": "Blaze",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -23603,7 +23603,7 @@
     "pet": {
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Lufilini_02.png",
      "id": 1036,
-     "level": 1,
+     "level": 2,
      "name": "Lupyllini"
     },
     "wing": {
@@ -31254,14 +31254,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 177980,
+     "cp": 177982,
      "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 177980,
+   "cp": 177982,
    "il": 2791,
    "gear": [
     {
@@ -45814,8 +45814,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 21:35 UTC",
+ "updated": "2026-12-23 22:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 22:02",
+   "n": "IBrook",
+   "x": "Scales of Punishment +3 → +4"
+  },
+  {
+   "t": "2026-12-23 22:02",
+   "n": "IBrook",
+   "x": "skills up: Blaze 16"
+  },
   {
    "t": "2026-12-23 21:32",
    "n": "IBrook",
@@ -47305,16 +47315,6 @@
    "t": "2026-12-18 21:32",
    "n": "iAyame",
    "x": "60 new titles"
-  },
-  {
-   "t": "2026-12-18 20:32",
-   "n": "IBrook",
-   "x": "skills up: Steel Barrier 19"
-  },
-  {
-   "t": "2026-12-18 19:02",
-   "n": "DeathRunner",
-   "x": "new Afflicted Bakarma Ring +15"
   }
  ]
 }

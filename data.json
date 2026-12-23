@@ -12032,12 +12032,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.3%",
-      "Block increase +3.3%",
-      "Critical Hit Resist increase +3.3%"
+      "Evasion increase +3.4%",
+      "Block increase +3.4%",
+      "Critical Hit Resist increase +3.4%"
      ],
      "type": "DEX",
-     "value": 33
+     "value": 34
     },
     {
      "name": "Intelligence",
@@ -16216,12 +16216,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.3%",
-      "Block increase +3.3%",
-      "Critical Hit Resist increase +3.3%"
+      "Evasion increase +3.4%",
+      "Block increase +3.4%",
+      "Critical Hit Resist increase +3.4%"
      ],
      "type": "DEX",
-     "value": 33
+     "value": 34
     },
     {
      "name": "Intelligence",
@@ -19856,15 +19856,15 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 233307,
-     "il": 3292
+     "cp": 234411,
+     "il": 3297
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 233307,
-   "il": 3292,
+   "cp": 234411,
+   "il": 3297,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20026,7 +20026,7 @@
      "slotPosName": "Helmet",
      "name": "Ancient Spirit Helm",
      "grade": "Epic",
-     "enchantLevel": 14,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0050_T05_Helmet.png",
      "max": 20,
      "slots": 5,
@@ -20625,10 +20625,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +5.6%"
+      "Attack increase +5.7%"
      ],
      "type": "STR",
-     "value": 56
+     "value": 57
     },
     {
      "name": "Dexterity",
@@ -20690,20 +20690,20 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -5.2%",
-      "Endurance Penetration +5.2%"
+      "Cooldown -5.6%",
+      "Endurance Penetration +5.6%"
      ],
      "type": "Illusion",
-     "value": 52
+     "value": 56
     },
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +3.5%",
-      "Restoration +3.5%"
+      "HP increase +3.9%",
+      "Restoration +3.9%"
      ],
      "type": "Life",
-     "value": 35
+     "value": 39
     },
     {
      "name": "Time [Siel]",
@@ -20735,11 +20735,11 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -4.1%",
-      "Double Chance +4.1%"
+      "MP Cost -4.5%",
+      "Double Chance +4.5%"
      ],
      "type": "Wisdom",
-     "value": 41
+     "value": 45
     },
     {
      "name": "Destiny [Marchutan]",
@@ -20763,11 +20763,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3292
+     "value": 3297
     }
    ],
    "title": {
-    "ownedCount": 220,
+    "ownedCount": 221,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -20835,8 +20835,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 78,
-      "ownedPercent": 77,
+      "ownedCount": 79,
+      "ownedPercent": 78,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -20911,8 +20911,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 33,
-      "openPercent": 22,
+      "openNodeCount": 35,
+      "openPercent": 23,
       "totalNodeCount": 152
      }
     ]
@@ -21723,7 +21723,7 @@
      "10|3|Common|0|Attack",
      "10|1|Rare|0|Attack, Critical Hit Resist",
      "10|2|Common|0|Max HP",
-     "10|7|Common|0|Block",
+     "10|7|Common|1|Block",
      "10|5|Common|1|Critical Hit",
      "9|10|Common|0|Max HP",
      "9|11|Legend|0|Endurance Penetration",
@@ -21737,7 +21737,7 @@
      "11|2|Common|0|Accuracy",
      "11|8|Common|0|Critical Hit Resist",
      "11|6|Common|0|Max HP",
-     "11|7|Legend|0|Restoration",
+     "11|7|Legend|1|Restoration",
      "10|11|Common|0|Critical Hit Resist",
      "10|15|Legend|0|Endurance",
      "10|13|Common|1|Critical Hit",
@@ -22693,10 +22693,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +1%"
+      "Attack increase +1.1%"
      ],
      "type": "STR",
-     "value": 10
+     "value": 11
     },
     {
      "name": "Dexterity",
@@ -35027,15 +35027,15 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 211803,
-     "il": 3128
+     "cp": 211922,
+     "il": 3133
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 211803,
-   "il": 3128,
+   "cp": 211922,
+   "il": 3133,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -35815,11 +35815,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.2%",
-      "Critical Hit increase +2.2%"
+      "Accuracy increase +2.3%",
+      "Critical Hit increase +2.3%"
      ],
      "type": "AGI",
-     "value": 22
+     "value": 23
     },
     {
      "name": "Willpower",
@@ -35923,7 +35923,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3128
+     "value": 3133
     }
    ],
    "title": {
@@ -36071,8 +36071,8 @@
       "id": 77,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 11,
-      "openPercent": 7,
+      "openNodeCount": 15,
+      "openPercent": 10,
       "totalNodeCount": 152
      }
     ]
@@ -36820,9 +36820,9 @@
      "7|7|Rare|0|Accuracy, Critical Hit Resist",
      "7|6|Common|0|Max HP",
      "7|13|Legend|0|Restoration",
-     "7|12|Common|0|Block",
-     "7|11|Common|0|Max HP",
-     "7|10|Rare|0|Defense, Accuracy",
+     "7|12|Common|1|Block",
+     "7|11|Common|1|Max HP",
+     "7|10|Rare|1|Defense, Accuracy",
      "9|3|Legend|0|Endurance",
      "9|1|Common|0|Block",
      "8|15|Unique|0|Weapon Damage Tolerance",
@@ -36832,7 +36832,7 @@
      "9|4|Common|0|Accuracy",
      "8|10|Common|0|Critical Hit Resist",
      "8|8|Start|1|Marchutan - Start",
-     "8|12|Common|0|Accuracy",
+     "8|12|Common|1|Accuracy",
      "10|3|Common|0|Attack",
      "10|2|Common|0|Max HP",
      "10|1|Rare|0|Attack, Critical Hit Resist",
@@ -45814,8 +45814,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 18:34 UTC",
+ "updated": "2026-12-23 19:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 19:03",
+   "n": "uTril",
+   "x": "opened 4 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-23 19:02",
+   "n": "IBrook",
+   "x": "Ancient Spirit Helm +14 → +15"
+  },
+  {
+   "t": "2026-12-23 19:02",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-23 19:02",
+   "n": "IBrook",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-23 18:33",
    "n": "uTril",
@@ -47295,26 +47315,6 @@
    "t": "2026-12-18 16:02",
    "n": "IBrook",
    "x": "new Afflicted Bakarma Ring +15"
-  },
-  {
-   "t": "2026-12-18 16:02",
-   "n": "IBrook",
-   "x": "skills up: Firestorm 16"
-  },
-  {
-   "t": "2026-12-18 15:33",
-   "n": "uTril",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-18 15:33",
-   "n": "uTril",
-   "x": "opened 10 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 15:33",
-   "n": "uTril",
-   "x": "skills up: Empyrean Lords' Benediction 17, Empyrean Lord's Grace 17, Healing Enhancement 17, Power Burst 14"
   }
  ]
 }

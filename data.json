@@ -37163,7 +37163,7 @@
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -37173,17 +37173,17 @@
       "id": 17290000,
       "name": "Absolution",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_047.png",
       "id": 17160000,
       "name": "Benevolence",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -37283,7 +37283,7 @@
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      }
     ]
    },
@@ -45811,8 +45811,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 04:34 UTC",
+ "updated": "2026-12-23 05:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 05:03",
+   "n": "uTril",
+   "x": "skills up: Power Burst 20, Noble Aura 20"
+  },
   {
    "t": "2026-12-23 00:39",
    "n": "iLen",
@@ -47307,11 +47312,6 @@
    "t": "2026-12-18 06:34",
    "n": "CutieCatty",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 06:33",
-   "n": "iLen",
-   "x": "Parchment of Vigor +4 → +5"
   }
  ]
 }

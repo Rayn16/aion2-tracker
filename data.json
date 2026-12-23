@@ -19856,14 +19856,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 231525,
+     "cp": 231530,
      "il": 3263
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 231525,
+   "cp": 231530,
    "il": 3263,
    "gear": [
     {
@@ -20762,7 +20762,7 @@
     }
    ],
    "title": {
-    "ownedCount": 219,
+    "ownedCount": 220,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -20830,8 +20830,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 77,
-      "ownedPercent": 76,
+      "ownedCount": 78,
+      "ownedPercent": 77,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -29098,14 +29098,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 130729,
+     "cp": 130794,
      "il": 2402
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 130729,
+   "cp": 130794,
    "il": 2402,
    "gear": [
     {
@@ -29470,20 +29470,20 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +2.4%"
+      "Attack increase +2.5%"
      ],
      "type": "STR",
-     "value": 24
+     "value": 25
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +1.8%",
-      "Block increase +1.8%",
-      "Critical Hit Resist increase +1.8%"
+      "Evasion increase +1.9%",
+      "Block increase +1.9%",
+      "Critical Hit Resist increase +1.9%"
      ],
      "type": "DEX",
-     "value": 18
+     "value": 19
     },
     {
      "name": "Intelligence",
@@ -31249,14 +31249,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 177921,
+     "cp": 177980,
      "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 177921,
+   "cp": 177980,
    "il": 2791,
    "gear": [
     {
@@ -32005,20 +32005,20 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +6%"
+      "Attack increase +6.1%"
      ],
      "type": "STR",
-     "value": 60
+     "value": 61
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3%",
-      "Block increase +3%",
-      "Critical Hit Resist increase +3%"
+      "Evasion increase +3.1%",
+      "Block increase +3.1%",
+      "Critical Hit Resist increase +3.1%"
      ],
      "type": "DEX",
-     "value": 30
+     "value": 31
     },
     {
      "name": "Intelligence",
@@ -32147,7 +32147,7 @@
     }
    ],
    "title": {
-    "ownedCount": 234,
+    "ownedCount": 235,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -32165,8 +32165,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 77,
-      "ownedPercent": 71,
+      "ownedCount": 78,
+      "ownedPercent": 72,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -35022,14 +35022,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 211710,
+     "cp": 211803,
      "il": 3128
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 211710,
+   "cp": 211803,
    "il": 3128,
    "gear": [
     {
@@ -35810,11 +35810,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.1%",
-      "Critical Hit increase +2.1%"
+      "Accuracy increase +2.2%",
+      "Critical Hit increase +2.2%"
      ],
      "type": "AGI",
-     "value": 21
+     "value": 22
     },
     {
      "name": "Willpower",
@@ -45809,8 +45809,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 17:34 UTC",
+ "updated": "2026-12-23 18:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 18:02",
+   "n": "iLen",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-23 18:01",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-23 15:02",
    "n": "IBrook",
@@ -47300,16 +47310,6 @@
    "t": "2026-12-18 15:02",
    "n": "IBrook",
    "x": "skills up: Steel Barrier 18"
-  },
-  {
-   "t": "2026-12-18 11:33",
-   "n": "iLen",
-   "x": "Bell of Magic +0 → +2"
-  },
-  {
-   "t": "2026-12-18 11:33",
-   "n": "iLen",
-   "x": "skills up: Blessing of Life 15, Raging Spell 18, Tempest's Call 20"
   }
  ]
 }

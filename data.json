@@ -5126,6 +5126,11 @@
      "date": "2026-12-22",
      "cp": 132978,
      "il": 2533
+    },
+    {
+     "date": "2026-12-23",
+     "cp": 132978,
+     "il": 2533
     }
    ],
    "server": "Tassin",
@@ -7298,6 +7303,11 @@
     },
     {
      "date": "2026-12-22",
+     "cp": 215145,
+     "il": 3120
+    },
+    {
+     "date": "2026-12-23",
      "cp": 215145,
      "il": 3120
     }
@@ -9773,6 +9783,11 @@
      "date": "2026-12-22",
      "cp": 48995,
      "il": 1114
+    },
+    {
+     "date": "2026-12-23",
+     "cp": 48995,
+     "il": 1114
     }
    ],
    "server": "Tassin",
@@ -11675,6 +11690,11 @@
     },
     {
      "date": "2026-12-22",
+     "cp": 65076,
+     "il": 1136
+    },
+    {
+     "date": "2026-12-23",
      "cp": 65076,
      "il": 1136
     }
@@ -15893,6 +15913,11 @@
      "date": "2026-12-22",
      "cp": 40128,
      "il": 647
+    },
+    {
+     "date": "2026-12-23",
+     "cp": 40128,
+     "il": 647
     }
    ],
    "server": "Tassin",
@@ -19823,13 +19848,18 @@
      "date": "2026-12-22",
      "cp": 223809,
      "il": 3234
+    },
+    {
+     "date": "2026-12-23",
+     "cp": 224350,
+     "il": 3249
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 223809,
-   "il": 3234,
+   "cp": 224350,
+   "il": 3249,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20194,32 +20224,32 @@
     },
     {
      "slotPosName": "Necklace",
-     "name": "Enraged Kromede Necklace",
+     "name": "Afflicted Bakarma Necklace",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Sun_09.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
+       "Critical Hit Resist",
+       "+10",
+       "Legend"
+      ],
+      [
        "Evasion Bonus",
-       "+13",
+       "+10",
        "Legend"
       ],
       [
-       "Attack",
-       "+8",
+       "Critical Hit",
+       "+10",
        "Legend"
       ],
       [
-       "Attack",
-       "+4",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+9",
-       "Rare"
+       "Defense",
+       "+100",
+       "Unique"
       ]
      ],
      "godSlots": 0,
@@ -20725,7 +20755,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3234
+     "value": 3249
     }
    ],
    "title": {
@@ -22363,6 +22393,11 @@
      "date": "2026-12-22",
      "cp": 28912,
      "il": 498
+    },
+    {
+     "date": "2026-12-23",
+     "cp": 28912,
+     "il": 498
     }
    ],
    "server": "Tassin",
@@ -23825,6 +23860,11 @@
     },
     {
      "date": "2026-12-22",
+     "cp": 91749,
+     "il": 1861
+    },
+    {
+     "date": "2026-12-23",
      "cp": 91749,
      "il": 1861
     }
@@ -25784,6 +25824,11 @@
      "date": "2026-12-22",
      "cp": 25540,
      "il": 450
+    },
+    {
+     "date": "2026-12-23",
+     "cp": 25540,
+     "il": 450
     }
    ],
    "server": "Tassin",
@@ -27173,6 +27218,11 @@
     },
     {
      "date": "2026-12-22",
+     "cp": 43620,
+     "il": 799
+    },
+    {
+     "date": "2026-12-23",
      "cp": 43620,
      "il": 799
     }
@@ -29042,13 +29092,18 @@
      "date": "2026-12-22",
      "cp": 127330,
      "il": 2392
+    },
+    {
+     "date": "2026-12-23",
+     "cp": 130727,
+     "il": 2402
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 127330,
-   "il": 2392,
+   "cp": 130727,
+   "il": 2402,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29155,9 +29210,9 @@
     },
     {
      "slotPosName": "Boots",
-     "name": "Nuakum Boots",
+     "name": "Soaring Daeva Boots",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 10,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
@@ -29165,9 +29220,7 @@
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
+      "Reward Chest"
      ]
     },
     {
@@ -29414,10 +29467,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +2.3%"
+      "Attack increase +2.4%"
      ],
      "type": "STR",
-     "value": 23
+     "value": 24
     },
     {
      "name": "Dexterity",
@@ -29438,19 +29491,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.1%"
+      "HP increase +1.5%"
      ],
      "type": "CON",
-     "value": 31
+     "value": 15
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.8%",
-      "Critical Hit increase +3.8%"
+      "Accuracy increase +3.9%",
+      "Critical Hit increase +3.9%"
      ],
      "type": "AGI",
-     "value": 38
+     "value": 39
     },
     {
      "name": "Willpower",
@@ -29552,11 +29605,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2392
+     "value": 2402
     }
    ],
    "title": {
-    "ownedCount": 191,
+    "ownedCount": 192,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -29574,8 +29627,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 62,
-      "ownedPercent": 57,
+      "ownedCount": 63,
+      "ownedPercent": 58,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -30735,7 +30788,7 @@
       "id": 17750000,
       "name": "Immortal Veil",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -30765,7 +30818,7 @@
       "id": 17780000,
       "name": "Earth's Grace",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -30845,7 +30898,7 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 0,
@@ -31190,12 +31243,17 @@
      "date": "2026-12-22",
      "cp": 177042,
      "il": 2791
+    },
+    {
+     "date": "2026-12-23",
+     "cp": 177921,
+     "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 177042,
+   "cp": 177921,
    "il": 2791,
    "gear": [
     {
@@ -31944,10 +32002,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +5.9%"
+      "Attack increase +6%"
      ],
      "type": "STR",
-     "value": 59
+     "value": 60
     },
     {
      "name": "Dexterity",
@@ -31976,11 +32034,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.4%",
-      "Critical Hit increase +2.4%"
+      "Accuracy increase +2.5%",
+      "Critical Hit increase +2.5%"
      ],
      "type": "AGI",
-     "value": 24
+     "value": 25
     },
     {
      "name": "Willpower",
@@ -33220,7 +33278,7 @@
       "id": 18330000,
       "name": "Marchutan's Wrath",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -33270,7 +33328,7 @@
       "id": 18420000,
       "name": "Guardian Blessing",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 15
      },
      {
       "acquired": 0,
@@ -33563,6 +33621,11 @@
     },
     {
      "date": "2026-12-22",
+     "cp": 25763,
+     "il": 472
+    },
+    {
+     "date": "2026-12-23",
      "cp": 25763,
      "il": 472
     }
@@ -34951,6 +35014,11 @@
     },
     {
      "date": "2026-12-22",
+     "cp": 211704,
+     "il": 3128
+    },
+    {
+     "date": "2026-12-23",
      "cp": 211704,
      "il": 3128
     }
@@ -37485,6 +37553,11 @@
      "date": "2026-12-22",
      "cp": 76843,
      "il": 1493
+    },
+    {
+     "date": "2026-12-23",
+     "cp": 76843,
+     "il": 1493
     }
    ],
    "server": "Tassin",
@@ -39702,6 +39775,11 @@
      "date": "2026-12-22",
      "cp": 70335,
      "il": 1268
+    },
+    {
+     "date": "2026-12-23",
+     "cp": 70335,
+     "il": 1268
     }
    ],
    "server": "Tassin",
@@ -41863,6 +41941,11 @@
      "date": "2026-12-22",
      "cp": 70980,
      "il": 1351
+    },
+    {
+     "date": "2026-12-23",
+     "cp": 70980,
+     "il": 1351
     }
    ],
    "server": "Tassin",
@@ -43746,6 +43829,11 @@
     },
     {
      "date": "2026-12-22",
+     "cp": 108156,
+     "il": 2385
+    },
+    {
+     "date": "2026-12-23",
      "cp": 108156,
      "il": 2385
     }
@@ -45718,8 +45806,33 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 00:04 UTC",
+ "updated": "2026-12-23 00:45 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 00:39",
+   "n": "iLen",
+   "x": "skills up: Marchutan's Wrath 17"
+  },
+  {
+   "t": "2026-12-23 00:38",
+   "n": "iAyame",
+   "x": "new Soaring Daeva Boots +10"
+  },
+  {
+   "t": "2026-12-23 00:38",
+   "n": "iAyame",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-23 00:38",
+   "n": "iAyame",
+   "x": "skills up: Immortal Veil 14, Earth's Grace 17, Earth Punishment 14"
+  },
+  {
+   "t": "2026-12-23 00:34",
+   "n": "IBrook",
+   "x": "new Afflicted Bakarma Necklace +15"
+  },
   {
    "t": "2026-12-22 19:32",
    "n": "iAyame",
@@ -47194,31 +47307,6 @@
    "t": "2026-12-18 06:33",
    "n": "iLen",
    "x": "Parchment of Vigor +4 → +5"
-  },
-  {
-   "t": "2026-12-18 06:33",
-   "n": "iLen",
-   "x": "skills up: Dark Crush 21"
-  },
-  {
-   "t": "2026-12-18 06:03",
-   "n": "CutieCatty",
-   "x": "new Afflicted Bakarma Earrings +15"
-  },
-  {
-   "t": "2026-12-18 06:03",
-   "n": "CutieCatty",
-   "x": "new Scales of Punishment +0"
-  },
-  {
-   "t": "2026-12-18 06:03",
-   "n": "CutieCatty",
-   "x": "skills up: Incandescent Blow 20, Rushing Smash 17, Earth's Promise 18"
-  },
-  {
-   "t": "2026-12-18 05:34",
-   "n": "CutieCatty",
-   "x": "opened 5 Daevanion nodes"
   }
  ]
 }

@@ -19856,14 +19856,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 231177,
+     "cp": 231219,
      "il": 3263
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 231177,
+   "cp": 231219,
    "il": 3263,
    "gear": [
     {
@@ -20762,7 +20762,7 @@
     }
    ],
    "title": {
-    "ownedCount": 218,
+    "ownedCount": 219,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -20805,8 +20805,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 72,
-      "ownedPercent": 67,
+      "ownedCount": 73,
+      "ownedPercent": 68,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -45809,8 +45809,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 14:35 UTC",
+ "updated": "2026-12-23 15:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 15:02",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-23 14:02",
    "n": "IBrook",
@@ -47305,11 +47310,6 @@
    "t": "2026-12-18 11:33",
    "n": "iLen",
    "x": "skills up: Blessing of Life 15, Raging Spell 18, Tempest's Call 20"
-  },
-  {
-   "t": "2026-12-18 11:33",
-   "n": "iAyame",
-   "x": "new Outsider Guard +0"
   }
  ]
 }

@@ -19856,14 +19856,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 227800,
+     "cp": 231177,
      "il": 3263
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 227800,
+   "cp": 231177,
    "il": 3263,
    "gear": [
     {
@@ -20660,11 +20660,9 @@
     },
     {
      "name": "Willpower",
-     "statSecondList": [
-      "Status Effect Resist +1.6%"
-     ],
+     "statSecondList": null,
      "type": "WIS",
-     "value": 16
+     "value": 0
     },
     {
      "name": "Justice [Nezekan]",
@@ -45811,7 +45809,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 14:04 UTC",
+ "updated": "2026-12-23 14:35 UTC",
  "feed": [
   {
    "t": "2026-12-23 14:02",

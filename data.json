@@ -19856,15 +19856,15 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 225978,
-     "il": 3250
+     "cp": 227800,
+     "il": 3263
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 225978,
-   "il": 3250,
+   "cp": 227800,
+   "il": 3263,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20760,7 +20760,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3250
+     "value": 3263
     }
    ],
    "title": {
@@ -20890,8 +20890,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 102,
-      "openPercent": 67,
+      "openNodeCount": 112,
+      "openPercent": 74,
       "totalNodeCount": 152
      },
      {
@@ -21314,7 +21314,7 @@
      "1|13|Common|0|PvE Evasion",
      "1|12|Common|0|Boss Defense",
      "1|15|Unique|1|PvE Damage Tolerance",
-     "1|14|Common|0|PvE Attack",
+     "1|14|Common|1|PvE Attack",
      "1|1|Unique|1|PvE Damage Boost",
      "1|3|Rare|1|PvE Attack, PvE Defense",
      "1|2|Common|1|Boss Attack",
@@ -21340,7 +21340,7 @@
      "3|2|Legend|1|Boss Damage Boost",
      "3|4|Rare|1|Boss Attack, Boss Defense",
      "3|7|Common|1|Boss Attack",
-     "3|9|Common|0|PvE Accuracy",
+     "3|9|Common|1|PvE Accuracy",
      "3|8|Common|0|PvE Evasion",
      "4|12|Rare|1|Boss Attack, Boss Defense",
      "4|14|Common|1|PvE Evasion",
@@ -21396,27 +21396,27 @@
      "8|9|Common|0|PvE Defense",
      "8|13|Common|0|Max MP",
      "10|2|Common|1|Boss Attack",
-     "10|4|Common|0|PvE Attack",
+     "10|4|Common|1|PvE Attack",
      "10|6|Common|1|Boss Attack",
      "10|8|Common|1|Max MP",
      "10|7|Rare|1|Boss Attack, Boss Defense",
      "9|8|Common|1|PvE Attack",
      "9|11|Common|0|Boss Defense",
-     "9|10|Common|0|Boss Attack",
+     "9|10|Common|1|Boss Attack",
      "9|13|Common|1|PvE Accuracy",
-     "9|12|Rare|0|Boss Attack, Boss Defense",
+     "9|12|Rare|1|Boss Attack, Boss Defense",
      "9|15|Common|1|Max HP",
      "9|14|Rare|1|PvE Attack, PvE Defense",
      "11|3|Common|0|Boss Defense",
      "11|2|Legend|1|Boss Damage Boost",
-     "11|4|Common|0|PvE Accuracy",
+     "11|4|Common|1|PvE Accuracy",
      "11|6|Common|0|PvE Defense",
      "11|9|Common|1|PvE Defense",
      "10|10|Legend|1|Critical Hit",
      "10|9|Common|1|PvE Evasion",
      "10|12|Common|0|PvE Evasion",
      "10|15|Common|1|PvE Defense",
-     "12|4|Rare|0|PvE Attack, PvE Defense",
+     "12|4|Rare|1|PvE Attack, PvE Defense",
      "12|6|Legend|0|Critical Hit Resist",
      "12|10|Common|1|Boss Defense",
      "12|9|Rare|1|PvE Accuracy, PvE Evasion",
@@ -21425,8 +21425,8 @@
      "11|15|Rare|1|PvE Accuracy, PvE Evasion",
      "11|14|Common|1|Boss Defense",
      "12|2|Common|1|PvE Evasion",
-     "13|5|Common|0|PvE Attack",
-     "13|4|Common|0|PvE Evasion",
+     "13|5|Common|1|PvE Attack",
+     "13|4|Common|1|PvE Evasion",
      "13|7|Common|0|PvE Accuracy",
      "13|6|Common|0|Boss Defense",
      "13|9|Common|1|Boss Attack",
@@ -21435,10 +21435,10 @@
      "12|11|Common|1|PvE Attack",
      "12|14|Common|1|PvE Attack",
      "13|1|Rare|1|Boss Attack, Boss Defense",
-     "13|3|Common|1|PvE Defense",
+     "13|3|Common|0|PvE Defense",
      "13|2|Common|1|PvE Accuracy",
-     "14|5|Common|0|Boss Attack",
-     "14|7|Rare|0|PvE Attack, PvE Defense",
+     "14|5|Common|1|Boss Attack",
+     "14|7|Rare|1|PvE Attack, PvE Defense",
      "14|10|Legend|0|Critical Hit Resist",
      "14|9|Common|1|PvE Attack",
      "14|12|Common|0|PvE Evasion",
@@ -21448,11 +21448,11 @@
      "13|14|Legend|1|Boss Damage Boost",
      "14|1|Common|1|Boss Attack",
      "14|3|Legend|0|Critical Hit",
-     "15|7|Common|0|Max MP",
+     "15|7|Common|1|Max MP",
      "15|9|Common|1|PvE Accuracy",
      "15|8|Unique|1|PvE Damage Boost",
      "15|13|Rare|1|Boss Attack, Boss Defense",
-     "14|13|Common|1|Boss Defense",
+     "14|13|Common|0|Boss Defense",
      "15|1|Unique|1|PvE Damage Tolerance",
      "14|15|Common|1|PvE Accuracy",
      "15|3|Common|0|PvE Evasion",
@@ -22103,7 +22103,7 @@
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -22129,10 +22129,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Tayga_01.png",
-     "id": 1106,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Scorpion_01.png",
+     "id": 1067,
      "level": 2,
-     "name": "Tayga"
+     "name": "Scorpion"
     },
     "wing": {
      "enchantLevel": 0,
@@ -22144,9 +22144,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_012.png",
-     "id": 40101200,
-     "name": "Black Fragment Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_014.png",
+     "id": 40201400,
+     "name": "Kromede Wings"
     }
    },
    "pcId": 27,
@@ -45811,8 +45811,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 13:34 UTC",
+ "updated": "2026-12-23 14:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 14:02",
+   "n": "IBrook",
+   "x": "opened 10 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-23 14:02",
+   "n": "IBrook",
+   "x": "skills up: Glacial Smite 10"
+  },
   {
    "t": "2026-12-23 13:32",
    "n": "IBrook",
@@ -47302,16 +47312,6 @@
    "t": "2026-12-18 11:33",
    "n": "iAyame",
    "x": "new Outsider Guard +0"
-  },
-  {
-   "t": "2026-12-18 09:03",
-   "n": "iLen",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-18 08:04",
-   "n": "CutieCatty",
-   "x": "opened 5 Daevanion nodes"
   }
  ]
 }

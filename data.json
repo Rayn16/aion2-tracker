@@ -22139,9 +22139,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_016.png",
-     "id": 40401600,
-     "name": "Ornate Golden Motif Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_012.png",
+     "id": 40101200,
+     "name": "Black Fragment Wings"
     }
    },
    "pcId": 27,
@@ -45806,7 +45806,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 00:45 UTC",
+ "updated": "2026-12-23 01:04 UTC",
  "feed": [
   {
    "t": "2026-12-23 00:39",

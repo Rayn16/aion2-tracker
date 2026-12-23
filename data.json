@@ -12024,10 +12024,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +5%"
+      "Attack increase +5.1%"
      ],
      "type": "STR",
-     "value": 50
+     "value": 51
     },
     {
      "name": "Dexterity",
@@ -16208,10 +16208,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +3.8%"
+      "Attack increase +3.9%"
      ],
      "type": "STR",
-     "value": 38
+     "value": 39
     },
     {
      "name": "Dexterity",
@@ -45809,7 +45809,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 15:34 UTC",
+ "updated": "2026-12-23 16:04 UTC",
  "feed": [
   {
    "t": "2026-12-23 15:02",

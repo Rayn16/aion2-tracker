@@ -19856,14 +19856,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 234642,
+     "cp": 237386,
      "il": 3300
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 234642,
+   "cp": 237386,
    "il": 3300,
    "gear": [
     {
@@ -29483,12 +29483,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +1.9%",
-      "Block increase +1.9%",
-      "Critical Hit Resist increase +1.9%"
+      "Evasion increase +2%",
+      "Block increase +2%",
+      "Critical Hit Resist increase +2%"
      ],
      "type": "DEX",
-     "value": 19
+     "value": 20
     },
     {
      "name": "Intelligence",
@@ -31254,14 +31254,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 177982,
+     "cp": 177988,
      "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 177982,
+   "cp": 177988,
    "il": 2791,
    "gear": [
     {
@@ -32018,12 +32018,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.1%",
-      "Block increase +3.1%",
-      "Critical Hit Resist increase +3.1%"
+      "Evasion increase +3.2%",
+      "Block increase +3.2%",
+      "Critical Hit Resist increase +3.2%"
      ],
      "type": "DEX",
-     "value": 31
+     "value": 32
     },
     {
      "name": "Intelligence",
@@ -35027,14 +35027,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 211980,
+     "cp": 211986,
      "il": 3133
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 211980,
+   "cp": 211986,
    "il": 3133,
    "gear": [
     {
@@ -37166,7 +37166,7 @@
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -37176,17 +37176,17 @@
       "id": 17290000,
       "name": "Absolution",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_047.png",
       "id": 17160000,
       "name": "Benevolence",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -37241,22 +37241,22 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_041.png",
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_042.png",
       "id": 17420000,
       "name": "Yustiel's Power",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -37286,7 +37286,7 @@
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      }
     ]
    },
@@ -45814,8 +45814,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 22:05 UTC",
+ "updated": "2026-12-23 22:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 22:33",
+   "n": "uTril",
+   "x": "skills up: Absolution 20, Benevolence 20, Yustiel's Power 20"
+  },
   {
    "t": "2026-12-23 22:02",
    "n": "IBrook",
@@ -47310,11 +47315,6 @@
    "t": "2026-12-18 21:32",
    "n": "iAyame",
    "x": "new Clash Rune +0"
-  },
-  {
-   "t": "2026-12-18 21:32",
-   "n": "iAyame",
-   "x": "60 new titles"
   }
  ]
 }

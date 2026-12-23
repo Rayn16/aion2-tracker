@@ -19856,15 +19856,15 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 234425,
-     "il": 3298
+     "cp": 234686,
+     "il": 3299
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 234425,
-   "il": 3298,
+   "cp": 234686,
+   "il": 3299,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20610,7 +20610,7 @@
      "slotPosName": "Arcana6",
      "name": "Scales of Punishment",
      "grade": "Unique",
-     "enchantLevel": 2,
+     "enchantLevel": 3,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png",
      "max": 5,
      "slots": 0,
@@ -20717,11 +20717,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +9.5%",
-      "Perfect Resist +9.5%"
+      "Attack increase +9.6%",
+      "Perfect Resist +9.6%"
      ],
      "type": "Destruction",
-     "value": 95
+     "value": 96
     },
     {
      "name": "Death [Triniel]",
@@ -20744,11 +20744,11 @@
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +6.9%",
-      "Endurance +6.9%"
+      "MP increase +7%",
+      "Endurance +7%"
      ],
      "type": "Destiny",
-     "value": 69
+     "value": 70
     },
     {
      "name": "Space [Israphel]",
@@ -20763,7 +20763,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3298
+     "value": 3299
     }
    ],
    "title": {
@@ -21856,7 +21856,7 @@
       "id": 15110000,
       "name": "Winter's Shackles",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -21906,7 +21906,7 @@
       "id": 15710000,
       "name": "Fire Mark",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -35027,14 +35027,14 @@
     },
     {
      "date": "2026-12-23",
-     "cp": 211968,
+     "cp": 211980,
      "il": 3133
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 211968,
+   "cp": 211980,
    "il": 3133,
    "gear": [
     {
@@ -35791,12 +35791,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4.4%",
-      "Block increase +4.4%",
-      "Critical Hit Resist increase +4.4%"
+      "Evasion increase +4.5%",
+      "Block increase +4.5%",
+      "Critical Hit Resist increase +4.5%"
      ],
      "type": "DEX",
-     "value": 44
+     "value": 45
     },
     {
      "name": "Intelligence",
@@ -45814,8 +45814,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-23 21:04 UTC",
+ "updated": "2026-12-23 21:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-23 21:32",
+   "n": "IBrook",
+   "x": "Scales of Punishment +2 → +3"
+  },
+  {
+   "t": "2026-12-23 21:32",
+   "n": "IBrook",
+   "x": "skills up: Fire Mark 17"
+  },
   {
    "t": "2026-12-23 20:03",
    "n": "iAyame",
@@ -47305,16 +47315,6 @@
    "t": "2026-12-18 19:02",
    "n": "DeathRunner",
    "x": "new Afflicted Bakarma Ring +15"
-  },
-  {
-   "t": "2026-12-18 19:02",
-   "n": "DeathRunner",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-18 19:02",
-   "n": "DeathRunner",
-   "x": "skills up: Insignia Explosion 18"
   }
  ]
 }

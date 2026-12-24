@@ -19901,15 +19901,15 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 240009,
-     "il": 3333
+     "cp": 240208,
+     "il": 3334
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 240009,
-   "il": 3333,
+   "cp": 240208,
+   "il": 3334,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20048,7 +20048,7 @@
      "slotPosName": "Helmet",
      "name": "Ancient Spirit Helm",
      "grade": "Epic",
-     "enchantLevel": 15,
+     "enchantLevel": 16,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0050_T05_Helmet.png",
      "max": 20,
      "slots": 5,
@@ -20785,7 +20785,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3333
+     "value": 3334
     }
    ],
    "title": {
@@ -45896,8 +45896,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 16:04 UTC",
+ "updated": "2026-12-24 16:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 16:32",
+   "n": "IBrook",
+   "x": "Ancient Spirit Helm +15 → +16"
+  },
   {
    "t": "2026-12-24 02:02",
    "n": "IBrook",
@@ -47392,11 +47397,6 @@
    "t": "2026-12-19 01:03",
    "n": "IBrook",
    "x": "Soaring Daeva's Bracelet +12 → +15"
-  },
-  {
-   "t": "2026-12-18 23:02",
-   "n": "IBrook",
-   "x": "new Soaring Daeva's Bracelet +12"
   }
  ]
 }

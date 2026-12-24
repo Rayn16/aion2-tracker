@@ -19901,15 +19901,15 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 240643,
-     "il": 3341
+     "cp": 240778,
+     "il": 3346
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 240643,
-   "il": 3341,
+   "cp": 240778,
+   "il": 3346,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20785,7 +20785,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3341
+     "value": 3346
     }
    ],
    "title": {
@@ -20933,8 +20933,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 43,
-      "openPercent": 28,
+      "openNodeCount": 47,
+      "openPercent": 31,
       "totalNodeCount": 152
      }
     ]
@@ -21706,8 +21706,8 @@
      "5|6|Common|0|Block",
      "5|4|Rare|0|Increases Max HP",
      "5|5|Common|0|Accuracy",
-     "5|10|Common|0|Max HP",
-     "5|11|Common|0|Attack",
+     "5|10|Common|1|Max HP",
+     "5|11|Common|1|Attack",
      "5|8|Common|0|Critical Hit",
      "5|9|Legend|0|Endurance",
      "6|15|Rare|0|Defense, Critical Hit",
@@ -21718,7 +21718,7 @@
      "7|5|Legend|0|Restoration Penetration",
      "7|3|Rare|1|Attack, Block",
      "6|5|Common|0|Critical Hit",
-     "6|11|Common|0|Critical Hit Resist",
+     "6|11|Common|1|Critical Hit Resist",
      "6|9|Common|0|Accuracy",
      "8|1|Unique|0|Weapon Damage Tolerance",
      "7|15|Common|0|Accuracy",
@@ -21727,7 +21727,7 @@
      "7|8|Common|1|Attack",
      "7|9|Common|1|Block",
      "7|6|Common|0|Max HP",
-     "7|7|Rare|0|Accuracy, Critical Hit Resist",
+     "7|7|Rare|1|Accuracy, Critical Hit Resist",
      "7|12|Common|1|Block",
      "7|13|Legend|0|Restoration",
      "7|10|Rare|1|Defense, Accuracy",
@@ -35089,14 +35089,14 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 214076,
+     "cp": 215005,
      "il": 3155
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 214076,
+   "cp": 215005,
    "il": 3155,
    "gear": [
     {
@@ -35845,10 +35845,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +7.5%"
+      "Attack increase +8.3%"
      ],
      "type": "STR",
-     "value": 75
+     "value": 83
     },
     {
      "name": "Dexterity",
@@ -37198,7 +37198,7 @@
       "id": 17780000,
       "name": "Earth's Grace",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -45896,8 +45896,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 20:35 UTC",
+ "updated": "2026-12-24 21:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 21:03",
+   "n": "uTril",
+   "x": "skills up: Earth's Grace 18"
+  },
+  {
+   "t": "2026-12-24 21:02",
+   "n": "IBrook",
+   "x": "opened 4 Daevanion nodes"
+  },
   {
    "t": "2026-12-24 20:34",
    "n": "uTril",
@@ -47386,16 +47396,6 @@
   {
    "t": "2026-12-19 01:50",
    "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 01:50",
-   "n": "IBrook",
-   "x": "skills up: Robe of Flame 22"
-  },
-  {
-   "t": "2026-12-19 01:35",
-   "n": "uTril",
    "x": "opened 2 Daevanion nodes"
   }
  ]

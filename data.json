@@ -35089,15 +35089,15 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 211992,
-     "il": 3133
+     "cp": 212253,
+     "il": 3139
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 211992,
-   "il": 3133,
+   "cp": 212253,
+   "il": 3139,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -35985,7 +35985,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3133
+     "value": 3139
     }
    ],
    "title": {
@@ -36133,8 +36133,8 @@
       "id": 77,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 15,
-      "openPercent": 10,
+      "openNodeCount": 17,
+      "openPercent": 11,
       "totalNodeCount": 152
      }
     ]
@@ -36905,8 +36905,8 @@
      "9|9|Rare|0|Attack, Critical Hit Resist",
      "9|8|Common|0|Defense",
      "9|15|Common|0|Block",
-     "9|13|Rare|0|Defense, Accuracy",
-     "9|12|Common|0|Attack",
+     "9|13|Rare|1|Defense, Accuracy",
+     "9|12|Common|1|Attack",
      "11|5|Common|0|Defense",
      "11|4|Rare|0|Attack, Block",
      "11|2|Common|0|Accuracy",
@@ -45896,8 +45896,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 17:35 UTC",
+ "updated": "2026-12-24 17:55 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 17:54",
+   "n": "uTril",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-24 17:33",
    "n": "iAyame",
@@ -47392,11 +47397,6 @@
    "t": "2026-12-19 01:08",
    "n": "uTril",
    "x": "opened 12 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 01:08",
-   "n": "uTril",
-   "x": "skills up: Judgment Thunder 18, Divine Aura 9, Light of Regeneration 17, Healing Light 10 and 3 more"
   }
  ]
 }

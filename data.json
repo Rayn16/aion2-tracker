@@ -19901,15 +19901,15 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 240778,
-     "il": 3346
+     "cp": 240958,
+     "il": 3348
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 240778,
-   "il": 3346,
+   "cp": 240958,
+   "il": 3348,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20785,7 +20785,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3346
+     "value": 3348
     }
    ],
    "title": {
@@ -20933,8 +20933,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 47,
-      "openPercent": 31,
+      "openNodeCount": 49,
+      "openPercent": 32,
       "totalNodeCount": 152
      }
     ]
@@ -21643,9 +21643,9 @@
      "15|15|Unique|0|PvP Damage Tolerance"
     ],
     "67": [
-     "15|8|Unique|1|Weapon Damage Boost",
+     "15|8|Unique|0|Weapon Damage Boost",
      "15|9|Common|0|Critical Hit",
-     "15|7|Common|1|Defense",
+     "15|7|Common|0|Defense",
      "15|13|Legend|0|Restoration",
      "14|15|Common|1|Critical Hit Resist",
      "15|1|Unique|0|Weapon Damage Tolerance",
@@ -21654,11 +21654,11 @@
      "15|5|Common|0|Critical Hit Resist",
      "15|2|Common|0|Accuracy",
      "15|3|Common|0|Critical Hit",
-     "15|14|Common|0|Attack",
+     "15|14|Common|1|Attack",
      "15|15|Unique|1|Weapon Damage Boost",
      "1|11|Common|0|Critical Hit",
-     "1|8|Unique|0|Weapon Damage Boost",
-     "1|9|Common|0|Attack",
+     "1|8|Unique|1|Weapon Damage Boost",
+     "1|9|Common|1|Attack",
      "1|14|Common|0|Block",
      "1|15|Unique|0|Weapon Damage Tolerance",
      "1|12|Rare|0|Attack, Block",
@@ -21668,7 +21668,7 @@
      "1|1|Unique|1|Weapon Damage Boost",
      "1|7|Common|0|Critical Hit Resist",
      "2|11|Common|0|Max HP",
-     "2|9|Common|0|Defense",
+     "2|9|Common|1|Defense",
      "2|10|Common|0|Accuracy",
      "2|15|Common|0|Critical Hit",
      "3|1|Common|1|Max HP",
@@ -21687,19 +21687,19 @@
      "3|4|Rare|0|Defense, Accuracy",
      "3|5|Common|0|Critical Hit",
      "3|2|Rare|1|Defense, Critical Hit",
-     "3|8|Common|0|Block",
-     "3|9|Rare|0|Attack, Critical Hit Resist",
+     "3|8|Common|1|Block",
+     "3|9|Rare|1|Attack, Critical Hit Resist",
      "3|6|Common|0|Defense",
      "4|14|Common|0|Critical Hit Resist",
      "4|12|Common|0|Critical Hit",
      "5|2|Common|1|Defense",
-     "4|6|Rare|0|Attack, Critical Hit Resist",
+     "4|6|Rare|1|Attack, Critical Hit Resist",
      "4|3|Common|0|Accuracy",
      "4|4|Common|0|Critical Hit Resist",
-     "4|7|Common|0|Max HP",
-     "4|8|Common|0|Critical Hit Resist",
+     "4|7|Common|1|Max HP",
+     "4|8|Common|1|Critical Hit Resist",
      "5|14|Common|0|Block",
-     "5|12|Rare|0|Increases Max HP",
+     "5|12|Rare|1|Increases Max HP",
      "6|3|Common|1|Critical Hit Resist",
      "6|1|Legend|0|Restoration",
      "6|2|Common|1|Attack",
@@ -21708,8 +21708,8 @@
      "5|5|Common|0|Accuracy",
      "5|10|Common|1|Max HP",
      "5|11|Common|1|Attack",
-     "5|8|Common|0|Critical Hit",
-     "5|9|Legend|0|Endurance",
+     "5|8|Common|1|Critical Hit",
+     "5|9|Legend|1|Endurance",
      "6|15|Rare|0|Defense, Critical Hit",
      "7|1|Common|0|Accuracy",
      "6|13|Common|0|Defense",
@@ -21718,8 +21718,8 @@
      "7|5|Legend|0|Restoration Penetration",
      "7|3|Rare|1|Attack, Block",
      "6|5|Common|0|Critical Hit",
-     "6|11|Common|1|Critical Hit Resist",
-     "6|9|Common|0|Accuracy",
+     "6|11|Common|0|Critical Hit Resist",
+     "6|9|Common|1|Accuracy",
      "8|1|Unique|0|Weapon Damage Tolerance",
      "7|15|Common|0|Accuracy",
      "8|6|Common|0|Critical Hit",
@@ -21727,7 +21727,7 @@
      "7|8|Common|1|Attack",
      "7|9|Common|1|Block",
      "7|6|Common|0|Max HP",
-     "7|7|Rare|1|Accuracy, Critical Hit Resist",
+     "7|7|Rare|0|Accuracy, Critical Hit Resist",
      "7|12|Common|1|Block",
      "7|13|Legend|0|Restoration",
      "7|10|Rare|1|Defense, Accuracy",
@@ -21745,21 +21745,21 @@
      "10|3|Common|0|Attack",
      "10|1|Rare|0|Attack, Critical Hit Resist",
      "10|2|Common|0|Max HP",
-     "10|7|Common|1|Block",
+     "10|7|Common|0|Block",
      "10|5|Common|0|Critical Hit",
-     "9|10|Common|1|Max HP",
+     "9|10|Common|0|Max HP",
      "9|11|Legend|0|Endurance Penetration",
      "9|8|Common|1|Defense",
-     "9|9|Rare|1|Attack, Critical Hit Resist",
+     "9|9|Rare|0|Attack, Critical Hit Resist",
      "9|15|Common|0|Block",
      "9|12|Common|1|Attack",
      "9|13|Rare|1|Defense, Accuracy",
      "11|4|Rare|0|Attack, Block",
      "11|5|Common|0|Defense",
      "11|2|Common|0|Accuracy",
-     "11|8|Common|1|Critical Hit Resist",
+     "11|8|Common|0|Critical Hit Resist",
      "11|6|Common|0|Max HP",
-     "11|7|Legend|1|Restoration",
+     "11|7|Legend|0|Restoration",
      "10|11|Common|0|Critical Hit Resist",
      "10|15|Legend|0|Endurance",
      "10|13|Common|1|Critical Hit",
@@ -21767,25 +21767,25 @@
      "12|4|Common|0|Critical Hit Resist",
      "12|9|Common|0|Max HP",
      "12|10|Rare|0|Accuracy, Critical Hit Resist",
-     "12|8|Common|1|Critical Hit",
+     "12|8|Common|0|Critical Hit",
      "11|12|Rare|0|Increases Max HP",
      "11|10|Common|0|Block",
      "11|11|Common|0|Accuracy",
      "12|2|Common|0|Critical Hit",
      "11|14|Common|1|Attack",
-     "13|7|Rare|1|Increases Max HP",
+     "13|7|Rare|0|Increases Max HP",
      "13|4|Common|0|Attack",
      "13|5|Legend|0|Restoration Penetration",
      "13|10|Common|0|Attack",
      "13|11|Common|0|Critical Hit Resist",
-     "13|8|Common|1|Accuracy",
-     "12|13|Common|0|Block",
+     "13|8|Common|0|Accuracy",
+     "12|13|Common|1|Block",
      "12|14|Common|1|Accuracy",
-     "12|12|Common|0|Critical Hit",
+     "12|12|Common|1|Critical Hit",
      "13|2|Common|0|Max HP",
      "13|3|Rare|0|Block, Critical Hit",
      "13|1|Legend|0|Endurance Penetration",
-     "14|7|Common|1|Attack",
+     "14|7|Common|0|Attack",
      "14|5|Common|0|Max HP",
      "14|6|Common|0|Block",
      "14|12|Common|0|Defense",
@@ -37303,22 +37303,22 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_041.png",
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_042.png",
       "id": 17420000,
       "name": "Yustiel's Power",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -45896,8 +45896,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 21:05 UTC",
+ "updated": "2026-12-24 21:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 21:33",
+   "n": "uTril",
+   "x": "skills up: Yustiel's Power 20"
+  },
+  {
+   "t": "2026-12-24 21:32",
+   "n": "IBrook",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-24 21:03",
    "n": "uTril",
@@ -47387,16 +47397,6 @@
    "t": "2026-12-19 04:03",
    "n": "uTril",
    "x": "skills up: Power Burst 17"
-  },
-  {
-   "t": "2026-12-19 03:33",
-   "n": "uTril",
-   "x": "new Splendent Ebony Dragon Lord Earrings +14"
-  },
-  {
-   "t": "2026-12-19 01:50",
-   "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
   }
  ]
 }

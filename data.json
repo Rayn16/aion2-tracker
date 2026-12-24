@@ -19901,15 +19901,15 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 240535,
-     "il": 3338
+     "cp": 240641,
+     "il": 3341
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 240535,
-   "il": 3338,
+   "cp": 240641,
+   "il": 3341,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20785,7 +20785,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3338
+     "value": 3341
     }
    ],
    "title": {
@@ -20933,8 +20933,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 41,
-      "openPercent": 27,
+      "openNodeCount": 43,
+      "openPercent": 28,
       "totalNodeCount": 152
      }
     ]
@@ -21747,10 +21747,10 @@
      "10|2|Common|0|Max HP",
      "10|7|Common|1|Block",
      "10|5|Common|0|Critical Hit",
-     "9|10|Common|0|Max HP",
+     "9|10|Common|1|Max HP",
      "9|11|Legend|0|Endurance Penetration",
      "9|8|Common|1|Defense",
-     "9|9|Rare|0|Attack, Critical Hit Resist",
+     "9|9|Rare|1|Attack, Critical Hit Resist",
      "9|15|Common|0|Block",
      "9|12|Common|1|Attack",
      "9|13|Rare|1|Defense, Accuracy",
@@ -31306,14 +31306,14 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 185686,
+     "cp": 185693,
      "il": 2795
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 185686,
+   "cp": 185693,
    "il": 2795,
    "gear": [
     {
@@ -32204,7 +32204,7 @@
     }
    ],
    "title": {
-    "ownedCount": 237,
+    "ownedCount": 238,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -32247,8 +32247,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 77,
-      "ownedPercent": 76,
+      "ownedCount": 78,
+      "ownedPercent": 77,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -35089,15 +35089,15 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 212552,
-     "il": 3147
+     "cp": 213963,
+     "il": 3153
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 212552,
-   "il": 3147,
+   "cp": 213963,
+   "il": 3153,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -35985,7 +35985,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3147
+     "value": 3153
     }
    ],
    "title": {
@@ -36133,8 +36133,8 @@
       "id": 77,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 24,
-      "openPercent": 16,
+      "openNodeCount": 27,
+      "openPercent": 18,
       "totalNodeCount": 152
      }
     ]
@@ -36850,7 +36850,7 @@
      "4|4|Common|0|Critical Hit Resist",
      "4|3|Common|0|Accuracy",
      "4|8|Common|1|Critical Hit Resist",
-     "4|7|Common|0|Max HP",
+     "4|7|Common|1|Max HP",
      "5|14|Common|0|Block",
      "5|12|Rare|0|Increases Max HP",
      "6|3|Common|0|Critical Hit Resist",
@@ -36960,8 +36960,8 @@
      "15|4|Rare|0|Defense, Accuracy",
      "15|3|Common|0|Critical Hit",
      "15|2|Common|0|Accuracy",
-     "15|15|Unique|0|Weapon Damage Boost",
-     "15|14|Common|0|Attack",
+     "15|15|Unique|1|Weapon Damage Boost",
+     "15|14|Common|1|Attack",
      "1|11|Common|0|Critical Hit",
      "1|9|Common|1|Attack",
      "1|8|Unique|1|Weapon Damage Boost",
@@ -37362,16 +37362,16 @@
     "wing": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
-     "id": 40201900,
-     "name": "Dark Veil Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_007A.png",
+     "id": 40200701,
+     "name": "Dramata Nest Wings"
     },
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_004.png",
-     "id": 40400400,
-     "name": "Blue Wave Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
+     "id": 40201900,
+     "name": "Dark Veil Wings"
     }
    },
    "pcId": 32,
@@ -45896,8 +45896,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 19:35 UTC",
+ "updated": "2026-12-24 20:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 20:03",
+   "n": "uTril",
+   "x": "opened 3 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-24 20:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-24 20:02",
+   "n": "IBrook",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-24 19:33",
    "n": "iLen",
@@ -47382,21 +47397,6 @@
    "t": "2026-12-19 01:09",
    "n": "CuteCatty",
    "x": "new Soaring Daeva Helm +10"
-  },
-  {
-   "t": "2026-12-19 01:09",
-   "n": "CuteCatty",
-   "x": "new Soaring Daeva Pauldrons +10"
-  },
-  {
-   "t": "2026-12-19 01:09",
-   "n": "CuteCatty",
-   "x": "opened 10 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 01:09",
-   "n": "CuteCatty",
-   "x": "skills up: Survival Willpower 18"
   }
  ]
 }

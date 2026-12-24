@@ -12078,10 +12078,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2%"
+      "HP increase +2.1%"
      ],
      "type": "CON",
-     "value": 20
+     "value": 21
     },
     {
      "name": "Precision",
@@ -16272,10 +16272,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2%"
+      "HP increase +2.1%"
      ],
      "type": "CON",
-     "value": 20
+     "value": 21
     },
     {
      "name": "Precision",
@@ -29150,14 +29150,14 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 132630,
+     "cp": 138936,
      "il": 2486
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 132630,
+   "cp": 138936,
    "il": 2486,
    "gear": [
     {
@@ -30953,7 +30953,7 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 0,
@@ -30983,7 +30983,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 20
      },
      {
       "acquired": 0,
@@ -45896,8 +45896,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 16:35 UTC",
+ "updated": "2026-12-24 17:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 17:03",
+   "n": "iAyame",
+   "x": "skills up: Earth Punishment 15, Light of Protection 20"
+  },
   {
    "t": "2026-12-24 16:32",
    "n": "IBrook",
@@ -47392,11 +47397,6 @@
    "t": "2026-12-19 01:07",
    "n": "iLen",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 01:03",
-   "n": "IBrook",
-   "x": "Soaring Daeva's Bracelet +12 → +15"
   }
  ]
 }

@@ -32227,7 +32227,7 @@
     }
    ],
    "title": {
-    "ownedCount": 236,
+    "ownedCount": 237,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -32295,8 +32295,8 @@
       "grade": "Unique",
       "id": 23050009,
       "name": "Empty Closet",
-      "ownedCount": 81,
-      "ownedPercent": 78,
+      "ownedCount": 82,
+      "ownedPercent": 79,
       "statList": [
        {
         "desc": "HP +120"
@@ -45919,8 +45919,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 00:18 UTC",
+ "updated": "2026-12-24 00:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 00:33",
+   "n": "iLen",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-23 23:03",
    "n": "uTril",
@@ -47415,11 +47420,6 @@
    "t": "2026-12-18 22:03",
    "n": "CuteCatty",
    "x": "new Leaping Daeva Earrings +10"
-  },
-  {
-   "t": "2026-12-18 22:03",
-   "n": "CuteCatty",
-   "x": "2 new titles"
   }
  ]
 }

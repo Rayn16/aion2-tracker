@@ -19901,14 +19901,14 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 240641,
+     "cp": 240643,
      "il": 3341
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 240641,
+   "cp": 240643,
    "il": 3341,
    "gear": [
     {
@@ -20789,7 +20789,7 @@
     }
    ],
    "title": {
-    "ownedCount": 222,
+    "ownedCount": 223,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -20832,7 +20832,7 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 74,
+      "ownedCount": 75,
       "ownedPercent": 69,
       "statList": [
        {
@@ -35089,15 +35089,15 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 213963,
-     "il": 3153
+     "cp": 214076,
+     "il": 3155
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 213963,
-   "il": 3153,
+   "cp": 214076,
+   "il": 3155,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -35845,10 +35845,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +6.7%"
+      "Attack increase +7.5%"
      ],
      "type": "STR",
-     "value": 67
+     "value": 75
     },
     {
      "name": "Dexterity",
@@ -35985,7 +35985,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3153
+     "value": 3155
     }
    ],
    "title": {
@@ -36133,7 +36133,7 @@
       "id": 77,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 27,
+      "openNodeCount": 28,
       "openPercent": 18,
       "totalNodeCount": 152
      }
@@ -36846,7 +36846,7 @@
      "4|14|Common|0|Critical Hit Resist",
      "4|12|Common|0|Critical Hit",
      "5|2|Common|0|Defense",
-     "4|6|Rare|0|Attack, Critical Hit Resist",
+     "4|6|Rare|1|Attack, Critical Hit Resist",
      "4|4|Common|0|Critical Hit Resist",
      "4|3|Common|0|Accuracy",
      "4|8|Common|1|Critical Hit Resist",
@@ -45896,8 +45896,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 20:04 UTC",
+ "updated": "2026-12-24 20:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 20:34",
+   "n": "uTril",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-24 20:32",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-24 20:03",
    "n": "uTril",
@@ -47387,16 +47397,6 @@
    "t": "2026-12-19 01:35",
    "n": "uTril",
    "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 01:33",
-   "n": "DeathRunner",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 01:09",
-   "n": "CuteCatty",
-   "x": "new Soaring Daeva Helm +10"
   }
  ]
 }

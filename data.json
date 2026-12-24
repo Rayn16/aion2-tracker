@@ -12062,12 +12062,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.4%",
-      "Block increase +3.4%",
-      "Critical Hit Resist increase +3.4%"
+      "Evasion increase +3.7%",
+      "Block increase +3.7%",
+      "Critical Hit Resist increase +3.7%"
      ],
      "type": "DEX",
-     "value": 34
+     "value": 37
     },
     {
      "name": "Intelligence",
@@ -12086,11 +12086,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.4%",
-      "Critical Hit increase +2.4%"
+      "Accuracy increase +2.6%",
+      "Critical Hit increase +2.6%"
      ],
      "type": "AGI",
-     "value": 24
+     "value": 26
     },
     {
      "name": "Willpower",
@@ -16256,12 +16256,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.4%",
-      "Block increase +3.4%",
-      "Critical Hit Resist increase +3.4%"
+      "Evasion increase +3.7%",
+      "Block increase +3.7%",
+      "Critical Hit Resist increase +3.7%"
      ],
      "type": "DEX",
-     "value": 34
+     "value": 37
     },
     {
      "name": "Intelligence",
@@ -16280,11 +16280,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.4%",
-      "Critical Hit increase +2.4%"
+      "Accuracy increase +2.6%",
+      "Critical Hit increase +2.6%"
      ],
      "type": "AGI",
-     "value": 24
+     "value": 26
     },
     {
      "name": "Willpower",
@@ -45919,7 +45919,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 00:35 UTC",
+ "updated": "2026-12-24 01:05 UTC",
  "feed": [
   {
    "t": "2026-12-24 00:33",

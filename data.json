@@ -19901,15 +19901,15 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 240210,
-     "il": 3334
+     "cp": 240535,
+     "il": 3338
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 240210,
-   "il": 3334,
+   "cp": 240535,
+   "il": 3338,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20785,7 +20785,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3334
+     "value": 3338
     }
    ],
    "title": {
@@ -20933,8 +20933,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 40,
-      "openPercent": 26,
+      "openNodeCount": 41,
+      "openPercent": 27,
       "totalNodeCount": 152
      }
     ]
@@ -21643,9 +21643,9 @@
      "15|15|Unique|0|PvP Damage Tolerance"
     ],
     "67": [
-     "15|8|Unique|0|Weapon Damage Boost",
+     "15|8|Unique|1|Weapon Damage Boost",
      "15|9|Common|0|Critical Hit",
-     "15|7|Common|0|Defense",
+     "15|7|Common|1|Defense",
      "15|13|Legend|0|Restoration",
      "14|15|Common|1|Critical Hit Resist",
      "15|1|Unique|0|Weapon Damage Tolerance",
@@ -21746,7 +21746,7 @@
      "10|1|Rare|0|Attack, Critical Hit Resist",
      "10|2|Common|0|Max HP",
      "10|7|Common|1|Block",
-     "10|5|Common|1|Critical Hit",
+     "10|5|Common|0|Critical Hit",
      "9|10|Common|0|Max HP",
      "9|11|Legend|0|Endurance Penetration",
      "9|8|Common|1|Defense",
@@ -31306,14 +31306,14 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 180180,
+     "cp": 185686,
      "il": 2795
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 180180,
+   "cp": 185686,
    "il": 2795,
    "gear": [
     {
@@ -32062,10 +32062,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +6.2%"
+      "Attack increase +7.6%"
      ],
      "type": "STR",
-     "value": 62
+     "value": 76
     },
     {
      "name": "Dexterity",
@@ -33218,7 +33218,7 @@
       "id": 18740000,
       "name": "Inspiring Spell",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -33228,7 +33228,7 @@
       "id": 18750000,
       "name": "Attack Preparation",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -33258,7 +33258,7 @@
       "id": 18780000,
       "name": "Earth's Promise",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -33268,7 +33268,7 @@
       "id": 18790000,
       "name": "Survival Willpower",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -33301,14 +33301,14 @@
       "skillLevel": 20
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_014.png",
       "id": 18140000,
       "name": "Focused Defense",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -35089,14 +35089,14 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 212475,
+     "cp": 212552,
      "il": 3147
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 212475,
+   "cp": 212552,
    "il": 3147,
    "gear": [
     {
@@ -35845,10 +35845,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +6.6%"
+      "Attack increase +6.7%"
      ],
      "type": "STR",
-     "value": 66
+     "value": 67
     },
     {
      "name": "Dexterity",
@@ -45896,8 +45896,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 19:04 UTC",
+ "updated": "2026-12-24 19:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 19:33",
+   "n": "iLen",
+   "x": "skills up: Inspiring Spell 14, Attack Preparation 17, Focused Defense 6"
+  },
+  {
+   "t": "2026-12-24 19:32",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-24 19:03",
    "n": "uTril",
@@ -47387,16 +47397,6 @@
    "t": "2026-12-19 01:09",
    "n": "CuteCatty",
    "x": "skills up: Survival Willpower 18"
-  },
-  {
-   "t": "2026-12-19 01:08",
-   "n": "uTril",
-   "x": "new Soaring Daeva's Bracelet +10"
-  },
-  {
-   "t": "2026-12-19 01:08",
-   "n": "uTril",
-   "x": "Compass of Vigor +0 → +4"
   }
  ]
 }

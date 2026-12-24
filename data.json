@@ -19901,14 +19901,14 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 240208,
+     "cp": 240210,
      "il": 3334
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 240208,
+   "cp": 240210,
    "il": 3334,
    "gear": [
     {
@@ -31306,15 +31306,15 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 178051,
-     "il": 2791
+     "cp": 180180,
+     "il": 2795
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 178051,
-   "il": 2791,
+   "cp": 180180,
+   "il": 2795,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -31586,7 +31586,7 @@
      "slotPosName": "Boots",
      "name": "Nuakum Boots",
      "grade": "Unique",
-     "enchantLevel": 10,
+     "enchantLevel": 14,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
@@ -32086,10 +32086,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +5%"
+      "HP increase +7.1%"
      ],
      "type": "CON",
-     "value": 50
+     "value": 71
     },
     {
      "name": "Precision",
@@ -32200,7 +32200,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2791
+     "value": 2795
     }
    ],
    "title": {
@@ -33218,7 +33218,7 @@
       "id": 18740000,
       "name": "Inspiring Spell",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -35089,15 +35089,15 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 212253,
-     "il": 3139
+     "cp": 212475,
+     "il": 3147
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 212253,
-   "il": 3139,
+   "cp": 212475,
+   "il": 3147,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -35985,7 +35985,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3139
+     "value": 3147
     }
    ],
    "title": {
@@ -36133,8 +36133,8 @@
       "id": 77,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 17,
-      "openPercent": 11,
+      "openNodeCount": 24,
+      "openPercent": 16,
       "totalNodeCount": 152
      }
     ]
@@ -36915,8 +36915,8 @@
      "11|6|Common|0|Max HP",
      "10|11|Common|0|Critical Hit Resist",
      "10|15|Legend|0|Endurance",
-     "10|14|Common|0|Defense",
-     "10|13|Common|0|Critical Hit",
+     "10|14|Common|1|Defense",
+     "10|13|Common|1|Critical Hit",
      "12|4|Common|0|Critical Hit Resist",
      "12|10|Rare|0|Accuracy, Critical Hit Resist",
      "12|9|Common|0|Max HP",
@@ -36925,14 +36925,14 @@
      "11|11|Common|0|Accuracy",
      "11|10|Common|0|Block",
      "12|2|Common|0|Critical Hit",
-     "11|14|Common|0|Attack",
+     "11|14|Common|1|Attack",
      "13|7|Rare|0|Increases Max HP",
      "13|5|Legend|0|Restoration Penetration",
      "13|4|Common|0|Attack",
      "13|11|Common|0|Critical Hit Resist",
      "13|10|Common|0|Attack",
      "13|8|Common|0|Accuracy",
-     "12|14|Common|0|Accuracy",
+     "12|14|Common|1|Accuracy",
      "12|13|Common|0|Block",
      "12|12|Common|0|Critical Hit",
      "13|3|Rare|0|Block, Critical Hit",
@@ -36944,8 +36944,8 @@
      "14|12|Common|0|Defense",
      "14|10|Legend|0|Restoration Penetration",
      "14|9|Common|0|Defense",
-     "13|15|Common|0|Max HP",
-     "13|14|Rare|0|Attack, Block",
+     "13|15|Common|1|Max HP",
+     "13|14|Rare|1|Attack, Block",
      "13|12|Rare|0|Defense, Critical Hit",
      "14|3|Common|0|Defense",
      "14|1|Common|0|Critical Hit Resist",
@@ -36954,7 +36954,7 @@
      "15|7|Common|0|Defense",
      "15|13|Legend|0|Restoration",
      "15|1|Unique|0|Weapon Damage Tolerance",
-     "14|15|Common|0|Critical Hit Resist",
+     "14|15|Common|1|Critical Hit Resist",
      "14|13|Common|0|Block",
      "15|5|Common|0|Critical Hit Resist",
      "15|4|Rare|0|Defense, Accuracy",
@@ -45896,8 +45896,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 18:35 UTC",
+ "updated": "2026-12-24 19:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 19:03",
+   "n": "uTril",
+   "x": "opened 7 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-24 19:03",
+   "n": "iLen",
+   "x": "Nuakum Boots +10 → +14"
+  },
   {
    "t": "2026-12-24 17:54",
    "n": "uTril",
@@ -47387,16 +47397,6 @@
    "t": "2026-12-19 01:08",
    "n": "uTril",
    "x": "Compass of Vigor +0 → +4"
-  },
-  {
-   "t": "2026-12-19 01:08",
-   "n": "uTril",
-   "x": "Bell of Vigor +1 → +4"
-  },
-  {
-   "t": "2026-12-19 01:08",
-   "n": "uTril",
-   "x": "opened 12 Daevanion nodes"
   }
  ]
 }

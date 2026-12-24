@@ -19901,15 +19901,15 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 237413,
-     "il": 3300
+     "cp": 239342,
+     "il": 3318
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 237413,
-   "il": 3300,
+   "cp": 239342,
+   "il": 3318,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -19953,38 +19953,15 @@
     },
     {
      "slotPosName": "SubHand",
-     "name": "Nuakum Guard",
+     "name": "Durvati Guard",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_U_007.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+45",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+8",
-       "Legend"
-      ],
-      [
-       "MP",
-       "+40",
-       "Rare"
-      ],
-      [
-       "Accuracy Bonus",
-       "+9",
-       "Rare"
-      ]
-     ],
+     "stones": [],
      "godSlots": 1,
-     "god": [
-      "Theostone: Sif's Knowledge"
-     ],
+     "god": [],
      "src": [
       "Reward Chest",
       "Expedition",
@@ -20150,32 +20127,32 @@
     },
     {
      "slotPosName": "Gloves",
-     "name": "Nuakum Gloves",
+     "name": "Durvati Gloves",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Gloves.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Critical Hit",
-       "+7",
-       "Rare"
-      ],
-      [
-       "HP",
-       "+100",
+       "Block",
+       "+15",
        "Legend"
       ],
       [
        "Critical Hit Resist",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Attack",
+       "+10",
+       "Unique"
+      ],
+      [
+       "Accuracy Bonus",
        "+10",
        "Legend"
-      ],
-      [
-       "Critical Hit Resist",
-       "+7",
-       "Rare"
       ]
      ],
      "godSlots": 0,
@@ -20670,10 +20647,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +5.7%"
+      "Attack increase +5.9%"
      ],
      "type": "STR",
-     "value": 57
+     "value": 59
     },
     {
      "name": "Dexterity",
@@ -20735,20 +20712,20 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -5.6%",
-      "Endurance Penetration +5.6%"
+      "Cooldown -6%",
+      "Endurance Penetration +6%"
      ],
      "type": "Illusion",
-     "value": 56
+     "value": 60
     },
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +3.9%",
-      "Restoration +3.9%"
+      "HP increase +3.7%",
+      "Restoration +3.7%"
      ],
      "type": "Life",
-     "value": 39
+     "value": 37
     },
     {
      "name": "Time [Siel]",
@@ -20780,20 +20757,20 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -4.5%",
-      "Double Chance +4.5%"
+      "MP Cost -4.9%",
+      "Double Chance +4.9%"
      ],
      "type": "Wisdom",
-     "value": 45
+     "value": 49
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +7.1%",
-      "Endurance +7.1%"
+      "MP increase +7.3%",
+      "Endurance +7.3%"
      ],
      "type": "Destiny",
-     "value": 71
+     "value": 73
     },
     {
      "name": "Space [Israphel]",
@@ -20808,7 +20785,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3300
+     "value": 3318
     }
    ],
    "title": {
@@ -20956,8 +20933,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 36,
-      "openPercent": 24,
+      "openNodeCount": 40,
+      "openPercent": 26,
       "totalNodeCount": 152
      }
     ]
@@ -21790,25 +21767,25 @@
      "12|4|Common|0|Critical Hit Resist",
      "12|9|Common|0|Max HP",
      "12|10|Rare|0|Accuracy, Critical Hit Resist",
-     "12|8|Common|0|Critical Hit",
+     "12|8|Common|1|Critical Hit",
      "11|12|Rare|0|Increases Max HP",
      "11|10|Common|0|Block",
      "11|11|Common|0|Accuracy",
      "12|2|Common|0|Critical Hit",
      "11|14|Common|1|Attack",
-     "13|7|Rare|0|Increases Max HP",
+     "13|7|Rare|1|Increases Max HP",
      "13|4|Common|0|Attack",
      "13|5|Legend|0|Restoration Penetration",
      "13|10|Common|0|Attack",
      "13|11|Common|0|Critical Hit Resist",
-     "13|8|Common|0|Accuracy",
+     "13|8|Common|1|Accuracy",
      "12|13|Common|0|Block",
      "12|14|Common|1|Accuracy",
      "12|12|Common|0|Critical Hit",
      "13|2|Common|0|Max HP",
      "13|3|Rare|0|Block, Critical Hit",
      "13|1|Legend|0|Endurance Penetration",
-     "14|7|Common|0|Attack",
+     "14|7|Common|1|Attack",
      "14|5|Common|0|Max HP",
      "14|6|Common|0|Block",
      "14|12|Common|0|Defense",
@@ -21831,7 +21808,7 @@
       "id": 15210000,
       "name": "Flame Arrow",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -45919,8 +45896,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 01:35 UTC",
+ "updated": "2026-12-24 02:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 02:02",
+   "n": "IBrook",
+   "x": "new Durvati Guard +15"
+  },
+  {
+   "t": "2026-12-24 02:02",
+   "n": "IBrook",
+   "x": "new Durvati Gloves +15"
+  },
+  {
+   "t": "2026-12-24 02:02",
+   "n": "IBrook",
+   "x": "opened 4 Daevanion nodes"
+  },
   {
    "t": "2026-12-24 01:32",
    "n": "IBrook",
@@ -47405,21 +47397,6 @@
    "t": "2026-12-18 23:02",
    "n": "IBrook",
    "x": "new Soaring Daeva's Bracelet +12"
-  },
-  {
-   "t": "2026-12-18 22:33",
-   "n": "CuteCatty",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-18 22:33",
-   "n": "iLen",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-12-18 22:03",
-   "n": "CuteCatty",
-   "x": "new Leaping Daeva Necklace +10"
   }
  ]
 }

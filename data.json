@@ -12086,11 +12086,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.6%",
-      "Critical Hit increase +2.6%"
+      "Accuracy increase +2.8%",
+      "Critical Hit increase +2.8%"
      ],
      "type": "AGI",
-     "value": 26
+     "value": 28
     },
     {
      "name": "Willpower",
@@ -16280,11 +16280,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.6%",
-      "Critical Hit increase +2.6%"
+      "Accuracy increase +2.8%",
+      "Critical Hit increase +2.8%"
      ],
      "type": "AGI",
-     "value": 26
+     "value": 28
     },
     {
      "name": "Willpower",
@@ -19901,14 +19901,14 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 237607,
+     "cp": 237413,
      "il": 3300
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 237607,
+   "cp": 237413,
    "il": 3300,
    "gear": [
     {
@@ -20812,7 +20812,7 @@
     }
    ],
    "title": {
-    "ownedCount": 221,
+    "ownedCount": 222,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -20855,8 +20855,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 73,
-      "ownedPercent": 68,
+      "ownedCount": 74,
+      "ownedPercent": 69,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -45919,8 +45919,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 01:05 UTC",
+ "updated": "2026-12-24 01:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 01:32",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-24 00:33",
    "n": "iLen",
@@ -47415,11 +47420,6 @@
    "t": "2026-12-18 22:03",
    "n": "CuteCatty",
    "x": "new Leaping Daeva Necklace +10"
-  },
-  {
-   "t": "2026-12-18 22:03",
-   "n": "CuteCatty",
-   "x": "new Leaping Daeva Earrings +10"
   }
  ]
 }

@@ -29150,14 +29150,14 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 138936,
+     "cp": 140536,
      "il": 2486
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 138936,
+   "cp": 140536,
    "il": 2486,
    "gear": [
     {
@@ -29522,10 +29522,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +2.5%"
+      "Attack increase +2.6%"
      ],
      "type": "STR",
-     "value": 25
+     "value": 26
     },
     {
      "name": "Dexterity",
@@ -30933,7 +30933,7 @@
       "id": 17430000,
       "name": "Prayer of Amplification",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -30953,7 +30953,7 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 0,
@@ -31306,14 +31306,14 @@
     },
     {
      "date": "2026-12-24",
-     "cp": 178002,
+     "cp": 178051,
      "il": 2791
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 178002,
+   "cp": 178051,
    "il": 2791,
    "gear": [
     {
@@ -32062,10 +32062,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +6.1%"
+      "Attack increase +6.2%"
      ],
      "type": "STR",
-     "value": 61
+     "value": 62
     },
     {
      "name": "Dexterity",
@@ -45896,8 +45896,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-24 17:05 UTC",
+ "updated": "2026-12-24 17:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-24 17:33",
+   "n": "iAyame",
+   "x": "skills up: Prayer of Amplification 15"
+  },
   {
    "t": "2026-12-24 17:03",
    "n": "iAyame",
@@ -47392,11 +47397,6 @@
    "t": "2026-12-19 01:08",
    "n": "uTril",
    "x": "skills up: Judgment Thunder 18, Divine Aura 9, Light of Regeneration 17, Healing Light 10 and 3 more"
-  },
-  {
-   "t": "2026-12-19 01:07",
-   "n": "iLen",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

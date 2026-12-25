@@ -19946,15 +19946,15 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 245441,
-     "il": 3392
+     "cp": 245672,
+     "il": 3393
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 245441,
-   "il": 3392,
+   "cp": 245672,
+   "il": 3393,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20512,7 +20512,7 @@
      "slotPosName": "Bracelet2",
      "name": "Abyssal Bracelet",
      "grade": "Unique",
-     "enchantLevel": 13,
+     "enchantLevel": 14,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_n_02.png",
      "max": 15,
      "slots": 4,
@@ -20850,7 +20850,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3392
+     "value": 3393
     }
    ],
    "title": {
@@ -22003,7 +22003,7 @@
       "id": 15720000,
       "name": "Robe of Earth",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -22043,7 +22043,7 @@
       "id": 15770000,
       "name": "Grace of Resistance",
       "needLevel": 1,
-      "skillLevel": 6
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -46176,8 +46176,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 02:04 UTC",
+ "updated": "2026-12-25 02:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-25 02:32",
+   "n": "IBrook",
+   "x": "Abyssal Bracelet +13 → +14"
+  },
+  {
+   "t": "2026-12-25 02:32",
+   "n": "IBrook",
+   "x": "skills up: Robe of Earth 15"
+  },
   {
    "t": "2026-12-25 02:03",
    "n": "iLen",
@@ -47667,16 +47677,6 @@
    "t": "2026-12-19 14:33",
    "n": "iAyame",
    "x": "Clash Rune +0 → +6"
-  },
-  {
-   "t": "2026-12-19 14:33",
-   "n": "iAyame",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 14:33",
-   "n": "iAyame",
-   "x": "skills up: Empyrean Lord's Grace 6, Earth Punishment 1"
   }
  ]
 }

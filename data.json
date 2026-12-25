@@ -12108,10 +12108,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.1%"
+      "HP increase +2.2%"
      ],
      "type": "CON",
-     "value": 21
+     "value": 22
     },
     {
      "name": "Precision",
@@ -16312,10 +16312,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.1%"
+      "HP increase +2.2%"
      ],
      "type": "CON",
-     "value": 21
+     "value": 22
     },
     {
      "name": "Precision",
@@ -19946,14 +19946,14 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 245105,
+     "cp": 245048,
      "il": 3391
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 245105,
+   "cp": 245048,
    "il": 3391,
    "gear": [
     {
@@ -21993,7 +21993,7 @@
       "id": 15710000,
       "name": "Fire Mark",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -31401,14 +31401,14 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 185998,
+     "cp": 187063,
      "il": 2806
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 185998,
+   "cp": 187063,
    "il": 2806,
    "gear": [
     {
@@ -32222,20 +32222,20 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -0.7%",
-      "Endurance Penetration +0.7%"
+      "Cooldown -1.1%",
+      "Endurance Penetration +1.1%"
      ],
      "type": "Illusion",
-     "value": 7
+     "value": 11
     },
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +4%",
-      "Restoration +4%"
+      "HP increase +4.4%",
+      "Restoration +4.4%"
      ],
      "type": "Life",
-     "value": 40
+     "value": 44
     },
     {
      "name": "Time [Siel]",
@@ -32267,11 +32267,11 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -3.1%",
-      "Double Chance +3.1%"
+      "MP Cost -3.5%",
+      "Double Chance +3.5%"
      ],
      "type": "Wisdom",
-     "value": 31
+     "value": 35
     },
     {
      "name": "Destiny [Marchutan]",
@@ -33672,9 +33672,9 @@
     "wing": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
-     "id": 40201900,
-     "name": "Dark Veil Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_007A.png",
+     "id": 40200701,
+     "name": "Dramata Nest Wings"
     },
     "wingSkin": {
      "enchantLevel": 0,
@@ -46176,8 +46176,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 00:34 UTC",
+ "updated": "2026-12-25 01:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-25 01:02",
+   "n": "IBrook",
+   "x": "skills up: Fire Mark 18"
+  },
   {
    "t": "2026-12-25 00:11",
    "n": "iLen",
@@ -47672,11 +47677,6 @@
    "t": "2026-12-19 11:03",
    "n": "CuteCatty",
    "x": "new Soaring Daeva Greaves +10"
-  },
-  {
-   "t": "2026-12-19 11:03",
-   "n": "CuteCatty",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

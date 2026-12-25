@@ -19946,14 +19946,14 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 245488,
+     "cp": 245556,
      "il": 3393
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 245488,
+   "cp": 245556,
    "il": 3393,
    "gear": [
     {
@@ -20744,11 +20744,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.4%",
-      "Critical Hit increase +0.4%"
+      "Accuracy increase +0.5%",
+      "Critical Hit increase +0.5%"
      ],
      "type": "AGI",
-     "value": 4
+     "value": 5
     },
     {
      "name": "Willpower",
@@ -22822,11 +22822,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.4%",
-      "Critical Hit increase +0.4%"
+      "Accuracy increase +0.5%",
+      "Critical Hit increase +0.5%"
      ],
      "type": "AGI",
-     "value": 4
+     "value": 5
     },
     {
      "name": "Willpower",
@@ -46176,7 +46176,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 17:34 UTC",
+ "updated": "2026-12-25 18:05 UTC",
  "feed": [
   {
    "t": "2026-12-25 16:33",

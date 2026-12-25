@@ -19946,15 +19946,15 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 245093,
-     "il": 3391
+     "cp": 245441,
+     "il": 3392
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 245093,
-   "il": 3391,
+   "cp": 245441,
+   "il": 3392,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20671,7 +20671,7 @@
      "slotPosName": "Arcana4",
      "name": "Bell of Punishment",
      "grade": "Unique",
-     "enchantLevel": 3,
+     "enchantLevel": 4,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png",
      "max": 5,
      "slots": 0,
@@ -20744,11 +20744,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.3%",
-      "Critical Hit increase +0.3%"
+      "Accuracy increase +0.4%",
+      "Critical Hit increase +0.4%"
      ],
      "type": "AGI",
-     "value": 3
+     "value": 4
     },
     {
      "name": "Willpower",
@@ -20804,11 +20804,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +10.7%",
-      "Perfect Resist +10.7%"
+      "Attack increase +10.9%",
+      "Perfect Resist +10.9%"
      ],
      "type": "Destruction",
-     "value": 107
+     "value": 109
     },
     {
      "name": "Death [Triniel]",
@@ -20850,7 +20850,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3391
+     "value": 3392
     }
    ],
    "title": {
@@ -22013,7 +22013,7 @@
       "id": 15730000,
       "name": "Cold Snap",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -22501,15 +22501,15 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 31262,
-     "il": 512
+     "cp": 37212,
+     "il": 531
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 32,
-   "cp": 31262,
-   "il": 512,
+   "cp": 37212,
+   "il": 531,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -22822,11 +22822,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.3%",
-      "Critical Hit increase +0.3%"
+      "Accuracy increase +0.4%",
+      "Critical Hit increase +0.4%"
      ],
      "type": "AGI",
-     "value": 3
+     "value": 4
     },
     {
      "name": "Willpower",
@@ -22916,11 +22916,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 512
+     "value": 531
     }
    ],
    "title": {
-    "ownedCount": 109,
+    "ownedCount": 112,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -22935,8 +22935,8 @@
       "grade": "Legend",
       "id": 23010019,
       "name": "Varian to the Bone",
-      "ownedCount": 30,
-      "ownedPercent": 29,
+      "ownedCount": 32,
+      "ownedPercent": 31,
       "statList": [
        {
         "desc": "Back Attack Critical Hit +10"
@@ -22960,8 +22960,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 38,
-      "ownedPercent": 35,
+      "ownedCount": 39,
+      "ownedPercent": 36,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -23025,8 +23025,8 @@
       "id": 33,
       "name": "Vaizel",
       "open": 1,
-      "openNodeCount": 4,
-      "openPercent": 5,
+      "openNodeCount": 17,
+      "openPercent": 19,
       "totalNodeCount": 88
      },
      {
@@ -23252,24 +23252,24 @@
     ],
     "33": [
      "3|7|Common|0|Critical Hit Resist",
-     "3|9|Common|0|Attack",
+     "3|9|Common|1|Attack",
      "3|8|Legend|0|Skill Level Up - Arrow Scattershot",
      "3|3|Unique|0|Critical Damage Boost",
      "3|5|Rare|0|Skill Level Up - Vigilant Eye",
      "3|4|Common|0|Critical Hit Resist",
-     "3|11|Common|0|Critical Hit Resist",
-     "3|10|Rare|0|Skill Level Up - Wind Vigor",
-     "3|13|Unique|0|Critical Damage Tolerance",
-     "3|12|Common|0|Max HP",
+     "3|11|Common|1|Critical Hit Resist",
+     "3|10|Rare|1|Skill Level Up - Wind Vigor",
+     "3|13|Unique|1|Critical Damage Tolerance",
+     "3|12|Common|1|Max HP",
      "4|7|Common|0|Max MP",
-     "4|9|Common|0|Defense",
+     "4|9|Common|1|Defense",
      "4|3|Common|0|Critical Hit",
      "4|6|Common|0|Critical Hit",
      "4|5|Common|0|Attack",
      "5|3|Common|0|Defense",
      "4|11|Common|0|Defense",
      "4|13|Common|0|Max MP",
-     "5|9|Common|0|Max MP",
+     "5|9|Common|1|Max MP",
      "5|8|Common|0|Critical Hit",
      "5|11|Legend|0|Skill Level Up - Explosion Trap",
      "5|10|Common|0|Max HP",
@@ -23305,17 +23305,17 @@
      "9|3|Common|0|Critical Hit Resist",
      "9|13|Common|0|Defense",
      "9|12|Common|0|Max HP",
-     "9|9|Common|0|Max MP",
-     "9|8|Common|0|Defense",
+     "9|9|Common|1|Max MP",
+     "9|8|Common|1|Defense",
      "9|11|Common|0|Attack",
      "9|10|Rare|0|Skill Level Up - Hunter's Soul",
      "10|7|Rare|0|Skill Level Up - Unyielding Resolve",
      "10|4|Common|0|Critical Hit",
-     "10|9|Common|0|Critical Hit Resist",
+     "10|9|Common|1|Critical Hit Resist",
      "10|12|Common|0|Critical Hit",
      "11|7|Common|0|Max HP",
      "11|6|Common|0|Critical Hit Resist",
-     "11|9|Legend|0|Skill Level Up - Marking Shot",
+     "11|9|Legend|1|Skill Level Up - Marking Shot",
      "11|8|Common|0|Max MP",
      "11|3|Rare|0|Skill Level Up - Rooting Eye",
      "11|5|Legend|0|Skill Level Up - Tempest Shot",
@@ -23324,8 +23324,8 @@
      "11|13|Common|0|Attack",
      "11|12|Legend|0|Skill Level Up - Burst Arrow",
      "12|7|Common|0|Attack",
-     "12|10|Common|0|Critical Hit Resist",
-     "12|9|Common|0|Max HP",
+     "12|10|Common|1|Critical Hit Resist",
+     "12|9|Common|1|Max HP",
      "12|3|Common|0|Max HP",
      "12|5|Common|0|Attack",
      "13|3|Unique|0|Critical Damage Tolerance",
@@ -23382,7 +23382,7 @@
       "id": 14090000,
       "name": "Marking Shot",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -23392,7 +23392,7 @@
       "id": 14050000,
       "name": "Drill Dart",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -23402,7 +23402,7 @@
       "id": 14330000,
       "name": "Arrow Scattershot",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -23412,7 +23412,7 @@
       "id": 14110000,
       "name": "Gale Arrow",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -23422,7 +23422,7 @@
       "id": 14170000,
       "name": "Explosion Trap",
       "needLevel": 1,
-      "skillLevel": 7
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -23432,7 +23432,7 @@
       "id": 14080000,
       "name": "Burst Arrow",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -23442,7 +23442,7 @@
       "id": 14070000,
       "name": "Suppressing Arrow",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -23452,7 +23452,7 @@
       "id": 14010000,
       "name": "Deadshot",
       "needLevel": 1,
-      "skillLevel": 3
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -23462,7 +23462,7 @@
       "id": 14260000,
       "name": "Defiance",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 7
      },
      {
       "acquired": 1,
@@ -23492,7 +23492,7 @@
       "id": 14730000,
       "name": "Wind Vigor",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -23502,7 +23502,7 @@
       "id": 14740000,
       "name": "Focused Eye",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -23512,7 +23512,7 @@
       "id": 14750000,
       "name": "Hunter's Resolve",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -29240,14 +29240,14 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 140536,
+     "cp": 140645,
      "il": 2486
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 140536,
+   "cp": 140645,
    "il": 2486,
    "gear": [
     {
@@ -31401,15 +31401,15 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 187767,
-     "il": 2814
+     "cp": 187809,
+     "il": 2815
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 187767,
-   "il": 2814,
+   "cp": 187809,
+   "il": 2815,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -32295,7 +32295,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2814
+     "value": 2815
     }
    ],
    "title": {
@@ -32443,7 +32443,7 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 13,
+      "openNodeCount": 14,
       "openPercent": 9,
       "totalNodeCount": 152
      }
@@ -33295,7 +33295,7 @@
      "13|14|Rare|0|Attack, Block",
      "15|13|Legend|0|Restoration",
      "15|7|Common|1|Defense",
-     "15|9|Common|0|Critical Hit",
+     "15|9|Common|1|Critical Hit",
      "15|8|Unique|1|Weapon Damage Boost",
      "15|3|Common|0|Critical Hit",
      "15|2|Common|0|Accuracy",
@@ -46176,8 +46176,38 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 01:34 UTC",
+ "updated": "2026-12-25 02:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-25 02:03",
+   "n": "iLen",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-25 02:02",
+   "n": "IShanks",
+   "x": "3 new titles"
+  },
+  {
+   "t": "2026-12-25 02:02",
+   "n": "IShanks",
+   "x": "opened 13 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-25 02:02",
+   "n": "IShanks",
+   "x": "skills up: Marking Shot 11, Drill Dart 11, Arrow Scattershot 11, Gale Arrow 11 and 8 more"
+  },
+  {
+   "t": "2026-12-25 02:02",
+   "n": "IBrook",
+   "x": "Bell of Punishment +3 → +4"
+  },
+  {
+   "t": "2026-12-25 02:02",
+   "n": "IBrook",
+   "x": "skills up: Cold Snap 16"
+  },
   {
    "t": "2026-12-25 01:33",
    "n": "iLen",
@@ -47647,36 +47677,6 @@
    "t": "2026-12-19 14:33",
    "n": "iAyame",
    "x": "skills up: Empyrean Lord's Grace 6, Earth Punishment 1"
-  },
-  {
-   "t": "2026-12-19 14:03",
-   "n": "CuteCatty",
-   "x": "new Soaring Daeva Guard +15"
-  },
-  {
-   "t": "2026-12-19 14:03",
-   "n": "CuteCatty",
-   "x": "opened 10 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 14:03",
-   "n": "uTril",
-   "x": "new Soaring Daeva Boots +12"
-  },
-  {
-   "t": "2026-12-19 13:33",
-   "n": "iLen",
-   "x": "new Scales of Punishment +0"
-  },
-  {
-   "t": "2026-12-19 13:33",
-   "n": "iLen",
-   "x": "skills up: Onslaught 18, Wave Blow 4, Blessing of Life 16, Earth's Promise 18"
-  },
-  {
-   "t": "2026-12-19 13:32",
-   "n": "IBrook",
-   "x": "skills up: Hellfire 21"
   }
  ]
 }

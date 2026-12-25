@@ -19946,14 +19946,14 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 245672,
+     "cp": 245488,
      "il": 3393
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 245672,
+   "cp": 245488,
    "il": 3393,
    "gear": [
     {
@@ -22003,7 +22003,7 @@
       "id": 15720000,
       "name": "Robe of Earth",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -46176,7 +46176,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 17:05 UTC",
+ "updated": "2026-12-25 17:34 UTC",
  "feed": [
   {
    "t": "2026-12-25 16:33",

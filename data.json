@@ -29240,14 +29240,14 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 140651,
+     "cp": 140711,
      "il": 2486
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 140651,
+   "cp": 140711,
    "il": 2486,
    "gear": [
     {
@@ -29754,7 +29754,7 @@
     }
    ],
    "title": {
-    "ownedCount": 193,
+    "ownedCount": 194,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -29822,8 +29822,8 @@
       "grade": "Unique",
       "id": 23050009,
       "name": "Empty Closet",
-      "ownedCount": 66,
-      "ownedPercent": 63,
+      "ownedCount": 67,
+      "ownedPercent": 64,
       "statList": [
        {
         "desc": "HP +120"
@@ -46176,8 +46176,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 16:05 UTC",
+ "updated": "2026-12-25 16:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-25 16:33",
+   "n": "iAyame",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-25 07:33",
    "n": "uTril",
@@ -47672,11 +47677,6 @@
    "t": "2026-12-19 15:03",
    "n": "iAyame",
    "x": "new Ritual Diamond Earrings +0"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "new Incomplete Test Subject Ring +0"
   }
  ]
 }

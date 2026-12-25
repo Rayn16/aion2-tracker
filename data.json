@@ -35349,15 +35349,15 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 215007,
-     "il": 3155
+     "cp": 215260,
+     "il": 3157
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 215007,
-   "il": 3155,
+   "cp": 215260,
+   "il": 3157,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -36245,7 +36245,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3155
+     "value": 3157
     }
    ],
    "title": {
@@ -36393,8 +36393,8 @@
       "id": 77,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 28,
-      "openPercent": 18,
+      "openNodeCount": 30,
+      "openPercent": 20,
       "totalNodeCount": 152
      }
     ]
@@ -37250,12 +37250,12 @@
      "4|2|Common|0|Block",
      "3|15|Legend|0|Restoration Penetration",
      "3|14|Common|0|Max HP",
-     "3|5|Common|0|Critical Hit",
+     "3|5|Common|1|Critical Hit",
      "3|4|Rare|0|Defense, Accuracy",
      "3|2|Rare|0|Defense, Critical Hit",
      "3|9|Rare|1|Attack, Critical Hit Resist",
      "3|8|Common|1|Block",
-     "3|6|Common|0|Defense"
+     "3|6|Common|1|Defense"
     ]
    },
    "skill": {
@@ -37608,7 +37608,7 @@
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 2
      }
     ]
    },
@@ -46176,8 +46176,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 05:34 UTC",
+ "updated": "2026-12-25 06:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-25 06:03",
+   "n": "uTril",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-25 06:03",
+   "n": "uTril",
+   "x": "skills up: Noble Aura 2"
+  },
   {
    "t": "2026-12-25 02:32",
    "n": "IBrook",
@@ -47667,16 +47677,6 @@
    "t": "2026-12-19 15:03",
    "n": "iAyame",
    "x": "skills up: Condemnation 9, Healing Enhancement 5, Prayer of Concentration 6, Earth Punishment 5 and 1 more"
-  },
-  {
-   "t": "2026-12-19 14:33",
-   "n": "iAyame",
-   "x": "Clash Rune +0 → +5"
-  },
-  {
-   "t": "2026-12-19 14:33",
-   "n": "iAyame",
-   "x": "Clash Rune +0 → +6"
   }
  ]
 }

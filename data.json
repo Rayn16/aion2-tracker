@@ -19946,14 +19946,14 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 245087,
+     "cp": 245105,
      "il": 3391
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 245087,
+   "cp": 245105,
    "il": 3391,
    "gear": [
     {
@@ -20744,11 +20744,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.2%",
-      "Critical Hit increase +0.2%"
+      "Accuracy increase +0.3%",
+      "Critical Hit increase +0.3%"
      ],
      "type": "AGI",
-     "value": 2
+     "value": 3
     },
     {
      "name": "Willpower",
@@ -22822,11 +22822,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.2%",
-      "Critical Hit increase +0.2%"
+      "Accuracy increase +0.3%",
+      "Critical Hit increase +0.3%"
      ],
      "type": "AGI",
-     "value": 2
+     "value": 3
     },
     {
      "name": "Willpower",
@@ -33613,7 +33613,7 @@
      {
       "acquired": 0,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_017.png",
       "id": 18170000,
       "name": "Healing Touch",
@@ -46176,7 +46176,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 00:18 UTC",
+ "updated": "2026-12-25 00:34 UTC",
  "feed": [
   {
    "t": "2026-12-25 00:11",

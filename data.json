@@ -35349,14 +35349,14 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 215260,
+     "cp": 196560,
      "il": 3157
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 215260,
+   "cp": 196560,
    "il": 3157,
    "gear": [
     {
@@ -37488,7 +37488,7 @@
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -37498,7 +37498,7 @@
       "id": 17290000,
       "name": "Absolution",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -37508,7 +37508,7 @@
       "id": 17160000,
       "name": "Benevolence",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -37553,7 +37553,7 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_019.png",
       "id": 17190000,
       "name": "Root",
@@ -37563,12 +37563,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_041.png",
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -37578,7 +37578,7 @@
       "id": 17420000,
       "name": "Yustiel's Power",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -37591,14 +37591,14 @@
       "skillLevel": 0
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
       "id": 17700000,
       "name": "Assault Mark",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -37608,7 +37608,7 @@
       "id": 17440000,
       "name": "Noble Aura",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 20
      }
     ]
    },
@@ -46176,8 +46176,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 06:05 UTC",
+ "updated": "2026-12-25 06:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-25 06:33",
+   "n": "uTril",
+   "x": "skills up: Power Burst 20, Light of Protection 20, Assault Mark 2, Noble Aura 20"
+  },
   {
    "t": "2026-12-25 06:03",
    "n": "uTril",
@@ -47672,11 +47677,6 @@
    "t": "2026-12-19 15:03",
    "n": "iAyame",
    "x": "2 new titles"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "skills up: Condemnation 9, Healing Enhancement 5, Prayer of Concentration 6, Earth Punishment 5 and 1 more"
   }
  ]
 }

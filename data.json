@@ -19946,15 +19946,15 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 245987,
-     "il": 3399
+     "cp": 246184,
+     "il": 3402
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 245987,
-   "il": 3399,
+   "cp": 246184,
+   "il": 3402,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20512,7 +20512,7 @@
      "slotPosName": "Bracelet2",
      "name": "Abyssal Bracelet",
      "grade": "Unique",
-     "enchantLevel": 14,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_n_02.png",
      "max": 15,
      "slots": 4,
@@ -20850,7 +20850,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3399
+     "value": 3402
     }
    ],
    "title": {
@@ -20998,8 +20998,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 51,
-      "openPercent": 34,
+      "openNodeCount": 53,
+      "openPercent": 35,
       "totalNodeCount": 152
      }
     ]
@@ -21771,8 +21771,8 @@
      "5|6|Common|0|Block",
      "5|4|Rare|0|Increases Max HP",
      "5|5|Common|0|Accuracy",
-     "5|10|Common|0|Max HP",
-     "5|11|Common|0|Attack",
+     "5|10|Common|1|Max HP",
+     "5|11|Common|1|Attack",
      "5|8|Common|1|Critical Hit",
      "5|9|Legend|1|Endurance",
      "6|15|Rare|0|Defense, Critical Hit",
@@ -31401,15 +31401,15 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 188184,
-     "il": 2815
+     "cp": 188210,
+     "il": 2821
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 188184,
-   "il": 2815,
+   "cp": 188210,
+   "il": 2821,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -32295,7 +32295,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2815
+     "value": 2821
     }
    ],
    "title": {
@@ -32443,8 +32443,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 14,
-      "openPercent": 9,
+      "openNodeCount": 16,
+      "openPercent": 11,
       "totalNodeCount": 152
      }
     ]
@@ -33228,10 +33228,10 @@
      "7|7|Rare|0|Accuracy, Critical Hit Resist",
      "7|6|Common|0|Max HP",
      "7|9|Common|0|Block",
-     "7|8|Common|1|Attack",
+     "7|8|Common|0|Attack",
      "9|5|Common|0|Max HP",
      "9|4|Common|0|Accuracy",
-     "9|7|Common|1|Accuracy",
+     "9|7|Common|0|Accuracy",
      "9|6|Rare|0|Defense, Critical Hit",
      "9|1|Common|0|Block",
      "8|15|Unique|0|Weapon Damage Tolerance",
@@ -33240,61 +33240,61 @@
      "8|8|Start|1|Marchutan - Start",
      "8|10|Common|0|Critical Hit Resist",
      "10|5|Common|0|Critical Hit",
-     "10|7|Common|1|Block",
+     "10|7|Common|0|Block",
      "10|2|Common|0|Max HP",
      "10|1|Rare|0|Attack, Critical Hit Resist",
      "10|3|Common|0|Attack",
      "9|13|Rare|0|Defense, Accuracy",
      "9|12|Common|0|Attack",
      "9|15|Common|0|Block",
-     "9|9|Rare|0|Attack, Critical Hit Resist",
+     "9|9|Rare|1|Attack, Critical Hit Resist",
      "9|8|Common|1|Defense",
-     "9|11|Legend|0|Endurance Penetration",
-     "9|10|Common|0|Max HP",
-     "11|7|Legend|1|Restoration",
+     "9|11|Legend|1|Endurance Penetration",
+     "9|10|Common|1|Max HP",
+     "11|7|Legend|0|Restoration",
      "11|6|Common|0|Max HP",
-     "11|8|Common|1|Critical Hit Resist",
+     "11|8|Common|0|Critical Hit Resist",
      "11|2|Common|0|Accuracy",
      "11|5|Common|0|Defense",
      "11|4|Rare|0|Attack, Block",
      "10|14|Common|0|Defense",
      "10|13|Common|0|Critical Hit",
      "10|15|Legend|0|Endurance",
-     "10|11|Common|0|Critical Hit Resist",
-     "12|8|Common|1|Critical Hit",
-     "12|10|Rare|0|Accuracy, Critical Hit Resist",
-     "12|9|Common|1|Max HP",
+     "10|11|Common|1|Critical Hit Resist",
+     "12|8|Common|0|Critical Hit",
+     "12|10|Rare|1|Accuracy, Critical Hit Resist",
+     "12|9|Common|0|Max HP",
      "12|4|Common|0|Critical Hit Resist",
      "11|14|Common|0|Attack",
      "12|2|Common|0|Critical Hit",
-     "11|11|Common|0|Accuracy",
-     "11|10|Common|0|Block",
-     "11|12|Rare|0|Increases Max HP",
-     "13|8|Common|1|Accuracy",
+     "11|11|Common|1|Accuracy",
+     "11|10|Common|1|Block",
+     "11|12|Rare|1|Increases Max HP",
+     "13|8|Common|0|Accuracy",
      "13|11|Common|0|Critical Hit Resist",
-     "13|10|Common|0|Attack",
+     "13|10|Common|1|Attack",
      "13|5|Legend|0|Restoration Penetration",
      "13|4|Common|0|Attack",
-     "13|7|Rare|1|Increases Max HP",
+     "13|7|Rare|0|Increases Max HP",
      "13|1|Legend|0|Endurance Penetration",
      "13|3|Rare|0|Block, Critical Hit",
      "13|2|Common|0|Max HP",
-     "12|12|Common|0|Critical Hit",
+     "12|12|Common|1|Critical Hit",
      "12|14|Common|0|Accuracy",
-     "12|13|Common|0|Block",
-     "14|10|Legend|0|Restoration Penetration",
-     "14|9|Common|0|Defense",
+     "12|13|Common|1|Block",
+     "14|10|Legend|1|Restoration Penetration",
+     "14|9|Common|1|Defense",
      "14|12|Common|0|Defense",
      "14|6|Common|0|Block",
      "14|5|Common|0|Max HP",
-     "14|7|Common|1|Attack",
+     "14|7|Common|0|Attack",
      "14|1|Common|0|Critical Hit Resist",
      "14|3|Common|0|Defense",
      "13|12|Rare|0|Defense, Critical Hit",
      "13|15|Common|0|Max HP",
      "13|14|Rare|0|Attack, Block",
      "15|13|Legend|0|Restoration",
-     "15|7|Common|1|Defense",
+     "15|7|Common|0|Defense",
      "15|9|Common|1|Critical Hit",
      "15|8|Unique|1|Weapon Damage Boost",
      "15|3|Common|0|Critical Hit",
@@ -46176,8 +46176,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 19:05 UTC",
+ "updated": "2026-12-25 19:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-25 19:33",
+   "n": "iLen",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-25 19:32",
+   "n": "IBrook",
+   "x": "Abyssal Bracelet +14 → +15"
+  },
+  {
+   "t": "2026-12-25 19:32",
+   "n": "IBrook",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-25 19:03",
    "n": "iLen",
@@ -47662,21 +47677,6 @@
    "t": "2026-12-19 15:03",
    "n": "iAyame",
    "x": "new Chaser Boots +0"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "new Phantasm Cloak +0"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "new Ritual Ruby Necklace +0"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "new Ritual Diamond Earrings +0"
   }
  ]
 }

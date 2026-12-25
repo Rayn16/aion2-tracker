@@ -12116,11 +12116,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.8%",
-      "Critical Hit increase +2.8%"
+      "Accuracy increase +3%",
+      "Critical Hit increase +3%"
      ],
      "type": "AGI",
-     "value": 28
+     "value": 30
     },
     {
      "name": "Willpower",
@@ -16320,11 +16320,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.8%",
-      "Critical Hit increase +2.8%"
+      "Accuracy increase +3%",
+      "Critical Hit increase +3%"
      ],
      "type": "AGI",
-     "value": 28
+     "value": 30
     },
     {
      "name": "Willpower",
@@ -19946,14 +19946,14 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 245048,
+     "cp": 245093,
      "il": 3391
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 245048,
+   "cp": 245093,
    "il": 3391,
    "gear": [
     {
@@ -22043,7 +22043,7 @@
       "id": 15770000,
       "name": "Grace of Resistance",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -22501,15 +22501,15 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 28912,
-     "il": 498
+     "cp": 31262,
+     "il": 512
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 32,
-   "cp": 28912,
-   "il": 498,
+   "cp": 31262,
+   "il": 512,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -22664,17 +22664,17 @@
     },
     {
      "slotPosName": "Necklace",
-     "name": "Old Mercenary Commander Necklace",
-     "grade": "Common",
+     "name": "Expert's Ruby Necklace",
+     "grade": "Rare",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0014.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0049.png",
      "max": 5,
-     "slots": 1,
+     "slots": 2,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Quest"
+      "Crafting"
      ]
     },
     {
@@ -22916,11 +22916,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 498
+     "value": 512
     }
    ],
    "title": {
-    "ownedCount": 33,
+    "ownedCount": 109,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -22935,8 +22935,8 @@
       "grade": "Legend",
       "id": 23010019,
       "name": "Varian to the Bone",
-      "ownedCount": 12,
-      "ownedPercent": 12,
+      "ownedCount": 30,
+      "ownedPercent": 29,
       "statList": [
        {
         "desc": "Back Attack Critical Hit +10"
@@ -22960,8 +22960,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 8,
-      "ownedPercent": 7,
+      "ownedCount": 38,
+      "ownedPercent": 35,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -22985,8 +22985,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 13,
-      "ownedPercent": 13,
+      "ownedCount": 41,
+      "ownedPercent": 41,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -23472,7 +23472,7 @@
       "id": 14710000,
       "name": "Vigilant Eye",
       "needLevel": 1,
-      "skillLevel": 3
+      "skillLevel": 4
      },
      {
       "acquired": 1,
@@ -23622,7 +23622,7 @@
       "id": 14150000,
       "name": "Illusory Arrow",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 9
      },
      {
       "acquired": 0,
@@ -31401,15 +31401,15 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 187063,
-     "il": 2806
+     "cp": 187767,
+     "il": 2814
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 187063,
-   "il": 2806,
+   "cp": 187767,
+   "il": 2814,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -32222,20 +32222,20 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -1.1%",
-      "Endurance Penetration +1.1%"
+      "Cooldown -1.5%",
+      "Endurance Penetration +1.5%"
      ],
      "type": "Illusion",
-     "value": 11
+     "value": 15
     },
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +4.4%",
-      "Restoration +4.4%"
+      "HP increase +4.8%",
+      "Restoration +4.8%"
      ],
      "type": "Life",
-     "value": 44
+     "value": 48
     },
     {
      "name": "Time [Siel]",
@@ -32267,11 +32267,11 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -3.5%",
-      "Double Chance +3.5%"
+      "MP Cost -3.9%",
+      "Double Chance +3.9%"
      ],
      "type": "Wisdom",
-     "value": 35
+     "value": 39
     },
     {
      "name": "Destiny [Marchutan]",
@@ -32295,7 +32295,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2806
+     "value": 2814
     }
    ],
    "title": {
@@ -32443,8 +32443,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 9,
-      "openPercent": 6,
+      "openNodeCount": 13,
+      "openPercent": 9,
       "totalNodeCount": 152
      }
     ]
@@ -33275,7 +33275,7 @@
      "13|10|Common|0|Attack",
      "13|5|Legend|0|Restoration Penetration",
      "13|4|Common|0|Attack",
-     "13|7|Rare|0|Increases Max HP",
+     "13|7|Rare|1|Increases Max HP",
      "13|1|Legend|0|Endurance Penetration",
      "13|3|Rare|0|Block, Critical Hit",
      "13|2|Common|0|Max HP",
@@ -33287,16 +33287,16 @@
      "14|12|Common|0|Defense",
      "14|6|Common|0|Block",
      "14|5|Common|0|Max HP",
-     "14|7|Common|0|Attack",
+     "14|7|Common|1|Attack",
      "14|1|Common|0|Critical Hit Resist",
      "14|3|Common|0|Defense",
      "13|12|Rare|0|Defense, Critical Hit",
      "13|15|Common|0|Max HP",
      "13|14|Rare|0|Attack, Block",
      "15|13|Legend|0|Restoration",
-     "15|7|Common|0|Defense",
+     "15|7|Common|1|Defense",
      "15|9|Common|0|Critical Hit",
-     "15|8|Unique|0|Weapon Damage Boost",
+     "15|8|Unique|1|Weapon Damage Boost",
      "15|3|Common|0|Critical Hit",
      "15|2|Common|0|Accuracy",
      "15|5|Common|0|Critical Hit Resist",
@@ -46176,8 +46176,33 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 01:04 UTC",
+ "updated": "2026-12-25 01:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-25 01:33",
+   "n": "iLen",
+   "x": "opened 4 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-25 01:32",
+   "n": "IShanks",
+   "x": "new Expert's Ruby Necklace +0"
+  },
+  {
+   "t": "2026-12-25 01:32",
+   "n": "IShanks",
+   "x": "76 new titles"
+  },
+  {
+   "t": "2026-12-25 01:32",
+   "n": "IShanks",
+   "x": "skills up: Vigilant Eye 4, Illusory Arrow 9"
+  },
+  {
+   "t": "2026-12-25 01:32",
+   "n": "IBrook",
+   "x": "skills up: Grace of Resistance 6"
+  },
   {
    "t": "2026-12-25 01:02",
    "n": "IBrook",
@@ -47652,31 +47677,6 @@
    "t": "2026-12-19 13:32",
    "n": "IBrook",
    "x": "skills up: Hellfire 21"
-  },
-  {
-   "t": "2026-12-19 13:03",
-   "n": "iLen",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 12:04",
-   "n": "CuteCatty",
-   "x": "Clash Rune +3 → +5"
-  },
-  {
-   "t": "2026-12-19 12:04",
-   "n": "CuteCatty",
-   "x": "Clash Rune +2 → +5"
-  },
-  {
-   "t": "2026-12-19 11:03",
-   "n": "CuteCatty",
-   "x": "new Soaring Daeva Breastplate +10"
-  },
-  {
-   "t": "2026-12-19 11:03",
-   "n": "CuteCatty",
-   "x": "new Soaring Daeva Greaves +10"
   }
  ]
 }

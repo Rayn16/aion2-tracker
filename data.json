@@ -35349,14 +35349,14 @@
     },
     {
      "date": "2026-12-25",
-     "cp": 196560,
+     "cp": 215180,
      "il": 3157
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 196560,
+   "cp": 215180,
    "il": 3157,
    "gear": [
     {
@@ -36129,19 +36129,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.3%"
+      "HP increase +2.5%"
      ],
      "type": "CON",
-     "value": 23
+     "value": 25
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.3%",
-      "Critical Hit increase +2.3%"
+      "Accuracy increase +2.4%",
+      "Critical Hit increase +2.4%"
      ],
      "type": "AGI",
-     "value": 23
+     "value": 24
     },
     {
      "name": "Willpower",
@@ -37318,7 +37318,7 @@
       "id": 17370000,
       "name": "Lightning Strike Scattershot",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -37468,7 +37468,7 @@
       "id": 17790000,
       "name": "Survival Willpower",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -37543,7 +37543,7 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_026.png",
       "id": 17270000,
       "name": "Salvation",
@@ -37553,7 +37553,7 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_019.png",
       "id": 17190000,
       "name": "Root",
@@ -37583,7 +37583,7 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_029.png",
       "id": 17300000,
       "name": "Voice of Doom",
@@ -46176,8 +46176,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 06:35 UTC",
+ "updated": "2026-12-25 07:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-25 07:04",
+   "n": "uTril",
+   "x": "skills up: Survival Willpower 17"
+  },
   {
    "t": "2026-12-25 06:33",
    "n": "uTril",
@@ -47672,11 +47677,6 @@
    "t": "2026-12-19 15:03",
    "n": "iAyame",
    "x": "new Incomplete Test Subject Ring +0"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "2 new titles"
   }
  ]
 }

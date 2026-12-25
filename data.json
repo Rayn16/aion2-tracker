@@ -37553,12 +37553,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_019.png",
       "id": 17190000,
       "name": "Root",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -37598,7 +37598,7 @@
       "id": 17700000,
       "name": "Assault Mark",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -46176,8 +46176,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-25 07:05 UTC",
+ "updated": "2026-12-25 07:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-25 07:33",
+   "n": "uTril",
+   "x": "skills up: Root 2"
+  },
   {
    "t": "2026-12-25 07:04",
    "n": "uTril",
@@ -47667,11 +47672,6 @@
    "t": "2026-12-19 15:03",
    "n": "iAyame",
    "x": "new Ritual Diamond Earrings +0"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "new Incomplete Test Subject Ring +0"
   },
   {
    "t": "2026-12-19 15:03",

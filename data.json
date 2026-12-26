@@ -9861,15 +9861,15 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 48995,
-     "il": 1114
+     "cp": 54200,
+     "il": 1073
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 48995,
-   "il": 1114,
+   "cp": 54200,
+   "il": 1073,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -10044,22 +10044,22 @@
      ]
     },
     {
-     "slotPosName": "Earring2",
-     "name": "Saraswati Earrings",
+     "slotPosName": "Earring1",
+     "name": "Liberator Earrings",
      "grade": "Legend",
-     "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0037.png",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0071.png",
      "max": 10,
      "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Expedition"
+      "Quest"
      ]
     },
     {
-     "slotPosName": "Earring1",
+     "slotPosName": "Earring2",
      "name": "Liberator Earrings",
      "grade": "Legend",
      "enchantLevel": 3,
@@ -10075,19 +10075,17 @@
     },
     {
      "slotPosName": "Ring2",
-     "name": "Anguish Ring",
+     "name": "Liberator Ring",
      "grade": "Legend",
-     "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0037.png",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0071.png",
      "max": 10,
      "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
+      "Quest"
      ]
     },
     {
@@ -10137,10 +10135,10 @@
      ]
     },
     {
-     "slotPosName": "Rune2",
+     "slotPosName": "Rune1",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 1,
+     "enchantLevel": 0,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -10153,7 +10151,7 @@
      ]
     },
     {
-     "slotPosName": "Rune1",
+     "slotPosName": "Rune2",
      "name": "Clash Rune",
      "grade": "Special",
      "enchantLevel": 1,
@@ -10206,11 +10204,9 @@
     },
     {
      "name": "Intelligence",
-     "statSecondList": [
-      "Status Effect Chance +1%"
-     ],
+     "statSecondList": null,
      "type": "INT",
-     "value": 10
+     "value": 0
     },
     {
      "name": "Constitution",
@@ -10326,11 +10322,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 1114
+     "value": 1073
     }
    ],
    "title": {
-    "ownedCount": 85,
+    "ownedCount": 161,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -10338,8 +10334,8 @@
       "grade": null,
       "id": null,
       "name": null,
-      "ownedCount": 31,
-      "ownedPercent": 30,
+      "ownedCount": 53,
+      "ownedPercent": 51,
       "statList": null,
       "totalCount": 104
      },
@@ -10349,8 +10345,8 @@
       "grade": null,
       "id": null,
       "name": null,
-      "ownedCount": 28,
-      "ownedPercent": 26,
+      "ownedCount": 57,
+      "ownedPercent": 53,
       "statList": null,
       "totalCount": 108
      },
@@ -10360,8 +10356,8 @@
       "grade": null,
       "id": null,
       "name": null,
-      "ownedCount": 26,
-      "ownedPercent": 26,
+      "ownedCount": 51,
+      "ownedPercent": 50,
       "statList": null,
       "totalCount": 101
      }
@@ -10378,8 +10374,8 @@
       "id": 81,
       "name": "Nezekan",
       "open": 1,
-      "openNodeCount": 37,
-      "openPercent": 42,
+      "openNodeCount": 10,
+      "openPercent": 11,
       "totalNodeCount": 88
      },
      {
@@ -10440,67 +10436,67 @@
    },
    "boards": {
     "81": [
-     "3|11|Rare|1|Skill Level Up - Protection Circle",
-     "3|12|Common|1|Critical Hit",
+     "3|11|Rare|0|Skill Level Up - Protection Circle",
+     "3|12|Common|0|Critical Hit",
      "3|13|Unique|1|Cooldown Reduction",
      "3|7|Rare|0|Skill Level Up - Crossguard",
      "3|8|Common|0|Critical Hit Resist",
-     "3|9|Legend|1|Skill Level Up - Wave Blow",
-     "3|3|Unique|1|Combat Speed",
-     "3|4|Common|1|Attack",
-     "3|5|Common|1|Critical Hit Resist",
+     "3|9|Legend|0|Skill Level Up - Wave Blow",
+     "3|3|Unique|0|Combat Speed",
+     "3|4|Common|0|Attack",
+     "3|5|Common|0|Critical Hit Resist",
      "5|3|Rare|0|Skill Level Up - Blessing of Life",
-     "4|11|Common|1|Critical Hit Resist",
-     "4|13|Common|0|Max MP",
+     "4|11|Common|0|Critical Hit Resist",
+     "4|13|Common|1|Max MP",
      "4|7|Common|0|Defense",
-     "4|9|Common|1|Max MP",
-     "4|10|Common|1|Defense",
+     "4|9|Common|0|Max MP",
+     "4|10|Common|0|Defense",
      "4|3|Common|0|Critical Hit",
-     "4|5|Legend|1|Skill Level Up - Dark Crush",
+     "4|5|Legend|0|Skill Level Up - Dark Crush",
      "4|6|Common|0|Max MP",
-     "6|4|Common|1|Max HP",
+     "6|4|Common|0|Max HP",
      "5|12|Common|0|Max HP",
-     "5|13|Rare|0|Skill Level Up - Inspiring Spell",
-     "5|8|Legend|1|Skill Level Up - Charging Smash",
-     "5|9|Common|1|Max HP",
+     "5|13|Rare|1|Skill Level Up - Inspiring Spell",
+     "5|8|Legend|0|Skill Level Up - Charging Smash",
+     "5|9|Common|0|Max HP",
      "5|11|Legend|0|Skill Level Up - Recuperation",
-     "5|4|Common|1|Defense",
-     "5|5|Common|1|Max HP",
-     "5|7|Common|1|Critical Hit",
+     "5|4|Common|0|Defense",
+     "5|5|Common|0|Max HP",
+     "5|7|Common|0|Critical Hit",
      "7|3|Common|0|Max MP",
      "7|4|Common|1|Attack",
      "7|5|Legend|1|Skill Level Up - Incandescent Blow",
-     "6|13|Common|0|Defense",
+     "6|13|Common|1|Defense",
      "6|9|Common|0|Defense",
      "6|11|Common|0|Attack",
-     "6|7|Common|1|Critical Hit Resist",
+     "6|7|Common|0|Critical Hit Resist",
      "8|3|Legend|0|Skill Level Up - Defiance",
      "8|6|Common|0|Defense",
-     "7|10|Rare|0|Skill Level Up - Attack Preparation",
-     "7|11|Common|0|Max MP",
-     "7|12|Common|0|Critical Hit",
-     "7|13|Common|0|Critical Hit Resist",
+     "7|10|Rare|1|Skill Level Up - Attack Preparation",
+     "7|11|Common|1|Max MP",
+     "7|12|Common|1|Critical Hit",
+     "7|13|Common|1|Critical Hit Resist",
      "7|6|Common|1|Max HP",
      "7|7|Common|1|Max MP",
      "7|8|Common|1|Attack",
-     "7|9|Common|0|Critical Hit Resist",
+     "7|9|Common|1|Critical Hit Resist",
      "9|4|Common|0|Critical Hit Resist",
      "9|5|Common|0|Max HP",
      "9|6|Rare|0|Skill Level Up - Inspiring Spell",
      "9|7|Common|0|Critical Hit",
      "9|3|Common|0|Critical Hit",
-     "8|13|Legend|1|Skill Level Up - Gust Rampage",
+     "8|13|Legend|0|Skill Level Up - Gust Rampage",
      "8|8|Start|1|Nezekan - Start",
      "8|10|Common|0|Attack",
      "10|5|Common|0|Defense",
      "10|7|Common|0|Attack",
      "10|3|Common|0|Attack",
-     "9|12|Common|1|Defense",
-     "9|13|Common|1|Max HP",
-     "9|8|Common|1|Defense",
-     "9|9|Common|1|Max HP",
-     "9|10|Common|1|Max MP",
-     "9|11|Legend|1|Skill Level Up - Onslaught",
+     "9|12|Common|0|Defense",
+     "9|13|Common|0|Max HP",
+     "9|8|Common|0|Defense",
+     "9|9|Common|0|Max HP",
+     "9|10|Common|0|Max MP",
+     "9|11|Legend|0|Skill Level Up - Onslaught",
      "11|7|Common|0|Max MP",
      "11|8|Legend|0|Skill Level Up - Impactful Crush",
      "11|9|Common|0|Critical Hit Resist",
@@ -10508,27 +10504,27 @@
      "11|4|Common|0|Max MP",
      "11|5|Legend|0|Skill Level Up - Tremor Crush",
      "10|9|Common|0|Critical Hit",
-     "10|12|Common|1|Max MP",
+     "10|12|Common|0|Max MP",
      "12|7|Common|0|Max HP",
      "12|9|Common|0|Attack",
      "12|10|Common|0|Max HP",
      "12|3|Common|0|Max HP",
      "12|5|Common|0|Critical Hit",
      "12|6|Common|0|Attack",
-     "11|11|Common|1|Max MP",
-     "11|12|Common|1|Attack",
+     "11|11|Common|0|Max MP",
+     "11|12|Common|0|Attack",
      "11|13|Rare|0|Skill Level Up - Crossguard",
      "13|8|Common|0|Critical Hit",
      "13|9|Rare|0|Skill Level Up - Blessing of Life",
-     "13|11|Common|1|Critical Hit",
+     "13|11|Common|0|Critical Hit",
      "13|4|Common|0|Critical Hit Resist",
      "13|5|Rare|0|Skill Level Up - Protection Circle",
      "13|7|Legend|0|Skill Level Up - Spinning Strike",
      "13|3|Unique|0|Cooldown Reduction",
-     "12|11|Legend|1|Skill Level Up - Heat Wave Blow",
+     "12|11|Legend|0|Skill Level Up - Heat Wave Blow",
      "12|13|Common|0|Critical Hit Resist",
-     "13|12|Common|1|Defense",
-     "13|13|Unique|1|Combat Speed"
+     "13|12|Common|0|Defense",
+     "13|13|Unique|0|Combat Speed"
     ],
     "82": [
      "3|10|Common|1|Attack",
@@ -11152,7 +11148,7 @@
       "id": 18010000,
       "name": "Onslaught",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -11172,7 +11168,7 @@
       "id": 18090000,
       "name": "Rushing Smash",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -11182,7 +11178,7 @@
       "id": 18060000,
       "name": "Impactful Crush",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -11192,7 +11188,7 @@
       "id": 18100000,
       "name": "Dark Crush",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -11202,7 +11198,7 @@
       "id": 18300000,
       "name": "Gust Rampage",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -11212,7 +11208,7 @@
       "id": 18150000,
       "name": "Heat Wave Blow",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 7
      },
      {
       "acquired": 1,
@@ -11232,7 +11228,7 @@
       "id": 18210000,
       "name": "Tremor Crush",
       "needLevel": 1,
-      "skillLevel": 4
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -11242,7 +11238,7 @@
       "id": 18080000,
       "name": "Wave Blow",
       "needLevel": 1,
-      "skillLevel": 6
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -11262,7 +11258,7 @@
       "id": 18200000,
       "name": "Defiance",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 7
      },
      {
       "acquired": 1,
@@ -11272,7 +11268,7 @@
       "id": 18710000,
       "name": "Blessing of Life",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -11292,7 +11288,7 @@
       "id": 18730000,
       "name": "Protection Circle",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -11302,7 +11298,7 @@
       "id": 18740000,
       "name": "Inspiring Spell",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -11312,7 +11308,7 @@
       "id": 18750000,
       "name": "Attack Preparation",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -11322,7 +11318,7 @@
       "id": 18760000,
       "name": "Impact Hit",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -11332,7 +11328,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -11342,7 +11338,7 @@
       "id": 18780000,
       "name": "Earth's Promise",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -11352,7 +11348,7 @@
       "id": 18790000,
       "name": "Survival Willpower",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -35392,14 +35388,14 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 215282,
+     "cp": 215338,
      "il": 3157
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 215282,
+   "cp": 215338,
    "il": 3157,
    "gear": [
     {
@@ -36148,10 +36144,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +8.4%"
+      "Attack increase +8.5%"
      ],
      "type": "STR",
-     "value": 84
+     "value": 85
     },
     {
      "name": "Dexterity",
@@ -36172,10 +36168,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.6%"
+      "HP increase +2.7%"
      ],
      "type": "CON",
-     "value": 26
+     "value": 27
     },
     {
      "name": "Precision",
@@ -36292,7 +36288,7 @@
     }
    ],
    "title": {
-    "ownedCount": 234,
+    "ownedCount": 235,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -36310,8 +36306,8 @@
       "grade": "Unique",
       "id": 22010061,
       "name": "Through Hell and Back",
-      "ownedCount": 72,
-      "ownedPercent": 69,
+      "ownedCount": 73,
+      "ownedPercent": 70,
       "statList": [
        {
         "desc": "Block +10"
@@ -46239,8 +46235,43 @@
    "race": 2
   }
  },
- "updated": "2026-12-26 01:04 UTC",
+ "updated": "2026-12-26 01:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-26 01:33",
+   "n": "uTril",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-26 01:31",
+   "n": "BlackLotus14",
+   "x": "Liberator Earrings +3 → +0"
+  },
+  {
+   "t": "2026-12-26 01:31",
+   "n": "BlackLotus14",
+   "x": "new Liberator Earrings +3"
+  },
+  {
+   "t": "2026-12-26 01:31",
+   "n": "BlackLotus14",
+   "x": "new Liberator Ring +0"
+  },
+  {
+   "t": "2026-12-26 01:31",
+   "n": "BlackLotus14",
+   "x": "Clash Rune +1 → +0"
+  },
+  {
+   "t": "2026-12-26 01:31",
+   "n": "BlackLotus14",
+   "x": "76 new titles"
+  },
+  {
+   "t": "2026-12-26 01:31",
+   "n": "BlackLotus14",
+   "x": "skills up: Impactful Crush 10, Tremor Crush 8, Defiance 7, Blessing of Life 10 and 7 more"
+  },
   {
    "t": "2026-12-26 01:03",
    "n": "iLen",
@@ -47705,41 +47736,6 @@
    "t": "2026-12-19 16:33",
    "n": "iAyame",
    "x": "skills up: Earth's Retribution 10, Judgment Thunder 11, Divine Aura 7, Chain of Torment 10 and 10 more"
-  },
-  {
-   "t": "2026-12-19 16:02",
-   "n": "IBrook",
-   "x": "Nuakum Cloak +13 → +14"
-  },
-  {
-   "t": "2026-12-19 15:33",
-   "n": "iAyame",
-   "x": "reached level 29"
-  },
-  {
-   "t": "2026-12-19 15:33",
-   "n": "iAyame",
-   "x": "new Chaser Mace +0"
-  },
-  {
-   "t": "2026-12-19 15:33",
-   "n": "iAyame",
-   "x": "new Chaser Guard +0"
-  },
-  {
-   "t": "2026-12-19 15:33",
-   "n": "iAyame",
-   "x": "new Chaser Helm +0"
-  },
-  {
-   "t": "2026-12-19 15:33",
-   "n": "iAyame",
-   "x": "new Chaser Pauldrons +0"
-  },
-  {
-   "t": "2026-12-19 15:33",
-   "n": "iAyame",
-   "x": "new Chaser Cloak +0"
   }
  ]
 }

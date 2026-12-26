@@ -9861,30 +9861,28 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 68769,
-     "il": 1700
+     "cp": 97542,
+     "il": 2190
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 68769,
-   "il": 1700,
+   "cp": 97542,
+   "il": 2190,
    "gear": [
     {
      "slotPosName": "MainHand",
-     "name": "Spiritforged Staff",
+     "name": "Leaping Daeva Staff",
      "grade": "Unique",
-     "enchantLevel": 11,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_ST_0078_T05.png",
+     "enchantLevel": 15,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_ST_0028_T05.png",
      "max": 15,
      "slots": 4,
      "stones": [],
      "godSlots": 1,
      "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
     },
     {
      "slotPosName": "SubHand",
@@ -9901,117 +9899,94 @@
     },
     {
      "slotPosName": "Torso",
-     "name": "Bakarma Breastplate",
+     "name": "Leaping Daeva Breastplate",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Torso.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Torso.png",
      "max": 15,
      "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Pants",
-     "name": "Anguish Greaves",
-     "grade": "Legend",
-     "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0032_T05_Pants.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
-     "slotPosName": "Helmet",
-     "name": "Liberator Helm",
-     "grade": "Legend",
-     "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Helmet.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
-    },
-    {
-     "slotPosName": "Shoulder",
-     "name": "Spectral Pauldrons",
+     "name": "Leaping Daeva Greaves",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0149_T03_Shoulder.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Pants.png",
      "max": 15,
      "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Shugo Festival",
-      "Quest"
-     ]
+     "src": []
+    },
+    {
+     "slotPosName": "Helmet",
+     "name": "Leaping Daeva Helm",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
+    },
+    {
+     "slotPosName": "Shoulder",
+     "name": "Leaping Daeva Pauldrons",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Shoulder.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     },
     {
      "slotPosName": "Gloves",
-     "name": "Anguish Gloves",
-     "grade": "Legend",
-     "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0032_T05_Gloves.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Gloves",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Gloves.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Boots",
-     "name": "Anguish Boots",
-     "grade": "Legend",
-     "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0032_T05_Boots.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Boots",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Boots.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Cape",
-     "name": "Liberator Cloak",
-     "grade": "Legend",
-     "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Cape.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Cloak",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Cape.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Belt",
@@ -10030,78 +10005,68 @@
     },
     {
      "slotPosName": "Necklace",
-     "name": "Liberator Necklace",
-     "grade": "Legend",
-     "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0071.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Necklace",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0072.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Quest"
-     ]
-    },
-    {
-     "slotPosName": "Earring1",
-     "name": "Liberator Earrings",
-     "grade": "Legend",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0071.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Earring2",
-     "name": "Liberator Earrings",
-     "grade": "Legend",
-     "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0071.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Earrings",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0072.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
     },
     {
-     "slotPosName": "Ring2",
-     "name": "Liberator Ring",
-     "grade": "Legend",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0071.png",
-     "max": 10,
-     "slots": 3,
+     "slotPosName": "Earring1",
+     "name": "Leaping Daeva Earrings",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0072.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
     },
     {
      "slotPosName": "Ring1",
-     "name": "Liberator Ring",
-     "grade": "Legend",
-     "enchantLevel": 3,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0071.png",
-     "max": 10,
-     "slots": 3,
+     "name": "Leaping Daeva Ring",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+     "max": 15,
+     "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": [
-      "Quest"
-     ]
+     "src": []
+    },
+    {
+     "slotPosName": "Ring2",
+     "name": "Leaping Daeva Ring",
+     "grade": "Unique",
+     "enchantLevel": 10,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": []
     },
     {
      "slotPosName": "Bracelet1",
@@ -10138,7 +10103,7 @@
      "slotPosName": "Rune1",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 0,
+     "enchantLevel": 2,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -10154,7 +10119,7 @@
      "slotPosName": "Rune2",
      "name": "Clash Rune",
      "grade": "Special",
-     "enchantLevel": 1,
+     "enchantLevel": 2,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
      "max": 10,
      "slots": 0,
@@ -10170,7 +10135,7 @@
      "slotPosName": "Amulet",
      "name": "Revelation Amulet",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 3,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
      "max": 10,
      "slots": 0,
@@ -10252,20 +10217,16 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +2.5%"
+      "Attack increase +1%"
      ],
      "type": "STR",
-     "value": 25
+     "value": 10
     },
     {
      "name": "Dexterity",
-     "statSecondList": [
-      "Evasion increase +0.7%",
-      "Block increase +0.7%",
-      "Critical Hit Resist increase +0.7%"
-     ],
+     "statSecondList": null,
      "type": "DEX",
-     "value": 7
+     "value": 0
     },
     {
      "name": "Intelligence",
@@ -10288,10 +10249,10 @@
     {
      "name": "Willpower",
      "statSecondList": [
-      "Status Effect Resist +1.1%"
+      "Status Effect Resist +6%"
      ],
      "type": "WIS",
-     "value": 11
+     "value": 60
     },
     {
      "name": "Justice [Nezekan]",
@@ -10387,44 +10348,80 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 1700
+     "value": 2190
     }
    ],
    "title": {
-    "ownedCount": 170,
+    "ownedCount": 172,
     "titleList": [
      {
-      "equipCategory": "Etc",
-      "equipStatList": null,
-      "grade": null,
-      "id": null,
-      "name": null,
-      "ownedCount": 57,
-      "ownedPercent": 55,
-      "statList": null,
-      "totalCount": 104
+      "equipCategory": "Defense",
+      "equipStatList": [
+       {
+        "desc": "Defense Bonus +200"
+       },
+       {
+        "desc": "Restoration +1.5%"
+       }
+      ],
+      "grade": "Legend",
+      "id": 21010003,
+      "name": "Severer of Cursed Bonds",
+      "ownedCount": 55,
+      "ownedPercent": 54,
+      "statList": [
+       {
+        "desc": "Defense Bonus +20"
+       }
+      ],
+      "totalCount": 101
      },
      {
       "equipCategory": "Attack",
-      "equipStatList": null,
-      "grade": null,
-      "id": null,
-      "name": null,
-      "ownedCount": 59,
-      "ownedPercent": 55,
-      "statList": null,
+      "equipStatList": [
+       {
+        "desc": "PvE Attack +25"
+       },
+       {
+        "desc": "Attack Bonus +20"
+       }
+      ],
+      "grade": "Legend",
+      "id": 21020034,
+      "name": "Lifeguard",
+      "ownedCount": 60,
+      "ownedPercent": 56,
+      "statList": [
+       {
+        "desc": "Accuracy Bonus +10"
+       }
+      ],
       "totalCount": 108
      },
      {
-      "equipCategory": "Defense",
-      "equipStatList": null,
-      "grade": null,
-      "id": null,
-      "name": null,
-      "ownedCount": 54,
-      "ownedPercent": 53,
-      "statList": null,
-      "totalCount": 101
+      "equipCategory": "Etc",
+      "equipStatList": [
+       {
+        "desc": "Cooldown Reduction +3%"
+       },
+       {
+        "desc": "HP +900"
+       },
+       {
+        "desc": "Stamina +225"
+       }
+      ],
+      "grade": "Unique",
+      "id": 22010061,
+      "name": "Through Hell and Back",
+      "ownedCount": 57,
+      "ownedPercent": 55,
+      "statList": [
+       {
+        "desc": "Block +10"
+       }
+      ],
+      "totalCount": 104
      }
     ],
     "totalCount": 313
@@ -10466,8 +10463,8 @@
       "id": 84,
       "name": "Triniel",
       "open": 1,
-      "openNodeCount": 16,
-      "openPercent": 14,
+      "openNodeCount": 48,
+      "openPercent": 41,
       "totalNodeCount": 116
      },
      {
@@ -10775,51 +10772,51 @@
     ],
     "84": [
      "14|9|Common|0|Defense",
-     "14|12|Common|0|Critical Hit Resist",
+     "14|12|Common|1|Critical Hit Resist",
      "14|7|Common|0|Attack",
      "14|8|Unique|0|Multi-Hit Resist",
-     "14|2|Unique|0|Multi-Hit Chance",
+     "14|2|Unique|1|Multi-Hit Chance",
      "14|3|Common|0|Max MP",
      "14|4|Common|0|Attack",
-     "13|12|Legend|0|Skill Level Up - Onslaught",
+     "13|12|Legend|1|Skill Level Up - Onslaught",
      "13|14|Common|0|Max HP",
-     "14|13|Common|0|Defense",
-     "14|14|Unique|0|Multi-Hit Chance",
+     "14|13|Common|1|Defense",
+     "14|14|Unique|1|Multi-Hit Chance",
      "2|13|Common|0|Max HP",
      "2|14|Unique|0|Multi-Hit Resist",
-     "2|9|Common|0|Defense",
+     "2|9|Common|1|Defense",
      "2|12|Common|0|Defense",
      "2|7|Common|1|Attack",
      "2|8|Unique|1|Multi-Hit Chance",
      "2|2|Unique|0|Multi-Hit Resist",
      "2|3|Common|0|Attack",
      "2|4|Common|0|Critical Hit",
-     "3|14|Common|0|Critical Hit",
+     "3|14|Common|1|Critical Hit",
      "4|2|Common|0|Critical Hit",
-     "3|10|Common|0|Max MP",
-     "3|11|Common|0|Critical Hit",
-     "3|12|Legend|0|Skill Level Up - Incandescent Blow",
+     "3|10|Common|1|Max MP",
+     "3|11|Common|1|Critical Hit",
+     "3|12|Legend|1|Skill Level Up - Incandescent Blow",
      "3|6|Common|0|Max HP",
      "3|7|Rare|1|Skill Level Up - Wind's Promise",
-     "3|9|Rare|0|Skill Level Up - Impact Hit",
+     "3|9|Rare|1|Skill Level Up - Impact Hit",
      "3|2|Common|0|Max MP",
      "3|4|Legend|0|Skill Level Up - Impactful Crush",
      "3|5|Common|0|Max MP",
      "5|2|Legend|0|Skill Level Up - Gust Rampage",
      "5|3|Common|0|Critical Hit Resist",
-     "4|12|Common|0|Attack",
-     "4|14|Common|0|Critical Hit Resist",
+     "4|12|Common|1|Attack",
+     "4|14|Common|1|Critical Hit Resist",
      "4|7|Common|1|Defense",
      "4|8|Common|0|Max HP",
      "4|9|Common|0|Critical Hit Resist",
      "4|4|Common|0|Max HP",
      "6|4|Common|0|Defense",
-     "5|12|Common|0|Max HP",
-     "5|13|Common|0|Max MP",
-     "5|14|Rare|0|Skill Level Up - Inspiring Spell",
+     "5|12|Common|1|Max HP",
+     "5|13|Common|1|Max MP",
+     "5|14|Rare|1|Skill Level Up - Inspiring Spell",
      "5|9|Common|0|Defense",
-     "5|10|Legend|0|Skill Level Up - Tremor Crush",
-     "5|11|Common|0|Critical Hit",
+     "5|10|Legend|1|Skill Level Up - Tremor Crush",
+     "5|11|Common|1|Critical Hit",
      "5|4|Common|0|Max MP",
      "5|5|Rare|0|Skill Level Up - Crossguard",
      "5|6|Common|1|Critical Hit Resist",
@@ -10862,24 +10859,24 @@
      "9|9|Common|1|Max HP",
      "9|10|Legend|1|Skill Level Up - Dark Crush",
      "9|11|Common|0|Defense",
-     "11|6|Legend|0|Skill Level Up - Heat Wave Blow",
-     "11|7|Common|0|Attack",
+     "11|6|Legend|1|Skill Level Up - Heat Wave Blow",
+     "11|7|Common|1|Attack",
      "11|9|Common|1|Defense",
-     "11|2|Rare|0|Skill Level Up - Protection Circle",
-     "11|3|Common|0|Max HP",
-     "11|4|Common|0|Max MP",
-     "11|5|Common|0|Critical Hit Resist",
+     "11|2|Rare|1|Skill Level Up - Protection Circle",
+     "11|3|Common|1|Max HP",
+     "11|4|Common|1|Max MP",
+     "11|5|Common|1|Critical Hit Resist",
      "10|10|Common|1|Critical Hit Resist",
      "10|12|Common|0|Attack",
-     "12|7|Common|0|Critical Hit",
-     "12|8|Common|0|Max MP",
-     "12|9|Common|0|Attack",
+     "12|7|Common|1|Critical Hit",
+     "12|8|Common|1|Max MP",
+     "12|9|Common|1|Attack",
      "12|4|Common|0|Defense",
      "11|14|Legend|0|Skill Level Up - Defiance",
-     "12|2|Common|0|Critical Hit",
+     "12|2|Common|1|Critical Hit",
      "11|10|Common|1|Critical Hit",
-     "11|11|Rare|0|Skill Level Up - Blessing of Life",
-     "11|12|Common|0|Max HP",
+     "11|11|Rare|1|Skill Level Up - Blessing of Life",
+     "11|12|Common|1|Max HP",
      "11|13|Common|0|Critical Hit",
      "13|9|Rare|0|Skill Level Up - Survival Willpower",
      "13|10|Common|0|Max MP",
@@ -10888,8 +10885,8 @@
      "13|5|Common|0|Critical Hit Resist",
      "13|6|Common|0|Max HP",
      "13|7|Rare|0|Skill Level Up - Earth's Promise",
-     "13|2|Common|0|Critical Hit Resist",
-     "12|12|Common|0|Max MP",
+     "13|2|Common|1|Critical Hit Resist",
+     "12|12|Common|1|Max MP",
      "12|14|Common|0|Critical Hit Resist"
     ],
     "85": [
@@ -11213,7 +11210,7 @@
       "id": 18010000,
       "name": "Onslaught",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -11223,7 +11220,7 @@
       "id": 18040000,
       "name": "Incandescent Blow",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -11243,7 +11240,7 @@
       "id": 18060000,
       "name": "Impactful Crush",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -11263,7 +11260,7 @@
       "id": 18300000,
       "name": "Gust Rampage",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -11273,7 +11270,7 @@
       "id": 18150000,
       "name": "Heat Wave Blow",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -11283,7 +11280,7 @@
       "id": 18120000,
       "name": "Recuperation",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -11293,7 +11290,7 @@
       "id": 18210000,
       "name": "Tremor Crush",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -11333,7 +11330,7 @@
       "id": 18710000,
       "name": "Blessing of Life",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -11343,7 +11340,7 @@
       "id": 18720000,
       "name": "Crossguard",
       "needLevel": 1,
-      "skillLevel": 4
+      "skillLevel": 3
      },
      {
       "acquired": 1,
@@ -11353,7 +11350,7 @@
       "id": 18730000,
       "name": "Protection Circle",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -11383,7 +11380,7 @@
       "id": 18760000,
       "name": "Impact Hit",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -11393,7 +11390,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -11443,7 +11440,7 @@
       "id": 18190000,
       "name": "Undefeated Mantra",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -11478,12 +11475,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_033.png",
       "id": 18330000,
       "name": "Marchutan's Wrath",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 1
      },
      {
       "acquired": 0,
@@ -11523,7 +11520,7 @@
       "id": 18250000,
       "name": "Power of the Storm",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 7
      },
      {
       "acquired": 1,
@@ -11533,7 +11530,7 @@
       "id": 18420000,
       "name": "Guardian Blessing",
       "needLevel": 1,
-      "skillLevel": 3
+      "skillLevel": 5
      },
      {
       "acquired": 0,
@@ -29371,14 +29368,14 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 140711,
+     "cp": 140733,
      "il": 2486
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 140711,
+   "cp": 140733,
    "il": 2486,
    "gear": [
     {
@@ -35453,14 +35450,14 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 215350,
+     "cp": 215358,
      "il": 3157
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 215350,
+   "cp": 215358,
    "il": 3157,
    "gear": [
     {
@@ -46300,8 +46297,103 @@
    "race": 2
   }
  },
- "updated": "2026-12-26 02:35 UTC",
+ "updated": "2026-12-26 03:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Staff +15"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Breastplate +10"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Greaves +10"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Helm +10"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Pauldrons +10"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Gloves +10"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Boots +10"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Cloak +10"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Necklace +10"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Earrings +10"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Earrings +10"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Ring +10"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "new Leaping Daeva Ring +10"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "Clash Rune +0 → +2"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "Clash Rune +1 → +2"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "Revelation Amulet +0 → +3"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "2 new titles"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "opened 32 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-26 03:01",
+   "n": "BlackLotus14",
+   "x": "skills up: Onslaught 14, Incandescent Blow 15, Impactful Crush 15, Gust Rampage 13 and 10 more"
+  },
   {
    "t": "2026-12-26 02:31",
    "n": "BlackLotus14",
@@ -47706,101 +47798,6 @@
    "t": "2026-12-19 19:33",
    "n": "iAyame",
    "x": "new Judicator Gloves +0"
-  },
-  {
-   "t": "2026-12-19 19:33",
-   "n": "iAyame",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-12-19 19:33",
-   "n": "iAyame",
-   "x": "skills up: Earth's Grace 14, Survival Willpower 3, Earth Punishment 6, Light of Protection 5"
-  },
-  {
-   "t": "2026-12-19 19:32",
-   "n": "DeathRunner",
-   "x": "skills up: Revitalization Contract 16"
-  },
-  {
-   "t": "2026-12-19 19:03",
-   "n": "CuteCatty",
-   "x": "opened 10 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 19:03",
-   "n": "CuteCatty",
-   "x": "skills up: Salvation 13, Light of Protection 9"
-  },
-  {
-   "t": "2026-12-19 19:03",
-   "n": "iAyame",
-   "x": "reached level 35"
-  },
-  {
-   "t": "2026-12-19 19:03",
-   "n": "iAyame",
-   "x": "new Avenger Guard +0"
-  },
-  {
-   "t": "2026-12-19 19:03",
-   "n": "iAyame",
-   "x": "Revelation Amulet +9 → +0"
-  },
-  {
-   "t": "2026-12-19 19:03",
-   "n": "iAyame",
-   "x": "3 new titles"
-  },
-  {
-   "t": "2026-12-19 19:03",
-   "n": "iAyame",
-   "x": "opened 10 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 19:03",
-   "n": "iAyame",
-   "x": "skills up: Earth's Retribution 13, Judgment Thunder 12, Divine Aura 9, Chain of Torment 13 and 11 more"
-  },
-  {
-   "t": "2026-12-19 18:03",
-   "n": "uTril",
-   "x": "new Scales of Indomitability +0"
-  },
-  {
-   "t": "2026-12-19 18:03",
-   "n": "uTril",
-   "x": "skills up: Chain of Torment 18, Lightning Strike Scattershot 14, Heal Block 15, Earth's Grace 18"
-  },
-  {
-   "t": "2026-12-19 17:33",
-   "n": "uTril",
-   "x": "opened 7 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 17:33",
-   "n": "uTril",
-   "x": "skills up: Radiant Recovery 13, Prayer of Concentration 17, Power Burst 19"
-  },
-  {
-   "t": "2026-12-19 17:32",
-   "n": "IShanks",
-   "x": "8 new titles"
-  },
-  {
-   "t": "2026-12-19 17:32",
-   "n": "IShanks",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 17:32",
-   "n": "IShanks",
-   "x": "skills up: Explosion Trap 7, Melee Fire 3"
-  },
-  {
-   "t": "2026-12-19 16:33",
-   "n": "uTril",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

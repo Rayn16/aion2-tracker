@@ -9861,15 +9861,15 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 67967,
-     "il": 1656
+     "cp": 68753,
+     "il": 1700
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 67967,
-   "il": 1656,
+   "cp": 68753,
+   "il": 1700,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -10016,9 +10016,9 @@
     {
      "slotPosName": "Belt",
      "name": "Noble Belt",
-     "grade": "Legend",
-     "enchantLevel": 6,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_021.png",
+     "grade": "Unique",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png",
      "max": 10,
      "slots": 0,
      "stones": [],
@@ -10169,9 +10169,9 @@
     {
      "slotPosName": "Amulet",
      "name": "Revelation Amulet",
-     "grade": "Legend",
-     "enchantLevel": 8,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv4_01.png",
+     "grade": "Unique",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
      "max": 10,
      "slots": 0,
      "stones": [],
@@ -10387,7 +10387,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 1656
+     "value": 1700
     }
    ],
    "title": {
@@ -11443,17 +11443,17 @@
       "id": 18190000,
       "name": "Undefeated Mantra",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 10
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_014.png",
       "id": 18140000,
       "name": "Focused Defense",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -11463,12 +11463,12 @@
       "id": 18160000,
       "name": "Tempest's Call",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 5
      },
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_043.png",
       "id": 18130000,
       "name": "Fracturing Blow",
@@ -11478,7 +11478,7 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_033.png",
       "id": 18330000,
       "name": "Marchutan's Wrath",
@@ -11516,24 +11516,24 @@
       "skillLevel": 0
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_025.png",
       "id": 18250000,
       "name": "Power of the Storm",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 5
      },
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_042.png",
       "id": 18420000,
       "name": "Guardian Blessing",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 3
      },
      {
       "acquired": 0,
@@ -46300,8 +46300,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-26 01:58 UTC",
+ "updated": "2026-12-26 02:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-26 02:01",
+   "n": "BlackLotus14",
+   "x": "Noble Belt +6 → +0"
+  },
+  {
+   "t": "2026-12-26 02:01",
+   "n": "BlackLotus14",
+   "x": "Revelation Amulet +8 → +0"
+  },
+  {
+   "t": "2026-12-26 02:01",
+   "n": "BlackLotus14",
+   "x": "skills up: Undefeated Mantra 10, Focused Defense 5, Tempest's Call 5, Power of the Storm 5 and 1 more"
+  },
   {
    "t": "2026-12-26 01:55",
    "n": "BlackLotus14",
@@ -47786,21 +47801,6 @@
    "t": "2026-12-19 16:33",
    "n": "iAyame",
    "x": "reached level 31"
-  },
-  {
-   "t": "2026-12-19 16:33",
-   "n": "iAyame",
-   "x": "new Fantasy Mace +0"
-  },
-  {
-   "t": "2026-12-19 16:33",
-   "n": "iAyame",
-   "x": "new Fantasy Breastplate +0"
-  },
-  {
-   "t": "2026-12-19 16:33",
-   "n": "iAyame",
-   "x": "new Fantasy Greaves +0"
   }
  ]
 }

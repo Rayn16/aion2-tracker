@@ -9861,15 +9861,15 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 97545,
-     "il": 2190
+     "cp": 98043,
+     "il": 2222
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 97545,
-   "il": 2190,
+   "cp": 98043,
+   "il": 2222,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -10044,29 +10044,33 @@
     },
     {
      "slotPosName": "Ring1",
-     "name": "Leaping Daeva Ring",
+     "name": "Soaring Daeva Ring",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": []
+     "src": [
+      "Reward Chest"
+     ]
     },
     {
      "slotPosName": "Ring2",
-     "name": "Leaping Daeva Ring",
+     "name": "Soaring Daeva Ring",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
      "max": 15,
      "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": []
+     "src": [
+      "Reward Chest"
+     ]
     },
     {
      "slotPosName": "Bracelet1",
@@ -10348,11 +10352,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2190
+     "value": 2222
     }
    ],
    "title": {
-    "ownedCount": 172,
+    "ownedCount": 173,
     "titleList": [
      {
       "equipCategory": "Defense",
@@ -10367,8 +10371,8 @@
       "grade": "Legend",
       "id": 21010003,
       "name": "Severer of Cursed Bonds",
-      "ownedCount": 55,
-      "ownedPercent": 54,
+      "ownedCount": 56,
+      "ownedPercent": 55,
       "statList": [
        {
         "desc": "Defense Bonus +20"
@@ -11210,7 +11214,7 @@
       "id": 18010000,
       "name": "Onslaught",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -11240,7 +11244,7 @@
       "id": 18060000,
       "name": "Impactful Crush",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -11280,7 +11284,7 @@
       "id": 18120000,
       "name": "Recuperation",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -12180,12 +12184,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.7%",
-      "Block increase +3.7%",
-      "Critical Hit Resist increase +3.7%"
+      "Evasion increase +3.9%",
+      "Block increase +3.9%",
+      "Critical Hit Resist increase +3.9%"
      ],
      "type": "DEX",
-     "value": 37
+     "value": 39
     },
     {
      "name": "Intelligence",
@@ -16394,12 +16398,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.7%",
-      "Block increase +3.7%",
-      "Critical Hit Resist increase +3.7%"
+      "Evasion increase +3.9%",
+      "Block increase +3.9%",
+      "Critical Hit Resist increase +3.9%"
      ],
      "type": "DEX",
-     "value": 37
+     "value": 39
     },
     {
      "name": "Intelligence",
@@ -46297,8 +46301,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-26 03:35 UTC",
+ "updated": "2026-12-26 04:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-26 04:01",
+   "n": "BlackLotus14",
+   "x": "new Soaring Daeva Ring +10"
+  },
+  {
+   "t": "2026-12-26 04:01",
+   "n": "BlackLotus14",
+   "x": "new Soaring Daeva Ring +10"
+  },
+  {
+   "t": "2026-12-26 04:01",
+   "n": "BlackLotus14",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-26 04:01",
+   "n": "BlackLotus14",
+   "x": "skills up: Onslaught 15"
+  },
   {
    "t": "2026-12-26 03:33",
    "n": "iAyame",
@@ -47778,26 +47802,6 @@
    "t": "2026-12-19 20:33",
    "n": "iAyame",
    "x": "skills up: Earth Punishment 9"
-  },
-  {
-   "t": "2026-12-19 19:33",
-   "n": "iAyame",
-   "x": "reached level 38"
-  },
-  {
-   "t": "2026-12-19 19:33",
-   "n": "iAyame",
-   "x": "new Judicator Breastplate +0"
-  },
-  {
-   "t": "2026-12-19 19:33",
-   "n": "iAyame",
-   "x": "new Judicator Greaves +0"
-  },
-  {
-   "t": "2026-12-19 19:33",
-   "n": "iAyame",
-   "x": "new Judicator Pauldrons +0"
   }
  ]
 }

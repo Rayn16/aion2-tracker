@@ -9861,14 +9861,14 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 97542,
+     "cp": 97545,
      "il": 2190
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 97542,
+   "cp": 97545,
    "il": 2190,
    "gear": [
     {
@@ -29882,7 +29882,7 @@
     }
    ],
    "title": {
-    "ownedCount": 194,
+    "ownedCount": 195,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -29925,8 +29925,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 64,
-      "ownedPercent": 63,
+      "ownedCount": 65,
+      "ownedPercent": 64,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -46297,8 +46297,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-26 03:05 UTC",
+ "updated": "2026-12-26 03:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-26 03:33",
+   "n": "iAyame",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-26 03:01",
    "n": "BlackLotus14",
@@ -47793,11 +47798,6 @@
    "t": "2026-12-19 19:33",
    "n": "iAyame",
    "x": "new Judicator Pauldrons +0"
-  },
-  {
-   "t": "2026-12-19 19:33",
-   "n": "iAyame",
-   "x": "new Judicator Gloves +0"
   }
  ]
 }

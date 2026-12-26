@@ -5171,6 +5171,11 @@
      "date": "2026-12-25",
      "cp": 132978,
      "il": 2533
+    },
+    {
+     "date": "2026-12-26",
+     "cp": 132978,
+     "il": 2533
     }
    ],
    "server": "Tassin",
@@ -7358,6 +7363,11 @@
     },
     {
      "date": "2026-12-25",
+     "cp": 215151,
+     "il": 3120
+    },
+    {
+     "date": "2026-12-26",
      "cp": 215151,
      "il": 3120
     }
@@ -9848,6 +9858,11 @@
      "date": "2026-12-25",
      "cp": 48995,
      "il": 1114
+    },
+    {
+     "date": "2026-12-26",
+     "cp": 48995,
+     "il": 1114
     }
    ],
    "server": "Tassin",
@@ -11765,6 +11780,11 @@
     },
     {
      "date": "2026-12-25",
+     "cp": 65076,
+     "il": 1136
+    },
+    {
+     "date": "2026-12-26",
      "cp": 65076,
      "il": 1136
     }
@@ -13708,6 +13728,11 @@
     },
     {
      "date": "2026-12-25",
+     "cp": 91449,
+     "il": 1827
+    },
+    {
+     "date": "2026-12-26",
      "cp": 91449,
      "il": 1827
     }
@@ -16011,6 +16036,11 @@
     },
     {
      "date": "2026-12-25",
+     "cp": 40128,
+     "il": 647
+    },
+    {
+     "date": "2026-12-26",
      "cp": 40128,
      "il": 647
     }
@@ -19958,13 +19988,18 @@
      "date": "2026-12-25",
      "cp": 246184,
      "il": 3402
+    },
+    {
+     "date": "2026-12-26",
+     "cp": 246295,
+     "il": 3403
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 246184,
-   "il": 3402,
+   "cp": 246295,
+   "il": 3403,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20746,10 +20781,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +0.5%"
+      "HP increase +0.6%"
      ],
      "type": "CON",
-     "value": 5
+     "value": 6
     },
     {
      "name": "Precision",
@@ -20860,7 +20895,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3402
+     "value": 3403
     }
    ],
    "title": {
@@ -21008,8 +21043,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 53,
-      "openPercent": 35,
+      "openNodeCount": 54,
+      "openPercent": 36,
       "totalNodeCount": 152
      }
     ]
@@ -21851,7 +21886,7 @@
      "13|7|Rare|1|Increases Max HP",
      "13|4|Common|0|Attack",
      "13|5|Legend|0|Restoration Penetration",
-     "13|10|Common|0|Attack",
+     "13|10|Common|1|Attack",
      "13|11|Common|0|Critical Hit Resist",
      "13|8|Common|1|Accuracy",
      "12|13|Common|0|Block",
@@ -22513,13 +22548,18 @@
      "date": "2026-12-25",
      "cp": 37212,
      "il": 531
+    },
+    {
+     "date": "2026-12-26",
+     "cp": 38218,
+     "il": 570
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 32,
-   "cp": 37212,
-   "il": 531,
+   "cp": 38218,
+   "il": 570,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -22824,10 +22864,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.1%"
+      "HP increase +1.2%"
      ],
      "type": "CON",
-     "value": 11
+     "value": 12
     },
     {
      "name": "Precision",
@@ -22926,7 +22966,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 531
+     "value": 570
     }
    ],
    "title": {
@@ -23017,8 +23057,8 @@
       "id": 31,
       "name": "Nezekan",
       "open": 1,
-      "openNodeCount": 31,
-      "openPercent": 35,
+      "openNodeCount": 36,
+      "openPercent": 41,
       "totalNodeCount": 88
      },
      {
@@ -23026,8 +23066,8 @@
       "id": 32,
       "name": "Zikel",
       "open": 1,
-      "openNodeCount": 22,
-      "openPercent": 25,
+      "openNodeCount": 41,
+      "openPercent": 47,
       "totalNodeCount": 88
      },
      {
@@ -23141,7 +23181,7 @@
      "10|7|Common|1|Attack",
      "10|3|Common|0|Attack",
      "10|9|Common|0|Critical Hit",
-     "10|12|Common|0|Max MP",
+     "10|12|Common|1|Max MP",
      "11|7|Common|1|Max MP",
      "11|8|Legend|0|Skill Level Up - Marking Shot",
      "11|9|Common|0|Critical Hit Resist",
@@ -23149,8 +23189,8 @@
      "11|4|Common|0|Max MP",
      "11|5|Legend|0|Skill Level Up - Burst Arrow",
      "11|11|Common|0|Max MP",
-     "11|12|Common|0|Attack",
-     "11|13|Rare|0|Skill Level Up - Concentrated Fire",
+     "11|12|Common|1|Attack",
+     "11|13|Rare|1|Skill Level Up - Concentrated Fire",
      "12|7|Common|1|Max HP",
      "12|9|Common|0|Attack",
      "12|10|Common|0|Max HP",
@@ -23159,7 +23199,7 @@
      "12|6|Common|0|Attack",
      "13|3|Unique|0|Cooldown Reduction",
      "12|11|Legend|0|Skill Level Up - Gale Arrow",
-     "12|13|Common|0|Critical Hit Resist",
+     "12|13|Common|1|Critical Hit Resist",
      "13|8|Common|0|Critical Hit",
      "13|9|Rare|0|Skill Level Up - Vigilant Eye",
      "13|11|Common|0|Critical Hit",
@@ -23167,16 +23207,16 @@
      "13|5|Rare|0|Skill Level Up - Wind Vigor",
      "13|7|Legend|1|Skill Level Up - Deadshot",
      "13|12|Common|0|Defense",
-     "13|13|Unique|0|Combat Speed"
+     "13|13|Unique|1|Combat Speed"
     ],
     "32": [
      "3|6|Common|0|Critical Hit Resist",
      "3|7|Legend|0|Skill Level Up - Arrow Scattershot",
      "3|8|Common|0|Defense",
      "3|9|Rare|0|Skill Level Up - Unyielding Resolve",
-     "3|3|Unique|0|Damage Tolerance",
-     "3|4|Common|0|Critical Hit",
-     "3|5|Common|0|Max MP",
+     "3|3|Unique|1|Damage Tolerance",
+     "3|4|Common|1|Critical Hit",
+     "3|5|Common|1|Max MP",
      "3|10|Common|0|Attack",
      "3|11|Legend|1|Skill Level Up - Deadshot",
      "3|12|Common|1|Defense",
@@ -23184,7 +23224,7 @@
      "4|7|Common|0|Max HP",
      "4|10|Common|0|Max MP",
      "4|3|Common|0|Attack",
-     "4|5|Rare|0|Skill Level Up - Hunter's Soul",
+     "4|5|Rare|1|Skill Level Up - Hunter's Soul",
      "5|3|Legend|0|Skill Level Up - Snipe",
      "4|13|Common|1|Critical Hit",
      "5|8|Common|0|Max MP",
@@ -23192,16 +23232,16 @@
      "5|10|Common|0|Critical Hit Resist",
      "5|11|Common|0|Max MP",
      "5|4|Common|0|Max HP",
-     "5|5|Common|0|Defense",
+     "5|5|Common|1|Defense",
      "5|7|Common|0|Attack",
      "6|3|Common|0|Critical Hit",
      "5|12|Rare|0|Skill Level Up - Revitalization Contract",
      "5|13|Common|1|Attack",
      "6|9|Common|0|Critical Hit",
      "6|11|Common|0|Critical Hit",
-     "6|5|Common|0|Max MP",
-     "6|6|Common|0|Critical Hit Resist",
-     "6|7|Rare|0|Skill Level Up - Melee Shot",
+     "6|5|Common|1|Max MP",
+     "6|6|Common|1|Critical Hit Resist",
+     "6|7|Rare|1|Skill Level Up - Melee Shot",
      "7|3|Common|0|Defense",
      "7|4|Common|0|Max HP",
      "7|5|Legend|0|Skill Level Up - Marking Shot",
@@ -23210,43 +23250,43 @@
      "7|11|Common|0|Max HP",
      "7|12|Common|1|Attack",
      "7|13|Legend|1|Skill Level Up - Tempest Shot",
-     "7|7|Common|0|Critical Hit",
+     "7|7|Common|1|Critical Hit",
      "7|9|Common|0|Max MP",
      "8|4|Common|0|Attack",
      "8|12|Common|1|Defense",
-     "8|7|Common|0|Defense",
+     "8|7|Common|1|Defense",
      "8|8|Start|1|Zikel - Start",
      "8|9|Common|1|Attack",
      "9|4|Common|0|Defense",
      "9|5|Common|0|Max MP",
      "9|6|Rare|0|Skill Level Up - Revitalization Contract",
-     "9|7|Common|0|Max HP",
+     "9|7|Common|1|Max HP",
      "9|3|Legend|0|Skill Level Up - Explosion Trap",
      "9|12|Common|1|Max MP",
      "9|13|Common|0|Attack",
      "9|9|Common|1|Critical Hit Resist",
      "9|11|Legend|1|Skill Level Up - Suppressing Arrow",
      "10|5|Common|0|Critical Hit Resist",
-     "10|7|Common|0|Critical Hit Resist",
+     "10|7|Common|1|Critical Hit Resist",
      "10|3|Common|0|Critical Hit",
      "10|13|Common|0|Critical Hit Resist",
      "10|9|Rare|1|Skill Level Up - Hunter's Soul",
      "10|10|Common|1|Critical Hit",
      "10|11|Common|1|Max HP",
-     "11|6|Common|0|Critical Hit",
-     "11|7|Legend|0|Skill Level Up - Burst Arrow",
+     "11|6|Common|1|Critical Hit",
+     "11|7|Legend|1|Skill Level Up - Burst Arrow",
      "11|8|Common|0|Max HP",
      "11|9|Common|0|Defense",
-     "11|3|Common|0|Defense",
-     "11|4|Rare|0|Skill Level Up - Rooting Eye",
-     "11|5|Common|0|Max HP",
+     "11|3|Common|1|Defense",
+     "11|4|Rare|1|Skill Level Up - Rooting Eye",
+     "11|5|Common|1|Max HP",
      "11|11|Common|1|Attack",
      "11|12|Common|1|Max MP",
      "11|13|Legend|1|Skill Level Up - Gale Arrow",
      "12|9|Common|0|Max MP",
-     "12|3|Common|0|Critical Hit Resist",
+     "12|3|Common|1|Critical Hit Resist",
      "12|6|Common|0|Max MP",
-     "13|3|Unique|0|Damage Boost",
+     "13|3|Unique|1|Damage Boost",
      "12|11|Rare|1|Skill Level Up - Melee Shot",
      "12|13|Common|1|Defense",
      "13|8|Common|0|Attack",
@@ -23442,7 +23482,7 @@
       "id": 14080000,
       "name": "Burst Arrow",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -23492,7 +23532,7 @@
       "id": 14720000,
       "name": "Concentrated Fire",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -23542,7 +23582,7 @@
       "id": 14770000,
       "name": "Rooting Eye",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -23552,7 +23592,7 @@
       "id": 14780000,
       "name": "Melee Fire",
       "needLevel": 1,
-      "skillLevel": 3
+      "skillLevel": 4
      },
      {
       "acquired": 1,
@@ -23572,7 +23612,7 @@
       "id": 14800000,
       "name": "Hunter's Soul",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 3
      },
      {
       "acquired": 1,
@@ -23990,6 +24030,11 @@
     },
     {
      "date": "2026-12-25",
+     "cp": 91749,
+     "il": 1861
+    },
+    {
+     "date": "2026-12-26",
      "cp": 91749,
      "il": 1861
     }
@@ -25964,6 +26009,11 @@
      "date": "2026-12-25",
      "cp": 25540,
      "il": 450
+    },
+    {
+     "date": "2026-12-26",
+     "cp": 25540,
+     "il": 450
     }
    ],
    "server": "Tassin",
@@ -27368,6 +27418,11 @@
     },
     {
      "date": "2026-12-25",
+     "cp": 43620,
+     "il": 799
+    },
+    {
+     "date": "2026-12-26",
      "cp": 43620,
      "il": 799
     }
@@ -29252,6 +29307,11 @@
      "date": "2026-12-25",
      "cp": 140711,
      "il": 2486
+    },
+    {
+     "date": "2026-12-26",
+     "cp": 140711,
+     "il": 2486
     }
    ],
    "server": "Tassin",
@@ -29654,11 +29714,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.9%",
-      "Critical Hit increase +3.9%"
+      "Accuracy increase +4%",
+      "Critical Hit increase +4%"
      ],
      "type": "AGI",
-     "value": 39
+     "value": 40
     },
     {
      "name": "Willpower",
@@ -31413,13 +31473,18 @@
      "date": "2026-12-25",
      "cp": 188210,
      "il": 2821
+    },
+    {
+     "date": "2026-12-26",
+     "cp": 189645,
+     "il": 2846
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 188210,
-   "il": 2821,
+   "cp": 189645,
+   "il": 2846,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -31689,34 +31754,13 @@
     },
     {
      "slotPosName": "Boots",
-     "name": "Nuakum Boots",
+     "name": "Durvati Boots",
      "grade": "Unique",
      "enchantLevel": 14,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Boots.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Evasion Bonus",
-       "+7",
-       "Rare"
-      ],
-      [
-       "HP",
-       "+30",
-       "Common"
-      ],
-      [
-       "Block",
-       "+10",
-       "Rare"
-      ],
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -32199,11 +32243,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.5%",
-      "Critical Hit increase +2.5%"
+      "Accuracy increase +2.6%",
+      "Critical Hit increase +2.6%"
      ],
      "type": "AGI",
-     "value": 25
+     "value": 26
     },
     {
      "name": "Willpower",
@@ -32305,11 +32349,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2821
+     "value": 2846
     }
    ],
    "title": {
-    "ownedCount": 240,
+    "ownedCount": 242,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -32327,8 +32371,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 78,
-      "ownedPercent": 72,
+      "ownedCount": 79,
+      "ownedPercent": 73,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -32352,8 +32396,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 79,
-      "ownedPercent": 78,
+      "ownedCount": 80,
+      "ownedPercent": 79,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -32453,8 +32497,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 16,
-      "openPercent": 11,
+      "openNodeCount": 26,
+      "openPercent": 17,
       "totalNodeCount": 152
      }
     ]
@@ -33244,7 +33288,7 @@
      "9|7|Common|0|Accuracy",
      "9|6|Rare|0|Defense, Critical Hit",
      "9|1|Common|0|Block",
-     "8|15|Unique|0|Weapon Damage Tolerance",
+     "8|15|Unique|1|Weapon Damage Tolerance",
      "9|3|Legend|0|Endurance",
      "8|12|Common|0|Accuracy",
      "8|8|Start|1|Marchutan - Start",
@@ -33256,7 +33300,7 @@
      "10|3|Common|0|Attack",
      "9|13|Rare|0|Defense, Accuracy",
      "9|12|Common|0|Attack",
-     "9|15|Common|0|Block",
+     "9|15|Common|1|Block",
      "9|9|Rare|1|Attack, Critical Hit Resist",
      "9|8|Common|1|Defense",
      "9|11|Legend|1|Endurance Penetration",
@@ -33267,15 +33311,15 @@
      "11|2|Common|0|Accuracy",
      "11|5|Common|0|Defense",
      "11|4|Rare|0|Attack, Block",
-     "10|14|Common|0|Defense",
+     "10|14|Common|1|Defense",
      "10|13|Common|0|Critical Hit",
-     "10|15|Legend|0|Endurance",
+     "10|15|Legend|1|Endurance",
      "10|11|Common|1|Critical Hit Resist",
      "12|8|Common|0|Critical Hit",
      "12|10|Rare|1|Accuracy, Critical Hit Resist",
      "12|9|Common|0|Max HP",
      "12|4|Common|0|Critical Hit Resist",
-     "11|14|Common|0|Attack",
+     "11|14|Common|1|Attack",
      "12|2|Common|0|Critical Hit",
      "11|11|Common|1|Accuracy",
      "11|10|Common|1|Block",
@@ -33290,7 +33334,7 @@
      "13|3|Rare|0|Block, Critical Hit",
      "13|2|Common|0|Max HP",
      "12|12|Common|1|Critical Hit",
-     "12|14|Common|0|Accuracy",
+     "12|14|Common|1|Accuracy",
      "12|13|Common|1|Block",
      "14|10|Legend|1|Restoration Penetration",
      "14|9|Common|1|Defense",
@@ -33301,8 +33345,8 @@
      "14|1|Common|0|Critical Hit Resist",
      "14|3|Common|0|Defense",
      "13|12|Rare|0|Defense, Critical Hit",
-     "13|15|Common|0|Max HP",
-     "13|14|Rare|0|Attack, Block",
+     "13|15|Common|1|Max HP",
+     "13|14|Rare|1|Attack, Block",
      "15|13|Legend|0|Restoration",
      "15|7|Common|0|Defense",
      "15|9|Common|1|Critical Hit",
@@ -33313,8 +33357,8 @@
      "15|4|Rare|0|Defense, Accuracy",
      "14|13|Common|0|Block",
      "15|1|Unique|0|Weapon Damage Tolerance",
-     "14|15|Common|0|Critical Hit Resist",
-     "15|15|Unique|0|Weapon Damage Boost",
+     "14|15|Common|1|Critical Hit Resist",
+     "15|15|Unique|1|Weapon Damage Boost",
      "15|14|Common|0|Attack"
     ]
    },
@@ -33478,7 +33522,7 @@
       "id": 18740000,
       "name": "Inspiring Spell",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -33598,7 +33642,7 @@
       "id": 18330000,
       "name": "Marchutan's Wrath",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -33674,10 +33718,10 @@
    },
    "petwing": {
     "pet": {
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Tayga_01.png",
-     "id": 1106,
-     "level": 3,
-     "name": "Tayga"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Kuru_03.png",
+     "id": 1115,
+     "level": 2,
+     "name": "Kuru Overseer"
     },
     "wing": {
      "enchantLevel": 0,
@@ -33956,6 +34000,11 @@
     },
     {
      "date": "2026-12-25",
+     "cp": 25763,
+     "il": 472
+    },
+    {
+     "date": "2026-12-26",
      "cp": 25763,
      "il": 472
     }
@@ -35359,6 +35408,11 @@
     },
     {
      "date": "2026-12-25",
+     "cp": 215180,
+     "il": 3157
+    },
+    {
+     "date": "2026-12-26",
      "cp": 215180,
      "il": 3157
     }
@@ -37908,6 +37962,11 @@
      "date": "2026-12-25",
      "cp": 76843,
      "il": 1493
+    },
+    {
+     "date": "2026-12-26",
+     "cp": 76843,
+     "il": 1493
     }
    ],
    "server": "Tassin",
@@ -40140,6 +40199,11 @@
      "date": "2026-12-25",
      "cp": 70335,
      "il": 1268
+    },
+    {
+     "date": "2026-12-26",
+     "cp": 70335,
+     "il": 1268
     }
    ],
    "server": "Tassin",
@@ -42316,6 +42380,11 @@
      "date": "2026-12-25",
      "cp": 70980,
      "il": 1351
+    },
+    {
+     "date": "2026-12-26",
+     "cp": 70980,
+     "il": 1351
     }
    ],
    "server": "Tassin",
@@ -44214,6 +44283,11 @@
     },
     {
      "date": "2026-12-25",
+     "cp": 108156,
+     "il": 2385
+    },
+    {
+     "date": "2026-12-26",
      "cp": 108156,
      "il": 2385
     }
@@ -46186,8 +46260,43 @@
    "race": 2
   }
  },
- "updated": "2026-12-26 00:04 UTC",
+ "updated": "2026-12-26 00:46 UTC",
  "feed": [
+  {
+   "t": "2026-12-26 00:39",
+   "n": "iLen",
+   "x": "new Durvati Boots +14"
+  },
+  {
+   "t": "2026-12-26 00:39",
+   "n": "iLen",
+   "x": "2 new titles"
+  },
+  {
+   "t": "2026-12-26 00:39",
+   "n": "iLen",
+   "x": "opened 10 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-26 00:39",
+   "n": "iLen",
+   "x": "skills up: Marchutan's Wrath 18"
+  },
+  {
+   "t": "2026-12-26 00:35",
+   "n": "IShanks",
+   "x": "opened 24 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-26 00:35",
+   "n": "IShanks",
+   "x": "skills up: Burst Arrow 10, Concentrated Fire 2, Rooting Eye 2, Melee Fire 4 and 1 more"
+  },
+  {
+   "t": "2026-12-26 00:35",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-25 19:33",
    "n": "iLen",
@@ -47652,41 +47761,6 @@
    "t": "2026-12-19 15:33",
    "n": "iAyame",
    "x": "Revelation Amulet +4 → +9"
-  },
-  {
-   "t": "2026-12-19 15:33",
-   "n": "iAyame",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "reached level 23"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "new Faded Agate Mace +0"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "new Chaser Breastplate +0"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "new Red Agate Greaves +0"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "new Red Agate Gloves +0"
-  },
-  {
-   "t": "2026-12-19 15:03",
-   "n": "iAyame",
-   "x": "new Chaser Boots +0"
   }
  ]
 }

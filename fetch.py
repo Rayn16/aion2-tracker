@@ -92,9 +92,9 @@ def board(detail):
 
 
 # Every class's Daevanion boards for the class guides. The game numbers them by class (pc id order) and deity:
-# class k's boards are k1..k6. Any character can read any of them, so one of ours reads all 48, once a day.
-CLASSES = ["Gladiator", "Templar", "Ranger", "Assassin", "Spiritmaster", "Sorcerer", "Cleric", "Chanter"]
-DEITIES = ["Nezekan", "Zikel", "Vaizel", "Triniel", "Ariel", "Azphel"]
+# class k's boards are k1..k7. Any character can read any of them, so one of ours reads all 63, once a day.
+CLASSES = ["Gladiator", "Templar", "Ranger", "Assassin", "Spiritmaster", "Sorcerer", "Cleric", "Chanter", "Brawler"]
+DEITIES = ["Nezekan", "Zikel", "Vaizel", "Triniel", "Ariel", "Azphel", "Marchutan"]
 
 
 def class_boards(ids):
@@ -182,7 +182,8 @@ def main():
         old = json.load(open("boards.json", encoding="utf-8"))
     except FileNotFoundError:
         old = {}
-    if old.get("date") != today and last_ids:
+    whole = all(set(DEITIES) <= set(old.get("classes", {}).get(c, {})) for c in CLASSES)  # a new class or board is read right away
+    if (old.get("date") != today or not whole) and last_ids:
         try:
             json.dump({"date": today, "classes": class_boards(last_ids)}, open("boards.json", "w", encoding="utf-8"), ensure_ascii=False)
         except Exception as e:  # keep yesterday's boards

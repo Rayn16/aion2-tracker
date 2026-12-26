@@ -35454,14 +35454,14 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 215374,
+     "cp": 215414,
      "il": 3157
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 215374,
+   "cp": 215414,
    "il": 3157,
    "gear": [
     {
@@ -36234,19 +36234,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.7%"
+      "HP increase +2.8%"
      ],
      "type": "CON",
-     "value": 27
+     "value": 28
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.8%",
-      "Critical Hit increase +2.8%"
+      "Accuracy increase +3%",
+      "Critical Hit increase +3%"
      ],
      "type": "AGI",
-     "value": 28
+     "value": 30
     },
     {
      "name": "Willpower",
@@ -46301,7 +46301,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-26 05:05 UTC",
+ "updated": "2026-12-26 05:35 UTC",
  "feed": [
   {
    "t": "2026-12-26 04:33",

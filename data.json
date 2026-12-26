@@ -9861,14 +9861,14 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 68753,
+     "cp": 68769,
      "il": 1700
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 68753,
+   "cp": 68769,
    "il": 1700,
    "gear": [
     {
@@ -10391,7 +10391,7 @@
     }
    ],
    "title": {
-    "ownedCount": 169,
+    "ownedCount": 170,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -10410,8 +10410,8 @@
       "grade": null,
       "id": null,
       "name": null,
-      "ownedCount": 58,
-      "ownedPercent": 54,
+      "ownedCount": 59,
+      "ownedPercent": 55,
       "statList": null,
       "totalCount": 108
      },
@@ -35453,14 +35453,14 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 215338,
+     "cp": 215350,
      "il": 3157
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 215338,
+   "cp": 215350,
    "il": 3157,
    "gear": [
     {
@@ -36217,12 +36217,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4.7%",
-      "Block increase +4.7%",
-      "Critical Hit Resist increase +4.7%"
+      "Evasion increase +4.8%",
+      "Block increase +4.8%",
+      "Critical Hit Resist increase +4.8%"
      ],
      "type": "DEX",
-     "value": 47
+     "value": 48
     },
     {
      "name": "Intelligence",
@@ -46300,8 +46300,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-26 02:04 UTC",
+ "updated": "2026-12-26 02:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-26 02:31",
+   "n": "BlackLotus14",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-26 02:01",
    "n": "BlackLotus14",
@@ -47796,11 +47801,6 @@
    "t": "2026-12-19 16:33",
    "n": "uTril",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-19 16:33",
-   "n": "iAyame",
-   "x": "reached level 31"
   }
  ]
 }

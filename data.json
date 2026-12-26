@@ -20053,15 +20053,15 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 246376,
-     "il": 3405
+     "cp": 247183,
+     "il": 3406
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 246376,
-   "il": 3405,
+   "cp": 247183,
+   "il": 3406,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -20957,7 +20957,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3405
+     "value": 3406
     }
    ],
    "title": {
@@ -21105,8 +21105,8 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 56,
-      "openPercent": 37,
+      "openNodeCount": 57,
+      "openPercent": 38,
       "totalNodeCount": 152
      }
     ]
@@ -21867,7 +21867,7 @@
      "5|2|Common|0|Defense",
      "4|6|Rare|1|Attack, Critical Hit Resist",
      "4|3|Common|0|Accuracy",
-     "4|4|Common|0|Critical Hit Resist",
+     "4|4|Common|1|Critical Hit Resist",
      "4|7|Common|1|Max HP",
      "4|8|Common|1|Critical Hit Resist",
      "5|14|Common|0|Block",
@@ -22334,9 +22334,9 @@
     "wing": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
-     "id": 40201900,
-     "name": "Dark Veil Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_007A.png",
+     "id": 40200701,
+     "name": "Dramata Nest Wings"
     },
     "wingSkin": {
      "enchantLevel": 0,
@@ -46301,8 +46301,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-26 15:05 UTC",
+ "updated": "2026-12-26 15:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-26 15:32",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-26 15:02",
    "n": "IBrook",
@@ -47797,11 +47802,6 @@
    "t": "2026-12-19 20:33",
    "n": "iAyame",
    "x": "new Liberator Gloves +0"
-  },
-  {
-   "t": "2026-12-19 20:33",
-   "n": "iAyame",
-   "x": "new Liberator Boots +0"
   }
  ]
 }

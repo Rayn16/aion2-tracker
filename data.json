@@ -35454,15 +35454,15 @@
     },
     {
      "date": "2026-12-26",
-     "cp": 215414,
-     "il": 3157
+     "cp": 215500,
+     "il": 3161
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 215414,
-   "il": 3157,
+   "cp": 215500,
+   "il": 3161,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -36350,7 +36350,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3157
+     "value": 3161
     }
    ],
    "title": {
@@ -36498,8 +36498,8 @@
       "id": 77,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 30,
-      "openPercent": 20,
+      "openNodeCount": 33,
+      "openPercent": 22,
       "totalNodeCount": 152
      }
     ]
@@ -37212,8 +37212,8 @@
      "4|12|Common|0|Critical Hit",
      "5|2|Common|0|Defense",
      "4|6|Rare|1|Attack, Critical Hit Resist",
-     "4|4|Common|0|Critical Hit Resist",
-     "4|3|Common|0|Accuracy",
+     "4|4|Common|1|Critical Hit Resist",
+     "4|3|Common|1|Accuracy",
      "4|8|Common|1|Critical Hit Resist",
      "4|7|Common|1|Max HP",
      "5|14|Common|0|Block",
@@ -37356,7 +37356,7 @@
      "3|15|Legend|0|Restoration Penetration",
      "3|14|Common|0|Max HP",
      "3|5|Common|1|Critical Hit",
-     "3|4|Rare|0|Defense, Accuracy",
+     "3|4|Rare|1|Defense, Accuracy",
      "3|2|Rare|0|Defense, Critical Hit",
      "3|9|Rare|1|Attack, Critical Hit Resist",
      "3|8|Common|1|Block",
@@ -46301,8 +46301,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-26 06:05 UTC",
+ "updated": "2026-12-26 06:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-26 06:33",
+   "n": "uTril",
+   "x": "opened 3 Daevanion nodes"
+  },
   {
    "t": "2026-12-26 04:33",
    "n": "uTril",
@@ -47797,11 +47802,6 @@
    "t": "2026-12-19 20:33",
    "n": "iAyame",
    "x": "new Silent Necklace +0"
-  },
-  {
-   "t": "2026-12-19 20:33",
-   "n": "iAyame",
-   "x": "Clash Rune +6 → +5"
   }
  ]
 }

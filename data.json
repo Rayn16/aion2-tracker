@@ -29442,15 +29442,15 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 142686,
-     "il": 2518
+     "cp": 143928,
+     "il": 2550
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 142686,
-   "il": 2518,
+   "cp": 143928,
+   "il": 2550,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29614,30 +29614,34 @@
      "src": []
     },
     {
-     "slotPosName": "Earring2",
-     "name": "Leaping Daeva Earrings",
+     "slotPosName": "Earring1",
+     "name": "Soaring Daeva Earrings",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0072.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
      "max": 15,
      "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": []
+     "src": [
+      "Reward Chest"
+     ]
     },
     {
-     "slotPosName": "Earring1",
-     "name": "Leaping Daeva Earrings",
+     "slotPosName": "Earring2",
+     "name": "Soaring Daeva Earrings",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0072.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
      "max": 15,
      "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": []
+     "src": [
+      "Reward Chest"
+     ]
     },
     {
      "slotPosName": "Ring2",
@@ -29850,11 +29854,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.5%",
-      "Critical Hit increase +3.5%"
+      "Accuracy increase +2.6%",
+      "Critical Hit increase +2.6%"
      ],
      "type": "AGI",
-     "value": 35
+     "value": 26
     },
     {
      "name": "Willpower",
@@ -29956,11 +29960,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2518
+     "value": 2550
     }
    ],
    "title": {
-    "ownedCount": 195,
+    "ownedCount": 196,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -30003,8 +30007,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 65,
-      "ownedPercent": 64,
+      "ownedCount": 66,
+      "ownedPercent": 65,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -31119,7 +31123,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -46387,8 +46391,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 05:04 UTC",
+ "updated": "2026-12-27 05:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-27 05:33",
+   "n": "iAyame",
+   "x": "new Soaring Daeva Earrings +10"
+  },
+  {
+   "t": "2026-12-27 05:33",
+   "n": "iAyame",
+   "x": "new Soaring Daeva Earrings +10"
+  },
+  {
+   "t": "2026-12-27 05:33",
+   "n": "iAyame",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-27 05:33",
+   "n": "iAyame",
+   "x": "skills up: Empyrean Lord's Grace 15"
+  },
   {
    "t": "2026-12-27 05:03",
    "n": "iAyame",
@@ -47868,26 +47892,6 @@
    "t": "2026-12-19 23:33",
    "n": "iAyame",
    "x": "new Leaping Daeva Boots +10"
-  },
-  {
-   "t": "2026-12-19 23:33",
-   "n": "iAyame",
-   "x": "new Leaping Daeva Cloak +10"
-  },
-  {
-   "t": "2026-12-19 23:33",
-   "n": "iAyame",
-   "x": "3 new titles"
-  },
-  {
-   "t": "2026-12-19 23:33",
-   "n": "iAyame",
-   "x": "skills up: Earth's Retribution 14, Empyrean Lord's Grace 14, Light of Protection 10"
-  },
-  {
-   "t": "2026-12-19 23:03",
-   "n": "iAyame",
-   "x": "reached level 45"
   }
  ]
 }

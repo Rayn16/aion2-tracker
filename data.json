@@ -31622,14 +31622,14 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 191787,
+     "cp": 191817,
      "il": 2866
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 191787,
+   "cp": 191817,
    "il": 2866,
    "gear": [
     {
@@ -32478,7 +32478,7 @@
     }
    ],
    "title": {
-    "ownedCount": 245,
+    "ownedCount": 246,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -32496,8 +32496,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 81,
-      "ownedPercent": 75,
+      "ownedCount": 82,
+      "ownedPercent": 76,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -46392,8 +46392,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 17:34 UTC",
+ "updated": "2026-12-27 18:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-27 18:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-27 17:04",
    "n": "CutieCatty",
@@ -47888,11 +47893,6 @@
    "t": "2026-12-20 00:34",
    "n": "iAyame",
    "x": "new Chalice of Vigor +0"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "new Parchment of Magic +0"
   }
  ]
 }

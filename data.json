@@ -7388,15 +7388,15 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 219169,
-     "il": 3188
+     "cp": 219274,
+     "il": 3190
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 219169,
-   "il": 3188,
+   "cp": 219274,
+   "il": 3190,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8224,7 +8224,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3188
+     "value": 3190
     }
    ],
    "title": {
@@ -8372,8 +8372,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 33,
-      "openPercent": 22,
+      "openNodeCount": 35,
+      "openPercent": 23,
       "totalNodeCount": 152
      }
     ]
@@ -9216,14 +9216,14 @@
      "14|12|Common|0|Defense",
      "14|6|Common|0|Block",
      "14|5|Common|0|Max HP",
-     "14|7|Common|0|Attack",
+     "14|7|Common|1|Attack",
      "14|1|Common|0|Critical Hit Resist",
      "14|3|Common|0|Defense",
      "13|12|Rare|0|Defense, Critical Hit",
      "13|15|Common|0|Max HP",
      "13|14|Rare|0|Attack, Block",
      "15|13|Legend|0|Restoration",
-     "15|7|Common|0|Defense",
+     "15|7|Common|1|Defense",
      "15|9|Common|0|Critical Hit",
      "15|8|Unique|0|Weapon Damage Boost",
      "15|3|Common|0|Critical Hit",
@@ -46392,8 +46392,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 14:34 UTC",
+ "updated": "2026-12-27 15:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-27 15:04",
+   "n": "CutieCatty",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-27 08:04",
    "n": "uTril",
@@ -47888,11 +47893,6 @@
    "t": "2026-12-20 00:34",
    "n": "iAyame",
    "x": "2 new titles"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "skills up: Debilitating Mark 9, Divine Aura 11, Lightning Strike Scattershot 3, Light of Regeneration 5 and 10 more"
   }
  ]
 }

@@ -29442,22 +29442,22 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 143928,
-     "il": 2550
+     "cp": 146810,
+     "il": 2566
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 143928,
-   "il": 2550,
+   "cp": 146810,
+   "il": 2566,
    "gear": [
     {
      "slotPosName": "MainHand",
-     "name": "Leaping Daeva Mace",
+     "name": "Soaring Daeva Mace",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0028_T05.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_WP_L_MA_0041_T06.png",
      "max": 15,
      "slots": 4,
      "stones": [],
@@ -29960,7 +29960,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2550
+     "value": 2566
     }
    ],
    "title": {
@@ -30983,7 +30983,7 @@
       "id": 17010000,
       "name": "Earth's Retribution",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -46391,8 +46391,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 05:35 UTC",
+ "updated": "2026-12-27 06:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-27 06:03",
+   "n": "iAyame",
+   "x": "new Soaring Daeva Mace +15"
+  },
   {
    "t": "2026-12-27 05:33",
    "n": "iAyame",
@@ -47887,11 +47892,6 @@
    "t": "2026-12-19 23:33",
    "n": "iAyame",
    "x": "new Leaping Daeva Gloves +10"
-  },
-  {
-   "t": "2026-12-19 23:33",
-   "n": "iAyame",
-   "x": "new Leaping Daeva Boots +10"
   }
  ]
 }

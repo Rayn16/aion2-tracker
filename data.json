@@ -12214,12 +12214,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4%",
-      "Block increase +4%",
-      "Critical Hit Resist increase +4%"
+      "Evasion increase +4.1%",
+      "Block increase +4.1%",
+      "Critical Hit Resist increase +4.1%"
      ],
      "type": "DEX",
-     "value": 40
+     "value": 41
     },
     {
      "name": "Intelligence",
@@ -12230,19 +12230,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.4%"
+      "HP increase +2.5%"
      ],
      "type": "CON",
-     "value": 24
+     "value": 25
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3%",
-      "Critical Hit increase +3%"
+      "Accuracy increase +3.1%",
+      "Critical Hit increase +3.1%"
      ],
      "type": "AGI",
-     "value": 30
+     "value": 31
     },
     {
      "name": "Willpower",
@@ -16438,12 +16438,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4%",
-      "Block increase +4%",
-      "Critical Hit Resist increase +4%"
+      "Evasion increase +4.1%",
+      "Block increase +4.1%",
+      "Critical Hit Resist increase +4.1%"
      ],
      "type": "DEX",
-     "value": 40
+     "value": 41
     },
     {
      "name": "Intelligence",
@@ -16454,19 +16454,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.4%"
+      "HP increase +2.5%"
      ],
      "type": "CON",
-     "value": 24
+     "value": 25
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3%",
-      "Critical Hit increase +3%"
+      "Accuracy increase +3.1%",
+      "Critical Hit increase +3.1%"
      ],
      "type": "AGI",
-     "value": 30
+     "value": 31
     },
     {
      "name": "Willpower",
@@ -35548,14 +35548,14 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 219894,
+     "cp": 220064,
      "il": 3186
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 219894,
+   "cp": 220064,
    "il": 3186,
    "gear": [
     {
@@ -36281,20 +36281,20 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +8.6%"
+      "Attack increase +8.8%"
      ],
      "type": "STR",
-     "value": 86
+     "value": 88
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +5.3%",
-      "Block increase +5.3%",
-      "Critical Hit Resist increase +5.3%"
+      "Evasion increase +5.7%",
+      "Block increase +5.7%",
+      "Critical Hit Resist increase +5.7%"
      ],
      "type": "DEX",
-     "value": 53
+     "value": 57
     },
     {
      "name": "Intelligence",
@@ -46392,7 +46392,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 21:05 UTC",
+ "updated": "2026-12-27 21:34 UTC",
  "feed": [
   {
    "t": "2026-12-27 18:03",

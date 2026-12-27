@@ -29442,15 +29442,15 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 148073,
-     "il": 2610
+     "cp": 149258,
+     "il": 2626
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 148073,
-   "il": 2610,
+   "cp": 149258,
+   "il": 2626,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -29602,16 +29602,18 @@
     },
     {
      "slotPosName": "Necklace",
-     "name": "Leaping Daeva Necklace",
+     "name": "Soaring Daeva Necklace",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0072.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
      "max": 15,
      "slots": 4,
      "stones": [],
      "godSlots": 0,
      "god": [],
-     "src": []
+     "src": [
+      "Reward Chest"
+     ]
     },
     {
      "slotPosName": "Earring1",
@@ -29846,10 +29848,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.5%"
+      "HP increase +1.6%"
      ],
      "type": "CON",
-     "value": 15
+     "value": 16
     },
     {
      "name": "Precision",
@@ -29960,7 +29962,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2610
+     "value": 2626
     }
    ],
    "title": {
@@ -31133,7 +31135,7 @@
       "id": 17740000,
       "name": "Healing Enhancement",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -32359,10 +32361,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +7.1%"
+      "HP increase +7.2%"
      ],
      "type": "CON",
-     "value": 71
+     "value": 72
     },
     {
      "name": "Precision",
@@ -37658,12 +37660,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_027.png",
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -37743,7 +37745,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -46391,8 +46393,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 06:34 UTC",
+ "updated": "2026-12-27 07:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-27 07:03",
+   "n": "uTril",
+   "x": "skills up: Power Burst 20"
+  },
+  {
+   "t": "2026-12-27 07:03",
+   "n": "iAyame",
+   "x": "new Soaring Daeva Necklace +10"
+  },
+  {
+   "t": "2026-12-27 07:03",
+   "n": "iAyame",
+   "x": "skills up: Healing Enhancement 17"
+  },
   {
    "t": "2026-12-27 06:33",
    "n": "iAyame",
@@ -47877,21 +47894,6 @@
    "t": "2026-12-19 23:33",
    "n": "iAyame",
    "x": "new Spiritforged Guard +0"
-  },
-  {
-   "t": "2026-12-19 23:33",
-   "n": "iAyame",
-   "x": "new Leaping Daeva Breastplate +10"
-  },
-  {
-   "t": "2026-12-19 23:33",
-   "n": "iAyame",
-   "x": "new Leaping Daeva Greaves +10"
-  },
-  {
-   "t": "2026-12-19 23:33",
-   "n": "iAyame",
-   "x": "new Leaping Daeva Helm +10"
   }
  ]
 }

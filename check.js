@@ -46,6 +46,17 @@ const assert = require('assert');
   assert(prog.every(x => x.title && x.lines.length && x.lines.every(l => l.length === 3 && !/[<>]/.test(l[0] + l[1]))), JSON.stringify(prog));
   assert(prog.find(x => x.id === 'events').lines.some(l => /^Spacetime Rift (open now|in )/.test(l[0])));
   assert(!/unconfirmed/.test(prog.find(x => x.id === 'events').lines[0][1]));  // the Rift was seen in the game
+  // class guides: every build skill is one the class has (skills.json), six stigmas each, and all seven boards drawn
+  const guides = await p.evaluate(async () => { const S = await fetch('skills.json').then(r => r.json());
+    return Object.entries(BUILDS).map(([id, b]) => ({ cls: b.cls, six: [b, b.alt, b.farm].every(v => new Set(v.stigma.map(x => x[0])).size === 6),
+      missing: [b, b.alt, b.farm].flatMap(v => [...v.active.map(x => x[0]), ...v.passive, ...v.stigma.map(x => x[0])]).filter(n => !Object.entries(S).some(([i, [x]]) => i.startsWith(id) && x === n)) })); });
+  assert.strictEqual(guides.length, 9);
+  for (const g of guides) {
+    assert.deepStrictEqual(g.missing, [], g.cls); assert(g.six, g.cls);
+    await p.goto('http://localhost:8765/#/classes/' + g.cls);
+    await p.waitForFunction(() => document.querySelectorAll('.dboards.big .dboard').length === 7, null, { timeout: 5000 }).catch(() => { throw Error(g.cls + ': not seven boards'); });
+    assert(await p.locator('.dboards.big .dboard').last().locator('.stop').count() > 5, g.cls + ': no Marchutan path');
+  }
   assert.deepStrictEqual(errs, []);
   console.log('progression check: ok');
   await b.close();

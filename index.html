@@ -755,8 +755,10 @@ const iconCard = (icon, name, sub, right = '', g) => `<div class="item" style="-
 const daevTotals = m => (m.daevanion?.boardList || []).reduce((a, b) => [a[0] + b.openNodeCount, a[1] + b.totalNodeCount], [0, 0]);
 
 // Build priorities as [skill, target level]. Each class's first build (the one with Game8's Daevanion maps, see GAME8) is
-// Game8's own build, skills and levels from the same page, so its skills and boards agree (Gladiator's isn't yet: no saved
-// page). The other builds are from community guides (mobalytics.gg, gamesfuze.com, keengamer.com).
+// Game8's own build, skills and levels from the same page (last updated in October), so its skills and boards agree. Its
+// stigmas are newer: the six most worn by strong level 45 characters on NC's pages, late December 2026 (the sixth slot
+// opened December 23). Brawler has no Game8 page: its skills are from those characters too.
+// The other builds are from community guides (mobalytics.gg, gamesfuze.com, keengamer.com).
 // ponytail: targets the guides don't state are our estimate; tweak here as the meta moves.
 // The class comes from the first two digits of the skill ids.
 // role, weapon and about: our own words, from class overviews on noping.com and exitlag.com.
@@ -767,13 +769,13 @@ const DPS = ['Combat Speed', 'Cooldown Reduction', 'Damage Boost', 'Critical Dam
 const BUILDS = {
   11: { name: 'PvE', cls: 'Gladiator', role: 'Melee damage', weapon: 'Greatsword',
     about: 'Front-line fighter who hits groups. Wide swings clear packs fast and life drain keeps you up, but you trade defence for damage, so watch your health in PvP where you get focused first.',
-    active: [['Overhead Slam', 16], ['Rending Blow', 16], ['Sword Aura Rampage', 16], ['Mocking Blade', 8], ['Ruinous Blow', 12], ['Keen Strike', 12], ['Leaping Slam', 12]],
-    passive: ['Attack Preparation', 'Experienced Counterstrike', 'Impact Hit', 'Murderous Burst'],
-    stigma: [['Lunge Stance', 20], ['Zikel\'s Blessing', 10], ['Rage Burst', 5], ['Zikel\'s Blessing', 15], ['Rage Burst', 20]],
+    active: [['Ruinous Blow', 20], ['Overhead Slam', 20], ['Rending Blow', 14], ['Keen Strike', 14], ['Sword Aura Rampage', 14], ['Crushing Wave', 14], ['Mocking Blade', 14], ['Leaping Slam', 9]],
+    passive: ['Attack Preparation', 'Impact Hit', 'Identify Weakness', 'Murderous Burst', 'Experienced Counterstrike', 'Survival Stance', 'Blood Absorption', 'Destructive Impulse', 'Survival Willpower', 'Protection Armor'],
+    stigma: [['Lunge Stance', 20], ['Zikel\'s Blessing', 20], ['Rage Burst', 20], ['Focused Block', 20], ['Lifestealing Blade', 10], ['Wave Armor', 10]],
     stats: DPS,
     farm: { name: 'Farming', role: 'Solo grinding', about: 'Pull a pack, sweep it with Sword Aura Rampage and Crushing Wave, and let Blood Absorption heal you back up between pulls.',
-      active: [['Sword Aura Rampage', 16], ['Crushing Wave', 16], ['Rending Blow', 16], ['Blood Absorption', 12], ['Overhead Slam', 12], ['Ruinous Blow', 12]],
-      passive: ['Attack Preparation', 'Impact Hit', 'Survival Stance', 'Murderous Burst'],
+      active: [['Sword Aura Rampage', 16], ['Crushing Wave', 16], ['Rending Blow', 16], ['Keen Strike', 12], ['Overhead Slam', 12], ['Ruinous Blow', 12]],
+      passive: ['Attack Preparation', 'Impact Hit', 'Survival Stance', 'Murderous Burst', 'Blood Absorption'],
       stigma: [['Wrath Wave', 10], ['Lifestealing Blade', 10], ['Lunge Stance', 10], ['Zikel\'s Blessing', 10]], stats: FARM },
     alt: { name: 'PvP', role: 'Duels and the Abyss', about: 'Gap closers and snares to catch a target, then the big hits. Survival Willpower and Damage Tolerance keep you standing when you get focused.',
       active: [['Rending Blow', 16], ['Leaping Slam', 16], ['Ruinous Blow', 16], ['Ankle Slice', 12], ['Aerial Snare', 12], ['Overhead Slam', 12], ['Rush Strike', 12]],
@@ -783,7 +785,7 @@ const BUILDS = {
     about: 'Holds the boss, blocks and soaks hits so the group can work. Slower pace and forgiving; good timing on blocks, taunts and defensive cooldowns is what makes a great one.',
     active: [['Pummel', 20], ['Judgment', 20], ['Punishment', 16], ['Annihilate', 16], ['Debilitating Smash', 16], ['Warding Strike', 16], ['Shield Smite', 16], ['Shield Rush', 16], ['Vicious Strike', 16], ['Poach', 16]],
     passive: ['Punishing Benediction', 'Fury', 'Insulting Roar', 'Impact Hit', 'Enhance Health', 'Warding Shield', 'Ironclad Defense', 'Guarding Seal', 'Survival Willpower', 'Block Pain'],
-    stigma: [['Doom Shield', 20], ['Noble Armor', 20], ['Battlefield Banner', 20], ['Taunt', 20]],
+    stigma: [['Noble Armor', 20], ['Battlefield Banner', 20], ['Taunt', 20], ['Doom Shield', 20], ['Shield of Protection', 10], ['Empyrean Lord\'s Punishment', 10]],
     stats: ['Damage Tolerance', 'Combat Speed', 'Cooldown Reduction', 'Damage Boost', 'Attack', 'Max HP', 'Defense'],
     farm: { name: 'Farming', role: 'Solo grinding', about: 'Gather a pack with Flash Rampage, hit them all with Annihilate and Judgment, and block through the rest. Slow but very safe.',
       active: [['Annihilate', 16], ['Flash Rampage', 16], ['Judgment', 16], ['Punishment', 12], ['Vicious Strike', 12], ['Pummel', 12]],
@@ -798,7 +800,7 @@ const BUILDS = {
     about: 'Gets in from stealth, deletes one target, gets out. Strongest in duels and picks, but hard to play well: positioning and timing matter more than on any other class.',
     active: [['Quick Slice', 20], ['Heart Gore', 20], ['Insignia Explosion', 20], ['Shadowstrike', 16], ['Flash Slice', 16], ['Infiltrate', 16], ['Savage Roar', 15], ['Whirlwind Slice', 5], ['Storm Rampage', 5]],
     passive: ['Exploit Weakness', 'Rear Smite', 'Assault Stance', 'Ambush Stance', 'Defense Break', 'Apply Poison', 'Determination', 'Heightened Sixth Sense'],
-    stigma: [['Illusive Clone', 20], ['Swift Contract', 20], ['Triniel\'s Dagger', 20], ['Savage Fang', 20]],
+    stigma: [['Illusive Clone', 20], ['Triniel\'s Dagger', 20], ['Swift Contract', 20], ['Savage Fang', 20], ['Evasion Stance', 10], ['Throw Shadowblade', 10]],
     stats: ['Critical Damage Boost', 'Combat Speed', 'Cooldown Reduction', 'Damage Boost', 'Multi-Hit Chance', 'Critical Hit', 'Attack'],
     farm: { name: 'Farming', role: 'Solo grinding', about: 'Storm Rampage and Whirlwind Slice for packs, Heart Gore for the big ones; poison keeps ticking while you move to the next pull.',
       active: [['Storm Rampage', 16], ['Whirlwind Slice', 16], ['Heart Gore', 16], ['Quick Slice', 12], ['Savage Roar', 12], ['Insignia Explosion', 12]],
@@ -812,7 +814,7 @@ const BUILDS = {
     about: 'Steady damage from range with traps and movement. Easy to solo with; in PvP keep distance from gap closers and kite.',
     active: [['Tempest Shot', 16], ['Snipe', 20], ['Deadshot', 20], ['Snare Shot', 16], ['Marking Shot', 16], ['Drill Dart', 16], ['Arrow Scattershot', 16], ['Gale Arrow', 16], ['Explosion Trap', 16], ['Burst Arrow', 16], ['Suppressing Arrow', 16]],
     passive: ['Vigilant Eye', 'Concentrated Fire', 'Focused Eye', 'Wind Vigor', 'Hunter\'s Resolve', 'Unyielding Resolve', 'Rooting Eye', 'Melee Fire', 'Hunter\'s Soul', 'Revitalization Contract'],
-    stigma: [['Illusory Arrow', 20], ['Arrow Storm', 20], ['Griffon Arrow', 20], ['Explosive Arrow', 20]],
+    stigma: [['Vaizel\'s Authority', 20], ['Bow of Blessing', 20], ['Supporting Fire', 20], ['Griffon Arrow', 20], ['Explosive Arrow', 10], ['Arrow Storm', 10]],
     stats: DPS,
     farm: { name: 'Farming', role: 'Solo grinding', about: 'Arrow Scattershot and Tempest Shot clear packs from range, Explosion Trap catches what runs at you. The easiest class to farm with.',
       active: [['Arrow Scattershot', 16], ['Tempest Shot', 16], ['Explosion Trap', 16], ['Gale Arrow', 12], ['Deadshot', 12], ['Burst Arrow', 12]],
@@ -826,25 +828,25 @@ const BUILDS = {
     about: 'Big magic bursts and area damage from the back line. Fragile, so stand well back and retreat early when fast classes reach you.',
     active: [['Firestorm', 16], ['Bittercold Wind', 16], ['Hellfire', 20], ['Winter\'s Shackles', 16], ['Blaze', 20], ['Flame Arrow', 16], ['Ice Chain', 16], ['Wish of Concentration', 16]],
     passive: ['Fire Mark', 'Robe of Flame', 'Robe of Cold', 'Grace of Enhancement', 'Robe of Earth', 'Cold Snap', 'Absorb Essence', 'Grace of Resistance', 'Vitality Evaporation', 'Revitalization Contract'],
-    stigma: [['Element Enhancement', 20], ['Arctic Armor', 20], ['Steel Barrier', 20], ['Divine Burst', 20]],
+    stigma: [['Element Enhancement', 20], ['Delayed Explosion', 20], ['Fire Wall', 20], ['Cold Storm', 20], ['Divine Burst', 10], ['Steel Barrier', 10]],
     stats: ['Cooldown Reduction', 'Combat Speed', 'Critical Damage Boost', 'Damage Boost', 'Multi-Hit Chance', 'Attack', 'Critical Hit'],
     farm: { name: 'Farming', role: 'Solo grinding', about: 'Firestorm and Flame Scattershot burn whole packs; Absorb Essence gets your mana and health back between them.',
-      active: [['Firestorm', 16], ['Flame Scattershot', 16], ['Hellfire', 16], ['Flame Explosion', 12], ['Flame Arrow', 12], ['Absorb Essence', 12]],
-      passive: ['Flame Robe', 'Fire Mark', 'Grace of Enhancement', 'Vitality Evaporation'],
+      active: [['Firestorm', 16], ['Flame Scattershot', 16], ['Hellfire', 16], ['Blaze', 12], ['Flame Arrow', 12]],
+      passive: ['Robe of Flame', 'Fire Mark', 'Grace of Enhancement', 'Vitality Evaporation', 'Absorb Essence'],
       stigma: [['Element Enhancement', 10], ['Delayed Explosion', 10], ['Fire Wall', 10], ['Cold Storm', 10]], stats: FARM },
     alt: { name: 'PvP', role: 'Frost control', about: 'Frost skills that slow, root and freeze, so the burst lands on someone who can’t reach you. Robe of Cold and Grace of Resistance for staying alive.',
-      active: [['Ice Chain', 16], ['Frost', 16], ['Winter\'s Shackles', 16], ['Frost Burst', 12], ['Flame Arrow', 12], ['Cold Snap', 12]],
-      passive: ['Grace of Enhancement', 'Robe of Cold', 'Grace of Resistance', 'Earth Robe'],
+      active: [['Ice Chain', 16], ['Frost', 16], ['Winter\'s Shackles', 16], ['Frost Burst', 12], ['Flame Arrow', 12]],
+      passive: ['Grace of Enhancement', 'Robe of Cold', 'Grace of Resistance', 'Robe of Earth', 'Cold Snap'],
       stigma: [['Curse: Tree', 10], ['Soul Freeze', 10], ['Glacial Smite', 10], ['Arctic Armor', 10]], stats: PVP } },
   16: { name: 'PvE', cls: 'Spiritmaster', role: 'Summoner', weapon: 'Orb',
     about: 'Fights alongside elemental spirits that add damage and crowd control. Works in both PvE and PvP; keep your spirit alive and in position.',
     active: [['Combustion', 14], ['Elemental Fusion', 20], ['Summon: Fire Spirit', 20], ['Dimensional Control', 14], ['Cold Shock', 14], ['Summon: Water Spirit', 14], ['Summon: Wind Spirit', 5], ['Summon: Earth Spirit', 14], ['Jointstrike: Curse', 14], ['Soul\'s Cry', 5], ['Rapid Scattershot', 9], ['Defiance', 5]],
     passive: ['Element Unification', 'Spirit Strike', 'Spirit Protection', 'Spirit\'s Descent', 'Corrode', 'Spirit Revitalization', 'Mental Focus', 'Consecutive Countercurrent', 'Spirit Communion', 'Revitalization Contract'],
-    stigma: [['Summon: Ancient Spirit', 20], ['Jointstrike: Destructive Attack', 20], ['Jointstrike: Corrode', 20], ['Enhance: Spirit\'s Benediction', 20]],
+    stigma: [['Summon: Ancient Spirit', 20], ['Enhance: Spirit\'s Benediction', 20], ['Flame Blessing', 20], ['Jointstrike: Corrode', 20], ['Jointstrike: Destructive Attack', 10], ['Siphon', 10]],
     stats: DPS,
     farm: { name: 'Farming', role: 'Solo grinding', about: 'Let the spirit hold the pack while Rapid Scattershot and Combustion hit them all; Spirit Revitalization keeps the spirit going.',
-      active: [['Rapid Scattershot', 16], ['Combustion', 16], ['Elemental Fusion', 16], ['Summon: Fire Spirit', 12], ['Spirit Revitalization', 12]],
-      passive: ['Spirit Strike', 'Spirit\'s Descent', 'Spirit Communion', 'Element Unification'],
+      active: [['Rapid Scattershot', 16], ['Combustion', 16], ['Elemental Fusion', 16], ['Summon: Fire Spirit', 12]],
+      passive: ['Spirit Strike', 'Spirit\'s Descent', 'Spirit Communion', 'Element Unification', 'Spirit Revitalization'],
       stigma: [['Summon: Ancient Spirit', 10], ['Flame Blessing', 10], ['Jointstrike: Destructive Attack', 10], ['Jointstrike: Corrode', 10]], stats: FARM },
     alt: { name: 'PvP', role: 'Curses and control', about: 'Curses and Cold Shock wear the target down while the spirit holds them; Spirit Protection and Mental Focus keep you casting.',
       active: [['Jointstrike: Curse', 16], ['Cold Shock', 16], ['Dimensional Control', 16], ['Combustion', 12], ['Summon: Water Spirit', 12]],
@@ -854,21 +856,21 @@ const BUILDS = {
     about: 'The group’s main healer: heals, cleanses, shields and resurrection. Read the fight ahead and spend big heals before damage lands, not after.',
     active: [['Chain of Torment', 20], ['Condemnation', 20], ['Judgment Thunder', 14], ['Divine Aura', 5], ['Bolt', 14], ['Earth\'s Retribution', 14], ['Lightning Strike Scattershot', 16], ['Light of Regeneration', 14], ['Debilitating Mark', 9], ['Healing Light', 5], ['Radiant Recovery', 5]],
     passive: ['Empyrean Lord\'s Grace', 'Healing Enhancement', 'Warm Benediction', 'Empyrean Lords\' Benediction', 'Immortal Veil', 'Heal Block', 'Prayer of Concentration', 'Earth\'s Grace', 'Radiant Benediction', 'Survival Willpower'],
-    stigma: [['Earth Punishment', 20], ['Power Burst', 20], ['Prayer of Amplification', 20], ['Light of Protection', 20]],
+    stigma: [['Earth Punishment', 20], ['Light of Protection', 20], ['Prayer of Amplification', 20], ['Noble Aura', 20], ['Yustiel\'s Power', 10], ['Summon Resurrection', 10]],
     stats: ['Combat Speed', 'Cooldown Reduction', 'Damage Tolerance', 'Damage Boost', 'Attack', 'Max HP', 'Defense'],
     farm: { name: 'Farming', role: 'Solo grinding', about: 'Lightning Strike Scattershot and Earth\'s Retribution for packs, with heals of your own, so you rarely stop to rest.',
       active: [['Lightning Strike Scattershot', 16], ['Earth\'s Retribution', 16], ['Chain of Torment', 16], ['Condemnation', 12], ['Healing Light', 12], ['Light of Regeneration', 12]],
-      passive: ['Empyrean Lords\' Grace', 'Earth\'s Grace', 'Warm Benediction', 'Healing Enhancement'],
+      passive: ['Empyrean Lord\'s Grace', 'Earth\'s Grace', 'Warm Benediction', 'Healing Enhancement'],
       stigma: [['Earth Punishment', 10], ['Noble Aura', 10], ['Absolution', 10], ['Light of Protection', 10]], stats: FARM },
     alt: { name: 'Damage', role: 'Condemnation damage', about: 'Chain of Torment into Condemnation for damage, with heals kept for emergencies. For solo play and groups that already have a healer.',
       active: [['Condemnation', 16], ['Chain of Torment', 16], ['Judgment Thunder', 16], ['Earth\'s Retribution', 12], ['Bolt', 12], ['Lightning Strike Scattershot', 12], ['Healing Light', 12]],
-      passive: ['Empyrean Lords\' Grace', 'Earth\'s Grace', 'Prayer of Concentration', 'Healing Enhancement'],
+      passive: ['Empyrean Lord\'s Grace', 'Earth\'s Grace', 'Prayer of Concentration', 'Healing Enhancement'],
       stigma: [['Noble Aura', 10], ['Absolution', 10], ['Prayer of Amplification', 10], ['Earth Punishment', 10]], stats: DPS } },
   18: { name: 'Support', cls: 'Chanter', role: 'Support', weapon: 'Staff',
     about: 'Buffs the whole group, heals a little and still hits in melee. Line your buffs up with the group’s big damage windows.',
     active: [['Incandescent Blow', 16], ['Spinning Strike', 20], ['Dark Crush', 20], ['Onslaught', 14], ['Rushing Smash', 14], ['Gust Rampage', 14], ['Heat Wave Blow', 14], ['Wave Blow', 14], ['Recuperation', 9], ['Impactful Crush', 5], ['Tremor Crush', 5], ['Defiance', 5]],
     passive: ['Attack Preparation', 'Wind\'s Promise', 'Raging Spell', 'Blessing of Life', 'Crossguard', 'Protection Circle', 'Inspiring Spell', 'Impact Hit', 'Earth\'s Promise', 'Survival Willpower'],
-    stigma: [['Undefeated Mantra', 20], ['Fracturing Blow', 20], ['Marchutan\'s Wrath', 20], ['Sprint Mantra', 20]],
+    stigma: [['Undefeated Mantra', 20], ['Tempest\'s Call', 20], ['Power of the Storm', 20], ['Marchutan\'s Wrath', 20], ['Guardian Blessing', 10], ['Obliterate', 10]],
     stats: ['Combat Speed', 'Cooldown Reduction', 'Damage Tolerance', 'Max HP', 'Damage Boost', 'Attack', 'Defense'],
     farm: { name: 'Farming', role: 'Solo grinding', about: 'Gust Rampage and Tremor Crush for packs, Dark Crush for the tough ones, and Recuperation to stay topped up.',
       active: [['Gust Rampage', 16], ['Tremor Crush', 16], ['Dark Crush', 16], ['Spinning Strike', 12], ['Recuperation', 12], ['Wave Blow', 12]],
@@ -879,6 +881,20 @@ const BUILDS = {
       passive: ['Attack Preparation', 'Earth\'s Promise', 'Impact Hit', 'Inspiring Spell'],
       stigma: [['Undefeated Mantra', 10], ['Power of the Storm', 10], ['Marchutan\'s Wrath', 10], ['Fracturing Blow', 10]],
       stats: ['Combat Speed', 'Damage Boost', 'Cooldown Reduction', 'Critical Damage Boost', 'Multi-Hit Chance', 'Attack', 'Critical Hit'] } },
+  19: { name: 'PvE', cls: 'Brawler', role: 'Melee damage', weapon: 'Gauntlets',
+    about: 'Season 2’s new class (December 16). Fights up close with fast combos: Ferocity and Phantom up first, then Exploding Fist, Rampage, Roundhouse and Chain Fist for the damage.',
+    active: [['Exploding Fist', 20], ['Rampage', 20], ['Roundhouse', 20], ['Chain Fist', 20], ['Flurry', 16], ['Ascending Blow', 16], ['Ground Smash', 16], ['Sweeping Kick', 16], ['Whirlwind', 12], ['Typhoon Flurry', 12], ['Shoulder Tackle', 12]],
+    passive: ['Dominance', 'Rampage Boost', 'Shatter Frontline', 'Impact Hit', 'Massive Rage', 'Lightweight', 'Impact Blow', 'Mental Conversion'],
+    stigma: [['Ferocity', 20], ['Phantom', 20], ['Focused Block', 20], ['Full Force', 20], ['Pulverize', 15], ['Surging Cleave', 10]],
+    stats: DPS,
+    farm: { name: 'Farming', role: 'Solo grinding', about: 'The same combo with Whirlwind and Ground Smash levelled early for packs.',
+      active: [['Whirlwind', 16], ['Ground Smash', 16], ['Rampage', 16], ['Roundhouse', 12], ['Flurry', 12], ['Exploding Fist', 12]],
+      passive: ['Dominance', 'Rampage Boost', 'Impact Hit', 'Shatter Frontline'],
+      stigma: [['Ferocity', 10], ['Phantom', 10], ['Surging Cleave', 10], ['Full Force', 10]], stats: FARM },
+    alt: { name: 'PvP', role: 'Duels and the Abyss', about: 'Shoulder Tackle to reach a target, then the combo. Sever Bloodstream and Discharge Energy take the place of Pulverize and Surging Cleave.',
+      active: [['Exploding Fist', 16], ['Chain Fist', 16], ['Rampage', 16], ['Shoulder Tackle', 12], ['Ascending Blow', 12], ['Roundhouse', 12]],
+      passive: ['Dominance', 'Massive Rage', 'Impact Hit', 'Shatter Frontline'],
+      stigma: [['Focused Block', 10], ['Phantom', 10], ['Sever Bloodstream', 10], ['Discharge Energy', 10]], stats: PVP } },
 };
 // Game8's build page per class (Templar's is its Judgment tank build, so it's on our Tank build and stays on Damage too;
 // Cleric's and Chanter's are its Support and Support DPS builds, on our Healer and Support builds).
@@ -947,11 +963,14 @@ for (const b of Object.values(BUILDS)) {
   const g = GAME8[b.cls], maps = G8MAPS[b.cls];
   if (g) b.g8 = { url: G8 + g, maps: maps && Object.fromEntries(Object.entries(maps).map(([k, s]) => [k, g8map(s)])) };
   if (b.cls === 'Templar') b.alt.g8 = b.g8;
+  // six stigma slots since December 23: the other builds' last two come from the main build
+  for (const v of [b.alt, b.farm]) v.stigma.push(...b.stigma.filter(([n]) => !v.stigma.some(x => x[0] === n)).slice(0, 6 - v.stigma.length).map(([n]) => [n, 5]));
 }
-// Ariel (PvE) and Azphel (PvP) have their own stats, the same for every class
+// Ariel (PvE), Azphel (PvP) and Marchutan (weapon damage, since December 16) have their own stats, the same for every class
 const SIDE_BOARDS = {
   Ariel: ['PvE Damage Boost', 'Boss Damage Boost', 'Critical Hit', 'PvE Attack, PvE Defense', 'Boss Attack, Boss Defense', 'PvE Attack', 'Boss Attack', 'PvE Accuracy'],
   Azphel: ['PvP Damage Boost', 'PvP Damage Tolerance', 'Status Effect Chance', 'PvP Attack, PvP Defense', 'PvP Critical Hit, PvP Critical Hit Resist', 'PvP Attack', 'PvP Critical Hit', 'PvP Accuracy'],
+  Marchutan: ['Weapon Damage Boost', 'Attack, Critical Hit Resist', 'Attack, Block', 'Increases Max HP', 'Defense, Critical Hit', 'Defense, Accuracy', 'Attack', 'Critical Hit', 'Accuracy', 'Max HP'],
 };
 
 function advice(m) {
@@ -1113,7 +1132,7 @@ function nextUpgrade(m) {
   return `<section class="panel wrap"><h2 class="ph">Skill points <span class="hint"><a href="#/classes/${b.cls}">${b.cls} guide</a> · highlighted rows get the next points</span></h2>${skillTable(m, b, picks)}</section>
     <section class="panel"><h2 class="ph">Daevanion points go here</h2>
       ${shown.length ? `<div class="dboards">${shown.map(boardGrid).join('')}</div>${BOARD_KEY}` : `<p class="hint">${m.boards ? 'Nothing left on the build path.' : 'The boards arrive with the next update, within 30 minutes.'}</p>`}
-      <p class="hint">The four main boards share your Daevanion points; Ariel and Azphel use their own crystals. Counted from what was open at the last update. Refunds cost 500 Kina a node. ${PTS} Click a board to see it bigger.</p></section>`;
+      <p class="hint">The four main boards share your Daevanion points; Ariel, Azphel and Marchutan use their own crystals. Counted from what was open at the last update. Refunds cost 500 Kina a node. ${PTS} Click a board to see it bigger.</p></section>`;
 }
 
 function memberOverview(m) {
@@ -1192,7 +1211,7 @@ function classes() {
     return `<a class="card klass" href="#/classes/${b.cls}" style="--c:var(--gold-line);${ccStyle(b.cls)};align-content:start"><div class="who">${clsIcon(b.cls, 'kimg')}<div><div class="name ccls">${b.cls}</div><div class="sub">${b.role} · ${b.weapon}</div><div class="sub">Builds: ${esc(b.name)} · ${esc(b.alt.name)} · ${esc(b.farm.name)}</div></div></div>
       <p class="hint">${b.about}</p><div class="sub">${n ? `${n} in the legion` : ''}</div></a>`; }).join('')}</div>`;
 }
-// every class's six boards (boards.json, read once a day by fetch.py), loaded the first time a guide opens
+// every class's seven boards (boards.json, read once a day by fetch.py), loaded the first time a guide opens
 let CLASS_BOARDS = null;
 const loadClassBoards = () => loadClassBoards.p ||= fetch('boards.json', { cache: 'no-store' }).then(r => r.json())
   .then(d => { CLASS_BOARDS = d.classes; }, () => { CLASS_BOARDS = false; }).then(() => location.hash.startsWith('#/classes/') && route());
@@ -1205,7 +1224,8 @@ function classGuide(name, which) {
   const builds = `<nav class="tabs">${all.map((x, i) => `<a href="${base}${i ? '/' + (i + 1) : ''}" ${i === at ? 'aria-current="page"' : ''}>${esc(x.name)} build${x.role !== x.name ? ` <span class="hint">${esc(x.role)}</span>` : ''}</a>`).join('')}</nav>`;
   const chars = LIST.filter(m => classOf(m) == id);  // LIST is strongest first
   const adds = b.g8?.maps && Object.values(b.g8.maps).some(m => [...m.values()].some(v => v.add));
-  const icon = n => chars.flatMap(m => m.skill.skillList).find(x => x.name === n)?.icon;
+  const known = n => Object.entries(SKILLS).find(([i, [x]]) => i.startsWith(id) && x === n)?.[1][1];  // for a class nobody here plays
+  const icon = n => chars.flatMap(m => m.skill.skillList).find(x => x.name === n)?.icon || (known(n) && NC_ICONS + known(n) + '.png');
   const row = (i, n, type, goal) => `<tr><td class="n">${i}</td><td>${icon(n) ? `<img src="${esc(icon(n))}" alt="">` : ''}</td><td>${esc(n)}</td><td class="sub">${type}</td><td class="n">${goal}</td></tr>`;
   const order = xs => `<ol class="list">${xs.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`;
   return head(`${b.role} · ${b.weapon}`, `<span class="who" style="${ccStyle(b.cls)}">${clsIcon(b.cls, 'kimg')}${b.cls}</span>`, '<a class="btn" href="#/classes">All classes</a>') + builds + `
@@ -1219,7 +1239,7 @@ function classGuide(name, which) {
     <section class="panel"><h2 class="ph">Daevanion boards</h2>
       <p class="hint">Open the green numbers first, in order, then the yellow ones. ${b.g8?.maps ? 'The lit nodes are the rest of Game8’s build.' : 'The lit ones on the way lead there.'} Click a board to see it bigger.</p>
       ${CLASS_BOARDS ? `<div class="dboards big look-tiles">${Object.entries(CLASS_BOARDS[b.cls] || {}).map(([deity, rows]) => {
-        const map = b.g8?.maps?.[deity], stats = SIDE_BOARDS[deity] || b.stats, name = deity + (deity === 'Ariel' ? ' · PvE' : deity === 'Azphel' ? ' · PvP' : '');
+        const map = b.g8?.maps?.[deity], stats = SIDE_BOARDS[deity] || b.stats, name = deity + (deity === 'Ariel' ? ' · PvE' : deity === 'Azphel' ? ' · PvP' : deity === 'Marchutan' ? ' · Weapon damage' : '');
         const end = prio => `<p class="sub"><b>Node priority</b></p>${order(prio)}</figure>`;
         if (map) {  // Game8's own map: the nodes its build opens lit, its green and yellow numbers on the same nodes
           const nodes = parseBoard(rows).map(n => ({ ...n, open: n.grade === 'Start', path: map.has(n.row + ',' + n.col), ...map.get(n.row + ',' + n.col) }));
@@ -1232,8 +1252,8 @@ function classGuide(name, which) {
         return boardGrid({ board: { name, note: `${green} green · ${stops.length - green} yellow · ${stops.reduce((s, n) => s + n.pts, 0)} pts` }, nodes }).replace(/<\/figure>$/, end(prio));
       }).join('')}</div>${G8_KEY}`
         : `<p class="hint">${CLASS_BOARDS === null ? 'Loading the boards…' : 'Couldn’t load the boards. Try again later.'}</p>`}
-      <p class="hint">${b.g8?.maps ? `The four main boards are <a href="${b.g8.url}" target="_blank" rel="noopener">Game8's ${b.cls} guide</a> maps, node for node${adds ? ', plus the cheapest nodes that join numbers Game8’s pictures leave cut off' : ''}. Ariel and Azphel have no Game8 map, so their numbered path is ours.`
-        : b.g8 ? `Node priority on the four main boards from <a href="${b.g8.url}" target="_blank" rel="noopener">Game8's ${b.cls} guide</a>; the numbered path opens those nodes in that order, big ones first, each the cheapest way.` : `The path is ours, worked out from this guide: the Skill Level Up nodes for the skills above and the big nodes for ${esc(b.stats.slice(0, 3).join(', '))} and the rest, in that order (green), then the small ones (yellow); each reached the cheapest way.`} Ariel favours ${esc(SIDE_BOARDS.Ariel.slice(0, 2).join(' and '))}, Azphel ${esc(SIDE_BOARDS.Azphel.slice(0, 2).join(' and '))}. ${PTS}</p></section>
+      <p class="hint">${b.g8?.maps ? `The four main boards are <a href="${b.g8.url}" target="_blank" rel="noopener">Game8's ${b.cls} guide</a> maps, node for node${adds ? ', plus the cheapest nodes that join numbers Game8’s pictures leave cut off' : ''}. Ariel, Azphel and Marchutan have no Game8 map, so their numbered path is ours.`
+        : b.g8 ? `Node priority on the four main boards from <a href="${b.g8.url}" target="_blank" rel="noopener">Game8's ${b.cls} guide</a>; the numbered path opens those nodes in that order, big ones first, each the cheapest way.` : `The path is ours, worked out from this guide: the Skill Level Up nodes for the skills above and the big nodes for ${esc(b.stats.slice(0, 3).join(', '))} and the rest, in that order (green), then the small ones (yellow); each reached the cheapest way.`} Ariel favours ${esc(SIDE_BOARDS.Ariel.slice(0, 2).join(' and '))}, Azphel ${esc(SIDE_BOARDS.Azphel.slice(0, 2).join(' and '))}, Marchutan the four Weapon Damage Boost corners. ${PTS}</p></section>
     ${chars.length ? `<section class="panel"><h2 class="ph">Gear of the legion’s best ${b.cls} <a class="hint" href="${memberLink(chars[0].name)}">${esc(chars[0].name)}</a></h2>${gearGrid(chars[0].gear)}</section>
     <section class="panel"><h2 class="ph">${b.cls}s in the legion <span class="hint">open one for its own next points</span></h2><div class="cards">${chars.map(charCard).join('')}</div></section>`
       : `<section class="panel"><p class="hint">Nobody in the legion plays ${b.cls} yet. When someone does, their gear and next points show here.</p></section>`}`;
@@ -1522,9 +1542,9 @@ const askLive = v => { try { localStorage.setItem('lpc-aion-want', `${v}|${Date.
 const liveNow = () => { const L = premade('lpc-aion-live') || {}; return Date.now() - (L.at || 0) < 10e3 ? L : { ...L, state: 'off', fight: null }; };
 // players' class colours and icons (each class's first skill icon on NC's image server), and the class of a party
 // member by name (lpc-aion-party)
-const CLASS_RGB = { Gladiator: '142 68 173', Templar: '230 126 34', Ranger: '212 160 23', Assassin: '64 192 112', Spiritmaster: '125 200 216', Sorcerer: '41 128 185', Cleric: '26 188 156', Chanter: '241 196 15' };
-const CLASS_CODE = { Gladiator: 'GL', Templar: 'TE', Ranger: 'RA', Assassin: 'AS', Spiritmaster: 'EL', Sorcerer: 'SO', Cleric: 'CL', Chanter: 'CH' };
-const CLASS_OF_PC = ['Gladiator', 'Templar', 'Ranger', 'Assassin', 'Spiritmaster', 'Sorcerer', 'Cleric', 'Chanter'];  // pc ids 5-8, 9-12 ...
+const CLASS_RGB = { Gladiator: '142 68 173', Templar: '230 126 34', Ranger: '212 160 23', Assassin: '64 192 112', Spiritmaster: '125 200 216', Sorcerer: '41 128 185', Cleric: '26 188 156', Chanter: '241 196 15', Brawler: '231 76 60' };
+const CLASS_CODE = { Gladiator: 'GL', Templar: 'TE', Ranger: 'RA', Assassin: 'AS', Spiritmaster: 'EL', Sorcerer: 'SO', Cleric: 'CL', Chanter: 'CH', Brawler: 'GT' };
+const CLASS_OF_PC = ['Gladiator', 'Templar', 'Ranger', 'Assassin', 'Spiritmaster', 'Sorcerer', 'Cleric', 'Chanter', null, null, 'Brawler'];  // pc ids 5-8, 9-12 ... 33-36, then Brawler 45-48
 const NC_ICONS = 'https://assets.playnccdn.com/static-aion2-gamedata/resources/';
 const partyInfo = () => new Map(((premade('lpc-aion-party') || {}).members || []).map(m => [m.name, { ...m, cls: m.className || CLASS_OF_PC[Math.floor((m.cls - 5) / 4)] }]));
 // a player's picture: their portrait if they're in the legion, else their class's icon, else their initial

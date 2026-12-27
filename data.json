@@ -7388,15 +7388,15 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 219294,
-     "il": 3190
+     "cp": 219622,
+     "il": 3195
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 219294,
-   "il": 3190,
+   "cp": 219622,
+   "il": 3195,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8224,7 +8224,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3190
+     "value": 3195
     }
    ],
    "title": {
@@ -8372,8 +8372,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 35,
-      "openPercent": 23,
+      "openNodeCount": 37,
+      "openPercent": 24,
       "totalNodeCount": 152
      }
     ]
@@ -9214,7 +9214,7 @@
      "14|10|Legend|0|Restoration Penetration",
      "14|9|Common|0|Defense",
      "14|12|Common|0|Defense",
-     "14|6|Common|0|Block",
+     "14|6|Common|1|Block",
      "14|5|Common|0|Max HP",
      "14|7|Common|1|Attack",
      "14|1|Common|0|Critical Hit Resist",
@@ -9225,7 +9225,7 @@
      "15|13|Legend|0|Restoration",
      "15|7|Common|1|Defense",
      "15|9|Common|0|Critical Hit",
-     "15|8|Unique|0|Weapon Damage Boost",
+     "15|8|Unique|1|Weapon Damage Boost",
      "15|3|Common|0|Critical Hit",
      "15|2|Common|0|Accuracy",
      "15|5|Common|0|Critical Hit Resist",
@@ -46392,8 +46392,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 15:35 UTC",
+ "updated": "2026-12-27 16:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-27 16:04",
+   "n": "CutieCatty",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-27 15:04",
    "n": "CutieCatty",
@@ -47888,11 +47893,6 @@
    "t": "2026-12-20 00:34",
    "n": "iAyame",
    "x": "new Mirror of Vigor +0"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "2 new titles"
   }
  ]
 }

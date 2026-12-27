@@ -7388,15 +7388,15 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 219662,
-     "il": 3196
+     "cp": 219707,
+     "il": 3199
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 219662,
-   "il": 3196,
+   "cp": 219707,
+   "il": 3199,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8224,7 +8224,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3196
+     "value": 3199
     }
    ],
    "title": {
@@ -8372,8 +8372,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 38,
-      "openPercent": 25,
+      "openNodeCount": 41,
+      "openPercent": 27,
       "totalNodeCount": 152
      }
     ]
@@ -9212,10 +9212,10 @@
      "12|14|Common|0|Accuracy",
      "12|13|Common|0|Block",
      "14|10|Legend|0|Restoration Penetration",
-     "14|9|Common|0|Defense",
+     "14|9|Common|1|Defense",
      "14|12|Common|0|Defense",
      "14|6|Common|1|Block",
-     "14|5|Common|0|Max HP",
+     "14|5|Common|1|Max HP",
      "14|7|Common|1|Attack",
      "14|1|Common|0|Critical Hit Resist",
      "14|3|Common|0|Defense",
@@ -9228,7 +9228,7 @@
      "15|8|Unique|1|Weapon Damage Boost",
      "15|3|Common|0|Critical Hit",
      "15|2|Common|0|Accuracy",
-     "15|5|Common|0|Critical Hit Resist",
+     "15|5|Common|1|Critical Hit Resist",
      "15|4|Rare|0|Defense, Accuracy",
      "14|13|Common|0|Block",
      "15|1|Unique|0|Weapon Damage Tolerance",
@@ -31622,14 +31622,14 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 191757,
+     "cp": 191787,
      "il": 2866
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 191757,
+   "cp": 191787,
    "il": 2866,
    "gear": [
     {
@@ -32478,7 +32478,7 @@
     }
    ],
    "title": {
-    "ownedCount": 244,
+    "ownedCount": 245,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -32496,8 +32496,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 80,
-      "ownedPercent": 74,
+      "ownedCount": 81,
+      "ownedPercent": 75,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -46392,8 +46392,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 16:35 UTC",
+ "updated": "2026-12-27 17:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-27 17:04",
+   "n": "CutieCatty",
+   "x": "opened 3 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-27 17:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-27 16:28",
    "n": "CutieCatty",
@@ -47883,16 +47893,6 @@
    "t": "2026-12-20 00:34",
    "n": "iAyame",
    "x": "new Parchment of Magic +0"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "new Compass of Vigor +0"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "new Bell of Magic +0"
   }
  ]
 }

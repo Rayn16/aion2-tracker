@@ -29442,14 +29442,14 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 150404,
+     "cp": 150408,
      "il": 2653
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 150404,
+   "cp": 150408,
    "il": 2653,
    "gear": [
     {
@@ -29965,7 +29965,7 @@
     }
    ],
    "title": {
-    "ownedCount": 197,
+    "ownedCount": 199,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -29983,8 +29983,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 63,
-      "ownedPercent": 58,
+      "ownedCount": 64,
+      "ownedPercent": 59,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -30008,8 +30008,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 66,
-      "ownedPercent": 65,
+      "ownedCount": 67,
+      "ownedPercent": 66,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -46392,8 +46392,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 22:05 UTC",
+ "updated": "2026-12-27 22:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-27 22:33",
+   "n": "iAyame",
+   "x": "2 new titles"
+  },
   {
    "t": "2026-12-27 22:03",
    "n": "uTril",
@@ -47888,11 +47893,6 @@
    "t": "2026-12-20 00:34",
    "n": "iAyame",
    "x": "new Ascension Bracelet +2"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "Revelation Amulet +0 → +3"
   }
  ]
 }

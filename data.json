@@ -35548,14 +35548,14 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 220064,
+     "cp": 220149,
      "il": 3186
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 220064,
+   "cp": 220149,
    "il": 3186,
    "gear": [
     {
@@ -36425,7 +36425,7 @@
     }
    ],
    "title": {
-    "ownedCount": 235,
+    "ownedCount": 236,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -36493,8 +36493,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 81,
-      "ownedPercent": 75,
+      "ownedCount": 82,
+      "ownedPercent": 76,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -46392,8 +46392,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 21:34 UTC",
+ "updated": "2026-12-27 22:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-27 22:03",
+   "n": "uTril",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-27 18:03",
    "n": "iLen",
@@ -47888,11 +47893,6 @@
    "t": "2026-12-20 00:34",
    "n": "iAyame",
    "x": "Revelation Amulet +0 → +3"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "new Chalice of Vigor +0"
   }
  ]
 }

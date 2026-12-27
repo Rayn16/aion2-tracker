@@ -31613,14 +31613,14 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 191446,
+     "cp": 189052,
      "il": 2866
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 191446,
+   "cp": 189052,
    "il": 2866,
    "gear": [
     {
@@ -32469,7 +32469,7 @@
     }
    ],
    "title": {
-    "ownedCount": 243,
+    "ownedCount": 244,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -32487,8 +32487,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 79,
-      "ownedPercent": 73,
+      "ownedCount": 80,
+      "ownedPercent": 74,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -46383,8 +46383,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 02:48 UTC",
+ "updated": "2026-12-27 03:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-27 03:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-27 01:12",
    "n": "CutieCatty",
@@ -47879,11 +47884,6 @@
    "t": "2026-12-19 22:03",
    "n": "iAyame",
    "x": "reached level 44"
-  },
-  {
-   "t": "2026-12-19 22:03",
-   "n": "iAyame",
-   "x": "new Liberator Helm +0"
   }
  ]
 }

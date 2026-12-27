@@ -7388,15 +7388,15 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 219622,
-     "il": 3195
+     "cp": 219662,
+     "il": 3196
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 219622,
-   "il": 3195,
+   "cp": 219662,
+   "il": 3196,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8224,7 +8224,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3195
+     "value": 3196
     }
    ],
    "title": {
@@ -8372,8 +8372,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 37,
-      "openPercent": 24,
+      "openNodeCount": 38,
+      "openPercent": 25,
       "totalNodeCount": 152
      }
     ]
@@ -9224,7 +9224,7 @@
      "13|14|Rare|0|Attack, Block",
      "15|13|Legend|0|Restoration",
      "15|7|Common|1|Defense",
-     "15|9|Common|0|Critical Hit",
+     "15|9|Common|1|Critical Hit",
      "15|8|Unique|1|Weapon Damage Boost",
      "15|3|Common|0|Critical Hit",
      "15|2|Common|0|Accuracy",
@@ -31622,14 +31622,14 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 191715,
+     "cp": 191757,
      "il": 2866
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 191715,
+   "cp": 191757,
    "il": 2866,
    "gear": [
     {
@@ -46392,8 +46392,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 16:05 UTC",
+ "updated": "2026-12-27 16:28 UTC",
  "feed": [
+  {
+   "t": "2026-12-27 16:28",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-27 16:04",
    "n": "CutieCatty",
@@ -47888,11 +47893,6 @@
    "t": "2026-12-20 00:34",
    "n": "iAyame",
    "x": "new Bell of Magic +0"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "new Mirror of Vigor +0"
   }
  ]
 }

@@ -5189,14 +5189,14 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 132978,
+     "cp": 133443,
      "il": 2533
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 132978,
+   "cp": 133443,
    "il": 2533,
    "gear": [
     {
@@ -7068,11 +7068,11 @@
      "name": "Radiant Love Wings"
     },
     "wingSkin": {
-     "enchantLevel": null,
-     "grade": null,
-     "icon": null,
-     "id": null,
-     "name": null
+     "enchantLevel": 0,
+     "grade": "Unique",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_014.png",
+     "id": 40201400,
+     "name": "Kromede Wings"
     }
    },
    "pcId": 32,
@@ -7388,14 +7388,14 @@
     },
     {
      "date": "2026-12-27",
-     "cp": 219274,
+     "cp": 219294,
      "il": 3190
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 219274,
+   "cp": 219294,
    "il": 3190,
    "gear": [
     {
@@ -46392,7 +46392,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-27 15:05 UTC",
+ "updated": "2026-12-27 15:35 UTC",
  "feed": [
   {
    "t": "2026-12-27 15:04",

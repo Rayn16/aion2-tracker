@@ -20120,14 +20120,14 @@
     },
     {
      "date": "2026-12-28",
-     "cp": 247414,
+     "cp": 247427,
      "il": 3442
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 247414,
+   "cp": 247427,
    "il": 3442,
    "gear": [
     {
@@ -21028,7 +21028,7 @@
     }
    ],
    "title": {
-    "ownedCount": 224,
+    "ownedCount": 225,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -21046,8 +21046,8 @@
       "grade": "Unique",
       "id": 22010061,
       "name": "Through Hell and Back",
-      "ownedCount": 70,
-      "ownedPercent": 67,
+      "ownedCount": 71,
+      "ownedPercent": 68,
       "statList": [
        {
         "desc": "Block +10"
@@ -46474,8 +46474,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-28 15:35 UTC",
+ "updated": "2026-12-28 16:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-28 16:02",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-28 07:33",
    "n": "uTril",
@@ -47970,11 +47975,6 @@
    "t": "2026-12-20 02:45",
    "n": "CuteCatty",
    "x": "new Soaring Daeva Ring +10"
-  },
-  {
-   "t": "2026-12-20 02:45",
-   "n": "CuteCatty",
-   "x": "skills up: Defiance 4, Warm Benediction 16, Empyrean Lords' Benediction 11, Prayer of Amplification 16 and 1 more"
   }
  ]
 }

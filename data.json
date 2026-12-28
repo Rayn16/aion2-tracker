@@ -5204,15 +5204,15 @@
     },
     {
      "date": "2026-12-28",
-     "cp": 134154,
-     "il": 2549
+     "cp": 138554,
+     "il": 2578
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 134154,
-   "il": 2549,
+   "cp": 138554,
+   "il": 2578,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5369,40 +5369,17 @@
     },
     {
      "slotPosName": "Boots",
-     "name": "Vakron Boots",
+     "name": "Soaring Daeva Boots",
      "grade": "Unique",
      "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Boots.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "Defense",
-       "+10",
-       "Common"
-      ],
-      [
-       "Defense",
-       "+10",
-       "Common"
-      ],
-      [
-       "MP",
-       "+30",
-       "Rare"
-      ],
-      [
-       "Evasion Bonus",
-       "+7",
-       "Rare"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
+      "Reward Chest"
      ]
     },
     {
@@ -5856,7 +5833,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2549
+     "value": 2578
     }
    ],
    "title": {
@@ -5986,8 +5963,8 @@
       "id": 75,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 59,
-      "openPercent": 39,
+      "openNodeCount": 67,
+      "openPercent": 44,
       "totalNodeCount": 152
      },
      {
@@ -6405,7 +6382,7 @@
     ],
     "75": [
      "7|1|Common|0|Max MP",
-     "6|14|Common|0|Boss Attack",
+     "6|14|Common|1|Boss Attack",
      "7|5|Common|0|Boss Defense",
      "7|4|Rare|0|PvE Attack, PvE Defense",
      "7|3|Common|0|PvE Accuracy",
@@ -6417,8 +6394,8 @@
      "6|10|Common|0|Boss Attack",
      "6|9|Rare|0|PvE Attack, PvE Defense",
      "8|1|Unique|0|PvE Damage Tolerance",
-     "7|15|Common|0|PvE Attack",
-     "7|14|Rare|0|PvE Accuracy, PvE Evasion",
+     "7|15|Common|1|PvE Attack",
+     "7|14|Rare|1|PvE Accuracy, PvE Evasion",
      "8|6|Common|0|PvE Accuracy",
      "8|3|Common|0|Max HP",
      "7|8|Common|1|PvE Attack",
@@ -6430,7 +6407,7 @@
      "9|3|Common|0|PvE Defense",
      "9|2|Rare|0|PvE Accuracy, PvE Evasion",
      "9|1|Common|0|PvE Attack",
-     "8|15|Unique|0|PvE Damage Tolerance",
+     "8|15|Unique|1|PvE Damage Tolerance",
      "9|6|Common|0|Boss Defense",
      "9|5|Legend|0|Boss Damage Tolerance",
      "9|4|Common|0|PvE Evasion",
@@ -6489,7 +6466,7 @@
      "14|9|Common|1|PvE Attack",
      "13|15|Common|1|PvE Defense",
      "13|14|Legend|1|Boss Damage Boost",
-     "13|12|Rare|0|PvE Attack, PvE Defense",
+     "13|12|Rare|1|PvE Attack, PvE Defense",
      "14|3|Legend|1|Critical Hit",
      "14|1|Common|0|Boss Attack",
      "15|9|Common|1|PvE Accuracy",
@@ -6519,7 +6496,7 @@
      "2|11|Common|0|Boss Attack",
      "2|9|Rare|0|Boss Attack, Boss Defense",
      "3|1|Common|1|PvE Defense",
-     "2|15|Common|0|Boss Attack",
+     "2|15|Common|1|Boss Attack",
      "2|13|Legend|0|Critical Hit",
      "2|4|Common|1|PvE Evasion",
      "2|3|Common|1|Boss Defense",
@@ -6531,8 +6508,8 @@
      "3|12|Common|1|PvE Evasion",
      "3|11|Common|1|PvE Attack",
      "3|10|Common|1|Boss Defense",
-     "4|2|Common|0|PvE Attack",
-     "3|15|Rare|0|PvE Attack, PvE Defense",
+     "4|2|Common|1|PvE Attack",
+     "3|15|Rare|1|PvE Attack, PvE Defense",
      "3|14|Common|1|PvE Accuracy",
      "3|4|Rare|0|Boss Attack, Boss Defense",
      "3|2|Legend|1|Boss Damage Boost",
@@ -6844,7 +6821,7 @@
       "id": 17710000,
       "name": "Warm Benediction",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -6994,7 +6971,7 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -46497,8 +46474,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-28 01:05 UTC",
+ "updated": "2026-12-28 01:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-28 01:34",
+   "n": "CuteCatty",
+   "x": "new Soaring Daeva Boots +10"
+  },
+  {
+   "t": "2026-12-28 01:34",
+   "n": "CuteCatty",
+   "x": "opened 8 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-28 01:34",
+   "n": "CuteCatty",
+   "x": "skills up: Warm Benediction 17, Earth Punishment 13"
+  },
   {
    "t": "2026-12-28 01:04",
    "n": "CuteCatty",
@@ -47983,21 +47975,6 @@
    "t": "2026-12-20 01:04",
    "n": "iLen",
    "x": "skills up: Guardian Blessing 16"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "Noble Belt +10 → +1"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "new Leaping Daeva Necklace +10"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "new Leaping Daeva Earrings +10"
   }
  ]
 }

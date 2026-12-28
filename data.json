@@ -37721,12 +37721,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_027.png",
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -37806,7 +37806,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -46474,8 +46474,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-28 07:05 UTC",
+ "updated": "2026-12-28 07:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-28 07:33",
+   "n": "uTril",
+   "x": "skills up: Light of Protection 20"
+  },
   {
    "t": "2026-12-28 04:34",
    "n": "CutieCatty",
@@ -47970,11 +47975,6 @@
    "t": "2026-12-20 02:45",
    "n": "CuteCatty",
    "x": "skills up: Defiance 4, Warm Benediction 16, Empyrean Lords' Benediction 11, Prayer of Amplification 16 and 1 more"
-  },
-  {
-   "t": "2026-12-20 02:03",
-   "n": "CuteCatty",
-   "x": "1 new title"
   }
  ]
 }

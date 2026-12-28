@@ -5204,43 +5204,43 @@
     },
     {
      "date": "2026-12-28",
-     "cp": 133506,
-     "il": 2533
+     "cp": 134154,
+     "il": 2549
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 133506,
-   "il": 2533,
+   "cp": 134154,
+   "il": 2549,
    "gear": [
     {
      "slotPosName": "MainHand",
      "name": "Aulamus Mace",
      "grade": "Unique",
-     "enchantLevel": 11,
+     "enchantLevel": 15,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0028_T05.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
+       "MP",
+       "+40",
+       "Rare"
+      ],
+      [
+       "Critical Hit Resist",
+       "+9",
+       "Rare"
+      ],
+      [
        "Attack",
-       "+3",
+       "+4",
        "Rare"
       ],
       [
        "HP",
-       "+30",
-       "Common"
-      ],
-      [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ],
-      [
-       "Attack",
-       "+3",
+       "+80",
        "Rare"
       ]
      ],
@@ -5856,11 +5856,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2533
+     "value": 2549
     }
    ],
    "title": {
-    "ownedCount": 202,
+    "ownedCount": 203,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -5891,23 +5891,23 @@
       "equipCategory": "Defense",
       "equipStatList": [
        {
-        "desc": "Defense Bonus +300"
+        "desc": "Defense Bonus +320"
        },
        {
-        "desc": "Damage Tolerance +3%"
+        "desc": "Back Attack Damage Tolerance +3%"
        },
        {
-        "desc": "Block +100"
+        "desc": "Boss Damage Tolerance +4%"
        }
       ],
       "grade": "Unique",
-      "id": 22030003,
-      "name": "Saint of Altgard",
+      "id": 23010025,
+      "name": "Rule All Creation",
       "ownedCount": 72,
       "ownedPercent": 71,
       "statList": [
        {
-        "desc": "MP +20"
+        "desc": "Move Speed +1%"
        }
       ],
       "totalCount": 101
@@ -5916,23 +5916,23 @@
       "equipCategory": "Attack",
       "equipStatList": [
        {
-        "desc": "PvE Damage Boost +4.5%"
+        "desc": "Critical Attack +45"
        },
        {
-        "desc": "Attack Bonus +34"
+        "desc": "Critical Damage Boost +3%"
        },
        {
-        "desc": "Critical Hit +68"
+        "desc": "Accuracy Bonus +60"
        }
       ],
       "grade": "Unique",
-      "id": 23010021,
-      "name": "Unbound by Genus",
-      "ownedCount": 66,
-      "ownedPercent": 61,
+      "id": 23050017,
+      "name": "Golden Glow",
+      "ownedCount": 67,
+      "ownedPercent": 62,
       "statList": [
        {
-        "desc": "PvE Damage Boost +1%"
+        "desc": "Critical Attack +3"
        }
       ],
       "totalCount": 108
@@ -6994,7 +6994,7 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -46497,8 +46497,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-28 00:34 UTC",
+ "updated": "2026-12-28 01:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-28 01:04",
+   "n": "CuteCatty",
+   "x": "Aulamus Mace +11 → +15"
+  },
+  {
+   "t": "2026-12-28 01:04",
+   "n": "CuteCatty",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-28 01:04",
+   "n": "CuteCatty",
+   "x": "skills up: Earth Punishment 12"
+  },
   {
    "t": "2026-12-28 00:14",
    "n": "CutieCatty",
@@ -47983,21 +47998,6 @@
    "t": "2026-12-20 00:34",
    "n": "iAyame",
    "x": "new Leaping Daeva Earrings +10"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "new Leaping Daeva Earrings +10"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "new Leaping Daeva Ring +10"
-  },
-  {
-   "t": "2026-12-20 00:34",
-   "n": "iAyame",
-   "x": "new Leaping Daeva Ring +10"
   }
  ]
 }

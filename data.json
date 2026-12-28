@@ -7385,15 +7385,15 @@
     },
     {
      "date": "2026-12-28",
-     "cp": 220505,
-     "il": 3202
+     "cp": 220990,
+     "il": 3240
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 220505,
-   "il": 3202,
+   "cp": 220990,
+   "il": 3240,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7453,10 +7453,10 @@
     },
     {
      "slotPosName": "Torso",
-     "name": "Nuakum Breastplate",
+     "name": "Durvati Breastplate",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Torso.png",
      "max": 15,
      "slots": 4,
      "stones": [
@@ -7466,19 +7466,19 @@
        "Rare"
       ],
       [
-       "Critical Hit",
-       "+5",
-       "Common"
-      ],
-      [
-       "MP",
-       "+15",
-       "Common"
-      ],
-      [
        "Block",
        "+10",
        "Rare"
+      ],
+      [
+       "Evasion Bonus",
+       "+10",
+       "Legend"
+      ],
+      [
+       "Evasion Bonus",
+       "+10",
+       "Legend"
       ]
      ],
      "godSlots": 0,
@@ -7529,15 +7529,20 @@
     },
     {
      "slotPosName": "Helmet",
-     "name": "Nuakum Helm",
+     "name": "Durvati Helm",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Helmet.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
        "Critical Hit Resist",
+       "+7",
+       "Rare"
+      ],
+      [
+       "Accuracy Bonus",
        "+10",
        "Legend"
       ],
@@ -7547,14 +7552,9 @@
        "Rare"
       ],
       [
-       "Critical Hit",
+       "Block",
        "+15",
-       "Unique"
-      ],
-      [
-       "Attack",
-       "+10",
-       "Unique"
+       "Legend"
       ]
      ],
      "godSlots": 0,
@@ -8221,11 +8221,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3202
+     "value": 3240
     }
    ],
    "title": {
-    "ownedCount": 233,
+    "ownedCount": 234,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -8243,8 +8243,8 @@
       "grade": "Unique",
       "id": 22010061,
       "name": "Through Hell and Back",
-      "ownedCount": 77,
-      "ownedPercent": 74,
+      "ownedCount": 78,
+      "ownedPercent": 75,
       "statList": [
        {
         "desc": "Block +10"
@@ -8369,8 +8369,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 43,
-      "openPercent": 28,
+      "openNodeCount": 44,
+      "openPercent": 29,
       "totalNodeCount": 152
      }
     ]
@@ -9224,7 +9224,7 @@
      "15|9|Common|1|Critical Hit",
      "15|8|Unique|1|Weapon Damage Boost",
      "15|3|Common|1|Critical Hit",
-     "15|2|Common|0|Accuracy",
+     "15|2|Common|1|Accuracy",
      "15|5|Common|1|Critical Hit Resist",
      "15|4|Rare|1|Defense, Accuracy",
      "14|13|Common|0|Block",
@@ -46474,8 +46474,28 @@
    "race": 2
   }
  },
- "updated": "2026-12-28 03:34 UTC",
+ "updated": "2026-12-28 04:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-28 04:03",
+   "n": "CutieCatty",
+   "x": "new Durvati Breastplate +15"
+  },
+  {
+   "t": "2026-12-28 04:03",
+   "n": "CutieCatty",
+   "x": "new Durvati Helm +15"
+  },
+  {
+   "t": "2026-12-28 04:03",
+   "n": "CutieCatty",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-28 04:03",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-28 03:34",
    "n": "CutieCatty",
@@ -47955,26 +47975,6 @@
    "t": "2026-12-20 02:03",
    "n": "CuteCatty",
    "x": "opened 12 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-20 02:03",
-   "n": "CuteCatty",
-   "x": "skills up: Empyrean Lords' Benediction 8, Power Burst 5, Prayer of Amplification 15, Earth Punishment 8 and 2 more"
-  },
-  {
-   "t": "2026-12-20 01:34",
-   "n": "CutieCatty",
-   "x": "Nuakum Breastplate +12 → +13"
-  },
-  {
-   "t": "2026-12-20 01:34",
-   "n": "CutieCatty",
-   "x": "Nuakum Pauldrons +12 → +13"
-  },
-  {
-   "t": "2026-12-20 01:34",
-   "n": "CutieCatty",
-   "x": "Nuakum Cloak +12 → +13"
   }
  ]
 }

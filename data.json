@@ -16160,15 +16160,15 @@
     },
     {
      "date": "2026-12-28",
-     "cp": 53939,
-     "il": 767
+     "cp": 55607,
+     "il": 817
     }
    ],
    "server": "Tassin",
    "owner": "",
-   "level": 38,
-   "cp": 53939,
-   "il": 767,
+   "level": 39,
+   "cp": 55607,
+   "il": 817,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -16202,32 +16202,32 @@
     },
     {
      "slotPosName": "Torso",
-     "name": "Faith Breastplate",
+     "name": "Liberator Breastplate",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0152_T04_Torso.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Torso.png",
      "max": 10,
      "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Expedition"
+      "Quest"
      ]
     },
     {
      "slotPosName": "Pants",
-     "name": "Faith Greaves",
+     "name": "Liberator Greaves",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0152_T04_Pants.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Pants.png",
      "max": 10,
      "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Expedition"
+      "Quest"
      ]
     },
     {
@@ -16308,30 +16308,32 @@
     {
      "slotPosName": "Belt",
      "name": "Noble Belt",
-     "grade": "Rare",
-     "enchantLevel": 6,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_018.png",
+     "grade": "Legend",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_021.png",
      "max": 10,
      "slots": 0,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Quest"
+      "Substance Morph"
      ]
     },
     {
      "slotPosName": "Necklace",
-     "name": "Outsider Necklace",
-     "grade": "Rare",
+     "name": "Silent Necklace",
+     "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0011.png",
-     "max": 5,
-     "slots": 2,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0020.png",
+     "max": 10,
+     "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
+      "Reward Chest",
+      "Expedition",
       "Quest"
      ]
     },
@@ -16585,7 +16587,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 767
+     "value": 817
     }
    ],
    "title": {
@@ -16697,8 +16699,8 @@
       "id": 63,
       "name": "Vaizel",
       "open": 1,
-      "openNodeCount": 35,
-      "openPercent": 40,
+      "openNodeCount": 37,
+      "openPercent": 42,
       "totalNodeCount": 88
      },
      {
@@ -16988,7 +16990,7 @@
      "11|4|Common|0|Defense",
      "11|7|Common|0|Max HP",
      "11|6|Common|0|Critical Hit Resist",
-     "11|9|Legend|0|Skill Level Up - Bittercold Wind",
+     "11|9|Legend|1|Skill Level Up - Bittercold Wind",
      "11|8|Common|0|Max MP",
      "10|9|Common|0|Critical Hit Resist",
      "10|12|Common|1|Critical Hit",
@@ -17002,7 +17004,7 @@
      "11|12|Legend|1|Skill Level Up - Frost Burst",
      "13|5|Common|0|Critical Hit",
      "13|4|Common|0|Max MP",
-     "13|7|Common|0|Defense",
+     "13|7|Common|1|Defense",
      "13|6|Rare|0|Skill Level Up - Flame Robe",
      "13|9|Common|1|Critical Hit",
      "13|8|Legend|1|Skill Level Up - Defiance",
@@ -17054,7 +17056,7 @@
       "id": 15280000,
       "name": "Bittercold Wind",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -17154,7 +17156,7 @@
       "id": 15720000,
       "name": "Robe of Earth",
       "needLevel": 1,
-      "skillLevel": 4
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -17174,7 +17176,7 @@
       "id": 15740000,
       "name": "Robe of Flame",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -17184,7 +17186,7 @@
       "id": 15760000,
       "name": "Absorb Essence",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 3
      },
      {
       "acquired": 1,
@@ -17234,17 +17236,17 @@
       "id": 15800000,
       "name": "Vitality Evaporation",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 11
      },
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_036.png",
       "id": 15360000,
       "name": "Divine Burst",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 0
      },
      {
       "acquired": 0,
@@ -17279,12 +17281,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_021.png",
       "id": 15230000,
       "name": "Arctic Armor",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 0
      },
      {
       "acquired": 0,
@@ -17307,14 +17309,14 @@
       "skillLevel": 5
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_039.png",
       "id": 15390000,
       "name": "Fire Wall",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 5
      },
      {
       "acquired": 0,
@@ -17327,14 +17329,14 @@
       "skillLevel": 0
      },
      {
-      "acquired": 0,
+      "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_032.png",
       "id": 15320000,
       "name": "Delayed Explosion",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 3
      },
      {
       "acquired": 0,
@@ -46483,8 +46485,43 @@
    "race": 2
   }
  },
- "updated": "2026-12-28 20:34 UTC",
+ "updated": "2026-12-28 21:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-28 21:02",
+   "n": "DeathLotus",
+   "x": "reached level 39"
+  },
+  {
+   "t": "2026-12-28 21:02",
+   "n": "DeathLotus",
+   "x": "new Liberator Breastplate +0"
+  },
+  {
+   "t": "2026-12-28 21:02",
+   "n": "DeathLotus",
+   "x": "new Liberator Greaves +0"
+  },
+  {
+   "t": "2026-12-28 21:02",
+   "n": "DeathLotus",
+   "x": "Noble Belt +6 → +0"
+  },
+  {
+   "t": "2026-12-28 21:02",
+   "n": "DeathLotus",
+   "x": "new Silent Necklace +0"
+  },
+  {
+   "t": "2026-12-28 21:02",
+   "n": "DeathLotus",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-28 21:02",
+   "n": "DeathLotus",
+   "x": "skills up: Bittercold Wind 12, Robe of Earth 6, Robe of Flame 13, Absorb Essence 3 and 3 more"
+  },
   {
    "t": "2026-12-28 20:32",
    "n": "DeathLotus",
@@ -47949,41 +47986,6 @@
    "t": "2026-12-20 04:04",
    "n": "CuteCatty",
    "x": "skills up: Earth Punishment 11"
-  },
-  {
-   "t": "2026-12-20 04:03",
-   "n": "uTril",
-   "x": "2 new titles"
-  },
-  {
-   "t": "2026-12-20 03:33",
-   "n": "CuteCatty",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-20 03:33",
-   "n": "CuteCatty",
-   "x": "opened 23 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-20 03:33",
-   "n": "CuteCatty",
-   "x": "skills up: Divine Aura 13, Radiant Recovery 14, Bolt 16, Prayer of Concentration 6 and 4 more"
-  },
-  {
-   "t": "2026-12-20 03:33",
-   "n": "uTril",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-20 03:33",
-   "n": "uTril",
-   "x": "skills up: Bolt 15"
-  },
-  {
-   "t": "2026-12-20 03:03",
-   "n": "iAyame",
-   "x": "new Liberator Bracelet +0"
   }
  ]
 }

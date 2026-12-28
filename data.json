@@ -7385,15 +7385,15 @@
     },
     {
      "date": "2026-12-28",
-     "cp": 220990,
-     "il": 3240
+     "cp": 221134,
+     "il": 3246
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 220990,
-   "il": 3240,
+   "cp": 221134,
+   "il": 3246,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8221,7 +8221,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3240
+     "value": 3246
     }
    ],
    "title": {
@@ -8369,8 +8369,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 44,
-      "openPercent": 29,
+      "openNodeCount": 45,
+      "openPercent": 30,
       "totalNodeCount": 152
      }
     ]
@@ -9215,7 +9215,7 @@
      "14|5|Common|1|Max HP",
      "14|7|Common|1|Attack",
      "14|1|Common|0|Critical Hit Resist",
-     "14|3|Common|0|Defense",
+     "14|3|Common|1|Defense",
      "13|12|Rare|0|Defense, Critical Hit",
      "13|15|Common|0|Max HP",
      "13|14|Rare|0|Attack, Block",
@@ -46474,8 +46474,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-28 04:04 UTC",
+ "updated": "2026-12-28 04:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-28 04:34",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-28 04:03",
    "n": "CutieCatty",
@@ -47970,11 +47975,6 @@
    "t": "2026-12-20 02:03",
    "n": "CuteCatty",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-20 02:03",
-   "n": "CuteCatty",
-   "x": "opened 12 Daevanion nodes"
   }
  ]
 }

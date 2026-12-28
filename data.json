@@ -20131,14 +20131,14 @@
     },
     {
      "date": "2026-12-28",
-     "cp": 247427,
+     "cp": 247519,
      "il": 3442
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 247427,
+   "cp": 247519,
    "il": 3442,
    "gear": [
     {
@@ -20929,11 +20929,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.5%",
-      "Critical Hit increase +0.5%"
+      "Accuracy increase +0.6%",
+      "Critical Hit increase +0.6%"
      ],
      "type": "AGI",
-     "value": 5
+     "value": 6
     },
     {
      "name": "Willpower",
@@ -22218,7 +22218,7 @@
       "id": 15760000,
       "name": "Absorb Essence",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -23022,11 +23022,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.5%",
-      "Critical Hit increase +0.5%"
+      "Accuracy increase +0.6%",
+      "Critical Hit increase +0.6%"
      ],
      "type": "AGI",
-     "value": 5
+     "value": 6
     },
     {
      "name": "Willpower",
@@ -46485,8 +46485,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-28 23:05 UTC",
+ "updated": "2026-12-28 23:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-28 23:32",
+   "n": "IBrook",
+   "x": "skills up: Absorb Essence 12"
+  },
   {
    "t": "2026-12-28 21:02",
    "n": "DeathLotus",
@@ -47981,11 +47986,6 @@
    "t": "2026-12-20 04:04",
    "n": "CutieCatty",
    "x": "3 new titles"
-  },
-  {
-   "t": "2026-12-20 04:04",
-   "n": "CuteCatty",
-   "x": "skills up: Earth Punishment 11"
   }
  ]
 }

@@ -7385,15 +7385,15 @@
     },
     {
      "date": "2026-12-28",
-     "cp": 220414,
-     "il": 3199
+     "cp": 220505,
+     "il": 3202
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 220414,
-   "il": 3199,
+   "cp": 220505,
+   "il": 3202,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8221,7 +8221,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3199
+     "value": 3202
     }
    ],
    "title": {
@@ -8369,8 +8369,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 41,
-      "openPercent": 27,
+      "openNodeCount": 43,
+      "openPercent": 28,
       "totalNodeCount": 152
      }
     ]
@@ -9223,10 +9223,10 @@
      "15|7|Common|1|Defense",
      "15|9|Common|1|Critical Hit",
      "15|8|Unique|1|Weapon Damage Boost",
-     "15|3|Common|0|Critical Hit",
+     "15|3|Common|1|Critical Hit",
      "15|2|Common|0|Accuracy",
      "15|5|Common|1|Critical Hit Resist",
-     "15|4|Rare|0|Defense, Accuracy",
+     "15|4|Rare|1|Defense, Accuracy",
      "14|13|Common|0|Block",
      "15|1|Unique|0|Weapon Damage Tolerance",
      "14|15|Common|0|Critical Hit Resist",
@@ -46474,8 +46474,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-28 03:05 UTC",
+ "updated": "2026-12-28 03:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-28 03:34",
+   "n": "CutieCatty",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-28 02:04",
    "n": "CuteCatty",
@@ -47970,11 +47975,6 @@
    "t": "2026-12-20 01:34",
    "n": "CutieCatty",
    "x": "Nuakum Cloak +12 → +13"
-  },
-  {
-   "t": "2026-12-20 01:34",
-   "n": "CutieCatty",
-   "x": "Enraged Kromede Ring +14 → +15"
   }
  ]
 }

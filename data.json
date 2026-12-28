@@ -5204,15 +5204,15 @@
     },
     {
      "date": "2026-12-28",
-     "cp": 138554,
-     "il": 2578
+     "cp": 139005,
+     "il": 2583
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 138554,
-   "il": 2578,
+   "cp": 139005,
+   "il": 2583,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -5833,7 +5833,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2578
+     "value": 2583
     }
    ],
    "title": {
@@ -5954,8 +5954,8 @@
       "id": 74,
       "name": "Triniel",
       "open": 1,
-      "openNodeCount": 58,
-      "openPercent": 50,
+      "openNodeCount": 60,
+      "openPercent": 52,
       "totalNodeCount": 116
      },
      {
@@ -6268,7 +6268,7 @@
      "2|13|Common|0|Max HP",
      "2|4|Common|1|Critical Hit",
      "2|3|Common|1|Attack",
-     "2|2|Unique|0|Multi-Hit Resist",
+     "2|2|Unique|1|Multi-Hit Resist",
      "2|8|Unique|1|Multi-Hit Chance",
      "2|7|Common|1|Attack",
      "3|12|Legend|0|Skill Level Up - Judgment Thunder",
@@ -6310,7 +6310,7 @@
      "6|10|Common|1|Max HP",
      "8|2|Legend|1|Skill Level Up - Radiant Recovery",
      "7|14|Common|1|Max MP",
-     "8|6|Common|0|Defense",
+     "8|6|Common|1|Defense",
      "8|4|Common|0|Defense",
      "7|9|Common|1|Critical Hit Resist",
      "7|8|Common|1|Defense",
@@ -6971,7 +6971,7 @@
       "id": 17400000,
       "name": "Earth Punishment",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -7385,14 +7385,14 @@
     },
     {
      "date": "2026-12-28",
-     "cp": 220319,
+     "cp": 220396,
      "il": 3199
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 220319,
+   "cp": 220396,
    "il": 3199,
    "gear": [
     {
@@ -46474,8 +46474,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-28 01:35 UTC",
+ "updated": "2026-12-28 02:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-28 02:04",
+   "n": "CuteCatty",
+   "x": "opened 2 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-28 02:04",
+   "n": "CuteCatty",
+   "x": "skills up: Earth Punishment 14"
+  },
   {
    "t": "2026-12-28 01:34",
    "n": "CuteCatty",
@@ -47965,16 +47975,6 @@
    "t": "2026-12-20 01:34",
    "n": "CutieCatty",
    "x": "Enraged Kromede Ring +14 → +15"
-  },
-  {
-   "t": "2026-12-20 01:04",
-   "n": "iLen",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-20 01:04",
-   "n": "iLen",
-   "x": "skills up: Guardian Blessing 16"
   }
  ]
 }

@@ -5706,20 +5706,20 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +1.4%"
+      "Attack increase +1.5%"
      ],
      "type": "STR",
-     "value": 14
+     "value": 15
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +1.2%",
-      "Block increase +1.2%",
-      "Critical Hit Resist increase +1.2%"
+      "Evasion increase +1.3%",
+      "Block increase +1.3%",
+      "Critical Hit Resist increase +1.3%"
      ],
      "type": "DEX",
-     "value": 12
+     "value": 13
     },
     {
      "name": "Intelligence",
@@ -5740,11 +5740,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.9%",
-      "Critical Hit increase +3.9%"
+      "Accuracy increase +4%",
+      "Critical Hit increase +4%"
      ],
      "type": "AGI",
-     "value": 39
+     "value": 40
     },
     {
      "name": "Willpower",
@@ -7405,14 +7405,14 @@
     },
     {
      "date": "2026-12-29",
-     "cp": 420811,
+     "cp": 222326,
      "il": 3264
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 420811,
+   "cp": 222326,
    "il": 3264,
    "gear": [
     {
@@ -8124,20 +8124,20 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +8%"
+      "Attack increase +8.1%"
      ],
      "type": "STR",
-     "value": 80
+     "value": 81
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +1.2%",
-      "Block increase +1.2%",
-      "Critical Hit Resist increase +1.2%"
+      "Evasion increase +1.3%",
+      "Block increase +1.3%",
+      "Critical Hit Resist increase +1.3%"
      ],
      "type": "DEX",
-     "value": 12
+     "value": 13
     },
     {
      "name": "Intelligence",
@@ -8156,11 +8156,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.8%",
-      "Critical Hit increase +3.8%"
+      "Accuracy increase +3.9%",
+      "Critical Hit increase +3.9%"
      ],
      "type": "AGI",
-     "value": 38
+     "value": 39
     },
     {
      "name": "Willpower",
@@ -35722,14 +35722,14 @@
     },
     {
      "date": "2026-12-29",
-     "cp": 220155,
+     "cp": 221466,
      "il": 3186
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 220155,
+   "cp": 221466,
    "il": 3186,
    "gear": [
     {
@@ -36463,12 +36463,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +5.8%",
-      "Block increase +5.8%",
-      "Critical Hit Resist increase +5.8%"
+      "Evasion increase +5.9%",
+      "Block increase +5.9%",
+      "Critical Hit Resist increase +5.9%"
      ],
      "type": "DEX",
-     "value": 58
+     "value": 59
     },
     {
      "name": "Intelligence",
@@ -36487,11 +36487,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +2.2%",
-      "Critical Hit increase +2.2%"
+      "Accuracy increase +4.2%",
+      "Critical Hit increase +4.2%"
      ],
      "type": "AGI",
-     "value": 22
+     "value": 42
     },
     {
      "name": "Willpower",
@@ -37908,7 +37908,7 @@
       "id": 17190000,
       "name": "Root",
       "needLevel": 1,
-      "skillLevel": 3
+      "skillLevel": 7
      },
      {
       "acquired": 1,
@@ -46606,8 +46606,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-29 01:05 UTC",
+ "updated": "2026-12-29 01:33 UTC",
  "feed": [
+  {
+   "t": "2026-12-29 01:32",
+   "n": "uTril",
+   "x": "skills up: Root 7"
+  },
   {
    "t": "2026-12-29 01:04",
    "n": "CutieCatty",
@@ -48102,11 +48107,6 @@
    "t": "2026-12-20 05:03",
    "n": "CutieCatty",
    "x": "skills up: Wind's Promise 20"
-  },
-  {
-   "t": "2026-12-20 05:01",
-   "n": "DeathRunner",
-   "x": "skills up: Apply Poison 13"
   }
  ]
 }

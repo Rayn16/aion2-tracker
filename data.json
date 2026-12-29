@@ -16216,22 +16216,22 @@
     },
     {
      "date": "2026-12-29",
-     "cp": 55607,
-     "il": 825
+     "cp": 58463,
+     "il": 861
     }
    ],
    "server": "Tassin",
    "owner": "",
-   "level": 39,
-   "cp": 55607,
-   "il": 825,
+   "level": 41,
+   "cp": 58463,
+   "il": 861,
    "gear": [
     {
      "slotPosName": "MainHand",
-     "name": "Avenger Spellbook",
+     "name": "Liberator Spellbook",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MB_0033_T05.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MB_0067_T05.png",
      "max": 10,
      "slots": 3,
      "stones": [],
@@ -16243,17 +16243,17 @@
     },
     {
      "slotPosName": "SubHand",
-     "name": "Faith Guard",
+     "name": "Liberator Guard",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_C_021.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_C_028.png",
      "max": 10,
      "slots": 3,
      "stones": [],
      "godSlots": 1,
      "god": [],
      "src": [
-      "Expedition"
+      "Quest"
      ]
     },
     {
@@ -16318,10 +16318,10 @@
     },
     {
      "slotPosName": "Gloves",
-     "name": "Avenger Gloves",
+     "name": "Liberator Gloves",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0040_T04_Gloves.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Gloves.png",
      "max": 10,
      "slots": 3,
      "stones": [],
@@ -16505,10 +16505,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +3.9%"
+      "Attack increase +4%"
      ],
      "type": "STR",
-     "value": 39
+     "value": 40
     },
     {
      "name": "Dexterity",
@@ -16643,11 +16643,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 825
+     "value": 861
     }
    ],
    "title": {
-    "ownedCount": 131,
+    "ownedCount": 132,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -16665,7 +16665,7 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 47,
+      "ownedCount": 48,
       "ownedPercent": 44,
       "statList": [
        {
@@ -16755,8 +16755,8 @@
       "id": 63,
       "name": "Vaizel",
       "open": 1,
-      "openNodeCount": 37,
-      "openPercent": 42,
+      "openNodeCount": 46,
+      "openPercent": 52,
       "totalNodeCount": 88
      },
      {
@@ -16986,7 +16986,7 @@
      "3|13|Unique|0|Critical Damage Tolerance",
      "3|12|Common|0|Max HP",
      "3|3|Unique|1|Critical Damage Boost",
-     "3|5|Rare|0|Skill Level Up - Fire Mark",
+     "3|5|Rare|1|Skill Level Up - Fire Mark",
      "3|4|Common|0|Critical Hit Resist",
      "3|7|Common|0|Critical Hit Resist",
      "3|9|Common|0|Attack",
@@ -17028,13 +17028,13 @@
      "9|3|Common|0|Critical Hit Resist",
      "9|5|Legend|0|Skill Level Up - Hellfire",
      "9|4|Common|0|Max MP",
-     "9|7|Common|0|Critical Hit",
-     "9|6|Common|0|Attack",
+     "9|7|Common|1|Critical Hit",
+     "9|6|Common|1|Attack",
      "8|8|Start|1|Vaizel - Start",
      "8|10|Common|1|Max HP",
      "8|13|Legend|0|Skill Level Up - Flame Arrow",
      "10|4|Common|0|Critical Hit",
-     "10|7|Rare|0|Skill Level Up - Grace of Resistance",
+     "10|7|Rare|1|Skill Level Up - Grace of Resistance",
      "9|9|Common|1|Max MP",
      "9|8|Common|0|Defense",
      "9|11|Common|1|Attack",
@@ -17044,10 +17044,10 @@
      "11|3|Rare|0|Skill Level Up - Robe of Cold",
      "11|5|Legend|0|Skill Level Up - Ice Chain",
      "11|4|Common|0|Defense",
-     "11|7|Common|0|Max HP",
+     "11|7|Common|1|Max HP",
      "11|6|Common|0|Critical Hit Resist",
      "11|9|Legend|1|Skill Level Up - Bittercold Wind",
-     "11|8|Common|0|Max MP",
+     "11|8|Common|1|Max MP",
      "10|9|Common|0|Critical Hit Resist",
      "10|12|Common|1|Critical Hit",
      "12|3|Common|0|Max HP",
@@ -17058,10 +17058,10 @@
      "11|11|Common|0|Max MP",
      "11|13|Common|1|Attack",
      "11|12|Legend|1|Skill Level Up - Frost Burst",
-     "13|5|Common|0|Critical Hit",
-     "13|4|Common|0|Max MP",
+     "13|5|Common|1|Critical Hit",
+     "13|4|Common|1|Max MP",
      "13|7|Common|1|Defense",
-     "13|6|Rare|0|Skill Level Up - Flame Robe",
+     "13|6|Rare|1|Skill Level Up - Flame Robe",
      "13|9|Common|1|Critical Hit",
      "13|8|Legend|1|Skill Level Up - Defiance",
      "13|11|Rare|1|Skill Level Up - Earth Robe",
@@ -17321,7 +17321,7 @@
       "id": 15710000,
       "name": "Fire Mark",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -17331,7 +17331,7 @@
       "id": 15720000,
       "name": "Robe of Earth",
       "needLevel": 1,
-      "skillLevel": 6
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -17341,7 +17341,7 @@
       "id": 15730000,
       "name": "Cold Snap",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -17351,7 +17351,7 @@
       "id": 15740000,
       "name": "Robe of Flame",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -17371,7 +17371,7 @@
       "id": 15770000,
       "name": "Grace of Resistance",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 2
      },
      {
       "acquired": 1,
@@ -17411,7 +17411,7 @@
       "id": 15800000,
       "name": "Vitality Evaporation",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -17441,7 +17441,7 @@
       "id": 15400000,
       "name": "Element Enhancement",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 7
      },
      {
       "acquired": 0,
@@ -17511,7 +17511,7 @@
       "id": 15320000,
       "name": "Delayed Explosion",
       "needLevel": 1,
-      "skillLevel": 3
+      "skillLevel": 5
      },
      {
       "acquired": 0,
@@ -46725,8 +46725,43 @@
    "race": 2
   }
  },
- "updated": "2026-12-29 15:35 UTC",
+ "updated": "2026-12-29 16:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-29 16:02",
+   "n": "DeathLotus",
+   "x": "reached level 41"
+  },
+  {
+   "t": "2026-12-29 16:02",
+   "n": "DeathLotus",
+   "x": "new Liberator Spellbook +0"
+  },
+  {
+   "t": "2026-12-29 16:02",
+   "n": "DeathLotus",
+   "x": "new Liberator Guard +0"
+  },
+  {
+   "t": "2026-12-29 16:02",
+   "n": "DeathLotus",
+   "x": "new Liberator Gloves +0"
+  },
+  {
+   "t": "2026-12-29 16:02",
+   "n": "DeathLotus",
+   "x": "1 new title"
+  },
+  {
+   "t": "2026-12-29 16:02",
+   "n": "DeathLotus",
+   "x": "opened 9 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-29 16:02",
+   "n": "DeathLotus",
+   "x": "skills up: Fire Mark 12, Robe of Earth 10, Cold Snap 5, Robe of Flame 14 and 4 more"
+  },
   {
    "t": "2026-12-29 15:32",
    "n": "DeathLotus",
@@ -48191,41 +48226,6 @@
    "t": "2026-12-20 16:02",
    "n": "iAyame",
    "x": "Ascension Bracelet +2 → +10"
-  },
-  {
-   "t": "2026-12-20 16:02",
-   "n": "iAyame",
-   "x": "skills up: Light of Regeneration 15, Bolt 14, Light of Protection 12, Voice of Doom 10 and 1 more"
-  },
-  {
-   "t": "2026-12-20 15:32",
-   "n": "iAyame",
-   "x": "opened 220 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-20 15:32",
-   "n": "iAyame",
-   "x": "skills up: Earth's Retribution 16, Judgment Thunder 15, Debilitating Mark 12, Divine Aura 14 and 17 more"
-  },
-  {
-   "t": "2026-12-20 07:33",
-   "n": "CutieCatty",
-   "x": "new Afflicted Bakarma Ring +15"
-  },
-  {
-   "t": "2026-12-20 07:03",
-   "n": "uTril",
-   "x": "skills up: Power Burst 20"
-  },
-  {
-   "t": "2026-12-20 06:03",
-   "n": "CutieCatty",
-   "x": "opened 4 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-20 05:33",
-   "n": "uTril",
-   "x": "opened 9 Daevanion nodes"
   }
  ]
 }

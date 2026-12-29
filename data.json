@@ -37833,12 +37833,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_027.png",
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -37918,7 +37918,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -46606,8 +46606,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-29 02:04 UTC",
+ "updated": "2026-12-29 02:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-29 02:33",
+   "n": "uTril",
+   "x": "skills up: Power Burst 20"
+  },
   {
    "t": "2026-12-29 02:03",
    "n": "CutieCatty",
@@ -48102,11 +48107,6 @@
    "t": "2026-12-20 05:33",
    "n": "uTril",
    "x": "skills up: Debilitating Mark 16, Divine Aura 17, Healing Light 17, Radiant Recovery 15"
-  },
-  {
-   "t": "2026-12-20 05:03",
-   "n": "CutieCatty",
-   "x": "Nuakum Breastplate +13 → +14"
   }
  ]
 }

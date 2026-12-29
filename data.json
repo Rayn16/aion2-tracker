@@ -5740,11 +5740,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.8%",
-      "Critical Hit increase +3.8%"
+      "Accuracy increase +3.9%",
+      "Critical Hit increase +3.9%"
      ],
      "type": "AGI",
-     "value": 38
+     "value": 39
     },
     {
      "name": "Willpower",
@@ -7405,14 +7405,14 @@
     },
     {
      "date": "2026-12-29",
-     "cp": 221134,
+     "cp": 221144,
      "il": 3246
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 221134,
+   "cp": 221144,
    "il": 3246,
    "gear": [
     {
@@ -8156,11 +8156,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.7%",
-      "Critical Hit increase +3.7%"
+      "Accuracy increase +3.8%",
+      "Critical Hit increase +3.8%"
      ],
      "type": "AGI",
-     "value": 37
+     "value": 38
     },
     {
      "name": "Willpower",
@@ -46606,7 +46606,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-29 00:19 UTC",
+ "updated": "2026-12-29 00:34 UTC",
  "feed": [
   {
    "t": "2026-12-28 23:32",

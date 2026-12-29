@@ -32432,15 +32432,15 @@
     },
     {
      "date": "2026-12-29",
-     "cp": 192357,
-     "il": 2866
+     "cp": 192503,
+     "il": 2878
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 192357,
-   "il": 2866,
+   "cp": 192503,
+   "il": 2878,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -33284,7 +33284,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 2866
+     "value": 2878
     }
    ],
    "title": {
@@ -47262,7 +47262,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-29 21:34 UTC",
+ "updated": "2026-12-29 22:04 UTC",
  "feed": [
   {
    "t": "2026-12-29 17:32",

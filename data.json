@@ -12272,12 +12272,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4.1%",
-      "Block increase +4.1%",
-      "Critical Hit Resist increase +4.1%"
+      "Evasion increase +4.2%",
+      "Block increase +4.2%",
+      "Critical Hit Resist increase +4.2%"
      ],
      "type": "DEX",
-     "value": 41
+     "value": 42
     },
     {
      "name": "Intelligence",
@@ -16216,27 +16216,50 @@
     },
     {
      "date": "2026-12-29",
-     "cp": 61599,
-     "il": 906
+     "cp": 64302,
+     "il": 961
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 61599,
-   "il": 906,
+   "cp": 64302,
+   "il": 961,
    "gear": [
     {
      "slotPosName": "MainHand",
      "name": "Spiritforged Spellbook",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 10,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MB_0078_T05.png",
      "max": 15,
      "slots": 4,
-     "stones": [],
+     "stones": [
+      [
+       "Accuracy Bonus",
+       "+7",
+       "Rare"
+      ],
+      [
+       "HP",
+       "+100",
+       "Legend"
+      ],
+      [
+       "HP",
+       "+50",
+       "Rare"
+      ],
+      [
+       "HP",
+       "+100",
+       "Legend"
+      ]
+     ],
      "godSlots": 1,
-     "god": [],
+     "god": [
+      "Theostone: Zikel's Vestige"
+     ],
      "src": [
       "Quest"
      ]
@@ -16258,32 +16281,36 @@
     },
     {
      "slotPosName": "Torso",
-     "name": "Liberator Breastplate",
+     "name": "Anguish Breastplate",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Torso.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0032_T05_Torso.png",
      "max": 10,
      "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Quest"
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
      ]
     },
     {
      "slotPosName": "Pants",
-     "name": "Liberator Greaves",
+     "name": "Anguish Greaves",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Pants.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0032_T05_Pants.png",
      "max": 10,
      "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Quest"
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
      ]
     },
     {
@@ -16318,32 +16345,36 @@
     },
     {
      "slotPosName": "Gloves",
-     "name": "Liberator Gloves",
+     "name": "Anguish Gloves",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Gloves.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0032_T05_Gloves.png",
      "max": 10,
      "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Quest"
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
      ]
     },
     {
      "slotPosName": "Boots",
-     "name": "Liberator Boots",
+     "name": "Anguish Boots",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0019_T04_Boots.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0032_T05_Boots.png",
      "max": 10,
      "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Quest"
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
      ]
     },
     {
@@ -16378,19 +16409,17 @@
     },
     {
      "slotPosName": "Necklace",
-     "name": "Silent Necklace",
+     "name": "Lakshmi Necklace",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0020.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0037.png",
      "max": 10,
      "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Reward Chest",
-      "Expedition",
-      "Quest"
+      "Expedition"
      ]
     },
     {
@@ -16425,27 +16454,29 @@
     },
     {
      "slotPosName": "Ring1",
-     "name": "Avenger Ring",
+     "name": "Anguish Ring",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0017.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0037.png",
      "max": 10,
      "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Quest"
+      "Reward Chest",
+      "Expedition",
+      "Sanctuary"
      ]
     },
     {
      "slotPosName": "Ring2",
-     "name": "Chaser Ring",
-     "grade": "Rare",
+     "name": "Avenger Ring",
+     "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0030.png",
-     "max": 5,
-     "slots": 2,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0017.png",
+     "max": 10,
+     "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
@@ -16488,7 +16519,7 @@
      "slotPosName": "Amulet",
      "name": "Revelation Amulet",
      "grade": "Legend",
-     "enchantLevel": 0,
+     "enchantLevel": 9,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv4_01.png",
      "max": 10,
      "slots": 0,
@@ -16513,26 +16544,28 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4.1%",
-      "Block increase +4.1%",
-      "Critical Hit Resist increase +4.1%"
+      "Evasion increase +4.2%",
+      "Block increase +4.2%",
+      "Critical Hit Resist increase +4.2%"
      ],
      "type": "DEX",
-     "value": 41
+     "value": 42
     },
     {
      "name": "Intelligence",
-     "statSecondList": null,
+     "statSecondList": [
+      "Status Effect Chance +1.2%"
+     ],
      "type": "INT",
-     "value": 0
+     "value": 12
     },
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.5%"
+      "HP increase +4.2%"
      ],
      "type": "CON",
-     "value": 25
+     "value": 42
     },
     {
      "name": "Precision",
@@ -16643,11 +16676,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 906
+     "value": 961
     }
    ],
    "title": {
-    "ownedCount": 133,
+    "ownedCount": 135,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -16665,8 +16698,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 48,
-      "ownedPercent": 44,
+      "ownedCount": 49,
+      "ownedPercent": 45,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -16715,8 +16748,8 @@
       "grade": "Unique",
       "id": 23050009,
       "name": "Empty Closet",
-      "ownedCount": 38,
-      "ownedPercent": 37,
+      "ownedCount": 39,
+      "ownedPercent": 38,
       "statList": [
        {
         "desc": "HP +120"
@@ -17696,7 +17729,7 @@
       "id": 15280000,
       "name": "Bittercold Wind",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -17746,7 +17779,7 @@
       "id": 15220000,
       "name": "Frost Burst",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -17816,7 +17849,7 @@
       "id": 15740000,
       "name": "Robe of Flame",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -17826,7 +17859,7 @@
       "id": 15760000,
       "name": "Absorb Essence",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 4
      },
      {
       "acquired": 1,
@@ -17856,7 +17889,7 @@
       "id": 15780000,
       "name": "Grace of Enhancement",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -17876,7 +17909,7 @@
       "id": 15800000,
       "name": "Vitality Evaporation",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -47190,8 +47223,63 @@
    "race": 2
   }
  },
- "updated": "2026-12-29 16:34 UTC",
+ "updated": "2026-12-29 16:55 UTC",
  "feed": [
+  {
+   "t": "2026-12-29 16:52",
+   "n": "DeathLotus",
+   "x": "Spiritforged Spellbook +0 → +10"
+  },
+  {
+   "t": "2026-12-29 16:52",
+   "n": "DeathLotus",
+   "x": "new Anguish Breastplate +0"
+  },
+  {
+   "t": "2026-12-29 16:52",
+   "n": "DeathLotus",
+   "x": "new Anguish Greaves +0"
+  },
+  {
+   "t": "2026-12-29 16:52",
+   "n": "DeathLotus",
+   "x": "new Anguish Gloves +0"
+  },
+  {
+   "t": "2026-12-29 16:52",
+   "n": "DeathLotus",
+   "x": "new Anguish Boots +0"
+  },
+  {
+   "t": "2026-12-29 16:52",
+   "n": "DeathLotus",
+   "x": "new Lakshmi Necklace +0"
+  },
+  {
+   "t": "2026-12-29 16:52",
+   "n": "DeathLotus",
+   "x": "new Anguish Ring +0"
+  },
+  {
+   "t": "2026-12-29 16:52",
+   "n": "DeathLotus",
+   "x": "new Avenger Ring +0"
+  },
+  {
+   "t": "2026-12-29 16:52",
+   "n": "DeathLotus",
+   "x": "Revelation Amulet +0 → +9"
+  },
+  {
+   "t": "2026-12-29 16:52",
+   "n": "DeathLotus",
+   "x": "2 new titles"
+  },
+  {
+   "t": "2026-12-29 16:52",
+   "n": "DeathLotus",
+   "x": "skills up: Bittercold Wind 13, Frost Burst 12, Grace of Enhancement 14, Vitality Evaporation 13"
+  },
   {
    "t": "2026-12-29 16:32",
    "n": "DeathLotus",
@@ -48636,61 +48724,6 @@
    "t": "2026-12-20 22:32",
    "n": "IBrook",
    "x": "opened 6 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-20 22:09",
-   "n": "iAyame",
-   "x": "opened 60 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-20 22:09",
-   "n": "iAyame",
-   "x": "skills up: Earth's Retribution 13, Judgment Thunder 13, Debilitating Mark 13, Divine Aura 12 and 11 more"
-  },
-  {
-   "t": "2026-12-20 22:03",
-   "n": "iAyame",
-   "x": "new Nuakum Guard +0"
-  },
-  {
-   "t": "2026-12-20 22:03",
-   "n": "iAyame",
-   "x": "new Soaring Daeva Breastplate +10"
-  },
-  {
-   "t": "2026-12-20 22:03",
-   "n": "iAyame",
-   "x": "new Soaring Daeva Greaves +10"
-  },
-  {
-   "t": "2026-12-20 22:02",
-   "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-20 21:33",
-   "n": "uTril",
-   "x": "skills up: Earth's Retribution 14, Judgment Thunder 18, Debilitating Mark 16, Divine Aura 17 and 18 more"
-  },
-  {
-   "t": "2026-12-20 21:32",
-   "n": "iAyame",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-20 21:32",
-   "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-20 21:03",
-   "n": "iAyame",
-   "x": "new Soaring Daeva Helm +10"
-  },
-  {
-   "t": "2026-12-20 21:03",
-   "n": "iAyame",
-   "x": "new Soaring Daeva Pauldrons +10"
   }
  ]
 }

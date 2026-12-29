@@ -35722,14 +35722,14 @@
     },
     {
      "date": "2026-12-29",
-     "cp": 221536,
+     "cp": 221542,
      "il": 3186
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221536,
+   "cp": 221542,
    "il": 3186,
    "gear": [
     {
@@ -36463,12 +36463,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +6%",
-      "Block increase +6%",
-      "Critical Hit Resist increase +6%"
+      "Evasion increase +6.1%",
+      "Block increase +6.1%",
+      "Critical Hit Resist increase +6.1%"
      ],
      "type": "DEX",
-     "value": 60
+     "value": 61
     },
     {
      "name": "Intelligence",
@@ -46606,7 +46606,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-29 03:04 UTC",
+ "updated": "2026-12-29 03:34 UTC",
  "feed": [
   {
    "t": "2026-12-29 02:33",

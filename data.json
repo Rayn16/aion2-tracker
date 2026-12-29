@@ -5732,19 +5732,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.3%"
+      "HP increase +3.4%"
      ],
      "type": "CON",
-     "value": 33
+     "value": 34
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +4%",
-      "Critical Hit increase +4%"
+      "Accuracy increase +4.2%",
+      "Critical Hit increase +4.2%"
      ],
      "type": "AGI",
-     "value": 40
+     "value": 42
     },
     {
      "name": "Willpower",
@@ -7405,15 +7405,15 @@
     },
     {
      "date": "2026-12-29",
-     "cp": 222326,
-     "il": 3264
+     "cp": 222388,
+     "il": 3265
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 222326,
-   "il": 3264,
+   "cp": 222388,
+   "il": 3265,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8148,19 +8148,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.3%"
+      "HP increase +1.4%"
      ],
      "type": "CON",
-     "value": 13
+     "value": 14
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.9%",
-      "Critical Hit increase +3.9%"
+      "Accuracy increase +4.1%",
+      "Critical Hit increase +4.1%"
      ],
      "type": "AGI",
-     "value": 39
+     "value": 41
     },
     {
      "name": "Willpower",
@@ -8262,7 +8262,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3264
+     "value": 3265
     }
    ],
    "title": {
@@ -8410,7 +8410,7 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 45,
+      "openNodeCount": 46,
       "openPercent": 30,
       "totalNodeCount": 152
      }
@@ -9230,7 +9230,7 @@
      "10|11|Common|0|Critical Hit Resist",
      "12|8|Common|1|Critical Hit",
      "12|10|Rare|0|Accuracy, Critical Hit Resist",
-     "12|9|Common|0|Max HP",
+     "12|9|Common|1|Max HP",
      "12|4|Common|0|Critical Hit Resist",
      "11|14|Common|0|Attack",
      "12|2|Common|0|Critical Hit",
@@ -46606,8 +46606,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-29 01:33 UTC",
+ "updated": "2026-12-29 02:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-29 02:03",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2026-12-29 01:32",
    "n": "uTril",
@@ -48102,11 +48107,6 @@
    "t": "2026-12-20 05:03",
    "n": "CutieCatty",
    "x": "Nuakum Breastplate +13 → +14"
-  },
-  {
-   "t": "2026-12-20 05:03",
-   "n": "CutieCatty",
-   "x": "skills up: Wind's Promise 20"
   }
  ]
 }

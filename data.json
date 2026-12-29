@@ -16216,15 +16216,15 @@
     },
     {
      "date": "2026-12-29",
-     "cp": 66058,
-     "il": 1004
+     "cp": 75217,
+     "il": 1295
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 66058,
-   "il": 1004,
+   "cp": 75217,
+   "il": 1295,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -16268,13 +16268,15 @@
      "slotPosName": "SubHand",
      "name": "Bakarma Guard",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 10,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_011.png",
      "max": 15,
      "slots": 4,
      "stones": [],
      "godSlots": 1,
-     "god": [],
+     "god": [
+      "Theostone: Gartua's Strength"
+     ],
      "src": [
       "Reward Chest",
       "Expedition",
@@ -16349,7 +16351,7 @@
      "slotPosName": "Gloves",
      "name": "Bakarma Gloves",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 9,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Gloves.png",
      "max": 15,
      "slots": 4,
@@ -16383,7 +16385,7 @@
      "slotPosName": "Cape",
      "name": "Bakarma Cloak",
      "grade": "Unique",
-     "enchantLevel": 0,
+     "enchantLevel": 3,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Cape.png",
      "max": 15,
      "slots": 4,
@@ -16413,25 +16415,25 @@
     },
     {
      "slotPosName": "Necklace",
-     "name": "Lakshmi Necklace",
+     "name": "Liberator Necklace",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0037.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0071.png",
      "max": 10,
      "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
-      "Expedition"
+      "Quest"
      ]
     },
     {
      "slotPosName": "Earring2",
-     "name": "Avenger Earrings",
+     "name": "Liberator Earrings",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0017.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0071.png",
      "max": 10,
      "slots": 3,
      "stones": [],
@@ -16443,12 +16445,27 @@
     },
     {
      "slotPosName": "Earring1",
-     "name": "Chaser Earrings",
-     "grade": "Rare",
+     "name": "Liberator Earrings",
+     "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0030.png",
-     "max": 5,
-     "slots": 2,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0071.png",
+     "max": 10,
+     "slots": 3,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Quest"
+     ]
+    },
+    {
+     "slotPosName": "Ring2",
+     "name": "Liberator Ring",
+     "grade": "Legend",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0071.png",
+     "max": 10,
+     "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
@@ -16458,44 +16475,12 @@
     },
     {
      "slotPosName": "Ring1",
-     "name": "Anguish Ring",
+     "name": "Liberator Ring",
      "grade": "Legend",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0037.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0071.png",
      "max": 10,
      "slots": 3,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Reward Chest",
-      "Expedition",
-      "Sanctuary"
-     ]
-    },
-    {
-     "slotPosName": "Ring2",
-     "name": "Avenger Ring",
-     "grade": "Legend",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0017.png",
-     "max": 10,
-     "slots": 3,
-     "stones": [],
-     "godSlots": 0,
-     "god": [],
-     "src": [
-      "Quest"
-     ]
-    },
-    {
-     "slotPosName": "Bracelet2",
-     "name": "Outsider Bracelet",
-     "grade": "Rare",
-     "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0011.png",
-     "max": 5,
-     "slots": 2,
      "stones": [],
      "godSlots": 0,
      "god": [],
@@ -16505,12 +16490,27 @@
     },
     {
      "slotPosName": "Bracelet1",
-     "name": "Chaser Bracelet",
-     "grade": "Rare",
+     "name": "Ascension Bracelet",
+     "grade": "Unique",
      "enchantLevel": 0,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0030.png",
-     "max": 5,
-     "slots": 2,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
+     "max": 15,
+     "slots": 4,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Ascension"
+     ]
+    },
+    {
+     "slotPosName": "Bracelet2",
+     "name": "Liberator Bracelet",
+     "grade": "Legend",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_0071.png",
+     "max": 10,
+     "slots": 3,
      "stones": [],
      "godSlots": 0,
      "god": [],
@@ -16520,10 +16520,42 @@
      ]
     },
     {
+     "slotPosName": "Rune2",
+     "name": "Clash Rune",
+     "grade": "Special",
+     "enchantLevel": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Quest"
+     ]
+    },
+    {
+     "slotPosName": "Rune1",
+     "name": "Clash Rune",
+     "grade": "Special",
+     "enchantLevel": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+     "max": 10,
+     "slots": 0,
+     "stones": [],
+     "godSlots": 0,
+     "god": [],
+     "src": [
+      "Reward Chest",
+      "Quest"
+     ]
+    },
+    {
      "slotPosName": "Amulet",
      "name": "Revelation Amulet",
      "grade": "Legend",
-     "enchantLevel": 9,
+     "enchantLevel": 10,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv4_01.png",
      "max": 10,
      "slots": 0,
@@ -16557,11 +16589,9 @@
     },
     {
      "name": "Intelligence",
-     "statSecondList": [
-      "Status Effect Chance +1.2%"
-     ],
+     "statSecondList": null,
      "type": "INT",
-     "value": 12
+     "value": 0
     },
     {
      "name": "Constitution",
@@ -16598,29 +16628,29 @@
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +3%",
-      "Evasion increase +3%"
+      "Accuracy increase +2.4%",
+      "Evasion increase +2.4%"
      ],
      "type": "Freedom",
-     "value": 30
+     "value": 24
     },
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -0.5%",
-      "Endurance Penetration +0.5%"
+      "Cooldown -0.7%",
+      "Endurance Penetration +0.7%"
      ],
      "type": "Illusion",
-     "value": 5
+     "value": 7
     },
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +1%",
-      "Restoration +1%"
+      "HP increase +1.5%",
+      "Restoration +1.5%"
      ],
      "type": "Life",
-     "value": 10
+     "value": 15
     },
     {
      "name": "Time [Siel]",
@@ -16643,11 +16673,11 @@
     {
      "name": "Death [Triniel]",
      "statSecondList": [
-      "Critical Hit increase +3.2%",
-      "Restoration Penetration +3.2%"
+      "Critical Hit increase +4.2%",
+      "Restoration Penetration +4.2%"
      ],
      "type": "Death",
-     "value": 32
+     "value": 42
     },
     {
      "name": "Wisdom [Lumiel]",
@@ -16661,30 +16691,30 @@
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +1%",
-      "Endurance +1%"
+      "MP increase +1.3%",
+      "Endurance +1.3%"
      ],
      "type": "Destiny",
-     "value": 10
+     "value": 13
     },
     {
      "name": "Space [Israphel]",
      "statSecondList": [
-      "Move Speed +1.4%",
-      "Block increase +1.4%"
+      "Move Speed +2.4%",
+      "Block increase +2.4%"
      ],
      "type": "Space",
-     "value": 14
+     "value": 24
     },
     {
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 1004
+     "value": 1295
     }
    ],
    "title": {
-    "ownedCount": 135,
+    "ownedCount": 180,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -16702,8 +16732,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 49,
-      "ownedPercent": 45,
+      "ownedCount": 61,
+      "ownedPercent": 56,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -16727,8 +16757,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 47,
-      "ownedPercent": 47,
+      "ownedCount": 61,
+      "ownedPercent": 60,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -16752,8 +16782,8 @@
       "grade": "Unique",
       "id": 23050009,
       "name": "Empty Closet",
-      "ownedCount": 39,
-      "ownedPercent": 38,
+      "ownedCount": 58,
+      "ownedPercent": 56,
       "statList": [
        {
         "desc": "HP +120"
@@ -16783,8 +16813,8 @@
       "id": 62,
       "name": "Zikel",
       "open": 1,
-      "openNodeCount": 59,
-      "openPercent": 67,
+      "openNodeCount": 60,
+      "openPercent": 68,
       "totalNodeCount": 88
      },
      {
@@ -16792,8 +16822,8 @@
       "id": 63,
       "name": "Vaizel",
       "open": 1,
-      "openNodeCount": 54,
-      "openPercent": 61,
+      "openNodeCount": 69,
+      "openPercent": 78,
       "totalNodeCount": 88
      },
      {
@@ -16801,8 +16831,8 @@
       "id": 64,
       "name": "Triniel",
       "open": 1,
-      "openNodeCount": 0,
-      "openPercent": 0,
+      "openNodeCount": 12,
+      "openPercent": 10,
       "totalNodeCount": 116
      },
      {
@@ -16810,8 +16840,8 @@
       "id": 65,
       "name": "Ariel",
       "open": 1,
-      "openNodeCount": 0,
-      "openPercent": 0,
+      "openNodeCount": 8,
+      "openPercent": 5,
       "totalNodeCount": 152
      },
      {
@@ -16819,8 +16849,8 @@
       "id": 66,
       "name": "Azphel",
       "open": 1,
-      "openNodeCount": 0,
-      "openPercent": 0,
+      "openNodeCount": 24,
+      "openPercent": 16,
       "totalNodeCount": 152
      },
      {
@@ -16928,7 +16958,7 @@
     ],
     "62": [
      "3|11|Legend|1|Skill Level Up - Hellfire",
-     "3|10|Common|0|Attack",
+     "3|10|Common|1|Attack",
      "3|13|Unique|1|Damage Boost",
      "3|12|Common|1|Defense",
      "3|3|Unique|1|Damage Tolerance",
@@ -17018,17 +17048,17 @@
      "13|12|Common|1|Critical Hit Resist"
     ],
     "63": [
-     "3|11|Common|0|Critical Hit Resist",
-     "3|10|Rare|0|Skill Level Up - Cold Snap",
+     "3|11|Common|1|Critical Hit Resist",
+     "3|10|Rare|1|Skill Level Up - Cold Snap",
      "3|13|Unique|0|Critical Damage Tolerance",
-     "3|12|Common|0|Max HP",
+     "3|12|Common|1|Max HP",
      "3|3|Unique|1|Critical Damage Boost",
      "3|5|Rare|1|Skill Level Up - Fire Mark",
      "3|4|Common|0|Critical Hit Resist",
      "3|7|Common|0|Critical Hit Resist",
-     "3|9|Common|0|Attack",
+     "3|9|Common|1|Attack",
      "3|8|Legend|0|Skill Level Up - Flame Scattershot",
-     "4|11|Common|0|Defense",
+     "4|11|Common|1|Defense",
      "4|13|Common|0|Max MP",
      "5|3|Common|1|Defense",
      "4|3|Common|1|Critical Hit",
@@ -17036,22 +17066,22 @@
      "4|5|Common|1|Attack",
      "4|7|Common|1|Max MP",
      "4|9|Common|0|Defense",
-     "5|13|Rare|0|Skill Level Up - Absorb Essence",
-     "5|12|Common|0|Attack",
+     "5|13|Rare|1|Skill Level Up - Absorb Essence",
+     "5|12|Common|1|Attack",
      "6|4|Common|0|Critical Hit Resist",
      "5|5|Common|1|Max HP",
      "5|4|Legend|1|Skill Level Up - Firestorm",
      "5|7|Legend|1|Skill Level Up - Wish of Concentration",
      "5|9|Common|0|Max MP",
      "5|8|Common|1|Critical Hit",
-     "5|11|Legend|0|Skill Level Up - Winter's Shackles",
-     "5|10|Common|0|Max HP",
+     "5|11|Legend|1|Skill Level Up - Winter's Shackles",
+     "5|10|Common|1|Max HP",
      "7|3|Common|1|Attack",
      "7|5|Common|0|Defense",
      "7|4|Common|0|Max MP",
      "6|7|Common|1|Critical Hit",
      "6|9|Rare|1|Skill Level Up - Grace of Enhancement",
-     "6|12|Common|0|Critical Hit Resist",
+     "6|12|Common|1|Critical Hit Resist",
      "8|3|Legend|1|Skill Level Up - Frost",
      "8|6|Common|0|Max MP",
      "7|7|Common|1|Max HP",
@@ -17060,8 +17090,8 @@
      "7|8|Common|1|Attack",
      "7|11|Legend|1|Skill Level Up - Flame Explosion",
      "7|10|Common|1|Defense",
-     "7|13|Common|0|Critical Hit",
-     "7|12|Common|0|Max HP",
+     "7|13|Common|1|Critical Hit",
+     "7|12|Common|1|Max HP",
      "9|3|Common|1|Critical Hit Resist",
      "9|5|Legend|1|Skill Level Up - Hellfire",
      "9|4|Common|1|Max MP",
@@ -17069,7 +17099,7 @@
      "9|6|Common|1|Attack",
      "8|8|Start|1|Vaizel - Start",
      "8|10|Common|1|Max HP",
-     "8|13|Legend|0|Skill Level Up - Flame Arrow",
+     "8|13|Legend|1|Skill Level Up - Flame Arrow",
      "10|4|Common|1|Critical Hit",
      "10|7|Rare|1|Skill Level Up - Grace of Resistance",
      "9|9|Common|1|Max MP",
@@ -17078,7 +17108,7 @@
      "9|10|Rare|1|Skill Level Up - Vitality Evaporation",
      "9|13|Common|0|Defense",
      "9|12|Common|1|Max HP",
-     "11|3|Rare|0|Skill Level Up - Robe of Cold",
+     "11|3|Rare|1|Skill Level Up - Robe of Cold",
      "11|5|Legend|1|Skill Level Up - Ice Chain",
      "11|4|Common|1|Defense",
      "11|7|Common|1|Max HP",
@@ -17087,7 +17117,7 @@
      "11|8|Common|0|Max MP",
      "10|9|Common|1|Critical Hit Resist",
      "10|12|Common|1|Critical Hit",
-     "12|3|Common|0|Max HP",
+     "12|3|Common|1|Max HP",
      "12|5|Common|1|Attack",
      "12|7|Common|1|Attack",
      "12|10|Common|1|Critical Hit Resist",
@@ -17163,10 +17193,10 @@
      "7|6|Legend|0|Skill Level Up - Winter's Shackles",
      "7|9|Common|0|Critical Hit Resist",
      "7|8|Common|0|Defense",
-     "7|11|Common|0|Critical Hit",
-     "7|10|Common|0|Max MP",
+     "7|11|Common|1|Critical Hit",
+     "7|10|Common|1|Max MP",
      "7|13|Common|0|Defense",
-     "7|12|Rare|0|Skill Level Up - Robe of Cold",
+     "7|12|Rare|1|Skill Level Up - Robe of Cold",
      "9|3|Common|0|Attack",
      "9|2|Common|0|Max HP",
      "9|5|Common|0|Critical Hit Resist",
@@ -17174,18 +17204,18 @@
      "9|7|Common|0|Critical Hit",
      "9|6|Common|0|Max HP",
      "8|8|Start|1|Triniel - Start",
-     "8|10|Common|0|Attack",
-     "8|12|Common|0|Attack",
-     "8|14|Legend|0|Skill Level Up - Hellfire",
+     "8|10|Common|1|Attack",
+     "8|12|Common|1|Attack",
+     "8|14|Legend|1|Skill Level Up - Hellfire",
      "10|3|Common|0|Critical Hit",
      "10|6|Common|0|Max MP",
-     "9|9|Common|0|Max HP",
-     "9|8|Common|0|Attack",
+     "9|9|Common|1|Max HP",
+     "9|8|Common|1|Attack",
      "9|11|Common|0|Defense",
-     "9|10|Legend|0|Skill Level Up - Flame Explosion",
-     "9|13|Common|0|Critical Hit Resist",
-     "9|12|Common|0|Max MP",
-     "9|14|Common|0|Critical Hit",
+     "9|10|Legend|1|Skill Level Up - Flame Explosion",
+     "9|13|Common|1|Critical Hit Resist",
+     "9|12|Common|1|Max MP",
+     "9|14|Common|1|Critical Hit",
      "11|3|Common|0|Max HP",
      "11|2|Rare|0|Skill Level Up - Cold Snap",
      "11|5|Common|0|Critical Hit Resist",
@@ -17238,7 +17268,7 @@
      "1|1|Unique|0|PvE Damage Boost",
      "1|3|Rare|0|PvE Attack, PvE Defense",
      "1|2|Common|0|Boss Attack",
-     "1|7|Common|0|PvE Accuracy",
+     "1|7|Common|1|PvE Accuracy",
      "2|9|Rare|0|Boss Attack, Boss Defense",
      "2|11|Common|0|Boss Attack",
      "2|13|Legend|0|Critical Hit",
@@ -17249,7 +17279,7 @@
      "2|3|Common|0|Boss Defense",
      "2|6|Legend|0|Critical Hit Resist",
      "2|5|Common|0|PvE Defense",
-     "2|7|Common|0|PvE Attack",
+     "2|7|Common|1|PvE Attack",
      "3|11|Common|0|PvE Attack",
      "3|10|Common|0|Boss Defense",
      "3|13|Common|0|PvE Defense",
@@ -17259,7 +17289,7 @@
      "4|2|Common|0|PvE Attack",
      "3|2|Legend|0|Boss Damage Boost",
      "3|4|Rare|0|Boss Attack, Boss Defense",
-     "3|7|Common|0|Boss Attack",
+     "3|7|Common|1|Boss Attack",
      "3|9|Common|0|PvE Accuracy",
      "3|8|Common|0|PvE Evasion",
      "4|12|Rare|0|Boss Attack, Boss Defense",
@@ -17270,7 +17300,7 @@
      "4|4|Common|0|PvE Accuracy",
      "4|6|Common|0|Boss Defense",
      "4|5|Common|0|PvE Attack",
-     "4|7|Rare|0|PvE Accuracy, PvE Evasion",
+     "4|7|Rare|1|PvE Accuracy, PvE Evasion",
      "4|10|Legend|0|Critical Hit Resist",
      "5|13|Common|0|Boss Defense",
      "5|12|Common|0|PvE Accuracy",
@@ -17278,7 +17308,7 @@
      "6|1|Common|0|PvE Defense",
      "6|4|Common|0|PvE Evasion",
      "5|4|Legend|0|Boss Damage Tolerance",
-     "5|7|Common|0|PvE Defense",
+     "5|7|Common|1|PvE Defense",
      "5|10|Common|0|PvE Defense",
      "6|14|Common|0|Boss Attack",
      "7|1|Common|0|Max MP",
@@ -17287,8 +17317,8 @@
      "7|5|Common|0|Boss Defense",
      "7|4|Rare|0|PvE Attack, PvE Defense",
      "6|6|Legend|0|Critical Hit",
-     "6|8|Common|0|Max HP",
-     "6|7|Common|0|PvE Evasion",
+     "6|8|Common|1|Max HP",
+     "6|7|Common|1|PvE Evasion",
      "6|10|Common|0|Boss Attack",
      "6|9|Rare|0|PvE Attack, PvE Defense",
      "6|12|Common|0|PvE Attack",
@@ -17298,7 +17328,7 @@
      "8|3|Common|0|Max HP",
      "8|6|Common|0|PvE Accuracy",
      "7|6|Common|0|Boss Attack",
-     "7|8|Common|0|PvE Attack",
+     "7|8|Common|1|PvE Attack",
      "7|11|Legend|0|Boss Damage Tolerance",
      "7|10|Common|0|Boss Defense",
      "7|13|Common|0|PvE Defense",
@@ -17703,7 +17733,7 @@
       "id": 15210000,
       "name": "Flame Arrow",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -17733,7 +17763,7 @@
       "id": 15280000,
       "name": "Bittercold Wind",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -17743,7 +17773,7 @@
       "id": 15050000,
       "name": "Blaze",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -17753,7 +17783,7 @@
       "id": 15010000,
       "name": "Flame Scattershot",
       "needLevel": 1,
-      "skillLevel": 1
+      "skillLevel": 3
      },
      {
       "acquired": 1,
@@ -17773,7 +17803,7 @@
       "id": 15110000,
       "name": "Winter's Shackles",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -17783,7 +17813,7 @@
       "id": 15220000,
       "name": "Frost Burst",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -17803,7 +17833,7 @@
       "id": 15060000,
       "name": "Hellfire",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -17813,7 +17843,7 @@
       "id": 15240000,
       "name": "Defiance",
       "needLevel": 1,
-      "skillLevel": 3
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -17843,7 +17873,7 @@
       "id": 15730000,
       "name": "Cold Snap",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -17863,7 +17893,7 @@
       "id": 15760000,
       "name": "Absorb Essence",
       "needLevel": 1,
-      "skillLevel": 4
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -17883,7 +17913,7 @@
       "id": 15750000,
       "name": "Robe of Cold",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -17903,7 +17933,7 @@
       "id": 15790000,
       "name": "Revitalization Contract",
       "needLevel": 1,
-      "skillLevel": 2
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -18056,10 +18086,10 @@
     },
     "wing": {
      "enchantLevel": 0,
-     "grade": "Legend",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_007.png",
-     "id": 40200700,
-     "name": "Superior Daeva Wings"
+     "grade": "Unique",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_001.png",
+     "id": 40200100,
+     "name": "Ultimate Daeva Wings"
     },
     "wingSkin": {
      "enchantLevel": 0,
@@ -20813,14 +20843,14 @@
     },
     {
      "date": "2026-12-29",
-     "cp": 247519,
+     "cp": 247544,
      "il": 3442
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 247519,
+   "cp": 247544,
    "il": 3442,
    "gear": [
     {
@@ -47227,8 +47257,88 @@
    "race": 2
   }
  },
- "updated": "2026-12-29 17:04 UTC",
+ "updated": "2026-12-29 17:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "Bakarma Guard +0 → +10"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "Bakarma Gloves +0 → +9"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "Bakarma Cloak +0 → +3"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "new Liberator Necklace +0"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "new Liberator Earrings +0"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "new Liberator Earrings +0"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "new Liberator Ring +0"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "new Liberator Ring +0"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "new Ascension Bracelet +0"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "new Liberator Bracelet +0"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "new Clash Rune +3"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "new Clash Rune +3"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "Revelation Amulet +9 → +10"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "45 new titles"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "opened 60 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-29 17:32",
+   "n": "DeathLotus",
+   "x": "skills up: Flame Arrow 13, Blaze 14, Flame Scattershot 3, Winter's Shackles 13 and 6 more"
+  },
   {
    "t": "2026-12-29 17:02",
    "n": "DeathLotus",
@@ -48648,86 +48758,6 @@
    "t": "2026-12-21 05:34",
    "n": "cupcakegx911",
    "x": "new Leaping Daeva Gloves +10"
-  },
-  {
-   "t": "2026-12-21 05:34",
-   "n": "cupcakegx911",
-   "x": "new Leaping Daeva Boots +10"
-  },
-  {
-   "t": "2026-12-21 05:34",
-   "n": "cupcakegx911",
-   "x": "new Leaping Daeva Cloak +10"
-  },
-  {
-   "t": "2026-12-21 05:34",
-   "n": "cupcakegx911",
-   "x": "Noble Belt +2 → +7"
-  },
-  {
-   "t": "2026-12-21 05:34",
-   "n": "cupcakegx911",
-   "x": "new Leaping Daeva Ring +10"
-  },
-  {
-   "t": "2026-12-21 05:34",
-   "n": "cupcakegx911",
-   "x": "Clash Rune +4 → +5"
-  },
-  {
-   "t": "2026-12-21 05:34",
-   "n": "cupcakegx911",
-   "x": "new Chalice of Magic +0"
-  },
-  {
-   "t": "2026-12-21 05:34",
-   "n": "cupcakegx911",
-   "x": "new Compass of Magic +0"
-  },
-  {
-   "t": "2026-12-21 05:34",
-   "n": "cupcakegx911",
-   "x": "8 new titles"
-  },
-  {
-   "t": "2026-12-21 05:34",
-   "n": "cupcakegx911",
-   "x": "skills up: Combustion 16, Summon: Fire Spirit 16, Summon: Wind Spirit 10, Soul's Cry 11 and 7 more"
-  },
-  {
-   "t": "2026-12-21 05:02",
-   "n": "iAyame",
-   "x": "new Soaring Daeva Gloves +10"
-  },
-  {
-   "t": "2026-12-21 05:02",
-   "n": "iAyame",
-   "x": "new Soaring Daeva Cloak +10"
-  },
-  {
-   "t": "2026-12-21 04:02",
-   "n": "iAyame",
-   "x": "new Soaring Daeva Guard +15"
-  },
-  {
-   "t": "2026-12-21 04:02",
-   "n": "iAyame",
-   "x": "skills up: Judgment Thunder 17, Chain of Torment 16"
-  },
-  {
-   "t": "2026-12-21 03:02",
-   "n": "iAyame",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-21 01:27",
-   "n": "uTril",
-   "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-21 00:06",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

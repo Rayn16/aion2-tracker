@@ -20893,14 +20893,14 @@
     },
     {
      "date": "2026-12-30",
-     "cp": 248323,
+     "cp": 248612,
      "il": 3442
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 248323,
+   "cp": 248612,
    "il": 3442,
    "gear": [
     {
@@ -22960,7 +22960,7 @@
       "id": 15730000,
       "name": "Cold Snap",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -22980,7 +22980,7 @@
       "id": 15760000,
       "name": "Absorb Essence",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -23000,7 +23000,7 @@
       "id": 15750000,
       "name": "Robe of Cold",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -47409,8 +47409,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-30 16:05 UTC",
+ "updated": "2026-12-30 16:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-30 16:32",
+   "n": "IBrook",
+   "x": "skills up: Cold Snap 17, Robe of Cold 17"
+  },
   {
    "t": "2026-12-30 14:32",
    "n": "IBrook",
@@ -48905,11 +48910,6 @@
    "t": "2026-12-22 01:12",
    "n": "CutieCatty",
    "x": "new Ludra's Heart +15"
-  },
-  {
-   "t": "2026-12-22 01:12",
-   "n": "CutieCatty",
-   "x": "Scales of Punishment +0 → +1"
   }
  ]
 }

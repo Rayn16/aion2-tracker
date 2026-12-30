@@ -5747,10 +5747,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.4%"
+      "HP increase +3.5%"
      ],
      "type": "CON",
-     "value": 34
+     "value": 35
     },
     {
      "name": "Precision",
@@ -7425,14 +7425,14 @@
     },
     {
      "date": "2026-12-30",
-     "cp": 222549,
+     "cp": 222552,
      "il": 3270
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 222549,
+   "cp": 222552,
    "il": 3270,
    "gear": [
     {
@@ -8168,10 +8168,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.4%"
+      "HP increase +1.5%"
      ],
      "type": "CON",
-     "value": 14
+     "value": 15
     },
     {
      "name": "Precision",
@@ -36505,14 +36505,14 @@
     },
     {
      "date": "2026-12-30",
-     "cp": 221589,
+     "cp": 221636,
      "il": 3188
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221589,
+   "cp": 221636,
    "il": 3188,
    "gear": [
     {
@@ -37246,12 +37246,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +6.1%",
-      "Block increase +6.1%",
-      "Critical Hit Resist increase +6.1%"
+      "Evasion increase +6.2%",
+      "Block increase +6.2%",
+      "Critical Hit Resist increase +6.2%"
      ],
      "type": "DEX",
-     "value": 61
+     "value": 62
     },
     {
      "name": "Intelligence",
@@ -37382,7 +37382,7 @@
     }
    ],
    "title": {
-    "ownedCount": 236,
+    "ownedCount": 237,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -37450,8 +37450,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 82,
-      "ownedPercent": 76,
+      "ownedCount": 83,
+      "ownedPercent": 77,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -47409,8 +47409,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-30 02:04 UTC",
+ "updated": "2026-12-30 02:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-30 02:34",
+   "n": "uTril",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-30 02:03",
    "n": "CutieCatty",
@@ -48905,11 +48910,6 @@
    "t": "2026-12-21 06:04",
    "n": "cupcakegx911",
    "x": "opened 9 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-21 06:03",
-   "n": "uTril",
-   "x": "skills up: Prayer of Concentration 17, Survival Willpower 12, Yustiel's Power 20"
   }
  ]
 }

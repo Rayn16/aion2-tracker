@@ -36505,14 +36505,14 @@
     },
     {
      "date": "2026-12-30",
-     "cp": 221884,
+     "cp": 221897,
      "il": 3191
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221884,
+   "cp": 221897,
    "il": 3191,
    "gear": [
     {
@@ -37262,10 +37262,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3%"
+      "HP increase +3.1%"
      ],
      "type": "CON",
-     "value": 30
+     "value": 31
     },
     {
      "name": "Precision",
@@ -47409,7 +47409,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-30 11:03 UTC",
+ "updated": "2026-12-30 11:35 UTC",
  "feed": [
   {
    "t": "2026-12-30 11:02",

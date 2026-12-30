@@ -5721,10 +5721,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +1.5%"
+      "Attack increase +1.6%"
      ],
      "type": "STR",
-     "value": 15
+     "value": 16
     },
     {
      "name": "Dexterity",
@@ -7425,14 +7425,14 @@
     },
     {
      "date": "2026-12-30",
-     "cp": 224085,
+     "cp": 224193,
      "il": 3297
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 224085,
+   "cp": 224193,
    "il": 3297,
    "gear": [
     {
@@ -8144,10 +8144,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +8.1%"
+      "Attack increase +8.2%"
      ],
      "type": "STR",
-     "value": 81
+     "value": 82
     },
     {
      "name": "Dexterity",
@@ -8286,7 +8286,7 @@
     }
    ],
    "title": {
-    "ownedCount": 235,
+    "ownedCount": 236,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -8329,8 +8329,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 79,
-      "ownedPercent": 73,
+      "ownedCount": 80,
+      "ownedPercent": 74,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -47409,8 +47409,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-30 13:04 UTC",
+ "updated": "2026-12-30 13:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-30 13:34",
+   "n": "CutieCatty",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-30 13:03",
    "n": "CutieCatty",
@@ -48905,11 +48910,6 @@
    "t": "2026-12-22 01:12",
    "n": "CutieCatty",
    "x": "skills up: Spinning Strike 18, Crossguard 14, Inspiring Spell 19, Attack Preparation 21"
-  },
-  {
-   "t": "2026-12-22 01:10",
-   "n": "uTril",
-   "x": "Scales of Indomitability +0 → +4"
   }
  ]
 }

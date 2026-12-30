@@ -1290,16 +1290,16 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 76,
-      "ownedPercent": 75,
+      "ownedPercent": 74,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -3744,16 +3744,16 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 63,
-      "ownedPercent": 62,
+      "ownedPercent": 61,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -5911,13 +5911,13 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 72,
-      "ownedPercent": 71,
+      "ownedPercent": 70,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      },
      {
       "equipCategory": "Attack",
@@ -5945,7 +5945,7 @@
       "totalCount": 108
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -8355,16 +8355,16 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 78,
-      "ownedPercent": 77,
+      "ownedPercent": 76,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -10470,13 +10470,13 @@
       "id": 21010003,
       "name": "Severer of Cursed Bonds",
       "ownedCount": 56,
-      "ownedPercent": 55,
+      "ownedPercent": 54,
       "statList": [
        {
         "desc": "Defense Bonus +20"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      },
      {
       "equipCategory": "Attack",
@@ -10526,7 +10526,7 @@
       "totalCount": 104
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -12505,16 +12505,16 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 39,
-      "ownedPercent": 39,
+      "ownedPercent": 38,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -14788,13 +14788,13 @@
       "id": 22030003,
       "name": "Saint of Altgard",
       "ownedCount": 63,
-      "ownedPercent": 62,
+      "ownedPercent": 61,
       "statList": [
        {
         "desc": "MP +20"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      },
      {
       "equipCategory": "Attack",
@@ -14822,7 +14822,7 @@
       "totalCount": 108
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -16803,13 +16803,13 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 61,
-      "ownedPercent": 60,
+      "ownedPercent": 59,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      },
      {
       "equipCategory": "Etc",
@@ -16837,7 +16837,7 @@
       "totalCount": 104
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -21870,16 +21870,16 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 79,
-      "ownedPercent": 78,
+      "ownedPercent": 77,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -23958,16 +23958,16 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 41,
-      "ownedPercent": 41,
+      "ownedPercent": 40,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -25659,13 +25659,13 @@
       "id": 22030003,
       "name": "Saint of Altgard",
       "ownedCount": 62,
-      "ownedPercent": 61,
+      "ownedPercent": 60,
       "statList": [
        {
         "desc": "MP +20"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      },
      {
       "equipCategory": "Attack",
@@ -25690,7 +25690,7 @@
       "totalCount": 108
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -27442,7 +27442,7 @@
         "desc": "Evasion Bonus +5"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      },
      {
       "equipCategory": "Attack",
@@ -27486,7 +27486,7 @@
       "totalCount": 104
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -28823,13 +28823,13 @@
       "id": 21020039,
       "name": "Worst of the Worst",
       "ownedCount": 22,
-      "ownedPercent": 22,
+      "ownedPercent": 21,
       "statList": [
        {
         "desc": "Natural MP Regen +5"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      },
      {
       "equipCategory": "Attack",
@@ -28873,7 +28873,7 @@
       "totalCount": 104
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -30879,13 +30879,13 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 67,
-      "ownedPercent": 66,
+      "ownedPercent": 65,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      },
      {
       "equipCategory": "Etc",
@@ -30913,7 +30913,7 @@
       "totalCount": 104
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -33449,13 +33449,13 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 80,
-      "ownedPercent": 79,
+      "ownedPercent": 78,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      },
      {
       "equipCategory": "Etc",
@@ -33483,7 +33483,7 @@
       "totalCount": 104
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -35492,10 +35492,10 @@
       "ownedCount": 8,
       "ownedPercent": 8,
       "statList": null,
-      "totalCount": 101
+      "totalCount": 103
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -37426,13 +37426,13 @@
       "id": 22030003,
       "name": "Saint of Altgard",
       "ownedCount": 81,
-      "ownedPercent": 80,
+      "ownedPercent": 79,
       "statList": [
        {
         "desc": "MP +20"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      },
      {
       "equipCategory": "Attack",
@@ -37460,7 +37460,7 @@
       "totalCount": 108
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -39908,16 +39908,16 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 60,
-      "ownedPercent": 59,
+      "ownedPercent": 58,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -42109,16 +42109,16 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 61,
-      "ownedPercent": 60,
+      "ownedPercent": 59,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -44184,16 +44184,16 @@
       "id": 23010025,
       "name": "Rule All Creation",
       "ownedCount": 61,
-      "ownedPercent": 60,
+      "ownedPercent": 59,
       "statList": [
        {
         "desc": "Move Speed +1%"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -46219,13 +46219,13 @@
       "id": 22030003,
       "name": "Saint of Altgard",
       "ownedCount": 64,
-      "ownedPercent": 63,
+      "ownedPercent": 62,
       "statList": [
        {
         "desc": "MP +20"
        }
       ],
-      "totalCount": 101
+      "totalCount": 103
      },
      {
       "equipCategory": "Attack",
@@ -46253,7 +46253,7 @@
       "totalCount": 108
      }
     ],
-    "totalCount": 313
+    "totalCount": 315
    },
    "ranking": {
     "rankingList": null
@@ -47409,7 +47409,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-30 08:34 UTC",
+ "updated": "2026-12-30 09:05 UTC",
  "feed": [
   {
    "t": "2026-12-30 02:34",

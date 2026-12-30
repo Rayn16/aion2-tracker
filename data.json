@@ -9666,9 +9666,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_014.png",
-     "id": 40201400,
-     "name": "Kromede Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_001.png",
+     "id": 40200100,
+     "name": "Ultimate Daeva Wings"
     }
    },
    "pcId": 36,
@@ -20893,14 +20893,14 @@
     },
     {
      "date": "2026-12-30",
-     "cp": 247627,
+     "cp": 248323,
      "il": 3442
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 247627,
+   "cp": 248323,
    "il": 3442,
    "gear": [
     {
@@ -22950,7 +22950,7 @@
       "id": 15720000,
       "name": "Robe of Earth",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -23135,22 +23135,22 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
       "id": 15120000,
       "name": "Glacial Smite",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 0
      },
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 0,
+      "equip": 1,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
       "id": 15700000,
       "name": "Assault Bombardment",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 10
      },
      {
       "acquired": 1,
@@ -47409,8 +47409,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-30 14:05 UTC",
+ "updated": "2026-12-30 14:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-30 14:32",
+   "n": "IBrook",
+   "x": "skills up: Robe of Earth 15, Assault Bombardment 10"
+  },
   {
    "t": "2026-12-30 14:02",
    "n": "IBrook",
@@ -48905,11 +48910,6 @@
    "t": "2026-12-22 01:12",
    "n": "CutieCatty",
    "x": "Scales of Punishment +0 → +1"
-  },
-  {
-   "t": "2026-12-22 01:12",
-   "n": "CutieCatty",
-   "x": "opened 5 Daevanion nodes"
   }
  ]
 }

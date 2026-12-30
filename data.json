@@ -7425,15 +7425,15 @@
     },
     {
      "date": "2026-12-30",
-     "cp": 223531,
-     "il": 3288
+     "cp": 224085,
+     "il": 3297
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 223531,
-   "il": 3288,
+   "cp": 224085,
+   "il": 3297,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8115,10 +8115,10 @@
     },
     {
      "slotPosName": "Arcana5",
-     "name": "Mirror of Vigor",
+     "name": "Mirror of Punishment",
      "grade": "Unique",
-     "enchantLevel": 5,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet2.png",
+     "enchantLevel": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png",
      "max": 5,
      "slots": 0,
      "stones": [],
@@ -8209,11 +8209,11 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -4.3%",
-      "Endurance Penetration +4.3%"
+      "Cooldown -1.8%",
+      "Endurance Penetration +1.8%"
      ],
      "type": "Illusion",
-     "value": 43
+     "value": 18
     },
     {
      "name": "Life [Yustiel]",
@@ -8254,11 +8254,11 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -3.1%",
-      "Double Chance +3.1%"
+      "MP Cost -5.9%",
+      "Double Chance +5.9%"
      ],
      "type": "Wisdom",
-     "value": 31
+     "value": 59
     },
     {
      "name": "Destiny [Marchutan]",
@@ -8282,7 +8282,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3288
+     "value": 3297
     }
    ],
    "title": {
@@ -9435,7 +9435,7 @@
       "id": 18720000,
       "name": "Crossguard",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -9455,7 +9455,7 @@
       "id": 18740000,
       "name": "Inspiring Spell",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 21
      },
      {
       "acquired": 1,
@@ -9475,7 +9475,7 @@
       "id": 18760000,
       "name": "Impact Hit",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -9515,7 +9515,7 @@
       "id": 18800000,
       "name": "Wind's Promise",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -47409,8 +47409,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-30 12:34 UTC",
+ "updated": "2026-12-30 13:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-30 13:03",
+   "n": "CutieCatty",
+   "x": "new Mirror of Punishment +4"
+  },
+  {
+   "t": "2026-12-30 13:03",
+   "n": "CutieCatty",
+   "x": "skills up: Crossguard 16, Inspiring Spell 21"
+  },
   {
    "t": "2026-12-30 12:34",
    "n": "CutieCatty",
@@ -48900,16 +48910,6 @@
    "t": "2026-12-22 01:10",
    "n": "uTril",
    "x": "Scales of Indomitability +0 → +4"
-  },
-  {
-   "t": "2026-12-22 01:10",
-   "n": "uTril",
-   "x": "opened 5 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-22 01:10",
-   "n": "uTril",
-   "x": "skills up: Debilitating Mark 19, Defiance 5, Empyrean Lord's Grace 18, Immortal Veil 16 and 1 more"
   }
  ]
 }

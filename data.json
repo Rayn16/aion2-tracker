@@ -36505,15 +36505,15 @@
     },
     {
      "date": "2026-12-30",
-     "cp": 221897,
-     "il": 3191
+     "cp": 220924,
+     "il": 3200
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221897,
-   "il": 3191,
+   "cp": 220924,
+   "il": 3200,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -37156,10 +37156,10 @@
     },
     {
      "slotPosName": "Arcana1",
-     "name": "Chalice of Vigor",
+     "name": "Chalice of Protection",
      "grade": "Unique",
-     "enchantLevel": 5,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
+     "enchantLevel": 4,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png",
      "max": 5,
      "slots": 0,
      "stones": [],
@@ -37323,11 +37323,11 @@
     {
      "name": "Time [Siel]",
      "statSecondList": [
-      "Combat Speed +7.6%",
-      "Double Resist +7.6%"
+      "Combat Speed +7.9%",
+      "Double Resist +7.9%"
      ],
      "type": "Time",
-     "value": 76
+     "value": 79
     },
     {
      "name": "Destruction [Zikel]",
@@ -37378,7 +37378,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3191
+     "value": 3200
     }
    ],
    "title": {
@@ -38401,7 +38401,7 @@
       "id": 17010000,
       "name": "Earth's Retribution",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -38411,7 +38411,7 @@
       "id": 17040000,
       "name": "Judgment Thunder",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -38431,7 +38431,7 @@
       "id": 17150000,
       "name": "Divine Aura",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -38471,7 +38471,7 @@
       "id": 17350000,
       "name": "Condemnation",
       "needLevel": 1,
-      "skillLevel": 21
+      "skillLevel": 18
      },
      {
       "acquired": 1,
@@ -38491,7 +38491,7 @@
       "id": 17120000,
       "name": "Radiant Recovery",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -38541,7 +38541,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -38591,7 +38591,7 @@
       "id": 17780000,
       "name": "Earth's Grace",
       "needLevel": 1,
-      "skillLevel": 18
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -38611,7 +38611,7 @@
       "id": 17800000,
       "name": "Radiant Benediction",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -47409,8 +47409,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-30 11:35 UTC",
+ "updated": "2026-12-30 12:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-30 12:03",
+   "n": "uTril",
+   "x": "new Chalice of Protection +4"
+  },
+  {
+   "t": "2026-12-30 12:03",
+   "n": "uTril",
+   "x": "skills up: Earth's Retribution 16, Radiant Recovery 17, Empyrean Lord's Grace 20, Radiant Benediction 16"
+  },
   {
    "t": "2026-12-30 11:02",
    "n": "uTril",
@@ -48900,16 +48910,6 @@
    "t": "2026-12-22 01:05",
    "n": "IBrook",
    "x": "new Scales of Punishment +2"
-  },
-  {
-   "t": "2026-12-22 01:05",
-   "n": "IBrook",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-22 01:05",
-   "n": "IBrook",
-   "x": "skills up: Flame Arrow 17, Bittercold Wind 16, Winter's Shackles 17, Wish of Concentration 20 and 3 more"
   }
  ]
 }

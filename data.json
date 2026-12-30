@@ -16261,15 +16261,15 @@
     },
     {
      "date": "2026-12-30",
-     "cp": 75217,
-     "il": 1295
+     "cp": 75574,
+     "il": 1318
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 75217,
-   "il": 1295,
+   "cp": 75574,
+   "il": 1318,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -16396,7 +16396,7 @@
      "slotPosName": "Gloves",
      "name": "Bakarma Gloves",
      "grade": "Unique",
-     "enchantLevel": 9,
+     "enchantLevel": 10,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Gloves.png",
      "max": 15,
      "slots": 4,
@@ -16430,7 +16430,7 @@
      "slotPosName": "Cape",
      "name": "Bakarma Cloak",
      "grade": "Unique",
-     "enchantLevel": 3,
+     "enchantLevel": 6,
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0059_T05_Cape.png",
      "max": 15,
      "slots": 4,
@@ -16599,9 +16599,9 @@
     {
      "slotPosName": "Amulet",
      "name": "Revelation Amulet",
-     "grade": "Legend",
-     "enchantLevel": 10,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv4_01.png",
+     "grade": "Unique",
+     "enchantLevel": 0,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
      "max": 10,
      "slots": 0,
      "stones": [],
@@ -16755,7 +16755,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 1295
+     "value": 1318
     }
    ],
    "title": {
@@ -36505,15 +36505,15 @@
     },
     {
      "date": "2026-12-30",
-     "cp": 221636,
-     "il": 3188
+     "cp": 221884,
+     "il": 3191
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 221636,
-   "il": 3188,
+   "cp": 221884,
+   "il": 3191,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -37378,7 +37378,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3188
+     "value": 3191
     }
    ],
    "title": {
@@ -37526,7 +37526,7 @@
       "id": 77,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 42,
+      "openNodeCount": 43,
       "openPercent": 28,
       "totalNodeCount": 152
      }
@@ -38307,7 +38307,7 @@
      "11|7|Legend|0|Restoration",
      "11|6|Common|0|Max HP",
      "10|11|Common|0|Critical Hit Resist",
-     "10|15|Legend|0|Endurance",
+     "10|15|Legend|1|Endurance",
      "10|14|Common|1|Defense",
      "10|13|Common|1|Critical Hit",
      "12|4|Common|0|Critical Hit Resist",
@@ -38691,7 +38691,7 @@
       "id": 17190000,
       "name": "Root",
       "needLevel": 1,
-      "skillLevel": 7
+      "skillLevel": 8
      },
      {
       "acquired": 1,
@@ -47409,8 +47409,33 @@
    "race": 2
   }
  },
- "updated": "2026-12-30 10:35 UTC",
+ "updated": "2026-12-30 11:03 UTC",
  "feed": [
+  {
+   "t": "2026-12-30 11:02",
+   "n": "uTril",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-30 11:02",
+   "n": "uTril",
+   "x": "skills up: Root 8"
+  },
+  {
+   "t": "2026-12-30 11:00",
+   "n": "DeathLotus",
+   "x": "Bakarma Gloves +9 → +10"
+  },
+  {
+   "t": "2026-12-30 11:00",
+   "n": "DeathLotus",
+   "x": "Bakarma Cloak +3 → +6"
+  },
+  {
+   "t": "2026-12-30 11:00",
+   "n": "DeathLotus",
+   "x": "Revelation Amulet +10 → +0"
+  },
   {
    "t": "2026-12-30 02:34",
    "n": "uTril",
@@ -48885,31 +48910,6 @@
    "t": "2026-12-22 01:05",
    "n": "IBrook",
    "x": "skills up: Flame Arrow 17, Bittercold Wind 16, Winter's Shackles 17, Wish of Concentration 20 and 3 more"
-  },
-  {
-   "t": "2026-12-21 09:34",
-   "n": "cupcakegx911",
-   "x": "new Soaring Daeva Ring +10"
-  },
-  {
-   "t": "2026-12-21 09:34",
-   "n": "cupcakegx911",
-   "x": "new Soaring Daeva Ring +10"
-  },
-  {
-   "t": "2026-12-21 09:34",
-   "n": "cupcakegx911",
-   "x": "skills up: Dimensional Control 16"
-  },
-  {
-   "t": "2026-12-21 06:04",
-   "n": "cupcakegx911",
-   "x": "3 new titles"
-  },
-  {
-   "t": "2026-12-21 06:04",
-   "n": "cupcakegx911",
-   "x": "opened 9 Daevanion nodes"
   }
  ]
 }

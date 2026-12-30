@@ -7425,15 +7425,15 @@
     },
     {
      "date": "2026-12-30",
-     "cp": 222552,
-     "il": 3270
+     "cp": 223531,
+     "il": 3288
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 222552,
-   "il": 3270,
+   "cp": 223531,
+   "il": 3288,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8089,10 +8089,10 @@
     },
     {
      "slotPosName": "Arcana3",
-     "name": "Compass of Vigor",
+     "name": "Compass of Punishment",
      "grade": "Unique",
-     "enchantLevel": 4,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
+     "enchantLevel": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png",
      "max": 5,
      "slots": 0,
      "stones": [],
@@ -8102,10 +8102,10 @@
     },
     {
      "slotPosName": "Arcana4",
-     "name": "Bell of Magic",
+     "name": "Bell of Punishment",
      "grade": "Unique",
-     "enchantLevel": 4,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
+     "enchantLevel": 3,
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png",
      "max": 5,
      "slots": 0,
      "stones": [],
@@ -8200,11 +8200,11 @@
     {
      "name": "Freedom [Vaizel]",
      "statSecondList": [
-      "Accuracy increase +5.2%",
-      "Evasion increase +5.2%"
+      "Accuracy increase +2.8%",
+      "Evasion increase +2.8%"
      ],
      "type": "Freedom",
-     "value": 52
+     "value": 28
     },
     {
      "name": "Illusion [Kaisinel]",
@@ -8236,20 +8236,20 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +8.8%",
-      "Perfect Resist +8.8%"
+      "Attack increase +9%",
+      "Perfect Resist +9%"
      ],
      "type": "Destruction",
-     "value": 88
+     "value": 90
     },
     {
      "name": "Death [Triniel]",
      "statSecondList": [
-      "Critical Hit increase +3.8%",
-      "Restoration Penetration +3.8%"
+      "Critical Hit increase +6.4%",
+      "Restoration Penetration +6.4%"
      ],
      "type": "Death",
-     "value": 38
+     "value": 64
     },
     {
      "name": "Wisdom [Lumiel]",
@@ -8282,7 +8282,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3270
+     "value": 3288
     }
    ],
    "title": {
@@ -9315,7 +9315,7 @@
       "id": 18040000,
       "name": "Incandescent Blow",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -9355,7 +9355,7 @@
       "id": 18300000,
       "name": "Gust Rampage",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -9375,7 +9375,7 @@
       "id": 18120000,
       "name": "Recuperation",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -9385,7 +9385,7 @@
       "id": 18210000,
       "name": "Tremor Crush",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 9
      },
      {
       "acquired": 1,
@@ -9425,7 +9425,7 @@
       "id": 18710000,
       "name": "Blessing of Life",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -9445,7 +9445,7 @@
       "id": 18730000,
       "name": "Protection Circle",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -9465,7 +9465,7 @@
       "id": 18750000,
       "name": "Attack Preparation",
       "needLevel": 1,
-      "skillLevel": 22
+      "skillLevel": 25
      },
      {
       "acquired": 1,
@@ -9485,7 +9485,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -9505,7 +9505,7 @@
       "id": 18790000,
       "name": "Survival Willpower",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -47409,8 +47409,23 @@
    "race": 2
   }
  },
- "updated": "2026-12-30 12:05 UTC",
+ "updated": "2026-12-30 12:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-30 12:34",
+   "n": "CutieCatty",
+   "x": "new Compass of Punishment +3"
+  },
+  {
+   "t": "2026-12-30 12:34",
+   "n": "CutieCatty",
+   "x": "new Bell of Punishment +3"
+  },
+  {
+   "t": "2026-12-30 12:34",
+   "n": "CutieCatty",
+   "x": "skills up: Gust Rampage 12, Recuperation 9, Blessing of Life 15, Attack Preparation 25"
+  },
   {
    "t": "2026-12-30 12:03",
    "n": "uTril",
@@ -48895,21 +48910,6 @@
    "t": "2026-12-22 01:10",
    "n": "uTril",
    "x": "skills up: Debilitating Mark 19, Defiance 5, Empyrean Lord's Grace 18, Immortal Veil 16 and 1 more"
-  },
-  {
-   "t": "2026-12-22 01:05",
-   "n": "IBrook",
-   "x": "new Parchment of Punishment +5"
-  },
-  {
-   "t": "2026-12-22 01:05",
-   "n": "IBrook",
-   "x": "new Compass of Punishment +4"
-  },
-  {
-   "t": "2026-12-22 01:05",
-   "n": "IBrook",
-   "x": "new Scales of Punishment +2"
   }
  ]
 }

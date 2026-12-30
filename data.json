@@ -7425,14 +7425,14 @@
     },
     {
      "date": "2026-12-30",
-     "cp": 225075,
+     "cp": 225239,
      "il": 3327
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 225075,
+   "cp": 225239,
    "il": 3327,
    "gear": [
     {
@@ -9475,7 +9475,7 @@
       "id": 18760000,
       "name": "Impact Hit",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 17
      },
      {
       "acquired": 1,
@@ -47409,8 +47409,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-30 17:35 UTC",
+ "updated": "2026-12-30 18:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-30 18:04",
+   "n": "CutieCatty",
+   "x": "skills up: Impact Hit 17"
+  },
   {
    "t": "2026-12-30 16:32",
    "n": "IBrook",
@@ -48905,11 +48910,6 @@
    "t": "2026-12-22 01:32",
    "n": "IBrook",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-22 01:12",
-   "n": "CutieCatty",
-   "x": "new Ludra's Heart +15"
   }
  ]
 }

@@ -38730,7 +38730,7 @@
       "id": 17290000,
       "name": "Absolution",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -38800,7 +38800,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -47528,8 +47528,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-31 21:35 UTC",
+ "updated": "2026-12-31 22:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-31 22:03",
+   "n": "uTril",
+   "x": "skills up: Absolution 20"
+  },
   {
    "t": "2026-12-31 21:32",
    "n": "IBrook",
@@ -49024,11 +49029,6 @@
    "t": "2026-12-23 14:02",
    "n": "IBrook",
    "x": "skills up: Glacial Smite 10"
-  },
-  {
-   "t": "2026-12-23 13:32",
-   "n": "IBrook",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

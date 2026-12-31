@@ -36604,14 +36604,14 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 222942,
+     "cp": 224771,
      "il": 3212
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 222942,
+   "cp": 224771,
    "il": 3212,
    "gear": [
     {
@@ -37361,19 +37361,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.2%"
+      "HP increase +3.3%"
      ],
      "type": "CON",
-     "value": 32
+     "value": 33
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +4.5%",
-      "Critical Hit increase +4.5%"
+      "Accuracy increase +4.7%",
+      "Critical Hit increase +4.7%"
      ],
      "type": "AGI",
-     "value": 45
+     "value": 47
     },
     {
      "name": "Willpower",
@@ -38730,7 +38730,7 @@
       "id": 17290000,
       "name": "Absolution",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -38790,7 +38790,7 @@
       "id": 17190000,
       "name": "Root",
       "needLevel": 1,
-      "skillLevel": 8
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -38800,7 +38800,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -38820,7 +38820,7 @@
       "id": 17300000,
       "name": "Voice of Doom",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 11
      },
      {
       "acquired": 1,
@@ -47528,8 +47528,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-31 22:05 UTC",
+ "updated": "2026-12-31 22:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-31 22:33",
+   "n": "uTril",
+   "x": "skills up: Light of Protection 20, Voice of Doom 11"
+  },
   {
    "t": "2026-12-31 22:03",
    "n": "uTril",
@@ -49024,11 +49029,6 @@
    "t": "2026-12-23 14:02",
    "n": "IBrook",
    "x": "opened 10 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-23 14:02",
-   "n": "IBrook",
-   "x": "skills up: Glacial Smite 10"
   }
  ]
 }

@@ -9723,9 +9723,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_001.png",
-     "id": 40200100,
-     "name": "Ultimate Daeva Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_014.png",
+     "id": 40201400,
+     "name": "Kromede Wings"
     }
    },
    "pcId": 36,
@@ -32619,14 +32619,14 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 192863,
+     "cp": 195663,
      "il": 2878
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 192863,
+   "cp": 195663,
    "il": 2878,
    "gear": [
     {
@@ -34806,7 +34806,7 @@
       "id": 18330000,
       "name": "Marchutan's Wrath",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -47551,8 +47551,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-31 18:35 UTC",
+ "updated": "2026-12-31 19:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-31 19:03",
+   "n": "iLen",
+   "x": "skills up: Marchutan's Wrath 20"
+  },
   {
    "t": "2026-12-31 18:32",
    "n": "IBrook",
@@ -49047,11 +49052,6 @@
    "t": "2026-12-23 00:38",
    "n": "iAyame",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-23 00:38",
-   "n": "iAyame",
-   "x": "skills up: Immortal Veil 14, Earth's Grace 17, Earth Punishment 14"
   }
  ]
 }

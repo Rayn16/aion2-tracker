@@ -20952,14 +20952,14 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 248523,
+     "cp": 248526,
      "il": 3442
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 248523,
+   "cp": 248526,
    "il": 3442,
    "gear": [
     {
@@ -23049,7 +23049,7 @@
       "id": 15770000,
       "name": "Grace of Resistance",
       "needLevel": 1,
-      "skillLevel": 6
+      "skillLevel": 5
      },
      {
       "acquired": 1,
@@ -23089,7 +23089,7 @@
       "id": 15800000,
       "name": "Vitality Evaporation",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -47528,8 +47528,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-31 21:05 UTC",
+ "updated": "2026-12-31 21:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-31 21:32",
+   "n": "IBrook",
+   "x": "skills up: Vitality Evaporation 14"
+  },
   {
    "t": "2026-12-31 21:04",
    "n": "CuteCatty",
@@ -49024,11 +49029,6 @@
    "t": "2026-12-23 13:32",
    "n": "IBrook",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-23 13:32",
-   "n": "IBrook",
-   "x": "skills up: Glacial Smite 8"
   }
  ]
 }

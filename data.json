@@ -36627,15 +36627,15 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 222429,
-     "il": 3210
+     "cp": 222488,
+     "il": 3212
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 222429,
-   "il": 3210,
+   "cp": 222488,
+   "il": 3212,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -37392,11 +37392,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +4.2%",
-      "Critical Hit increase +4.2%"
+      "Accuracy increase +4.3%",
+      "Critical Hit increase +4.3%"
      ],
      "type": "AGI",
-     "value": 42
+     "value": 43
     },
     {
      "name": "Willpower",
@@ -37500,7 +37500,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3210
+     "value": 3212
     }
    ],
    "title": {
@@ -37648,8 +37648,8 @@
       "id": 77,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 43,
-      "openPercent": 28,
+      "openNodeCount": 45,
+      "openPercent": 30,
       "totalNodeCount": 152
      }
     ]
@@ -38429,7 +38429,7 @@
      "11|7|Legend|0|Restoration",
      "11|6|Common|0|Max HP",
      "10|11|Common|0|Critical Hit Resist",
-     "10|15|Legend|1|Endurance",
+     "10|15|Legend|0|Endurance",
      "10|14|Common|1|Defense",
      "10|13|Common|1|Critical Hit",
      "12|4|Common|0|Critical Hit Resist",
@@ -38444,8 +38444,8 @@
      "13|7|Rare|0|Increases Max HP",
      "13|5|Legend|0|Restoration Penetration",
      "13|4|Common|0|Attack",
-     "13|11|Common|0|Critical Hit Resist",
-     "13|10|Common|0|Attack",
+     "13|11|Common|1|Critical Hit Resist",
+     "13|10|Common|1|Attack",
      "13|8|Common|0|Accuracy",
      "12|14|Common|1|Accuracy",
      "12|13|Common|1|Block",
@@ -38457,7 +38457,7 @@
      "14|6|Common|0|Block",
      "14|5|Common|0|Max HP",
      "14|12|Common|0|Defense",
-     "14|10|Legend|0|Restoration Penetration",
+     "14|10|Legend|1|Restoration Penetration",
      "14|9|Common|0|Defense",
      "13|15|Common|1|Max HP",
      "13|14|Rare|1|Attack, Block",
@@ -47551,8 +47551,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-31 02:05 UTC",
+ "updated": "2026-12-31 02:34 UTC",
  "feed": [
+  {
+   "t": "2026-12-31 02:33",
+   "n": "uTril",
+   "x": "opened 2 Daevanion nodes"
+  },
   {
    "t": "2026-12-31 02:03",
    "n": "uTril",
@@ -49047,11 +49052,6 @@
    "t": "2026-12-22 10:33",
    "n": "uTril",
    "x": "3 new titles"
-  },
-  {
-   "t": "2026-12-22 03:33",
-   "n": "uTril",
-   "x": "1 new title"
   }
  ]
 }

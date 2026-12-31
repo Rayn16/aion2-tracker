@@ -20975,14 +20975,14 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 248612,
+     "cp": 248688,
      "il": 3442
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 248612,
+   "cp": 248688,
    "il": 3442,
    "gear": [
     {
@@ -21741,10 +21741,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +6%"
+      "Attack increase +6.1%"
      ],
      "type": "STR",
-     "value": 60
+     "value": 61
     },
     {
      "name": "Dexterity",
@@ -23849,10 +23849,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +1.2%"
+      "Attack increase +1.3%"
      ],
      "type": "STR",
-     "value": 12
+     "value": 13
     },
     {
      "name": "Dexterity",
@@ -30824,10 +30824,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.7%"
+      "HP increase +1.8%"
      ],
      "type": "CON",
-     "value": 17
+     "value": 18
     },
     {
      "name": "Precision",
@@ -32619,14 +32619,14 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 192850,
+     "cp": 192857,
      "il": 2878
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 192850,
+   "cp": 192857,
    "il": 2878,
    "gear": [
     {
@@ -33399,10 +33399,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +7.3%"
+      "HP increase +7.4%"
      ],
      "type": "CON",
-     "value": 73
+     "value": 74
     },
     {
      "name": "Precision",
@@ -33517,7 +33517,7 @@
     }
    ],
    "title": {
-    "ownedCount": 247,
+    "ownedCount": 248,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -33585,8 +33585,8 @@
       "grade": "Unique",
       "id": 23050009,
       "name": "Empty Closet",
-      "ownedCount": 84,
-      "ownedPercent": 81,
+      "ownedCount": 85,
+      "ownedPercent": 82,
       "statList": [
        {
         "desc": "HP +120"
@@ -47551,8 +47551,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-31 17:35 UTC",
+ "updated": "2026-12-31 18:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-31 18:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-31 17:34",
    "n": "CutieCatty",
@@ -49047,11 +49052,6 @@
    "t": "2026-12-23 00:34",
    "n": "IBrook",
    "x": "new Afflicted Bakarma Necklace +15"
-  },
-  {
-   "t": "2026-12-22 19:32",
-   "n": "iAyame",
-   "x": "1 new title"
   }
  ]
 }

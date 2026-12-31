@@ -7422,14 +7422,14 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 225604,
+     "cp": 225972,
      "il": 3331
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 225604,
+   "cp": 225972,
    "il": 3331,
    "gear": [
     {
@@ -8243,20 +8243,20 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -1.8%",
-      "Endurance Penetration +1.8%"
+      "Cooldown -2.2%",
+      "Endurance Penetration +2.2%"
      ],
      "type": "Illusion",
-     "value": 18
+     "value": 22
     },
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +5.6%",
-      "Restoration +5.6%"
+      "HP increase +6%",
+      "Restoration +6%"
      ],
      "type": "Life",
-     "value": 56
+     "value": 60
     },
     {
      "name": "Time [Siel]",
@@ -8288,11 +8288,11 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -5.9%",
-      "Double Chance +5.9%"
+      "MP Cost -6.3%",
+      "Double Chance +6.3%"
      ],
      "type": "Wisdom",
-     "value": 59
+     "value": 63
     },
     {
      "name": "Destiny [Marchutan]",
@@ -8320,7 +8320,7 @@
     }
    ],
    "title": {
-    "ownedCount": 237,
+    "ownedCount": 238,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -8388,8 +8388,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 79,
-      "ownedPercent": 77,
+      "ownedCount": 80,
+      "ownedPercent": 78,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -47528,8 +47528,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-31 22:34 UTC",
+ "updated": "2026-12-31 23:04 UTC",
  "feed": [
+  {
+   "t": "2026-12-31 23:04",
+   "n": "CutieCatty",
+   "x": "1 new title"
+  },
   {
    "t": "2026-12-31 22:33",
    "n": "uTril",
@@ -49024,11 +49029,6 @@
    "t": "2026-12-23 15:02",
    "n": "IBrook",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-23 14:02",
-   "n": "IBrook",
-   "x": "opened 10 Daevanion nodes"
   }
  ]
 }

@@ -36627,15 +36627,15 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 220926,
-     "il": 3200
+     "cp": 222429,
+     "il": 3210
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 220926,
-   "il": 3200,
+   "cp": 222429,
+   "il": 3210,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -37317,10 +37317,10 @@
     },
     {
      "slotPosName": "Arcana4",
-     "name": "Bell of Vigor",
+     "name": "Bell of Punishment",
      "grade": "Unique",
      "enchantLevel": 4,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet2.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png",
      "max": 5,
      "slots": 0,
      "stones": [],
@@ -37409,11 +37409,11 @@
     {
      "name": "Justice [Nezekan]",
      "statSecondList": [
-      "Defense increase +7.5%",
-      "Perfect Chance +7.5%"
+      "Defense increase +5.1%",
+      "Perfect Chance +5.1%"
      ],
      "type": "Justice",
-     "value": 75
+     "value": 51
     },
     {
      "name": "Freedom [Vaizel]",
@@ -37454,11 +37454,11 @@
     {
      "name": "Destruction [Zikel]",
      "statSecondList": [
-      "Attack increase +6.5%",
-      "Perfect Resist +6.5%"
+      "Attack increase +9.3%",
+      "Perfect Resist +9.3%"
      ],
      "type": "Destruction",
-     "value": 65
+     "value": 93
     },
     {
      "name": "Death [Triniel]",
@@ -37500,7 +37500,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3200
+     "value": 3210
     }
    ],
    "title": {
@@ -38643,7 +38643,7 @@
       "id": 17710000,
       "name": "Warm Benediction",
       "needLevel": 1,
-      "skillLevel": 9
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -38653,7 +38653,7 @@
       "id": 17720000,
       "name": "Empyrean Lords' Benediction",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 7
      },
      {
       "acquired": 1,
@@ -38663,7 +38663,7 @@
       "id": 17730000,
       "name": "Empyrean Lord's Grace",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 21
      },
      {
       "acquired": 1,
@@ -38683,7 +38683,7 @@
       "id": 17750000,
       "name": "Immortal Veil",
       "needLevel": 1,
-      "skillLevel": 16
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -38703,7 +38703,7 @@
       "id": 17770000,
       "name": "Prayer of Concentration",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -38723,7 +38723,7 @@
       "id": 17790000,
       "name": "Survival Willpower",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -47551,8 +47551,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-31 01:35 UTC",
+ "updated": "2026-12-31 02:05 UTC",
  "feed": [
+  {
+   "t": "2026-12-31 02:03",
+   "n": "uTril",
+   "x": "new Bell of Punishment +4"
+  },
+  {
+   "t": "2026-12-31 02:03",
+   "n": "uTril",
+   "x": "skills up: Warm Benediction 16, Empyrean Lord's Grace 21, Immortal Veil 20"
+  },
   {
    "t": "2026-12-31 01:33",
    "n": "uTril",
@@ -49042,16 +49052,6 @@
    "t": "2026-12-22 03:33",
    "n": "uTril",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-22 03:33",
-   "n": "uTril",
-   "x": "skills up: Power Burst 20"
-  },
-  {
-   "t": "2026-12-22 03:03",
-   "n": "uTril",
-   "x": "opened 1 Daevanion nodes"
   }
  ]
 }

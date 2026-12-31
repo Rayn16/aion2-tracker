@@ -30419,14 +30419,14 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 150529,
+     "cp": 150554,
      "il": 2653
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 150529,
+   "cp": 150554,
    "il": 2653,
    "gear": [
     {
@@ -30942,7 +30942,7 @@
     }
    ],
    "title": {
-    "ownedCount": 199,
+    "ownedCount": 201,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -30960,8 +30960,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 64,
-      "ownedPercent": 59,
+      "ownedCount": 65,
+      "ownedPercent": 60,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -31010,8 +31010,8 @@
       "grade": "Unique",
       "id": 23050009,
       "name": "Empty Closet",
-      "ownedCount": 68,
-      "ownedPercent": 65,
+      "ownedCount": 69,
+      "ownedPercent": 66,
       "statList": [
        {
         "desc": "HP +120"
@@ -36627,14 +36627,14 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 220924,
+     "cp": 220926,
      "il": 3200
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 220924,
+   "cp": 220926,
    "il": 3200,
    "gear": [
     {
@@ -38738,12 +38738,12 @@
      {
       "acquired": 1,
       "category": "Dp",
-      "equip": 1,
+      "equip": 0,
       "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_027.png",
       "id": 17280000,
       "name": "Power Burst",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -38763,7 +38763,7 @@
       "id": 17160000,
       "name": "Benevolence",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -38823,7 +38823,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -38843,7 +38843,7 @@
       "id": 17300000,
       "name": "Voice of Doom",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -47551,8 +47551,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-31 01:04 UTC",
+ "updated": "2026-12-31 01:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-31 01:33",
+   "n": "uTril",
+   "x": "skills up: Benevolence 20, Light of Protection 20"
+  },
+  {
+   "t": "2026-12-31 01:33",
+   "n": "iAyame",
+   "x": "2 new titles"
+  },
   {
    "t": "2026-12-30 18:04",
    "n": "CutieCatty",
@@ -49042,16 +49052,6 @@
    "t": "2026-12-22 03:03",
    "n": "uTril",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-22 03:03",
-   "n": "uTril",
-   "x": "skills up: Absolution 20"
-  },
-  {
-   "t": "2026-12-22 01:32",
-   "n": "IBrook",
-   "x": "1 new title"
   }
  ]
 }

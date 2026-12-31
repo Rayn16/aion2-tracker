@@ -7445,15 +7445,15 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 225564,
-     "il": 3328
+     "cp": 225579,
+     "il": 3331
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 225564,
-   "il": 3328,
+   "cp": 225579,
+   "il": 3331,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8339,7 +8339,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3328
+     "value": 3331
     }
    ],
    "title": {
@@ -8487,8 +8487,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 46,
-      "openPercent": 30,
+      "openNodeCount": 47,
+      "openPercent": 31,
       "totalNodeCount": 152
      }
     ]
@@ -9326,7 +9326,7 @@
      "12|12|Common|0|Critical Hit",
      "12|14|Common|0|Accuracy",
      "12|13|Common|0|Block",
-     "14|10|Legend|0|Restoration Penetration",
+     "14|10|Legend|1|Restoration Penetration",
      "14|9|Common|1|Defense",
      "14|12|Common|0|Defense",
      "14|6|Common|1|Block",
@@ -20975,14 +20975,14 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 248591,
+     "cp": 248523,
      "il": 3442
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 248591,
+   "cp": 248523,
    "il": 3442,
    "gear": [
     {
@@ -23062,7 +23062,7 @@
       "id": 15760000,
       "name": "Absorb Essence",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -47551,8 +47551,18 @@
    "race": 2
   }
  },
- "updated": "2026-12-31 20:21 UTC",
+ "updated": "2026-12-31 20:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-31 20:34",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
+  {
+   "t": "2026-12-31 20:32",
+   "n": "IBrook",
+   "x": "skills up: Absorb Essence 12"
+  },
   {
    "t": "2026-12-31 19:03",
    "n": "iLen",
@@ -49042,16 +49052,6 @@
    "t": "2026-12-23 00:39",
    "n": "iLen",
    "x": "skills up: Marchutan's Wrath 17"
-  },
-  {
-   "t": "2026-12-23 00:38",
-   "n": "iAyame",
-   "x": "new Soaring Daeva Boots +10"
-  },
-  {
-   "t": "2026-12-23 00:38",
-   "n": "iAyame",
-   "x": "1 new title"
   }
  ]
 }

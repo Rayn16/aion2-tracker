@@ -12361,20 +12361,20 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +5.1%"
+      "Attack increase +5.2%"
      ],
      "type": "STR",
-     "value": 51
+     "value": 52
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4.2%",
-      "Block increase +4.2%",
-      "Critical Hit Resist increase +4.2%"
+      "Evasion increase +4.3%",
+      "Block increase +4.3%",
+      "Critical Hit Resist increase +4.3%"
      ],
      "type": "DEX",
-     "value": 42
+     "value": 43
     },
     {
      "name": "Intelligence",
@@ -12385,19 +12385,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +2.5%"
+      "HP increase +2.6%"
      ],
      "type": "CON",
-     "value": 25
+     "value": 26
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.1%",
-      "Critical Hit increase +3.1%"
+      "Accuracy increase +3.2%",
+      "Critical Hit increase +3.2%"
      ],
      "type": "AGI",
-     "value": 31
+     "value": 32
     },
     {
      "name": "Willpower",
@@ -16694,20 +16694,20 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +4.1%"
+      "Attack increase +4.2%"
      ],
      "type": "STR",
-     "value": 41
+     "value": 42
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4.2%",
-      "Block increase +4.2%",
-      "Critical Hit Resist increase +4.2%"
+      "Evasion increase +4.3%",
+      "Block increase +4.3%",
+      "Critical Hit Resist increase +4.3%"
      ],
      "type": "DEX",
-     "value": 42
+     "value": 43
     },
     {
      "name": "Intelligence",
@@ -16718,19 +16718,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +5.3%"
+      "HP increase +5.4%"
      ],
      "type": "CON",
-     "value": 53
+     "value": 54
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.1%",
-      "Critical Hit increase +3.1%"
+      "Accuracy increase +3.2%",
+      "Critical Hit increase +3.2%"
      ],
      "type": "AGI",
-     "value": 31
+     "value": 32
     },
     {
      "name": "Willpower",
@@ -47551,7 +47551,7 @@
    "race": 2
   }
  },
- "updated": "2026-12-31 02:34 UTC",
+ "updated": "2026-12-31 03:05 UTC",
  "feed": [
   {
    "t": "2026-12-31 02:33",

@@ -7445,14 +7445,14 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 225558,
+     "cp": 225564,
      "il": 3328
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 225558,
+   "cp": 225564,
    "il": 3328,
    "gear": [
     {
@@ -20975,14 +20975,14 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 248688,
+     "cp": 248588,
      "il": 3442
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 248688,
+   "cp": 248588,
    "il": 3442,
    "gear": [
     {
@@ -23022,7 +23022,7 @@
       "id": 15710000,
       "name": "Fire Mark",
       "needLevel": 1,
-      "skillLevel": 19
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -23042,7 +23042,7 @@
       "id": 15730000,
       "name": "Cold Snap",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -23072,7 +23072,7 @@
       "id": 15770000,
       "name": "Grace of Resistance",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 6
      },
      {
       "acquired": 1,
@@ -23082,7 +23082,7 @@
       "id": 15750000,
       "name": "Robe of Cold",
       "needLevel": 1,
-      "skillLevel": 17
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -30808,12 +30808,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +2.1%",
-      "Block increase +2.1%",
-      "Critical Hit Resist increase +2.1%"
+      "Evasion increase +2.2%",
+      "Block increase +2.2%",
+      "Critical Hit Resist increase +2.2%"
      ],
      "type": "DEX",
-     "value": 21
+     "value": 22
     },
     {
      "name": "Intelligence",
@@ -32619,14 +32619,14 @@
     },
     {
      "date": "2026-12-31",
-     "cp": 192857,
+     "cp": 192863,
      "il": 2878
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 192857,
+   "cp": 192863,
    "il": 2878,
    "gear": [
     {
@@ -33383,12 +33383,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +3.3%",
-      "Block increase +3.3%",
-      "Critical Hit Resist increase +3.3%"
+      "Evasion increase +3.4%",
+      "Block increase +3.4%",
+      "Critical Hit Resist increase +3.4%"
      ],
      "type": "DEX",
-     "value": 33
+     "value": 34
     },
     {
      "name": "Intelligence",
@@ -47551,8 +47551,13 @@
    "race": 2
   }
  },
- "updated": "2026-12-31 18:05 UTC",
+ "updated": "2026-12-31 18:35 UTC",
  "feed": [
+  {
+   "t": "2026-12-31 18:32",
+   "n": "IBrook",
+   "x": "skills up: Fire Mark 20, Grace of Resistance 6"
+  },
   {
    "t": "2026-12-31 18:03",
    "n": "iLen",
@@ -49047,11 +49052,6 @@
    "t": "2026-12-23 00:38",
    "n": "iAyame",
    "x": "skills up: Immortal Veil 14, Earth's Grace 17, Earth Punishment 14"
-  },
-  {
-   "t": "2026-12-23 00:34",
-   "n": "IBrook",
-   "x": "new Afflicted Bakarma Necklace +15"
   }
  ]
 }

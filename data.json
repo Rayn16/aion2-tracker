@@ -12376,12 +12376,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4.4%",
-      "Block increase +4.4%",
-      "Critical Hit Resist increase +4.4%"
+      "Evasion increase +4.5%",
+      "Block increase +4.5%",
+      "Critical Hit Resist increase +4.5%"
      ],
      "type": "DEX",
-     "value": 44
+     "value": 45
     },
     {
      "name": "Intelligence",
@@ -16719,12 +16719,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4.4%",
-      "Block increase +4.4%",
-      "Critical Hit Resist increase +4.4%"
+      "Evasion increase +4.5%",
+      "Block increase +4.5%",
+      "Critical Hit Resist increase +4.5%"
      ],
      "type": "DEX",
-     "value": 44
+     "value": 45
     },
     {
      "name": "Intelligence",
@@ -47633,7 +47633,7 @@
    "race": 2
   }
  },
- "updated": "2027-01-01 03:35 UTC",
+ "updated": "2027-01-01 04:04 UTC",
  "feed": [
   {
    "t": "2027-01-01 02:34",

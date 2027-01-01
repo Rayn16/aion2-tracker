@@ -5264,14 +5264,14 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 142069,
+     "cp": 142192,
      "il": 2610
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 142069,
+   "cp": 142192,
    "il": 2610,
    "gear": [
     {
@@ -5730,10 +5730,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +1.8%"
+      "Attack increase +1.9%"
      ],
      "type": "STR",
-     "value": 18
+     "value": 19
     },
     {
      "name": "Dexterity",
@@ -5754,19 +5754,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.5%"
+      "HP increase +3.6%"
      ],
      "type": "CON",
-     "value": 35
+     "value": 36
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +5.5%",
-      "Critical Hit increase +5.5%"
+      "Accuracy increase +5.8%",
+      "Critical Hit increase +5.8%"
      ],
      "type": "AGI",
-     "value": 55
+     "value": 58
     },
     {
      "name": "Willpower",
@@ -7442,15 +7442,15 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 229152,
-     "il": 3349
+     "cp": 229752,
+     "il": 3350
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 229152,
-   "il": 3349,
+   "cp": 229752,
+   "il": 3350,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -8198,10 +8198,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +8.2%"
+      "Attack increase +8.3%"
      ],
      "type": "STR",
-     "value": 82
+     "value": 83
     },
     {
      "name": "Dexterity",
@@ -8222,19 +8222,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +1.5%"
+      "HP increase +1.6%"
      ],
      "type": "CON",
-     "value": 15
+     "value": 16
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +4.2%",
-      "Critical Hit increase +4.2%"
+      "Accuracy increase +4.5%",
+      "Critical Hit increase +4.5%"
      ],
      "type": "AGI",
-     "value": 42
+     "value": 45
     },
     {
      "name": "Willpower",
@@ -8263,20 +8263,20 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -2.6%",
-      "Endurance Penetration +2.6%"
+      "Cooldown -3%",
+      "Endurance Penetration +3%"
      ],
      "type": "Illusion",
-     "value": 26
+     "value": 30
     },
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +6.4%",
-      "Restoration +6.4%"
+      "HP increase +6.2%",
+      "Restoration +6.2%"
      ],
      "type": "Life",
-     "value": 64
+     "value": 62
     },
     {
      "name": "Time [Siel]",
@@ -8308,20 +8308,20 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -6.7%",
-      "Double Chance +6.7%"
+      "MP Cost -7.1%",
+      "Double Chance +7.1%"
      ],
      "type": "Wisdom",
-     "value": 67
+     "value": 71
     },
     {
      "name": "Destiny [Marchutan]",
      "statSecondList": [
-      "MP increase +4.4%",
-      "Endurance +4.4%"
+      "MP increase +4.6%",
+      "Endurance +4.6%"
      ],
      "type": "Destiny",
-     "value": 44
+     "value": 46
     },
     {
      "name": "Space [Israphel]",
@@ -8336,11 +8336,11 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3349
+     "value": 3350
     }
    ],
    "title": {
-    "ownedCount": 238,
+    "ownedCount": 239,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -8408,8 +8408,8 @@
       "grade": "Unique",
       "id": 23050009,
       "name": "Empty Closet",
-      "ownedCount": 78,
-      "ownedPercent": 75,
+      "ownedCount": 79,
+      "ownedPercent": 76,
       "statList": [
        {
         "desc": "HP +120"
@@ -8484,8 +8484,8 @@
       "id": 87,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 47,
-      "openPercent": 31,
+      "openNodeCount": 48,
+      "openPercent": 32,
       "totalNodeCount": 152
      }
     ]
@@ -9313,7 +9313,7 @@
      "11|12|Rare|0|Increases Max HP",
      "13|8|Common|1|Accuracy",
      "13|11|Common|0|Critical Hit Resist",
-     "13|10|Common|0|Attack",
+     "13|10|Common|1|Attack",
      "13|5|Legend|0|Restoration Penetration",
      "13|4|Common|0|Attack",
      "13|7|Rare|1|Increases Max HP",
@@ -9720,9 +9720,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_014.png",
-     "id": 40201400,
-     "name": "Kromede Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_012.png",
+     "id": 40101200,
+     "name": "Black Fragment Wings"
     }
    },
    "pcId": 36,
@@ -47633,8 +47633,18 @@
    "race": 2
   }
  },
- "updated": "2027-01-01 02:04 UTC",
+ "updated": "2027-01-01 02:35 UTC",
  "feed": [
+  {
+   "t": "2027-01-01 02:34",
+   "n": "CutieCatty",
+   "x": "1 new title"
+  },
+  {
+   "t": "2027-01-01 02:34",
+   "n": "CutieCatty",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2027-01-01 00:34",
    "n": "CutieCatty",
@@ -49124,16 +49134,6 @@
    "t": "2026-12-23 18:33",
    "n": "uTril",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-23 18:33",
-   "n": "iAyame",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-23 18:32",
-   "n": "IBrook",
-   "x": "new Ancient Spirit Helm +14"
   }
  ]
 }

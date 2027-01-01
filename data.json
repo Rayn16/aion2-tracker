@@ -20997,15 +20997,15 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 248668,
-     "il": 3442
+     "cp": 248704,
+     "il": 3443
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 248668,
-   "il": 3442,
+   "cp": 248704,
+   "il": 3443,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -21901,7 +21901,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3442
+     "value": 3443
     }
    ],
    "title": {
@@ -22049,7 +22049,7 @@
       "id": 67,
       "name": "Marchutan",
       "open": 1,
-      "openNodeCount": 59,
+      "openNodeCount": 60,
       "openPercent": 39,
       "totalNodeCount": 152
      }
@@ -22852,7 +22852,7 @@
      "8|15|Unique|0|Weapon Damage Tolerance",
      "9|1|Common|0|Block",
      "9|6|Rare|0|Defense, Critical Hit",
-     "9|7|Common|0|Accuracy",
+     "9|7|Common|1|Accuracy",
      "9|4|Common|0|Accuracy",
      "9|5|Common|0|Max HP",
      "8|10|Common|0|Critical Hit Resist",
@@ -23285,9 +23285,9 @@
     "wingSkin": {
      "enchantLevel": 0,
      "grade": "Unique",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_014.png",
-     "id": 40201400,
-     "name": "Kromede Wings"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
+     "id": 40201900,
+     "name": "Dark Veil Wings"
     }
    },
    "pcId": 27,
@@ -47633,8 +47633,13 @@
    "race": 2
   }
  },
- "updated": "2027-01-01 22:35 UTC",
+ "updated": "2027-01-01 23:04 UTC",
  "feed": [
+  {
+   "t": "2027-01-01 23:02",
+   "n": "IBrook",
+   "x": "opened 1 Daevanion nodes"
+  },
   {
    "t": "2027-01-01 22:03",
    "n": "iLen",
@@ -49129,11 +49134,6 @@
    "t": "2026-12-23 21:32",
    "n": "IBrook",
    "x": "Scales of Punishment +2 → +3"
-  },
-  {
-   "t": "2026-12-23 21:32",
-   "n": "IBrook",
-   "x": "skills up: Fire Mark 17"
   }
  ]
 }

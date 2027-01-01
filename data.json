@@ -36689,14 +36689,14 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 226022,
+     "cp": 227934,
      "il": 3212
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 226022,
+   "cp": 227934,
    "il": 3212,
    "gear": [
     {
@@ -37430,12 +37430,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +6.9%",
-      "Block increase +6.9%",
-      "Critical Hit Resist increase +6.9%"
+      "Evasion increase +7.1%",
+      "Block increase +7.1%",
+      "Critical Hit Resist increase +7.1%"
      ],
      "type": "DEX",
-     "value": 69
+     "value": 71
     },
     {
      "name": "Intelligence",
@@ -38905,7 +38905,7 @@
       "id": 17300000,
       "name": "Voice of Doom",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -47633,8 +47633,13 @@
    "race": 2
   }
  },
- "updated": "2027-01-01 11:04 UTC",
+ "updated": "2027-01-01 11:35 UTC",
  "feed": [
+  {
+   "t": "2027-01-01 11:33",
+   "n": "uTril",
+   "x": "skills up: Voice of Doom 15"
+  },
   {
    "t": "2027-01-01 10:33",
    "n": "uTril",
@@ -49129,11 +49134,6 @@
    "t": "2026-12-23 19:02",
    "n": "IBrook",
    "x": "Ancient Spirit Helm +14 → +15"
-  },
-  {
-   "t": "2026-12-23 19:02",
-   "n": "IBrook",
-   "x": "1 new title"
   }
  ]
 }

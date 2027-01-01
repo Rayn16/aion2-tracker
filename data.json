@@ -30989,7 +30989,7 @@
     }
    ],
    "title": {
-    "ownedCount": 201,
+    "ownedCount": 202,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -31032,8 +31032,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 67,
-      "ownedPercent": 65,
+      "ownedCount": 68,
+      "ownedPercent": 66,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -32671,14 +32671,14 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 195749,
+     "cp": 195754,
      "il": 2878
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 195749,
+   "cp": 195754,
    "il": 2878,
    "gear": [
     {
@@ -33569,7 +33569,7 @@
     }
    ],
    "title": {
-    "ownedCount": 254,
+    "ownedCount": 255,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -33612,8 +33612,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 83,
-      "ownedPercent": 81,
+      "ownedCount": 84,
+      "ownedPercent": 82,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -47633,8 +47633,18 @@
    "race": 2
   }
  },
- "updated": "2027-01-01 21:35 UTC",
+ "updated": "2027-01-01 22:04 UTC",
  "feed": [
+  {
+   "t": "2027-01-01 22:03",
+   "n": "iLen",
+   "x": "1 new title"
+  },
+  {
+   "t": "2027-01-01 22:02",
+   "n": "iAyame",
+   "x": "1 new title"
+  },
   {
    "t": "2027-01-01 18:02",
    "n": "DeathLotus",
@@ -49124,16 +49134,6 @@
    "t": "2026-12-23 21:32",
    "n": "IBrook",
    "x": "skills up: Fire Mark 17"
-  },
-  {
-   "t": "2026-12-23 20:03",
-   "n": "iAyame",
-   "x": "new Parchment of Vigor +0"
-  },
-  {
-   "t": "2026-12-23 20:03",
-   "n": "iAyame",
-   "x": "new Mirror of Magic +0"
   }
  ]
 }

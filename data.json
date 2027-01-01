@@ -7442,15 +7442,15 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 227003,
-     "il": 3331
+     "cp": 228795,
+     "il": 3349
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 227003,
-   "il": 3331,
+   "cp": 228795,
+   "il": 3349,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -7812,32 +7812,32 @@
     },
     {
      "slotPosName": "Necklace",
-     "name": "Enraged Kromede Necklace",
+     "name": "Afflicted Bakarma Necklace",
      "grade": "Unique",
      "enchantLevel": 15,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Sun_09.png",
      "max": 15,
      "slots": 4,
      "stones": [
       [
-       "Critical Hit",
-       "+5",
-       "Common"
+       "Evasion Bonus",
+       "+15",
+       "Unique"
       ],
       [
-       "Attack",
-       "+3",
+       "HP",
+       "+50",
        "Rare"
       ],
       [
-       "Attack",
-       "+1",
-       "Common"
+       "MP",
+       "+30",
+       "Rare"
       ],
       [
-       "Attack",
-       "+1",
-       "Common"
+       "Block",
+       "+15",
+       "Legend"
       ]
      ],
      "godSlots": 0,
@@ -8336,7 +8336,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3331
+     "value": 3349
     }
    ],
    "title": {
@@ -9499,7 +9499,7 @@
       "id": 18730000,
       "name": "Protection Circle",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -9539,7 +9539,7 @@
       "id": 18770000,
       "name": "Raging Spell",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 16
      },
      {
       "acquired": 1,
@@ -9559,7 +9559,7 @@
       "id": 18790000,
       "name": "Survival Willpower",
       "needLevel": 1,
-      "skillLevel": 13
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -47633,8 +47633,18 @@
    "race": 2
   }
  },
- "updated": "2027-01-01 00:18 UTC",
+ "updated": "2027-01-01 00:34 UTC",
  "feed": [
+  {
+   "t": "2027-01-01 00:34",
+   "n": "CutieCatty",
+   "x": "new Afflicted Bakarma Necklace +15"
+  },
+  {
+   "t": "2027-01-01 00:34",
+   "n": "CutieCatty",
+   "x": "skills up: Raging Spell 16, Survival Willpower 14"
+  },
   {
    "t": "2027-01-01 00:09",
    "n": "iAyame",
@@ -49124,16 +49134,6 @@
    "t": "2026-12-23 18:32",
    "n": "IBrook",
    "x": "new Ancient Spirit Helm +14"
-  },
-  {
-   "t": "2026-12-23 18:02",
-   "n": "iLen",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-23 18:01",
-   "n": "IBrook",
-   "x": "1 new title"
   }
  ]
 }

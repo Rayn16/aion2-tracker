@@ -12376,12 +12376,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4.5%",
-      "Block increase +4.5%",
-      "Critical Hit Resist increase +4.5%"
+      "Evasion increase +4.6%",
+      "Block increase +4.6%",
+      "Critical Hit Resist increase +4.6%"
      ],
      "type": "DEX",
-     "value": 45
+     "value": 46
     },
     {
      "name": "Intelligence",
@@ -12400,11 +12400,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.2%",
-      "Critical Hit increase +3.2%"
+      "Accuracy increase +3.3%",
+      "Critical Hit increase +3.3%"
      ],
      "type": "AGI",
-     "value": 32
+     "value": 33
     },
     {
      "name": "Willpower",
@@ -16719,12 +16719,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +4.5%",
-      "Block increase +4.5%",
-      "Critical Hit Resist increase +4.5%"
+      "Evasion increase +4.6%",
+      "Block increase +4.6%",
+      "Critical Hit Resist increase +4.6%"
      ],
      "type": "DEX",
-     "value": 45
+     "value": 46
     },
     {
      "name": "Intelligence",
@@ -16743,11 +16743,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +3.2%",
-      "Critical Hit increase +3.2%"
+      "Accuracy increase +3.3%",
+      "Critical Hit increase +3.3%"
      ],
      "type": "AGI",
-     "value": 32
+     "value": 33
     },
     {
      "name": "Willpower",
@@ -20997,14 +20997,14 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 248616,
+     "cp": 248668,
      "il": 3442
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 248616,
+   "cp": 248668,
    "il": 3442,
    "gear": [
     {
@@ -21763,10 +21763,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +6.1%"
+      "Attack increase +6.2%"
      ],
      "type": "STR",
-     "value": 61
+     "value": 62
     },
     {
      "name": "Dexterity",
@@ -21795,11 +21795,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.7%",
-      "Critical Hit increase +0.7%"
+      "Accuracy increase +0.9%",
+      "Critical Hit increase +0.9%"
      ],
      "type": "AGI",
-     "value": 7
+     "value": 9
     },
     {
      "name": "Willpower",
@@ -23134,7 +23134,7 @@
       "id": 15800000,
       "name": "Vitality Evaporation",
       "needLevel": 1,
-      "skillLevel": 14
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -23876,10 +23876,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +1.3%"
+      "Attack increase +1.4%"
      ],
      "type": "STR",
-     "value": 13
+     "value": 14
     },
     {
      "name": "Dexterity",
@@ -23908,11 +23908,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.7%",
-      "Critical Hit increase +0.7%"
+      "Accuracy increase +0.9%",
+      "Critical Hit increase +0.9%"
      ],
      "type": "AGI",
-     "value": 7
+     "value": 9
     },
     {
      "name": "Willpower",
@@ -30466,14 +30466,14 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 154897,
+     "cp": 154903,
      "il": 2653
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 154897,
+   "cp": 154903,
    "il": 2653,
    "gear": [
     {
@@ -32671,14 +32671,14 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 195744,
+     "cp": 195749,
      "il": 2878
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 195744,
+   "cp": 195749,
    "il": 2878,
    "gear": [
     {
@@ -47633,7 +47633,7 @@
    "race": 2
   }
  },
- "updated": "2027-01-01 18:05 UTC",
+ "updated": "2027-01-01 18:35 UTC",
  "feed": [
   {
    "t": "2027-01-01 18:02",

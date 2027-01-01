@@ -7442,14 +7442,14 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 228795,
+     "cp": 229152,
      "il": 3349
     }
    ],
    "server": "Tassin",
    "owner": "CutieCatty#meo",
    "level": 45,
-   "cp": 228795,
+   "cp": 229152,
    "il": 3349,
    "gear": [
     {
@@ -8263,20 +8263,20 @@
     {
      "name": "Illusion [Kaisinel]",
      "statSecondList": [
-      "Cooldown -2.2%",
-      "Endurance Penetration +2.2%"
+      "Cooldown -2.6%",
+      "Endurance Penetration +2.6%"
      ],
      "type": "Illusion",
-     "value": 22
+     "value": 26
     },
     {
      "name": "Life [Yustiel]",
      "statSecondList": [
-      "HP increase +6%",
-      "Restoration +6%"
+      "HP increase +6.4%",
+      "Restoration +6.4%"
      ],
      "type": "Life",
-     "value": 60
+     "value": 64
     },
     {
      "name": "Time [Siel]",
@@ -8308,11 +8308,11 @@
     {
      "name": "Wisdom [Lumiel]",
      "statSecondList": [
-      "MP Cost -6.3%",
-      "Double Chance +6.3%"
+      "MP Cost -6.7%",
+      "Double Chance +6.7%"
      ],
      "type": "Wisdom",
-     "value": 63
+     "value": 67
     },
     {
      "name": "Destiny [Marchutan]",
@@ -47633,7 +47633,7 @@
    "race": 2
   }
  },
- "updated": "2027-01-01 00:34 UTC",
+ "updated": "2027-01-01 01:05 UTC",
  "feed": [
   {
    "t": "2027-01-01 00:34",

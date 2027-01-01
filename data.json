@@ -16355,14 +16355,14 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 75574,
+     "cp": 75663,
      "il": 1318
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 75574,
+   "cp": 75663,
    "il": 1318,
    "gear": [
     {
@@ -32671,14 +32671,14 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 195690,
+     "cp": 195744,
      "il": 2878
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 195690,
+   "cp": 195744,
    "il": 2878,
    "gear": [
     {
@@ -33569,7 +33569,7 @@
     }
    ],
    "title": {
-    "ownedCount": 248,
+    "ownedCount": 254,
     "titleList": [
      {
       "equipCategory": "Attack",
@@ -33587,8 +33587,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 82,
-      "ownedPercent": 76,
+      "ownedCount": 86,
+      "ownedPercent": 80,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -33612,8 +33612,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 81,
-      "ownedPercent": 79,
+      "ownedCount": 83,
+      "ownedPercent": 81,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -47633,8 +47633,13 @@
    "race": 2
   }
  },
- "updated": "2027-01-01 17:02 UTC",
+ "updated": "2027-01-01 17:34 UTC",
  "feed": [
+  {
+   "t": "2027-01-01 17:33",
+   "n": "iLen",
+   "x": "6 new titles"
+  },
   {
    "t": "2027-01-01 16:32",
    "n": "IBrook",
@@ -49129,11 +49134,6 @@
    "t": "2026-12-23 19:32",
    "n": "IBrook",
    "x": "opened 1 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-23 19:03",
-   "n": "uTril",
-   "x": "opened 4 Daevanion nodes"
   }
  ]
 }

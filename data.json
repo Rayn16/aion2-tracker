@@ -36689,14 +36689,14 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 224771,
+     "cp": 225982,
      "il": 3212
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 224771,
+   "cp": 225982,
    "il": 3212,
    "gear": [
     {
@@ -37430,12 +37430,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +6.7%",
-      "Block increase +6.7%",
-      "Critical Hit Resist increase +6.7%"
+      "Evasion increase +6.8%",
+      "Block increase +6.8%",
+      "Critical Hit Resist increase +6.8%"
      ],
      "type": "DEX",
-     "value": 67
+     "value": 68
     },
     {
      "name": "Intelligence",
@@ -37566,7 +37566,7 @@
     }
    ],
    "title": {
-    "ownedCount": 237,
+    "ownedCount": 238,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -37609,8 +37609,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 81,
-      "ownedPercent": 79,
+      "ownedCount": 82,
+      "ownedPercent": 80,
       "statList": [
        {
         "desc": "MP +20"
@@ -38905,7 +38905,7 @@
       "id": 17300000,
       "name": "Voice of Doom",
       "needLevel": 1,
-      "skillLevel": 11
+      "skillLevel": 14
      },
      {
       "acquired": 1,
@@ -47633,8 +47633,18 @@
    "race": 2
   }
  },
- "updated": "2027-01-01 10:05 UTC",
+ "updated": "2027-01-01 10:34 UTC",
  "feed": [
+  {
+   "t": "2027-01-01 10:33",
+   "n": "uTril",
+   "x": "1 new title"
+  },
+  {
+   "t": "2027-01-01 10:33",
+   "n": "uTril",
+   "x": "skills up: Voice of Doom 14"
+  },
   {
    "t": "2027-01-01 02:34",
    "n": "CutieCatty",
@@ -49123,16 +49133,6 @@
   {
    "t": "2026-12-23 19:02",
    "n": "IBrook",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-23 19:02",
-   "n": "IBrook",
-   "x": "opened 2 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-23 18:33",
-   "n": "uTril",
    "x": "1 new title"
   }
  ]

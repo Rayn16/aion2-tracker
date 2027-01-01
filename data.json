@@ -36689,14 +36689,14 @@
     },
     {
      "date": "2027-01-01",
-     "cp": 225982,
+     "cp": 226022,
      "il": 3212
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 225982,
+   "cp": 226022,
    "il": 3212,
    "gear": [
     {
@@ -37430,12 +37430,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +6.8%",
-      "Block increase +6.8%",
-      "Critical Hit Resist increase +6.8%"
+      "Evasion increase +6.9%",
+      "Block increase +6.9%",
+      "Critical Hit Resist increase +6.9%"
      ],
      "type": "DEX",
-     "value": 68
+     "value": 69
     },
     {
      "name": "Intelligence",
@@ -37446,19 +37446,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.3%"
+      "HP increase +3.4%"
      ],
      "type": "CON",
-     "value": 33
+     "value": 34
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +4.7%",
-      "Critical Hit increase +4.7%"
+      "Accuracy increase +4.8%",
+      "Critical Hit increase +4.8%"
      ],
      "type": "AGI",
-     "value": 47
+     "value": 48
     },
     {
      "name": "Willpower",
@@ -47633,7 +47633,7 @@
    "race": 2
   }
  },
- "updated": "2027-01-01 10:34 UTC",
+ "updated": "2027-01-01 11:04 UTC",
  "feed": [
   {
    "t": "2027-01-01 10:33",

@@ -21042,14 +21042,14 @@
     },
     {
      "date": "2027-01-02",
-     "cp": 249963,
+     "cp": 249971,
      "il": 3443
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 249963,
+   "cp": 249971,
    "il": 3443,
    "gear": [
     {
@@ -21950,7 +21950,7 @@
     }
    ],
    "title": {
-    "ownedCount": 226,
+    "ownedCount": 227,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -22018,8 +22018,8 @@
       "grade": "Unique",
       "id": 23010025,
       "name": "Rule All Creation",
-      "ownedCount": 79,
-      "ownedPercent": 77,
+      "ownedCount": 80,
+      "ownedPercent": 78,
       "statList": [
        {
         "desc": "Move Speed +1%"
@@ -36774,14 +36774,14 @@
     },
     {
      "date": "2027-01-02",
-     "cp": 228578,
+     "cp": 228589,
      "il": 3212
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 228578,
+   "cp": 228589,
    "il": 3212,
    "gear": [
     {
@@ -37531,10 +37531,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.8%"
+      "HP increase +3.9%"
      ],
      "type": "CON",
-     "value": 38
+     "value": 39
     },
     {
      "name": "Precision",
@@ -37651,7 +37651,7 @@
     }
    ],
    "title": {
-    "ownedCount": 239,
+    "ownedCount": 240,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -37694,8 +37694,8 @@
       "grade": "Unique",
       "id": 22030003,
       "name": "Saint of Altgard",
-      "ownedCount": 82,
-      "ownedPercent": 80,
+      "ownedCount": 83,
+      "ownedPercent": 81,
       "statList": [
        {
         "desc": "MP +20"
@@ -47738,8 +47738,18 @@
    "race": 2
   }
  },
- "updated": "2027-01-02 14:34 UTC",
+ "updated": "2027-01-02 15:04 UTC",
  "feed": [
+  {
+   "t": "2027-01-02 15:03",
+   "n": "uTril",
+   "x": "1 new title"
+  },
+  {
+   "t": "2027-01-02 15:02",
+   "n": "IBrook",
+   "x": "1 new title"
+  },
   {
    "t": "2027-01-02 13:03",
    "n": "uTril",
@@ -49229,16 +49239,6 @@
    "t": "2026-12-24 02:02",
    "n": "IBrook",
    "x": "new Durvati Guard +15"
-  },
-  {
-   "t": "2026-12-24 02:02",
-   "n": "IBrook",
-   "x": "new Durvati Gloves +15"
-  },
-  {
-   "t": "2026-12-24 02:02",
-   "n": "IBrook",
-   "x": "opened 4 Daevanion nodes"
   }
  ]
 }

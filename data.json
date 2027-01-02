@@ -38980,7 +38980,7 @@
       "id": 17420000,
       "name": "Yustiel's Power",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -38990,7 +38990,7 @@
       "id": 17300000,
       "name": "Voice of Doom",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -47738,8 +47738,13 @@
    "race": 2
   }
  },
- "updated": "2027-01-02 01:04 UTC",
+ "updated": "2027-01-02 01:35 UTC",
  "feed": [
+  {
+   "t": "2027-01-02 01:33",
+   "n": "uTril",
+   "x": "skills up: Yustiel's Power 15"
+  },
   {
    "t": "2027-01-02 00:33",
    "n": "uTril",
@@ -49234,11 +49239,6 @@
    "t": "2026-12-23 22:02",
    "n": "IBrook",
    "x": "Scales of Punishment +3 → +4"
-  },
-  {
-   "t": "2026-12-23 22:02",
-   "n": "IBrook",
-   "x": "skills up: Blaze 16"
   }
  ]
 }

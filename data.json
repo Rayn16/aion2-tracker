@@ -36774,14 +36774,14 @@
     },
     {
      "date": "2027-01-02",
-     "cp": 227934,
+     "cp": 228097,
      "il": 3212
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 227934,
+   "cp": 228097,
    "il": 3212,
    "gear": [
     {
@@ -37507,20 +37507,20 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +9.5%"
+      "Attack increase +9.6%"
      ],
      "type": "STR",
-     "value": 95
+     "value": 96
     },
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +7.1%",
-      "Block increase +7.1%",
-      "Critical Hit Resist increase +7.1%"
+      "Evasion increase +7.4%",
+      "Block increase +7.4%",
+      "Critical Hit Resist increase +7.4%"
      ],
      "type": "DEX",
-     "value": 71
+     "value": 74
     },
     {
      "name": "Intelligence",
@@ -37531,19 +37531,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.4%"
+      "HP increase +3.5%"
      ],
      "type": "CON",
-     "value": 34
+     "value": 35
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +4.8%",
-      "Critical Hit increase +4.8%"
+      "Accuracy increase +5.2%",
+      "Critical Hit increase +5.2%"
      ],
      "type": "AGI",
-     "value": 48
+     "value": 52
     },
     {
      "name": "Willpower",
@@ -38900,7 +38900,7 @@
       "id": 17290000,
       "name": "Absolution",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -38970,7 +38970,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -47738,8 +47738,13 @@
    "race": 2
   }
  },
- "updated": "2027-01-02 00:18 UTC",
+ "updated": "2027-01-02 00:35 UTC",
  "feed": [
+  {
+   "t": "2027-01-02 00:33",
+   "n": "uTril",
+   "x": "skills up: Absolution 20"
+  },
   {
    "t": "2027-01-01 23:02",
    "n": "IBrook",
@@ -49234,11 +49239,6 @@
    "t": "2026-12-23 22:02",
    "n": "IBrook",
    "x": "skills up: Blaze 16"
-  },
-  {
-   "t": "2026-12-23 21:32",
-   "n": "IBrook",
-   "x": "Scales of Punishment +2 → +3"
   }
  ]
 }

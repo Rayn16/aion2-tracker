@@ -21042,14 +21042,14 @@
     },
     {
      "date": "2027-01-02",
-     "cp": 248704,
+     "cp": 249504,
      "il": 3443
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 248704,
+   "cp": 249504,
    "il": 3443,
    "gear": [
     {
@@ -23299,7 +23299,7 @@
       "id": 15700000,
       "name": "Assault Bombardment",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 12
      },
      {
       "acquired": 1,
@@ -47738,8 +47738,13 @@
    "race": 2
   }
  },
- "updated": "2027-01-02 12:04 UTC",
+ "updated": "2027-01-02 12:35 UTC",
  "feed": [
+  {
+   "t": "2027-01-02 12:32",
+   "n": "IBrook",
+   "x": "skills up: Assault Bombardment 12"
+  },
   {
    "t": "2027-01-02 08:33",
    "n": "uTril",
@@ -49234,11 +49239,6 @@
    "t": "2026-12-24 00:33",
    "n": "iLen",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-23 23:03",
-   "n": "uTril",
-   "x": "skills up: Light of Protection 20"
   }
  ]
 }

@@ -21042,14 +21042,14 @@
     },
     {
      "date": "2027-01-02",
-     "cp": 249504,
+     "cp": 249963,
      "il": 3443
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 249504,
+   "cp": 249963,
    "il": 3443,
    "gear": [
     {
@@ -21816,12 +21816,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +0.3%",
-      "Block increase +0.3%",
-      "Critical Hit Resist increase +0.3%"
+      "Evasion increase +0.4%",
+      "Block increase +0.4%",
+      "Critical Hit Resist increase +0.4%"
      ],
      "type": "DEX",
-     "value": 3
+     "value": 4
     },
     {
      "name": "Intelligence",
@@ -21840,11 +21840,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.9%",
-      "Critical Hit increase +0.9%"
+      "Accuracy increase +1%",
+      "Critical Hit increase +1%"
      ],
      "type": "AGI",
-     "value": 9
+     "value": 10
     },
     {
      "name": "Willpower",
@@ -23299,7 +23299,7 @@
       "id": 15700000,
       "name": "Assault Bombardment",
       "needLevel": 1,
-      "skillLevel": 12
+      "skillLevel": 13
      },
      {
       "acquired": 1,
@@ -23934,12 +23934,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +0.3%",
-      "Block increase +0.3%",
-      "Critical Hit Resist increase +0.3%"
+      "Evasion increase +0.4%",
+      "Block increase +0.4%",
+      "Critical Hit Resist increase +0.4%"
      ],
      "type": "DEX",
-     "value": 3
+     "value": 4
     },
     {
      "name": "Intelligence",
@@ -23958,11 +23958,11 @@
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +0.9%",
-      "Critical Hit increase +0.9%"
+      "Accuracy increase +1%",
+      "Critical Hit increase +1%"
      ],
      "type": "AGI",
-     "value": 9
+     "value": 10
     },
     {
      "name": "Willpower",
@@ -36774,14 +36774,14 @@
     },
     {
      "date": "2027-01-02",
-     "cp": 228483,
+     "cp": 228578,
      "il": 3212
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 228483,
+   "cp": 228578,
    "il": 3212,
    "gear": [
     {
@@ -37515,12 +37515,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +7.5%",
-      "Block increase +7.5%",
-      "Critical Hit Resist increase +7.5%"
+      "Evasion increase +7.8%",
+      "Block increase +7.8%",
+      "Critical Hit Resist increase +7.8%"
      ],
      "type": "DEX",
-     "value": 75
+     "value": 78
     },
     {
      "name": "Intelligence",
@@ -37531,19 +37531,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.6%"
+      "HP increase +3.8%"
      ],
      "type": "CON",
-     "value": 36
+     "value": 38
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +5.3%",
-      "Critical Hit increase +5.3%"
+      "Accuracy increase +5.7%",
+      "Critical Hit increase +5.7%"
      ],
      "type": "AGI",
-     "value": 53
+     "value": 57
     },
     {
      "name": "Willpower",
@@ -38970,7 +38970,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -38980,7 +38980,7 @@
       "id": 17420000,
       "name": "Yustiel's Power",
       "needLevel": 1,
-      "skillLevel": 15
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -38990,7 +38990,7 @@
       "id": 17300000,
       "name": "Voice of Doom",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 15
      },
      {
       "acquired": 1,
@@ -47738,8 +47738,18 @@
    "race": 2
   }
  },
- "updated": "2027-01-02 12:35 UTC",
+ "updated": "2027-01-02 13:04 UTC",
  "feed": [
+  {
+   "t": "2027-01-02 13:03",
+   "n": "uTril",
+   "x": "skills up: Yustiel's Power 20, Voice of Doom 15"
+  },
+  {
+   "t": "2027-01-02 13:02",
+   "n": "IBrook",
+   "x": "skills up: Assault Bombardment 13"
+  },
   {
    "t": "2027-01-02 12:32",
    "n": "IBrook",
@@ -49229,16 +49239,6 @@
    "t": "2026-12-24 02:02",
    "n": "IBrook",
    "x": "opened 4 Daevanion nodes"
-  },
-  {
-   "t": "2026-12-24 01:32",
-   "n": "IBrook",
-   "x": "1 new title"
-  },
-  {
-   "t": "2026-12-24 00:33",
-   "n": "iLen",
-   "x": "1 new title"
   }
  ]
 }

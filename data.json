@@ -36774,14 +36774,14 @@
     },
     {
      "date": "2027-01-02",
-     "cp": 228103,
+     "cp": 228483,
      "il": 3212
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 228103,
+   "cp": 228483,
    "il": 3212,
    "gear": [
     {
@@ -37507,10 +37507,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +9.6%"
+      "Attack increase +9.7%"
      ],
      "type": "STR",
-     "value": 96
+     "value": 97
     },
     {
      "name": "Dexterity",
@@ -37531,19 +37531,19 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3.5%"
+      "HP increase +3.6%"
      ],
      "type": "CON",
-     "value": 35
+     "value": 36
     },
     {
      "name": "Precision",
      "statSecondList": [
-      "Accuracy increase +5.2%",
-      "Critical Hit increase +5.2%"
+      "Accuracy increase +5.3%",
+      "Critical Hit increase +5.3%"
      ],
      "type": "AGI",
-     "value": 52
+     "value": 53
     },
     {
      "name": "Willpower",
@@ -37651,7 +37651,7 @@
     }
    ],
    "title": {
-    "ownedCount": 238,
+    "ownedCount": 239,
     "titleList": [
      {
       "equipCategory": "Etc",
@@ -37719,8 +37719,8 @@
       "grade": "Unique",
       "id": 23010021,
       "name": "Unbound by Genus",
-      "ownedCount": 83,
-      "ownedPercent": 77,
+      "ownedCount": 84,
+      "ownedPercent": 78,
       "statList": [
        {
         "desc": "PvE Damage Boost +1%"
@@ -47738,8 +47738,13 @@
    "race": 2
   }
  },
- "updated": "2027-01-02 08:04 UTC",
+ "updated": "2027-01-02 08:34 UTC",
  "feed": [
+  {
+   "t": "2027-01-02 08:33",
+   "n": "uTril",
+   "x": "1 new title"
+  },
   {
    "t": "2027-01-02 08:03",
    "n": "uTril",
@@ -49234,11 +49239,6 @@
    "t": "2026-12-23 23:03",
    "n": "uTril",
    "x": "skills up: Light of Protection 20"
-  },
-  {
-   "t": "2026-12-23 23:03",
-   "n": "iLen",
-   "x": "1 new title"
   }
  ]
 }

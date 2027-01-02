@@ -12398,10 +12398,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +5.3%"
+      "Attack increase +5.4%"
      ],
      "type": "STR",
-     "value": 53
+     "value": 54
     },
     {
      "name": "Dexterity",
@@ -12422,10 +12422,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +3%"
+      "HP increase +3.1%"
      ],
      "type": "CON",
-     "value": 30
+     "value": 31
     },
     {
      "name": "Precision",
@@ -16751,10 +16751,10 @@
     {
      "name": "Might",
      "statSecondList": [
-      "Attack increase +5.9%"
+      "Attack increase +6%"
      ],
      "type": "STR",
-     "value": 59
+     "value": 60
     },
     {
      "name": "Dexterity",
@@ -16775,10 +16775,10 @@
     {
      "name": "Constitution",
      "statSecondList": [
-      "HP increase +5.8%"
+      "HP increase +5.9%"
      ],
      "type": "CON",
-     "value": 58
+     "value": 59
     },
     {
      "name": "Precision",
@@ -47738,7 +47738,7 @@
    "race": 2
   }
  },
- "updated": "2027-01-02 00:35 UTC",
+ "updated": "2027-01-02 01:04 UTC",
  "feed": [
   {
    "t": "2027-01-02 00:33",

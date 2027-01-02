@@ -21042,15 +21042,15 @@
     },
     {
      "date": "2027-01-02",
-     "cp": 249971,
-     "il": 3443
+     "cp": 249972,
+     "il": 3442
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 249971,
-   "il": 3443,
+   "cp": 249972,
+   "il": 3442,
    "gear": [
     {
      "slotPosName": "MainHand",
@@ -21170,34 +21170,13 @@
     },
     {
      "slotPosName": "Pants",
-     "name": "Nuakum Greaves",
+     "name": "Durvati Greaves",
      "grade": "Unique",
      "enchantLevel": 14,
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Pants.png",
      "max": 15,
      "slots": 4,
-     "stones": [
-      [
-       "HP",
-       "+100",
-       "Legend"
-      ],
-      [
-       "Accuracy Bonus",
-       "+10",
-       "Legend"
-      ],
-      [
-       "Defense",
-       "+100",
-       "Unique"
-      ],
-      [
-       "HP",
-       "+100",
-       "Legend"
-      ]
-     ],
+     "stones": [],
      "godSlots": 0,
      "god": [],
      "src": [
@@ -21816,12 +21795,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +0.4%",
-      "Block increase +0.4%",
-      "Critical Hit Resist increase +0.4%"
+      "Evasion increase +0.5%",
+      "Block increase +0.5%",
+      "Critical Hit Resist increase +0.5%"
      ],
      "type": "DEX",
-     "value": 4
+     "value": 5
     },
     {
      "name": "Intelligence",
@@ -21946,7 +21925,7 @@
      "name": "아이템레벨",
      "statSecondList": null,
      "type": "ItemLevel",
-     "value": 3443
+     "value": 3442
     }
    ],
    "title": {
@@ -23934,12 +23913,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +0.4%",
-      "Block increase +0.4%",
-      "Critical Hit Resist increase +0.4%"
+      "Evasion increase +0.5%",
+      "Block increase +0.5%",
+      "Critical Hit Resist increase +0.5%"
      ],
      "type": "DEX",
-     "value": 4
+     "value": 5
     },
     {
      "name": "Intelligence",
@@ -47738,8 +47717,13 @@
    "race": 2
   }
  },
- "updated": "2027-01-02 15:04 UTC",
+ "updated": "2027-01-02 15:34 UTC",
  "feed": [
+  {
+   "t": "2027-01-02 15:32",
+   "n": "IBrook",
+   "x": "new Durvati Greaves +14"
+  },
   {
    "t": "2027-01-02 15:03",
    "n": "uTril",
@@ -49234,11 +49218,6 @@
    "t": "2026-12-24 16:32",
    "n": "IBrook",
    "x": "Ancient Spirit Helm +15 → +16"
-  },
-  {
-   "t": "2026-12-24 02:02",
-   "n": "IBrook",
-   "x": "new Durvati Guard +15"
   }
  ]
 }

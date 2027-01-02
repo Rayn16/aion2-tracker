@@ -16395,14 +16395,14 @@
     },
     {
      "date": "2027-01-02",
-     "cp": 78718,
+     "cp": 83044,
      "il": 1370
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 78718,
+   "cp": 83044,
    "il": 1370,
    "gear": [
     {
@@ -18152,7 +18152,7 @@
       "id": 15400000,
       "name": "Element Enhancement",
       "needLevel": 1,
-      "skillLevel": 10
+      "skillLevel": 15
      },
      {
       "acquired": 0,
@@ -18202,7 +18202,7 @@
       "id": 15390000,
       "name": "Fire Wall",
       "needLevel": 1,
-      "skillLevel": 5
+      "skillLevel": 6
      },
      {
       "acquired": 0,
@@ -18252,7 +18252,7 @@
       "id": 15410000,
       "name": "Hibernation",
       "needLevel": 1,
-      "skillLevel": 4
+      "skillLevel": 5
      }
     ]
    },
@@ -47738,8 +47738,13 @@
    "race": 2
   }
  },
- "updated": "2027-01-02 02:04 UTC",
+ "updated": "2027-01-02 02:34 UTC",
  "feed": [
+  {
+   "t": "2027-01-02 02:31",
+   "n": "DeathLotus",
+   "x": "skills up: Element Enhancement 15, Fire Wall 6, Hibernation 5"
+  },
   {
    "t": "2027-01-02 01:33",
    "n": "uTril",
@@ -49234,11 +49239,6 @@
    "t": "2026-12-23 22:33",
    "n": "uTril",
    "x": "skills up: Absolution 20, Benevolence 20, Yustiel's Power 20"
-  },
-  {
-   "t": "2026-12-23 22:02",
-   "n": "IBrook",
-   "x": "Scales of Punishment +3 → +4"
   }
  ]
 }

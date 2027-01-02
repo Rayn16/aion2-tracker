@@ -36774,14 +36774,14 @@
     },
     {
      "date": "2027-01-02",
-     "cp": 228097,
+     "cp": 228103,
      "il": 3212
     }
    ],
    "server": "Tassin",
    "owner": "",
    "level": 45,
-   "cp": 228097,
+   "cp": 228103,
    "il": 3212,
    "gear": [
     {
@@ -37515,12 +37515,12 @@
     {
      "name": "Dexterity",
      "statSecondList": [
-      "Evasion increase +7.4%",
-      "Block increase +7.4%",
-      "Critical Hit Resist increase +7.4%"
+      "Evasion increase +7.5%",
+      "Block increase +7.5%",
+      "Critical Hit Resist increase +7.5%"
      ],
      "type": "DEX",
-     "value": 74
+     "value": 75
     },
     {
      "name": "Intelligence",
@@ -38910,7 +38910,7 @@
       "id": 17160000,
       "name": "Benevolence",
       "needLevel": 1,
-      "skillLevel": 20
+      "skillLevel": 0
      },
      {
       "acquired": 1,
@@ -38970,7 +38970,7 @@
       "id": 17410000,
       "name": "Light of Protection",
       "needLevel": 1,
-      "skillLevel": 0
+      "skillLevel": 20
      },
      {
       "acquired": 1,
@@ -47738,8 +47738,13 @@
    "race": 2
   }
  },
- "updated": "2027-01-02 07:34 UTC",
+ "updated": "2027-01-02 08:04 UTC",
  "feed": [
+  {
+   "t": "2027-01-02 08:03",
+   "n": "uTril",
+   "x": "skills up: Light of Protection 20"
+  },
   {
    "t": "2027-01-02 02:31",
    "n": "DeathLotus",
@@ -49234,11 +49239,6 @@
    "t": "2026-12-23 23:03",
    "n": "iLen",
    "x": "1 new title"
-  },
-  {
-   "t": "2026-12-23 22:33",
-   "n": "uTril",
-   "x": "skills up: Absolution 20, Benevolence 20, Yustiel's Power 20"
   }
  ]
 }
